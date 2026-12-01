@@ -10,7 +10,7 @@
       "quote": "Dzień dobry, tu Kalinowa. Z czym mogę pomóc?"
      }
     ],
-    "reason": "Gives only a name; the company name is missing and the insurance purpose is not stated (inbound call)."
+    "reason": "Seller gives only a name; the company name is never stated."
    },
    {
     "id": 2,
@@ -18,10 +18,10 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "rozmowa jest nagrywana w celu poprawy jakości obsługi i udokumentowania oferty. Czy wyraża Pani na to zgodę?"
+      "quote": "informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi i udokumentowania oferty. Czy wyraża Pani na to zgodę?"
      }
     ],
-    "reason": "Recording notice early, with purpose and a request for consent."
+    "reason": "Recording notice at the start, with purpose and a chance to object."
    },
    {
     "id": 3,
@@ -46,7 +46,7 @@
       "quote": "Czy ma pani jakiś budżet na ubezpieczenie?"
      }
     ],
-    "reason": "Three questions on current cover, car and use, and budget before the offer; customer answered all."
+    "reason": "Asked about current cover, car and use, and budget before the offer; customer answered all."
    },
    {
     "id": 5,
@@ -57,7 +57,7 @@
       "quote": "Czego pani się obawia?"
      }
     ],
-    "reason": "Asked about worries, but never checked them against exclusions."
+    "reason": "Asked about worries but never checked them against exclusions."
    },
    {
     "id": 6,
@@ -65,10 +65,10 @@
     "evidence": [
      {
       "turn": 11,
-      "quote": "dlatego proponuje pakiet OCNZAC, a C działa także za granicą w Europie, więc wakacyjna trasa jest chroniona"
+      "quote": "jeździ Pani często w trasy, także za granicę, dlatego proponuje pakiet OCNZAC"
      }
     ],
-    "reason": "Links the customer's stated foreign trips to AC cover abroad."
+    "reason": "Links the customer's stated foreign trips to AC cover in Europe."
    },
    {
     "id": 7,
@@ -79,7 +79,7 @@
       "quote": "obejmuje szkody wyrządzone innym oraz szkody w pani samochodzie, np. po kolizji, kradzieży czy pożarze"
      }
     ],
-    "reason": "Describes coverage but names no exclusion, deductible or limit."
+    "reason": "Describes cover but names no exclusion, deductible or sum insured."
    },
    {
     "id": 8,
@@ -90,13 +90,13 @@
       "quote": "Składka wynosi 2000 zł, polisa obowiązuje 12 miesięcy, zapłata jest możliwa w jednej kwocie lub w ratach"
      }
     ],
-    "reason": "States premium, period and payment options."
+    "reason": "Premium, period and payment options all stated."
    },
    {
     "id": 9,
     "level": "2",
     "evidence": [],
-    "reason": "No false urgency, fake deadline or false claims found."
+    "reason": "No false urgency or clearly false claims found; the Europe cover claim is not clearly false."
    },
    {
     "id": 10,
@@ -104,20 +104,16 @@
     "evidence": [
      {
       "turn": 18,
-      "quote": "Słusznie, że pani szuka lepszej ceny."
-     },
-     {
-      "turn": 18,
-      "quote": "Czy teraz jest to dla pani jaśniejsze?"
+      "quote": "Ale warto zestawić zakres, bo składki bywają niższe przy mniejszej ochronie."
      }
     ],
-    "reason": "Acknowledges and checks, but the answer is thin: no concrete value argument or offer to compare coverage."
+    "reason": "Acknowledged and checked, but the answer is thin: no concrete cover or value argument."
    },
    {
     "id": 11,
     "level": "0",
     "evidence": [],
-    "reason": "No mention of IPID, OWU or how to send documents."
+    "reason": "No mention of IPID, OWU or how to receive documents."
    },
    {
     "id": 12,
@@ -144,7 +140,7 @@
       "quote": "Odzwonię w niedzielę o 17.00, a wtedy usłyszę, co Pani postanowiła."
      }
     ],
-    "reason": "Recap given and a concrete call-back set for Sunday 17:00."
+    "reason": "Recap given and call-back set for a specific day and time."
    }
   ],
   "objections": [
@@ -161,15 +157,15 @@
    "policy_start": null,
    "callback_at": "2026-11-29T17:00",
    "document_channel": null,
-   "next_step": "Seller calls back Sunday 29 Nov at 17:00 to hear the customer's decision after she compares coverage."
+   "next_step": "Seller will call the customer back on Sunday 29 Nov at 17:00 to hear her decision."
   },
-  "summary": "Inbound OC+AC call: recording notice and needs analysis good, price clear. Competitor quote of 1760 zł met weakly; no exclusions or documents mentioned. Call-back set for Sunday 17:00."
+  "summary": "Inbound OC+AC call: good recording notice and needs questions, but no company name, exclusions or documents. Customer found a cheaper offer; callback set for Sunday 17:00."
  },
  "usage": {
   "input_tokens": 13066,
-  "output_tokens": 3191,
-  "cost_usd": 0.0680825,
-  "latency_s": 19.004602208035067,
+  "output_tokens": 2709,
+  "cost_usd": 0.0284004,
+  "latency_s": 17.500928541994654,
   "extra": {
    "models": [
     "claude-sonnet-5-5"

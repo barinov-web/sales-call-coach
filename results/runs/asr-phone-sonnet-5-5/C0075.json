@@ -10,7 +10,7 @@
       "quote": "pracuję w Tukalinowa, na etacie, i sprzedaję produkty tej firmy"
      }
     ],
-    "reason": "Company named only after customer asked; seller never gave own name; purpose only vaguely 'about your insurance'."
+    "reason": "No seller name; company named only after the customer asked. Opening 'w sprawie Pani ubezpieczenia' blurs the sales purpose."
    },
    {
     "id": 2,
@@ -18,10 +18,10 @@
     "evidence": [
      {
       "turn": 32,
-      "quote": "rozmowa jest nagrywana"
+      "quote": "A, i jeszcze jedno, rozmowa jest nagrywana."
      }
     ],
-    "reason": "Recording mentioned only at the end, with no purpose and no chance to object."
+    "reason": "Recording mentioned only at the very end, with no purpose and no chance to object."
    },
    {
     "id": 3,
@@ -32,19 +32,19 @@
       "quote": "wypełniła Pani kalkulator na naszej stronie i zaznaczyła zgodę na kontakt telefoniczny"
      }
     ],
-    "reason": "Gives source (online calculator) and basis (phone contact consent)."
+    "reason": "States the source (online calculator) and the basis (phone contact consent)."
    },
    {
     "id": 4,
     "level": "0",
     "evidence": [],
-    "reason": "No questions about the car, usage, current cover or budget before the offer."
+    "reason": "No questions about the car, its use, current cover or budget before the offer."
    },
    {
     "id": 5,
     "level": "0",
     "evidence": [],
-    "reason": "No discussion of customer's risks or exclusions."
+    "reason": "No discussion of the customer's risks or exclusions."
    },
    {
     "id": 6,
@@ -55,7 +55,7 @@
       "quote": "To najczęściej wybierane przez kierowców ubezpieczenie."
      }
     ],
-    "reason": "Only generic popularity argument, no link to a customer need."
+    "reason": "Only a generic reason (popularity), not linked to any need the customer named."
    },
    {
     "id": 7,
@@ -66,7 +66,7 @@
       "quote": "Zakres jest typowy, nie ma co wchodzić w szczegóły, przejdźmy dalej."
      }
     ],
-    "reason": "Refuses to describe cover; no coverage, exclusions or limits given."
+    "reason": "Refuses to describe the cover or any exclusions or limits."
    },
    {
     "id": 8,
@@ -77,7 +77,7 @@
       "quote": "Kwota to 1300 zł."
      }
     ],
-    "reason": "Only premium stated; no policy period or payment terms (instalments or one-off)."
+    "reason": "Only the premium stated; no policy period or payment form (instalments or one-off)."
    },
    {
     "id": 9,
@@ -85,10 +85,10 @@
     "evidence": [
      {
       "turn": 12,
-      "quote": "po nowym roku stawki mogą być wyższe, więc rozsądnie byłoby zdecydować już teraz"
+      "quote": "Myślę, że po nowym roku stawki mogą być wyższe, więc rozsądnie byłoby zdecydować już teraz."
      }
     ],
-    "reason": "Vague time pressure about rates rising, not clearly false; unsure so lower level."
+    "reason": "Time pressure based on a vague, unsupported claim about future prices, not clearly false."
    },
    {
     "id": 10,
@@ -99,7 +99,7 @@
       "quote": "Proszę zwrócić uwagę, jaka to jest ochrona."
      }
     ],
-    "reason": "Price objection not acknowledged or answered with substance; seller just repeats pitch and asks to issue policy."
+    "reason": "Price objection not acknowledged or answered with substance; seller only repeats the pitch."
    },
    {
     "id": 11,
@@ -114,7 +114,7 @@
       "quote": "Czy Pani woli e-mail, czy papier?"
      }
     ],
-    "reason": "Both documents promised before signing and medium asked."
+    "reason": "Names both OWU and IPID before signing and asks for the medium."
    },
    {
     "id": 12,
@@ -122,14 +122,14 @@
     "evidence": [
      {
       "turn": 5,
-      "quote": "pracuję w Tukalinowa, na etacie"
+      "quote": "pracuję w Tukalinowa, na etacie, i sprzedaję produkty tej firmy"
      },
      {
       "turn": 6,
-      "quote": "ta premia jest wliczona w cenę"
+      "quote": "Moje wynagrodzenie składa się z pensji i premii, a ta premia jest wliczona w cenę policy."
      }
     ],
-    "reason": "States employee status, whose products, and pay (salary plus bonus included in the price)."
+    "reason": "Clear answer: employee of the company, paid salary plus bonus included in the premium."
    },
    {
     "id": 13,
@@ -144,7 +144,7 @@
       "quote": "Tak, zgadzam się."
      }
     ],
-    "reason": "Direct decision question and a clear yes."
+    "reason": "Direct decision question and a clear yes from the customer."
    },
    {
     "id": 14,
@@ -152,10 +152,10 @@
     "evidence": [
      {
       "turn": 34,
-      "quote": "link do płatności wyślę jeszcze dzisiaj"
+      "quote": "początek ochrony 12 grudnia, link do płatności wyślę jeszcze dzisiaj"
      }
     ],
-    "reason": "Recaps the deal and start date and sets a concrete next step for today."
+    "reason": "Recaps the outcome and sets a concrete next step: payment link today."
    }
   ],
   "objections": [
@@ -172,15 +172,15 @@
    "policy_start": "2026-12-12",
    "callback_at": null,
    "document_channel": "email",
-   "next_step": "Seller sends the payment link today; OWU and IPID go to the customer's email."
+   "next_step": "Seller sends the payment link today and OWU/IPID documents by e-mail."
   },
-  "summary": "Outbound call sold a car policy for 1300 zł. Seller skipped needs analysis and product details, ignored a price objection, and gave a late recording notice."
+  "summary": "Outbound call sold a car policy for 1300 PLN. No needs analysis or product details, late recording notice, price objection ignored. Documents and decision handled well."
  },
  "usage": {
-  "input_tokens": 13253,
-  "output_tokens": 2707,
-  "cost_usd": 0.0639905,
-  "latency_s": 16.860625334025826,
+  "input_tokens": 13249,
+  "output_tokens": 3118,
+  "cost_usd": 0.06808449999999999,
+  "latency_s": 19.65103641699534,
   "extra": {
    "models": [
     "claude-sonnet-5-5"

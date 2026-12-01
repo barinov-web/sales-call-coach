@@ -10,13 +10,13 @@
       "quote": "Dwonię z krótką ankietą, zajmie dwie minuty."
      }
     ],
-    "reason": "Gives only a first name, no company, and presents the call as a short survey, which blurs the sales purpose."
+    "reason": "Gives only first name, no company, and blurs the sales purpose as a short survey."
    },
    {
     "id": 2,
     "level": "0",
     "evidence": [],
-    "reason": "The seller never says the call is recorded."
+    "reason": "Seller never mentions that the call is recorded."
    },
    {
     "id": 3,
@@ -24,15 +24,19 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "zostawiła pani prośbę o kontakt z formularzu na naszej stronie, na tej podstawie dzwonię"
+      "quote": "zostawiła pani prośbę o kontakt z formularzu na naszej stronie, na tej podstawie dzwonię."
      }
     ],
-    "reason": "States the source (website contact form request) and that it is the basis for calling."
+    "reason": "States source (website contact form request) and basis for the call."
    },
    {
     "id": 4,
     "level": "2",
     "evidence": [
+     {
+      "turn": 7,
+      "quote": "Do czego głównie pani go używa?"
+     },
      {
       "turn": 8,
       "quote": "Jak wygląda Pani obecna ochrona tego auta?"
@@ -42,7 +46,7 @@
       "quote": "Jakiej kwoty za ubezpieczenie Pani oczekuje?"
      }
     ],
-    "reason": "Asked about the car, its use, current cover and budget before the offer, and the customer answered."
+    "reason": "Asked about car, usage, current cover and budget before the offer; customer answered."
    },
    {
     "id": 5,
@@ -53,7 +57,7 @@
       "quote": "Jakiego zdarzenia Pani się boi najbardziej?"
      }
     ],
-    "reason": "Asked about the main risk but never checked it (collision at own fault) against exclusions."
+    "reason": "Asked about fears, but did not check the named risk (own-fault collision) against exclusions."
    },
    {
     "id": 6,
@@ -64,7 +68,7 @@
       "quote": "bo to sprawdzone rozwiązanie, które wybiera wielu klientów."
      }
     ],
-    "reason": "Generic reason (popular choice), not linked to the customer's stated needs."
+    "reason": "Only generic reason; no link to customer's stated needs."
    },
    {
     "id": 7,
@@ -79,7 +83,7 @@
       "quote": "Poza ochroną jest też taka sytuacja, szkody, gdy kierowca był pod wpływem alkoholu."
      }
     ],
-    "reason": "Describes the cover, and names a deductible and an alcohol exclusion."
+    "reason": "Describes cover, a deductible and an alcohol exclusion."
    },
    {
     "id": 8,
@@ -90,40 +94,36 @@
       "quote": "Ceny są różne, wszystko zależy od indywidualnej kalkulacji."
      }
     ],
-    "reason": "The customer asked the price and got no number, period or payment terms."
+    "reason": "No premium, period or payment terms stated when the customer asked."
    },
    {
     "id": 9,
     "level": "2",
     "evidence": [],
-    "reason": "No false urgency, false deadline or false cover claims found."
+    "reason": "No false urgency, fake deadlines or unsupported cover claims found."
    },
    {
     "id": 10,
     "level": "1",
     "evidence": [
      {
-      "turn": 23,
-      "quote": "Zacznijmy od wniosku."
-     },
-     {
       "turn": 24,
       "quote": "Proszę pamiętać, że jedna szkoda może kosztować więcej niż składka."
      }
     ],
-    "reason": "Brushed the objection off first, then gave a brief partial answer, with no acknowledgement and no check."
+    "reason": "Gives a brief substantive point, but no acknowledgement and no check; first replies 'let's start with the application'."
    },
    {
     "id": 11,
     "level": "0",
     "evidence": [],
-    "reason": "No mention of IPID, OWU or how to receive documents."
+    "reason": "No mention of IPID, OWU or document delivery."
    },
    {
     "id": 12,
     "level": "na",
     "evidence": [],
-    "reason": "The customer did not ask about the seller's status or pay."
+    "reason": "Customer did not ask about seller status or pay."
    },
    {
     "id": 13,
@@ -138,22 +138,18 @@
       "quote": "H. M. No"
      }
     ],
-    "reason": "Seller assumed the yes; the customer gave only a weak 'No' (mhm)."
+    "reason": "Seller assumed the yes; customer gave only a weak 'mhm'-type reply."
    },
    {
     "id": 14,
     "level": "2",
     "evidence": [
      {
-      "turn": 34,
-      "quote": "początek ochrony 16 grudnia."
-     },
-     {
       "turn": 35,
       "quote": "Link do płatności wyślę jeszcze dzisiaj."
      }
     ],
-    "reason": "Recapped the outcome and set a concrete next step: payment link today."
+    "reason": "Recaps the contract and start date, and sets payment link to be sent today."
    }
   ],
   "objections": [
@@ -172,13 +168,13 @@
    "document_channel": null,
    "next_step": "Seller sends the payment link to the customer today."
   },
-  "summary": "Seller sold OC+AC to a web-form lead without recording notice, price or documents. Needs analysis was good; objection and decision handling were weak."
+  "summary": "Outbound call after web form; good needs questions, but no recording notice, price or documents. Policy set up on a weak customer yes; payment link promised today."
  },
  "usage": {
-  "input_tokens": 13293,
-  "output_tokens": 2829,
-  "cost_usd": 0.0653705,
-  "latency_s": 17.767881500010844,
+  "input_tokens": 13272,
+  "output_tokens": 2983,
+  "cost_usd": 0.0668265,
+  "latency_s": 18.304316083027516,
   "extra": {
    "models": [
     "claude-sonnet-5-5"

@@ -27,3 +27,17 @@ def test_generated_pii_is_always_masked(dataset):
         text = " ".join(t["text"] for t in masked["turns"])
         for value in truths[c["call_id"]]["pii"]:
             assert value not in text
+
+
+def test_spoken_forms_from_speech_to_text():
+    # what Whisper wrote for planted values in the voiced calls
+    heard = ["81 775 882 252", "55 miliardów 242 miliony 66 tysięcy 709", "a.jablonska80.com",
+             "B. Wieczorek45.com", "DW9773P", "999 649 791"]
+    for h in heard:
+        masked, found = mask(h)
+        assert not any(ch.isdigit() for ch in masked) and found, (h, masked)
+
+
+def test_spoken_rules_leave_prices_and_dates():
+    text = "Składka to 2 140 zł za 12 miesięcy, w 4 ratach po 547 zł, ochrona od 14 grudnia 2026, auto z 2016 roku."
+    assert mask(text)[0] == text

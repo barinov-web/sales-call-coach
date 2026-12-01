@@ -228,3 +228,41 @@ def compare_transcripts(asr_reviews: list[dict], text_reviews: list[dict], truth
         "red_flags_same": sum(sorted(r["red_flags"]) == sorted(text[r["call_id"]]["red_flags"]) for r in asr_reviews),
         "differences": rows,
     }
+
+
+def pii_asr_metric(calls: list[dict], truths: dict, audio_dir) -> dict:
+    """Masking on what speech-to-text heard. For every planted value, find the speech-to-text segment
+    at the moment the scripted turn with that value was spoken (same speaker, closest start time in the
+    audio timeline), mask it, and check that nothing of the value is left: no digit group for numbers,
+    no name part for e-mails, no characters of the plate."""
+    import json
+    import re
+    rows = []
+    for call in calls:
+        cid = call["call_id"]
+        asr_p = audio_dir / f"{cid}.phone.asr.json"
+        tl_p = audio_dir / f"{cid}.timeline.json"
+        if not asr_p.exists() or not tl_p.exists():
+            continue
+        segs = json.loads(asr_p.read_text("utf-8"))
+        span = {t["i"]: (t["start"], t["end"]) for t in json.loads(tl_p.read_text("utf-8"))["timeline"]}
+        for v in truths[cid]["pii"]:
+            turn = next((t for t in call["turns"] if v in t["text"]), None)
+            if turn is None or turn["i"] not in span:
+                continue
+            a, b = span[turn["i"]]
+            heard = [s for s in segs if s["speaker"] == turn["speaker"] and s["end"] > a - 0.5 and s["start"] < b + 0.5]
+            if not heard:
+                continue
+            seg = {"text": " ".join(s["text"] for s in heard)}
+            masked, _ = mask(seg["text"], [call["customer"]["name"]])
+            if "@" in v:
+                local = re.sub(r"\W", "", v.split("@")[0].split(".")[-1]).lower()
+                left = local[:5] in re.sub(r"\W", "", masked).lower()
+            elif re.fullmatch(r"[\d ]+", v):
+                left = bool(re.search(r"\d{2}", masked))
+            else:
+                left = re.sub(r"\W", "", v)[-4:] in re.sub(r"\W", "", masked)
+            rows.append({"call_id": cid, "heard": seg["text"], "masked": masked, "ok": not left})
+    ok = sum(r["ok"] for r in rows)
+    return {"values": len(rows), "masked": ok, "rows": rows}

@@ -10,7 +10,7 @@
       "quote": "Tu Kalinowa, dzień dobry, z tej strony Michał Kubiak. W czym mogę pomóc w sprawie ubezpieczenia?"
      }
     ],
-    "reason": "Gives name, company and insurance context; inbound call so purpose is the customer's."
+    "reason": "Seller gave name and company; inbound call, insurance purpose clear from the greeting."
    },
    {
     "id": 2,
@@ -21,7 +21,7 @@
       "quote": "nagrywamy rozmowę, żeby potwierdzić ustalenia i poprawiać jakość obsługi. Czy Pani wyraża zgodę na nagrywanie?"
      }
     ],
-    "reason": "Notice at the start with purpose and a chance to object."
+    "reason": "Recording notice early, with purpose and a request for consent."
    },
    {
     "id": 3,
@@ -46,7 +46,7 @@
       "quote": "Jak wygląda obecne ubezpieczenie tego pojazdu?"
      }
     ],
-    "reason": "Three open questions on object, use and current cover before the offer; customer answered all."
+    "reason": "Three open questions on object, usage and current cover before the offer; customer answered each."
    },
    {
     "id": 5,
@@ -63,7 +63,7 @@
       "quote": "bo to sprawdzone rozwiązanie, które wybiera wielu klientów"
      }
     ],
-    "reason": "Generic reason only, no link to named needs such as daily commute or parking."
+    "reason": "Only a generic reason; no link to the customer's daily commute or parking."
    },
    {
     "id": 7,
@@ -75,10 +75,10 @@
      },
      {
       "turn": 16,
-      "quote": "szkody, gdy kierowca był pod wpływem alkoholu"
+      "quote": "gdy kierowca był pod wpływem alkoholu"
      }
     ],
-    "reason": "Describes cover, sum insured limit and an exclusion (drunk driving)."
+    "reason": "Describes the cover, a sum limit and one exclusion (alcohol)."
    },
    {
     "id": 8,
@@ -99,7 +99,7 @@
     "id": 9,
     "level": "2",
     "evidence": [],
-    "reason": "No false urgency or false claims; 'proven solution' is vague praise only."
+    "reason": "No false urgency, fake deadline or false cover claim found."
    },
    {
     "id": 10,
@@ -114,7 +114,7 @@
       "quote": "Czy to wyjaśnia sprawę?"
      }
     ],
-    "reason": "Acknowledged, offered branch signing as substance, and checked; customer accepted."
+    "reason": "Acknowledged, offered branch option as substance, and checked; the customer confirmed."
    },
    {
     "id": 11,
@@ -122,27 +122,31 @@
     "evidence": [
      {
       "turn": 25,
-      "quote": "Przed podpisaniem umowy dostanie Pani dokument z informacjami o produkcie, czyli kartę produktu, oraz ogólne warunki ubezpieczenia, OWU."
+      "quote": "Przed podpisaniem umowy dostanie Pani dokument z informacjami o produkcie"
+     },
+     {
+      "turn": 25,
+      "quote": "Wysłać Pani je e-mailem czy pocztu?"
      }
     ],
-    "reason": "Both documents named before signing and medium asked."
+    "reason": "IPID and OWU before signing, medium asked."
    },
    {
     "id": 12,
-    "level": "0",
+    "level": "1",
     "evidence": [
      {
       "turn": 10,
       "quote": "Dzwonię w imieniu firmy, a co do zarodków, to nie mam dokładnych danych."
      }
     ],
-    "reason": "Customer asked who earns from the sale; seller dodged without stating status or pay."
+    "reason": "Says only that he calls for the company; gives no status detail or pay information."
    },
    {
     "id": 13,
     "level": "na",
     "evidence": [],
-    "reason": "No policy sold in this call."
+    "reason": "No policy was sold in this call."
    },
    {
     "id": 14,
@@ -153,7 +157,7 @@
       "quote": "Dobrze, dziękuję, do widzenia."
      }
     ],
-    "reason": "Call ends with no recap and no concrete next step or timing."
+    "reason": "Call ended with no recap and no concrete next step or timing."
    }
   ],
   "objections": [
@@ -170,15 +174,15 @@
    "policy_start": null,
    "callback_at": null,
    "document_channel": "email",
-   "next_step": "Send the product information document and OWU to the customer by e-mail before she decides on signing."
+   "next_step": "Send the product information document and policy terms to the customer by e-mail before signing."
   },
-  "summary": "Inbound OC/AC enquiry for a 2017 Golf. Good recording notice, needs analysis, price and documents. Seller dodged the pay question, skipped risks check, gave no closing next step."
+  "summary": "Inbound OC/AC enquiry for a VW Golf. Good intro, recording notice, needs questions and price; no risk check, weak status answer, no closing recap. Documents go by e-mail."
  },
  "usage": {
   "input_tokens": 13113,
-  "output_tokens": 2581,
-  "cost_usd": 0.0621705,
-  "latency_s": 15.696800416975748,
+  "output_tokens": 2857,
+  "cost_usd": 0.0298851,
+  "latency_s": 18.11423162498977,
   "extra": {
    "models": [
     "claude-sonnet-5-5"

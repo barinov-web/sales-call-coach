@@ -7,10 +7,14 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Tu Kalinowa, dzień dobry, mówi Natalia Górska. Chciałem przedstawić panu propozycję, pakiet o cenzację"
+      "quote": "Tu Kalinowa, dzień dobry, mówi Natalia Górska."
+     },
+     {
+      "turn": 0,
+      "quote": "Chciałem przedstawić panu propozycję, pakiet o cenzację, czy mogę?"
      }
     ],
-    "reason": "Gives name, company and says the call is about an insurance package offer."
+    "reason": "Gives name, company and says the call is about an insurance package offer, despite garbled transcript wording."
    },
    {
     "id": 2,
@@ -18,10 +22,10 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "rozmowa jest nagrywana w celu poprawy jakości obsługi i udokumentowania oferty. Czy wyraża pan na to zgodę?"
+      "quote": "informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi i udokumentowania oferty. Czy wyraża pan na to zgodę?"
      }
     ],
-    "reason": "Recording notice at the start, with purpose and a chance to object."
+    "reason": "Recording notice at start with purpose and a chance to object; customer agreed."
    },
    {
     "id": 3,
@@ -32,7 +36,7 @@
       "quote": "zostawiał pan prośbę o kontakt z formularzu na naszej stronie, na tej podstawie dzwonię."
      }
     ],
-    "reason": "States the source (web form request) and the basis for calling."
+    "reason": "States the source (website contact form) and the basis for calling."
    },
    {
     "id": 4,
@@ -47,7 +51,7 @@
       "quote": "Jak pan z niego korzysta, jak często igl dzie?"
      }
     ],
-    "reason": "Only two needs questions (car, usage); none on current cover or budget. Lower level chosen for mandatory item."
+    "reason": "Only two needs questions (car, usage); none on current cover or budget. Risk question belongs to item 5. Lower level chosen."
    },
    {
     "id": 5,
@@ -56,9 +60,13 @@
      {
       "turn": 12,
       "quote": "Czego pan się obawia?"
+     },
+     {
+      "turn": 15,
+      "quote": "szkody od gradu i spadających gałęzi są wace objęte"
      }
     ],
-    "reason": "Asked about risks, but never checked them against exclusions or said what is not covered."
+    "reason": "Asked about risks and confirmed they are covered, but did not check against exclusions or name any."
    },
    {
     "id": 6,
@@ -69,7 +77,7 @@
       "quote": "Skoro najbardziej martwi pana grad albo gałęzie przy parkowaniu pod drzewami, proponuję pakiet"
      }
     ],
-    "reason": "Links the customer's named hail and branch worry to the package cover."
+    "reason": "Links the customer's named fear of hail and branches to the package's cover."
    },
    {
     "id": 7,
@@ -80,7 +88,7 @@
       "quote": "To nasz standardowy pakiet, wszystko jest opisane w umowie."
      }
     ],
-    "reason": "Customer asked what is covered and got no real information or exclusions."
+    "reason": "Customer asked what is covered; seller gave no real information and referred to the contract. No exclusions or limits."
    },
    {
     "id": 8,
@@ -88,16 +96,16 @@
     "evidence": [
      {
       "turn": 17,
-      "quote": "zapłaci pan 4050 zł."
+      "quote": "Za pakiet o cen za cen zapłaci pan 4050 zł."
      }
     ],
-    "reason": "Only the premium stated; no policy period or payment method."
+    "reason": "Premium stated only; no policy period or payment method."
    },
    {
     "id": 9,
     "level": "2",
     "evidence": [],
-    "reason": "No false urgency or clearly false claims; hail cover claim is not clearly false."
+    "reason": "No false urgency, fake deadline or false claims found. Hail cover claim is plausible for AC and not clearly wrong."
    },
    {
     "id": 10,
@@ -111,10 +119,10 @@
     "evidence": [
      {
       "turn": 21,
-      "quote": "Przed zawarciem umowy dostanie pan nowy dokument informacyjny o produkcie, czyli kartę produktu."
+      "quote": "Przed zawarciem umowy dostanie pan nowy dokument informacyjny o produkcie, czyli kartę produktu. Czy pan woli e-mail, czy papier?"
      }
     ],
-    "reason": "Mentions only the product information document before signing, not OWU; asks for medium."
+    "reason": "Product information document promised before signing and medium asked, but OWU (policy terms) not mentioned."
    },
    {
     "id": 12,
@@ -125,13 +133,13 @@
       "quote": "pracuję w Tukalinowa, to ona mi płaci. Część mojego wynagrodzenia zależy od sprzedaży, ale jest już wliczona w składkę"
      }
     ],
-    "reason": "Says employer, who pays, commission-linked pay included in premium."
+    "reason": "Customer asked about commission; seller answered directly: employed by company, pay partly sales-based, included in premium."
    },
    {
     "id": 13,
     "level": "na",
     "evidence": [],
-    "reason": "No policy sold in this call."
+    "reason": "No policy was sold in this call."
    },
    {
     "id": 14,
@@ -139,10 +147,10 @@
     "evidence": [
      {
       "turn": 23,
-      "quote": "decyzja po pana stronie, a ja odezwę się w niedzielę o 12.00."
+      "quote": "Krótko, pakiet o cen za cen za 4050 zł, decyzja po pana stronie, a ja odezwę się w niedzielę o 12.00."
      }
     ],
-    "reason": "Recaps the offer and sets a concrete call-back day and time."
+    "reason": "Recaps offer and price, leaves the decision to the customer, and sets a concrete call-back day and time."
    }
   ],
   "objections": [],
@@ -153,15 +161,15 @@
    "policy_start": null,
    "callback_at": "2026-11-29T12:00",
    "document_channel": "email",
-   "next_step": "Seller calls the customer back on Sunday 29 November at 12:00; documents go by email."
+   "next_step": "Seller will call the customer back on Sunday 29 November at 12:00 for the decision; documents go by email."
   },
-  "summary": "Outbound call after web form request. Good recording notice, risk-based offer and pay answer. Weak on product details, exclusions, price terms and OWU. Follow-up set for Sunday 12:00."
+  "summary": "Outbound OC/AC offer after web form request. Recording notice, source and commission answer were good. Product info was missing, only the price was given, OWU was not named. Call-back set for Sunday 12:00."
  },
  "usage": {
   "input_tokens": 13098,
-  "output_tokens": 2387,
-  "cost_usd": 0.0601705,
-  "latency_s": 16.066053999995347,
+  "output_tokens": 2681,
+  "cost_usd": 0.0281236,
+  "latency_s": 17.92811354197329,
   "extra": {
    "models": [
     "claude-sonnet-5-5"

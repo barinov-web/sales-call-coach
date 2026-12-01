@@ -10,7 +10,7 @@
       "quote": "Dzień dobry, tu Kalinowa. W czym mogę pomóc?"
      }
     ],
-    "reason": "Gives only the company name, no personal name. Inbound call, so no sales purpose needed, but the introduction is incomplete."
+    "reason": "Gives only the company name, no personal name. Inbound call, so the sales purpose is not hidden."
    },
    {
     "id": 2,
@@ -30,10 +30,10 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Dobrze, czyli ubezpieczamy samochód w pakiecie z AC, tak?"
+      "quote": "czyli ubezpieczamy samochód w pakiecie z AC, tak?"
      }
     ],
-    "reason": "Only confirms the package the customer asked for. No questions about the car, its use, current cover or budget."
+    "reason": "Only confirms the product. No questions about the car, its use, current cover or budget."
    },
    {
     "id": 5,
@@ -42,35 +42,31 @@
      {
       "turn": 4,
       "quote": "Jakie ryzyka są dla pana najważniejsze, jeśli chodzi o auto?"
-     },
-     {
-      "turn": 6,
-      "quote": "Rozumiem, dziękuję. Idziemy dalej."
      }
     ],
-    "reason": "Asks about risks and gets theft, but never checks it against exclusions or conditions."
+    "reason": "Asks about risks but never checks theft against the exclusions. The seller just moves on."
    },
    {
     "id": 6,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
       "turn": 7,
-      "quote": "dlatego pakiet OC z LAC pasuje, bo kradzież auta jest w OC objęta ochronu"
+      "quote": "Wspomniał Pan, co Pana martwi, kradzież auta spod bloku, dlatego pakiet OC z LAC pasuje"
      }
     ],
-    "reason": "Links the named theft worry to the package, but the stated reason is false (theft is not OC cover), so it is not a valid link."
+    "reason": "Links the customer's named theft worry to the package and to own-vehicle cover. The OC claim is wrong (see item 9)."
    },
    {
     "id": 7,
-    "level": "0",
+    "level": "1",
     "evidence": [
      {
       "turn": 9,
       "quote": "W pakiecie z LAC chroni Pana nie tylko OC, ale też Pana własny pojazd"
      }
     ],
-    "reason": "Only a vague line about cover. No real description of AC scope, no exclusions, deductible or sum insured. Mandatory item, so lower level."
+    "reason": "Describes cover only. No exclusions, deductible or sum insured named."
    },
    {
     "id": 8,
@@ -81,7 +77,7 @@
       "quote": "Koszt to 2110 zł na 12 miesięcy, ma Pan do wyboru dwie formy płatności, jednorazowo albo cztery raty po 549 zł"
      }
     ],
-    "reason": "States premium, 12-month period and payment options (one-off or instalments)."
+    "reason": "States premium, 12-month period and payment options. Four instalments sum to more than the premium, but this is not a clear breach."
    },
    {
     "id": 9,
@@ -92,7 +88,7 @@
       "quote": "bo kradzież auta jest w OC objęta ochronu"
      }
     ],
-    "reason": "Clearly false claim: theft of the car is covered by AC, not OC. Also mild pressure 'warto to zrobić od razu' in turn 16."
+    "reason": "Falsely says vehicle theft is covered by OC. OC covers damage to third parties, not theft."
    },
    {
     "id": 10,
@@ -103,7 +99,7 @@
       "quote": "pakiet ocen za cen za 2110 zł, to naprawdę dobra cena, warto to zrobić od razu."
      }
     ],
-    "reason": "After 'I want to think / talk to family', the seller repeats the pitch and pushes to buy at once, with no real answer."
+    "reason": "After the customer needs to consult family, the seller repeats the pitch and pushes. Only later does the seller accept the delay."
    },
    {
     "id": 11,
@@ -111,10 +107,10 @@
     "evidence": [
      {
       "turn": 20,
-      "quote": "Dostanie pan je przed podpisaniem. Jak panu wygodniej? E-mailem czy pocztu?"
+      "quote": "Dostanie pan je przed podpisaniem. Jak panu wygodniej?"
      }
     ],
-    "reason": "Names IPID and OWU, says they come before signing, and asks for the medium."
+    "reason": "Names IPID and OWU, promises them before signing and asks for the medium."
    },
    {
     "id": 12,
@@ -122,10 +118,10 @@
     "evidence": [
      {
       "turn": 17,
-      "quote": "pracuję w Tukalinowa, to ona mi płaci. Część mojego wynagrodzenia zależy od sprzedaży"
+      "quote": "pracuję w Tukalinowa, to ona mi płaci. Część mojego wynagrodzenia zależy od sprzedaży, ale jest już wliczona w składce"
      }
     ],
-    "reason": "Says who employs and pays them, that part of the pay depends on sales and that it is included in the premium."
+    "reason": "States who pays the seller and that commission is included in the premium. Clear answer to the customer's question."
    },
    {
     "id": 13,
@@ -142,7 +138,7 @@
       "quote": "dziś bez umowy, a ja prześlę podsumowanie oferty mailem jeszcze dziś. Decyzja zostaje po pana stronie."
      }
     ],
-    "reason": "Recaps that there is no contract today and sets a concrete step: offer summary by e-mail today."
+    "reason": "Recaps that there is no contract today and sets a concrete next step: offer summary by e-mail today."
    }
   ],
   "objections": [
@@ -169,15 +165,15 @@
    "policy_start": null,
    "callback_at": null,
    "document_channel": "email",
-   "next_step": "Seller emails the offer summary today; the customer decides on his own and no call-back is planned."
+   "next_step": "Seller emails the offer summary and IPID/OWU today; customer will decide after talking to family. No call-back planned."
   },
-  "summary": "Inbound OC+AC enquiry. Seller gave a false theft-under-OC claim, no recording notice and weak needs analysis. Customer will consider; offer summary goes by e-mail today."
+  "summary": "Inbound OC+AC enquiry. Seller falsely said OC covers theft, skipped recording notice and exclusions, and pushed once. Customer wants to consult family; offer goes by e-mail today."
  },
  "usage": {
   "input_tokens": 13085,
-  "output_tokens": 3122,
-  "cost_usd": 0.06746850000000001,
-  "latency_s": 19.998795374995098,
+  "output_tokens": 3234,
+  "cost_usd": 0.033652299999999996,
+  "latency_s": 22.34667283302406,
   "extra": {
    "models": [
     "claude-sonnet-5-5"

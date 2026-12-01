@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Łukasz Szulc z Tukalinowa, dzwonię w sprawie ubezpieczenia."
+      "quote": "Łukasz Szulc z Tukalinowa, dzwonię w sprawie ubezpieczenia"
      }
     ],
     "reason": "Gives name, company and says the call is about insurance."
@@ -18,10 +18,10 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "ta rozmowa jest nagrywana, dla jakości naszej obsługi i żeby mieć zapis ustaleń. Jeśli Pan nie chce"
+      "quote": "ta rozmowa jest nagrywana, dla jakości naszej obsługi i żeby mieć zapis ustaleń"
      }
     ],
-    "reason": "Recording, purpose and chance to object given near the start."
+    "reason": "Recording, purpose and chance to object, near the start."
    },
    {
     "id": 3,
@@ -32,13 +32,13 @@
       "quote": "prosił pan wczoraj na czacie na naszej stronie o telefon z ofertu"
      }
     ],
-    "reason": "States source and basis: customer's chat request yesterday."
+    "reason": "States the source and basis: customer's chat request yesterday."
    },
    {
     "id": 4,
     "level": "0",
     "evidence": [],
-    "reason": "No questions about the car, its use, current cover or budget before the offer."
+    "reason": "No questions about the car, its use, current cover or budget before the offer; only a worry question."
    },
    {
     "id": 5,
@@ -49,7 +49,7 @@
       "quote": "Czego pan się obawia?"
      }
     ],
-    "reason": "Asked about risks, but never checked them against exclusions."
+    "reason": "Asks about risk but never checks it against exclusions."
    },
    {
     "id": 6,
@@ -57,10 +57,10 @@
     "evidence": [
      {
       "turn": 10,
-      "quote": "stłuczka z własnej winy, dlatego pakiet OC z AC pasuje, bo stłuczki z Pana winy pokrywa AC"
+      "quote": "dlatego pakiet OC z AC pasuje, bo stłuczki z Pana winy pokrywa AC"
      }
     ],
-    "reason": "Links the customer's named worry to AC cover."
+    "reason": "Links the customer's named fear to AC cover."
    },
    {
     "id": 7,
@@ -71,7 +71,7 @@
       "quote": "AC pokrywa naprawę samochodu po kolizji, a także szkody po zdarzeniach losowych czy wandaliźmie"
      }
     ],
-    "reason": "Describes cover but names no exclusion, deductible or limit."
+    "reason": "Describes cover but names no exclusion, deductible or sum insured."
    },
    {
     "id": 8,
@@ -82,13 +82,13 @@
       "quote": "Składka za pakiet o cen za cen wynosi 2900 zł."
      }
     ],
-    "reason": "Premium only; no policy period or payment method."
+    "reason": "Only premium stated; no period or payment method."
    },
    {
     "id": 9,
     "level": "2",
     "evidence": [],
-    "reason": "No false urgency or unsupported promises found."
+    "reason": "No false urgency, false promises or false claims found."
    },
    {
     "id": 10,
@@ -97,9 +97,13 @@
      {
       "turn": 17,
       "quote": "Rozumiem, że to wydatek, który trudno uzasadnić, dopóki nic się nie dzieje."
+     },
+     {
+      "turn": 17,
+      "quote": "Czy to odpowiada na Pana wątpliwość?"
      }
     ],
-    "reason": "Acknowledged, answered with substance and checked if it helped."
+    "reason": "Acknowledges, answers with a cost argument, and checks; customer agrees."
    },
    {
     "id": 11,
@@ -110,7 +114,7 @@
       "quote": "Przed podpisaniem umowy dostanie Pan dokument z informacjami o produkcie"
      }
     ],
-    "reason": "IPID and OWU promised before signing; medium asked."
+    "reason": "Product information document and OWU before signing, asks e-mail or post."
    },
    {
     "id": 12,
@@ -131,7 +135,7 @@
       "quote": "Tak, zdecydowałem się."
      }
     ],
-    "reason": "Direct decision question and clear yes."
+    "reason": "Direct decision question, clear yes."
    },
    {
     "id": 14,
@@ -159,15 +163,15 @@
    "policy_start": null,
    "callback_at": null,
    "document_channel": "post",
-   "next_step": "Send IPID and OWU by post before signing; policy set up after data collection."
+   "next_step": "Send the product information document and OWU by post and process the sold OC+AC policy."
   },
-  "summary": "Outbound call after chat request. OC+AC sold at 2900 PLN after a need objection. No needs analysis, no exclusions, no period or payment, no closing recap."
+  "summary": "Outbound OC+AC call after chat request; recording and documents handled well, policy sold at 2900 PLN. Weak needs analysis, no exclusions, no closing next step."
  },
  "usage": {
-  "input_tokens": 13117,
-  "output_tokens": 1957,
-  "cost_usd": 0.055946499999999996,
-  "latency_s": 12.538923125015572,
+  "input_tokens": 13111,
+  "output_tokens": 2324,
+  "cost_usd": 0.05959250000000001,
+  "latency_s": 15.29510633397149,
   "extra": {
    "models": [
     "claude-sonnet-5-5"

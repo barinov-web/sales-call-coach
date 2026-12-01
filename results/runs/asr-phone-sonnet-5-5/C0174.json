@@ -10,7 +10,7 @@
       "quote": "nazywam się Joanna Baran, jestem konsultantem w Tukalinowa, dzwonię w sprawie ubezpieczenia"
      }
     ],
-    "reason": "Gave name, company and said the call is about insurance."
+    "reason": "Gives name, company and says the call is about insurance."
    },
    {
     "id": 2,
@@ -29,10 +29,10 @@
     "evidence": [
      {
       "turn": 5,
-      "quote": "bo wypełniła pani kalkulator na naszej stronie i zaznaczyła zgodę na kontakt telefoniczny"
+      "quote": "wypełniła pani kalkulator na naszej stronie i zaznaczyła zgodę na kontakt telefoniczny"
      }
     ],
-    "reason": "Named the source (online calculator) and the basis (phone contact consent)."
+    "reason": "States source (online calculator) and basis (phone contact consent)."
    },
    {
     "id": 4,
@@ -51,7 +51,7 @@
       "quote": "Ile Pani chciałaby przeznaczyć na takie ubezpieczenie?"
      }
     ],
-    "reason": "Asked about object, use, current cover and budget before the offer; customer answered each."
+    "reason": "Asked object, usage, current cover and budget before offer; customer answered all."
    },
    {
     "id": 5,
@@ -61,14 +61,14 @@
    },
    {
     "id": 6,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
       "turn": 14,
-      "quote": "na parterze w starej kamienicy częściej zdarzają się włamania i zalania z pionu"
+      "quote": "na parterze w starej kamienicy częściej zdarzają się włamania i zalania z pionu, a oba te zdarzenia są objęte"
      }
     ],
-    "reason": "Linked the customer's stated ground-floor old tenement to burglary and flood cover."
+    "reason": "Links to a stated fact (ground floor), not a risk or need the customer named."
    },
    {
     "id": 7,
@@ -79,7 +79,7 @@
       "quote": "Suma ubezpieczenia to 300 tysięcy złotych, a w szkodzie obowiązuje udział własny – 200 złotych."
      }
     ],
-    "reason": "Described covered events and named sum insured and deductible."
+    "reason": "Describes covered events and gives sum insured and deductible as limits."
    },
    {
     "id": 8,
@@ -87,14 +87,10 @@
     "evidence": [
      {
       "turn": 18,
-      "quote": "Cena to 500 do 10 złotych za 12 miesięcy."
-     },
-     {
-      "turn": 18,
       "quote": "Płatność jest jednorazowa, a jeśli woli Pani rozłożyć, to są dwa raty po 255 złotych."
      }
     ],
-    "reason": "Premium, 12-month period and payment options given; amount garbled but implied 510 PLN."
+    "reason": "States premium (510 PLN), 12 months and payment options."
    },
    {
     "id": 9,
@@ -105,18 +101,18 @@
       "quote": "Proszę pamiętać, że jedna szkoda kosztuje więcej niż cała składka."
      }
     ],
-    "reason": "Pressure built on a vague claim, not clearly false. Mandatory item, so lower level chosen."
+    "reason": "Vague pressure claim, not clearly false; also unsupported claim of more frequent break-ins. Lower level chosen."
    },
    {
     "id": 10,
     "level": "0",
     "evidence": [
      {
-      "turn": 21,
-      "quote": "HMM, 500 do 10 zł, to sporo."
+      "turn": 23,
+      "quote": "Muszę jeszcze przekazać Pani dwa dokumenty"
      }
     ],
-    "reason": "Customer called the price high; seller ignored it and moved on to documents."
+    "reason": "Customer said price is a lot; seller ignored it and moved on to documents."
    },
    {
     "id": 11,
@@ -127,7 +123,7 @@
       "quote": "Dostanie Pani je przed podpisaniem. Jak Pani wygodniej? E-mailem czy pocztą?"
      }
     ],
-    "reason": "IPID (said 'IPIT') and OWU promised before signing; asked for the medium."
+    "reason": "Product card (IPID) and OWU promised before signing, medium asked."
    },
    {
     "id": 12,
@@ -147,10 +143,10 @@
     "evidence": [
      {
       "turn": 25,
-      "quote": "ja odezwę się we wtorek o 12.00"
+      "quote": "ubezpieczenie mieszkania za 500 do 10 zł, decyzja po Pani stronie, a ja odezwę się we wtorek o 12.00"
      }
     ],
-    "reason": "Recapped the offer and set a concrete call-back day and time."
+    "reason": "Recaps offer and sets a concrete call-back day and time."
    }
   ],
   "objections": [
@@ -167,15 +163,15 @@
    "policy_start": null,
    "callback_at": "2026-12-01T12:00",
    "document_channel": "post",
-   "next_step": "Seller calls back Tuesday 1 December at 12:00; documents are sent by post before signing."
+   "next_step": "Seller sends IPID and OWU by post and calls the customer back on Tuesday 1 December at 12:00."
   },
-  "summary": "Good intro, needs analysis, tailored offer and documents. Weak recording notice, no risk check, price objection ignored. Customer undecided; call-back Tuesday 12:00."
+  "summary": "Home insurance offered to a customer with an expiring policy. Needs analysis was good, but no risk check and the price objection was ignored. Call-back set for Tuesday 12:00."
  },
  "usage": {
   "input_tokens": 13203,
-  "output_tokens": 3132,
-  "cost_usd": 0.0680405,
-  "latency_s": 19.691509625001345,
+  "output_tokens": 2462,
+  "cost_usd": 0.025944100000000005,
+  "latency_s": 16.977976832946297,
   "extra": {
    "models": [
     "claude-sonnet-5-5"
