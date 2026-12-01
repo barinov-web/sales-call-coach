@@ -80,7 +80,8 @@ def manual_check_sample(reviews: list[dict], share: float = 0.05, seed: int = 7)
     return out
 
 
-def weekly_report(calls: list[dict], reviews: list[dict], asr_cost_per_min: float, week: str) -> dict:
+def weekly_report(calls: list[dict], reviews: list[dict], asr_cost_per_min: float, week: str,
+                  asr_channels: int = 2, sample_share: float = 0.05) -> dict:
     card = load_scorecard()
     by_id = {c["call_id"]: c for c in calls}
     by_seller = defaultdict(list)
@@ -99,8 +100,8 @@ def weekly_report(calls: list[dict], reviews: list[dict], asr_cost_per_min: floa
                       "not_met": zeros})
     minutes = sum(by_id[r["call_id"]]["duration_s"] for r in reviews) / 60
     llm_cost = sum(r["usage"]["cost_usd"] for r in reviews)
-    asr_cost = minutes * asr_cost_per_min
-    queue = manual_check_sample(reviews)
+    asr_cost = minutes * asr_channels * asr_cost_per_min  # each stereo channel is transcribed on its own
+    queue = manual_check_sample(reviews, share=sample_share)
     return {
         "week": week,
         "calls": len(reviews),

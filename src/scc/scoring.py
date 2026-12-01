@@ -87,9 +87,15 @@ def fmt_ts(seconds: float) -> str:
     return f"{m:02d}:{s:02d}"
 
 
+def model_view(call: dict) -> dict:
+    """The call as the model sees it: masked unless [privacy] mask_before_model = false."""
+    from .settings import settings
+    return mask_call(call)[0] if settings()["privacy"].get("mask_before_model", True) else call
+
+
 def user_message(call: dict) -> str:
     """Metadata + numbered transcript. Personal data is masked before it leaves the machine."""
-    masked, _ = mask_call(call)
+    masked = model_view(call)
     started = datetime.fromisoformat(call["started_at"])
     lines = [
         f"Call id: {call['call_id']}",
@@ -127,8 +133,7 @@ def verify_evidence(turns: list[dict], turn_no: int, quote: str) -> tuple[bool, 
 def postprocess(call: dict, raw: dict, usage: Usage, brain_name: str, model: str) -> dict:
     """Validate the model output and turn it into the stored call review."""
     card = load_scorecard()
-    masked, _ = mask_call(call)
-    turns = masked["turns"]
+    turns = model_view(call)["turns"]
     by_i = {t["i"]: t for t in turns}
     items_by_id = {int(it["id"]): it for it in raw.get("items", [])}
     review_reasons: list[str] = []

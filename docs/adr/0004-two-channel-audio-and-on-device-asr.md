@@ -1,6 +1,6 @@
 # ADR 0004: Speaker separation by stereo channel; on-device speech-to-text
 
-Status: accepted · 2026-11
+Status: accepted · 2026-12-01
 
 ## Context
 

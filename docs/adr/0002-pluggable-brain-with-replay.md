@@ -1,6 +1,6 @@
 # ADR 0002: One scoring pipeline, pluggable "brains", replay by default
 
-Status: accepted · 2026-11
+Status: accepted · 2026-12-01
 
 ## Context
 

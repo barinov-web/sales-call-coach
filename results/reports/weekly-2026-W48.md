@@ -134,4 +134,4 @@
 
 ## Processing cost
 
-Model $4.42 + speech-to-text $0.97 = $5.38 ($0.0385 per call).
+Model $4.42 + speech-to-text $1.93 = $6.35 ($0.0454 per call).

@@ -1,6 +1,6 @@
 # ADR 0001: Synthetic calls generated plan-first, with a calibration / test split
 
-Status: accepted · 2026-11
+Status: accepted · 2026-12-01
 
 ## Context
 
@@ -25,8 +25,10 @@ after looking at them), **calls 41-180 held out** (scored once, with the frozen 
 ## Consequences
 
 - Every metric (kappa per item, red-flag precision/recall, objection F1, CRM fields) is measured, not guessed.
-- The calibration rounds found real bugs in the generator (labels that contradicted the text). They were
-  fixed before the freeze, and the history is kept in `results/evals/calib-r*.json`.
+- The calibration rounds found real bugs in the generator (labels that contradicted the text) and weak
+  phrases. They were fixed for all 180 calls before the freeze, and the history is kept in
+  `results/evals/calib-r*.json`. The test calls therefore share the corrected phrase bank with the
+  calibration calls: they test the reviewer on new combinations, not on new wording.
 - Synthetic calls are cleaner and more regular than real ones. Numbers here are an upper bound;
-  a keyword baseline does well on them (kappa ≈ 0.79), which would not hold on real calls.
+  a keyword baseline does well on them (kappa 0.80 on must-says), which would not hold on real calls.
 - Anyone can rebuild the same 180 calls with `scc generate` (seed 2026).

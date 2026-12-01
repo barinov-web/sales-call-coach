@@ -11,7 +11,7 @@ from pathlib import Path
 from . import CONFIG_DIR, DATA_DIR, RESULTS_DIR, SITE_DIR
 from .crm import LocalCRM, deal_properties, sync_call
 from .disputes import ReviewDesk
-from .evals import compare_transcripts
+from .evals import compare_transcripts, pii_asr_metric
 from .pii import mask_call
 from .report import weekly_report
 from .scorecard import load_scorecard
@@ -80,7 +80,9 @@ def build(site: Path = SITE_DIR) -> dict:
 
     effective = {cid: desk.effective(r) for cid, r in reviews.items()}
     rep = weekly_report(list(calls.values()), list(effective.values()),
-                        settings()["cost"]["asr_usd_per_minute"], week="2026-W48 (23-27 Nov)")
+                        settings()["cost"]["asr_usd_per_minute"], week="2026-W48 (23-27 Nov)",
+                        asr_channels=settings()["cost"]["asr_channels"],
+                        sample_share=settings()["review"]["random_sample_share"])
     index = []
     for cid in sorted(effective):
         c, r = calls[cid], effective[cid]
@@ -133,6 +135,9 @@ def build(site: Path = SITE_DIR) -> dict:
     asr = RESULTS_DIR / "evals" / "asr.json"
     if asr.exists():
         quality["asr"] = json.loads(asr.read_text("utf-8"))
+    truth_by_id = {t["call_id"]: t for t in read_jsonl(DATA_DIR / "calls" / "truth.jsonl")}
+    pa = pii_asr_metric(list(calls.values()), truth_by_id, DATA_DIR / "audio")
+    quality["pii_asr"] = {"values": pa["values"], "masked": pa["masked"]}
     asr_run = RESULTS_DIR / "runs" / "asr-phone-sonnet-5-5" / "reviews.jsonl"
     if asr_run.exists():
         quality["asr_scoring"] = compare_transcripts(read_jsonl(asr_run), list(reviews.values()),

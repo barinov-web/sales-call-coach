@@ -1,6 +1,6 @@
 # ADR 0005: CRM updates are idempotent and never overwrite a person
 
-Status: accepted · 2026-11
+Status: accepted · 2026-12-01
 
 ## Context
 

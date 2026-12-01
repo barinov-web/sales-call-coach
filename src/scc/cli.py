@@ -304,7 +304,8 @@ def cmd_report(a):
     from .synth import read_jsonl
     calls = _load_calls()
     reviews = read_jsonl(RESULTS_DIR / "runs" / a.run / "reviews.jsonl")
-    rep = weekly_report(calls, reviews, settings()["cost"]["asr_usd_per_minute"], week=a.week)
+    rep = weekly_report(calls, reviews, settings()["cost"]["asr_usd_per_minute"], week=a.week,
+                        asr_channels=settings()["cost"]["asr_channels"], sample_share=settings()["review"]["random_sample_share"])
     out = RESULTS_DIR / "reports"
     out.mkdir(parents=True, exist_ok=True)
     (out / f"weekly-{a.week}.json").write_text(json.dumps(rep, ensure_ascii=False, indent=1), encoding="utf-8")

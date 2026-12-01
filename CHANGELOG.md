@@ -41,3 +41,10 @@ First public version.
 - Practice scenario "careful pensioner": the label of one option for item 13 said "not met", but the
   rubric defines "assumed yes + weak agreement" as "partly". The label was corrected; the AI scores
   were not re-run.
+- Personal-data masking on speech-to-text output: Whisper writes an ID number as digit groups or in
+  words and drops the "@" from emails. The first rules hid 4 of 12 planted values in the voiced calls;
+  rules for spoken forms now hide 12 of 12 (written while looking at these calls). Masking of the
+  scripted calls did not change. The 10 voiced calls were re-scored from audio after the fix.
+- The keyword baseline was re-run on the final data (its stored run was from an earlier data version).
+- Speech-to-text cost counts both stereo channels; `random_sample_share`, `mask_before_model` and the
+  default model name in `config/settings.toml` are now read by the code.

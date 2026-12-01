@@ -179,6 +179,9 @@ class RulesBrain(Brain):
 
 def make_brain(kind: str, model: str | None = None, run: str | None = None) -> Brain:
     kind = kind.lower()
+    if model is None and kind in ("api", "anthropic", "cli", "claude-code"):
+        from .settings import settings
+        model = settings().get("model", {}).get("name", "claude-sonnet-5-5")
     if kind == "rules":
         return RulesBrain()
     if kind in ("api", "anthropic"):

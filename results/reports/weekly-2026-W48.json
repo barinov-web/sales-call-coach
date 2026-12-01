@@ -1198,8 +1198,8 @@
  ],
  "cost": {
   "llm_usd": 4.42,
-  "asr_usd": 0.97,
-  "total_usd": 5.38,
-  "per_call_usd": 0.0385
+  "asr_usd": 1.93,
+  "total_usd": 6.35,
+  "per_call_usd": 0.0454
  }
 }

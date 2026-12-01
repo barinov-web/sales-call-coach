@@ -68,7 +68,7 @@ async function overview() {
       <div class="card kpi"><div class="label">Calls reviewed</div><div class="value">${rep.calls}</div><div class="note">${Math.round(rep.minutes)} minutes of talk, 100% coverage</div></div>
       <div class="card kpi"><div class="label">Average score</div><div class="value">${rep.avg_score}%</div><div class="note">share of possible scorecard points</div></div>
       <div class="card kpi"><div class="label">Calls with a red flag</div><div class="value">${rep.calls_with_red_flag}</div><div class="note">${flagShare}% of calls missed a mandatory item</div></div>
-      <div class="card kpi"><div class="label">Processing cost</div><div class="value">${usd(rep.cost.total_usd)}</div><div class="note">${usd(rep.cost.per_call_usd, 3)} per call (model + speech-to-text)</div></div>
+      <div class="card kpi"><div class="label">Processing cost</div><div class="value">${usd(rep.cost.total_usd)}</div><div class="note">${usd(rep.cost.per_call_usd, 3)} per call (model + speech-to-text, two channels)</div></div>
     </div>
     <div class="grid two">
       <div class="card">
@@ -404,8 +404,8 @@ async function qualityPage() {
           ${row("Objections found (F1)", (r) => r.objections.f1, "high", pct)}
           ${row("CRM fields extracted right", (r) => r.crm.field_accuracy, "high", pct)}
           ${row("Better call ranked higher", (r) => r.ranking.concordance, "high", pct)}
-          ${row("Cost per call", (r) => r.usage.cost_per_call_usd, "low", (v) => usd(v, 4))}
-          ${row("Time per call (median)", (r) => r.usage.latency_p50_s, "low", (v) => v + " s")}
+          ${row("Model cost per call", (r) => (r.label.startsWith("Keyword") ? null : r.usage.cost_per_call_usd), "low", (v) => usd(v, 4))}
+          ${row("Time per call (median)", (r) => (r.label.startsWith("Keyword") ? null : r.usage.latency_p50_s), "low", (v) => v + " s")}
         </tbody></table></div>
       <p class="method" style="margin-top:10px">Cost is the API list price for the tokens used (the run itself used a Claude subscription through the Claude Code CLI). Keyword rules were written while looking at the phrase bank, so they are an optimistic baseline: real calls are far less regular.</p>
     </div>
@@ -428,6 +428,7 @@ async function qualityPage() {
         <div class="kpi"><div class="label">Speed</div><div class="value">${(1 / asr.summary.phone.rtf).toFixed(0)}× real time</div><div class="note">on-device, no per-minute fee</div></div>
         <div class="kpi"><div class="label">Speaker separation</div><div class="value">by channel</div><div class="note">no guessing who speaks</div></div>
       </div>
+      ${q.pii_asr ? `<p class="method" style="margin-top:10px">Personal data in what speech-to-text heard: ${q.pii_asr.masked} of ${q.pii_asr.values} planted values hidden. The first rules caught only 4 of 12 (an ID number came out in words, emails lost the “@”); rules for spoken forms were added while looking at these calls, so this is not an independent test.</p>` : ""}
       ${q.asr_scoring ? (() => { const a = q.asr_scoring; return `<h3 style="margin:18px 0 6px">From audio to score</h3>
       <p class="method">The same ${a.calls} calls scored twice: from the script and from what speech-to-text heard on the phone-quality copy. ${a.same_level} of ${a.items} item levels came out the same; agreement with the answer key ${a.exact_vs_key_text}% from the script vs ${a.exact_vs_key_asr}% from audio. ${a.downgrades === a.differences.length ? `All ${a.downgrades} differences were <b>lower</b> scores, never higher: here recognition errors made the reviewer stricter, not more lenient.` : `${a.downgrades} of ${a.differences.length} differences were lower scores.`} Example: “AC” heard as “OC” turned a correct sentence into a false claim (“theft is covered by OC”) and raised a red flag. That is why every red flag goes to a person who can play the recording.</p>`; })() : ""}
       <p class="method" style="margin-top:10px">Synthetic speech is easier than real phone calls: expect a higher error rate on live calls. The <a href="https://huggingface.co/blog/michaljunczyk/introducing-polish-asr-leaderboard">Polish ASR Leaderboard</a> reports a median word error rate of about 32% on conversational speech across models.</p></div>` : ""}
@@ -444,8 +445,8 @@ function about() {
   $app.innerHTML = `
     <div class="head"><div><h1>About this demo</h1></div></div>
     <div class="card" style="max-width:820px"><div class="method" style="color:var(--ink);font-size:15px;line-height:1.65">
-      <p>A team lead in a phone sales team can listen to about 2 of every 100 calls. Legal must-says (needs analysis, recording notice, product documents, no misleading claims) and lost deals stay unseen, and new sellers learn slowly.</p>
-      <p style="margin-top:12px">This project scores every call against one 14-point scorecard, with a quote from the call for each item, updates the deal in the CRM without overwriting people, gives each seller a coaching card, gives the manager a weekly report with the calls a person should check, and lets sellers practise on an AI customer scored the same way.</p>
+      <p>A team lead in a phone sales team can listen to only a few of every 100 calls. Legal must-says (needs analysis, recording notice, product documents, no misleading claims) and lost deals stay unseen, and new sellers learn slowly.</p>
+      <p style="margin-top:12px">This project scores every call against one 14-point scorecard, with a quote from the call for each item, updates the deal in the CRM without overwriting people, gives each seller a coaching card, gives the manager a weekly report with the calls a person should check, and lets sellers practise on an AI customer scored the same way (scripted in this demo, live in the terminal).</p>
       <p style="margin-top:12px"><b>Principles.</b> The AI scores what was said, never tone or emotion (the EU AI Act bans emotion recognition at work). People decide disputed scores. Sellers see the quotes behind every score. Personal data is masked before anything is stored or sent to a model.</p>
       <p style="margin-top:12px"><b>The company is fictional</b> (TU Kalinowa) and all calls are synthetic. The scorecard follows Polish insurance distribution rules, but this is a learning project, not legal advice.</p>
       <p style="margin-top:12px">Built by Dmytro Barinov with AI coding agents (Claude Code): the agents wrote part of the code from his specs; he designed the logic and the scorecard, reviewed and corrected the code, and tested it. <a href="https://github.com/barinov-web/sales-call-coach">Source, method and tests on GitHub</a>.</p>

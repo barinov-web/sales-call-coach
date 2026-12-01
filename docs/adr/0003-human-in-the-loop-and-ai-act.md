@@ -1,6 +1,6 @@
 # ADR 0003: Score content, not people; humans decide
 
-Status: accepted · 2026-11
+Status: accepted · 2026-12-01
 
 ## Context
 
@@ -21,8 +21,11 @@ no misleading claims). Sellers also need to trust the score, or coaching will no
   (so the AI's "clean" calls are also audited).
 - Sellers see their quotes and can **dispute** any item. A team lead decides. Every dispute and every
   manual change goes to an append-only audit log; AI scores are never edited in place.
-- Personal data is masked before storage and before the model call; retention per data type is set in
-  `config/settings.toml`.
+- Only *not met* on a must-say is a red flag. *Partly met* goes to the seller's coaching card and the
+  weekly report, not to the queue, so the queue stays small enough to be read. A stricter team can change
+  that; the trade-off is a longer queue.
+- Personal data is masked before the transcript is sent to the model, including the spoken forms
+  speech-to-text writes; retention per data type is set in `config/settings.toml`.
 
 ## Consequences
 

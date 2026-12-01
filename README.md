@@ -14,32 +14,34 @@ The demo opens in the browser and needs no install and no keys. It has five part
 - a manager overview;
 - 180 reviewed calls, 10 of them with audio;
 - a coaching card per seller;
-- a practice mode with an AI customer;
+- a practice mode (scripted choices in the demo; a live AI customer runs in the terminal);
 - a page with the quality numbers.
 
 ---
 
 ## The problem
 
-Take a phone sales team of 35 people at an insurer. They make about 1,200 calls a week, selling car insurance (OC, OC+AC) and home insurance. A team lead has time to listen to maybe 2 calls in 100. The other 98 stay unseen:
+Scenario: a phone sales team of 35 people at an insurer makes about 1,200 calls a week, selling car insurance (OC, OC+AC) and home insurance. A team lead has time to listen to only a few calls in 100. The rest stay unseen:
 
 - **Legal must-says get missed.** Polish insurance distribution law requires a needs analysis (APK). The seller must also give a recording notice and the product documents (IPID and the policy terms, OWU), and must not mislead the customer.
 - **Deals get lost.** Nobody sees why.
-- **New sellers learn slowly.** Feedback comes from 2% of their calls.
+- **New sellers learn slowly.** Feedback comes from a handful of their calls.
+
+The demo shows one week of one part of that team: 12 sellers, 180 calls.
 
 ## What it does
 
 | Step | What happens |
 | --- | --- |
 | **Speech to text** | The seller and the customer are recorded on separate stereo channels. Each channel is transcribed on its own, so the system always knows who said what. |
-| **Privacy** | Personal data is masked before the call is stored or sent to a model: PESEL ID number, phone, email, IBAN, car plates, postcodes and the customer's name. Retention periods per data type are set in `config/settings.toml`. |
+| **Privacy** | Personal data is masked before the transcript is sent to a model: PESEL ID number, phone, email, IBAN, car plates, postcodes and the customer's name, also in the spoken forms speech-to-text writes ("81 775 882 252"). Retention periods per data type are set in `config/settings.toml`, and `scc purge` applies them to a file store. |
 | **Scorecard** | The AI scores 14 items: 5 legal must-says and 9 sales skills. Each item gets *met*, *partly* or *not met*, plus a reason. The quote behind the level is checked in code against the transcript. |
 | **Red flags** | A missed must-say (items 2, 4, 7, 9, 11) is a red flag. All red flags go to a person. So do calls where the AI's quotes do not check out, and a random 5% of the rest. |
 | **CRM** | The deal is updated with HubSpot field names: stage, amount, next step, close date and the objections heard. A field a person edited by hand is never overwritten. Running the sync twice changes nothing. |
 | **Coaching** | Each seller gets their two weakest items, a real example from their own calls, a phrase to try, and a practice scenario that trains that item. |
 | **Weekly report** | Scores per item and per seller, the manual-check queue and the processing cost. |
 | **Disputes** | A seller can dispute any item; a team lead decides. Every change goes to an append-only audit log. AI scores are never edited in place. |
-| **Practice** | Sellers talk to an AI customer (price comparer, careful pensioner, rushed young driver). The same scorecard scores the conversation. |
+| **Practice** | In the terminal (`scc practice`), sellers talk freely to an AI customer: a price comparer, a careful pensioner or a rushed young driver. The same scorecard scores the conversation. The web demo has no keys, so it offers a scripted version: choices at five moments, every path scored in advance by the same model. |
 
 <details>
 <summary>The 14 scorecard items</summary>
@@ -69,42 +71,43 @@ Full levels and notes: [`config/scorecard.json`](config/scorecard.json).
 The numbers are measured, not claimed. Every call is **synthetic**, generated so that the correct level of every item is known (see [ADR 0001](docs/adr/0001-synthetic-calls-with-known-answers.md)). There are 180 calls in Polish from 12 sellers, 2.3 minutes on average.
 
 - Calls 1-40 were used to tune the prompt in three rounds.
-- The prompt and the scorecard were then **frozen**.
+- In those rounds the model's disagreements also exposed bugs and weak phrases in the data generator. They were fixed for all 180 calls, so the test calls come from the same corrected phrase bank (29% of the seller lines in test calls also appear word for word in calibration calls).
+- The prompt, the scorecard and the data were then **frozen**.
 - The 140 held-out calls (41-180) were scored once.
 
 **Test set: 140 held-out calls**
 
 | | Claude Sonnet 5.5 | Claude Haiku 5.5 | Keyword rules (no AI) |
 | --- | ---: | ---: | ---: |
-| Agreement on the 5 must-says (weighted kappa, 1.0 = perfect) | **0.962** | 0.907 | 0.773 |
-| Agreement on all 14 items (weighted kappa) | **0.918** | 0.893 | 0.787 |
-| Exact level, all items | **94%** | 91% | 81% |
-| Red flags caught (recall) | **99%** (131 of 132) | 93% (123 of 132) | 80% |
-| Red flags that were real (precision) | **89%** | 80% | 73% |
+| Agreement on the 5 must-says (weighted kappa, 1.0 = perfect) | **0.962** | 0.907 | 0.801 |
+| Agreement on all 14 items (weighted kappa) | **0.918** | 0.893 | 0.786 |
+| Exact level, all items | **94%** | 91% | 82% |
+| Red flags caught (recall) | **99%** (131 of 132) | 93% (123 of 132) | 82% (108 of 132) |
+| Red flags that were real (precision) | **89%** | 80% | 76% |
 | Objections found (F1) | **97%** | 95% | 93% |
-| CRM fields extracted right | **95%** | 94% | 74% |
-| Cost per call (API list price) | $0.032 | $0.0034 | $0 |
-| Time per call (median) | 15.5 s | 23.8 s | 0 s |
+| CRM fields extracted right | **95%** | 94% | 89% |
+| Model cost per call | $0.032 | $0.0034 | no model |
+| Time per call (median) | 15.5 s | 23.8 s | – |
 
 **Other measurements**
 
 - **Quotes.** 99.8% of the 1,855 quotes the model gave were found in the transcript.
-- **Personal data.** All 132 planted personal-data values were masked.
+- **Personal data.** In the scripts, all 132 planted values (PESEL, phones, emails, plates) were masked. Speech-to-text writes them differently: on the 10 voiced calls the first rules hid only 4 of 12 values (an ID number came out in words, emails lost the "@"). Rules for the spoken forms now hide 12 of 12, but they were written while looking at these same calls, so this is not an independent test.
 - **Speech to text** ([ADR 0004](docs/adr/0004-two-channel-audio-and-on-device-asr.md)). 10 test calls were voiced and transcribed on a laptop (Apple M4) with Whisper large-v3-turbo.
   - Word error rate: 7.1% on clean audio, 7.9% on an 8 kHz phone-quality copy.
   - Speed: about 4× faster than real time.
 - **From audio to score.** The same 10 calls were scored from what speech-to-text heard instead of from the script.
-  - 130 of 140 item levels came out the same.
-  - All 10 differences were lower scores, never higher.
-  - One false red flag came from "AC" heard as "OC". That turned a correct sentence into "theft is covered by OC". This is why every red flag goes to a person who can play the recording.
-- **Practice scorer.** In the 96 pre-scored practice conversations, the AI gave the designed level in 519 of 544 decision moments (95%).
+  - 130 of 140 item levels came out the same. Agreement with the answer key: 97.1% from the script, 92.9% from audio.
+  - 9 of the 10 differences were lower scores: here recognition errors made the reviewer stricter, not more lenient.
+  - One call got a false red flag: "AC" heard as "OC" turned a correct sentence into "theft is covered by OC". This is why every red flag goes to a person who can play the recording.
+- **Practice scorer.** In the 96 pre-scored practice conversations, the AI gave the designed level in 519 of 544 decision moments (95%). This includes one scenario label (16 decision moments) that was corrected after the scores were seen, because the rubric agreed with the AI.
 
 **What the numbers mean.**
 
 - **The keyword baseline is strong here.** Its rules were written while looking at the phrase bank, and synthetic calls are regular. On real calls the gap to the AI would be larger.
 - **Most demo calls go to a person.** The share is 63% of test calls, because 59% of them really contain a missed must-say: the synthetic week was built to be full of mistakes. With a real team the share depends on how often red flags happen.
-- **Sonnet or Haiku?** Haiku costs about a ninth as much, but it misses more red flags (93% caught against 99%). On the must-say item "no misleading statements" its agreement drops to 0.73. For compliance checks Sonnet is the safer default. Haiku fits a cheap first pass, as long as a person still checks its red flags. Haiku's time per call was measured while another job ran in parallel, so it is not a fair speed comparison.
-- **Cost** is the API list price for the tokens used. The runs themselves used a Claude subscription through the Claude Code CLI. Cost scales with call length: real calls are longer than 2.3 minutes.
+- **Sonnet or Haiku?** Haiku costs about a ninth as much, but it misses more red flags (93% caught against 99%) and raises more false ones. On the must-say item "no misleading statements" its agreement is 0.73, below even the keyword rules (0.93). For compliance checks Haiku is not good enough here; Sonnet is the default. Haiku's time per call was measured while another job ran in parallel, so it is not a fair speed comparison.
+- **Cost** is what the Claude Code CLI reports for the tokens used: list prices with prompt caching (the runs themselves used a Claude subscription). Without caching the same tokens cost about $0.036 per call with Sonnet; `--brain api` counts it that way. Cost scales with call length: real calls are longer than 2.3 minutes.
 
 <details>
 <summary>Cost at the team's volume (calculator, not a measurement)</summary>
@@ -113,9 +116,9 @@ The numbers are measured, not claimed. Every call is **synthetic**, generated so
 | --- | --- |
 | Calls per week | 1,200 |
 | Average call length | 2.3 min (as in the synthetic set; real calls are usually longer) |
-| Model cost per call (measured, Sonnet 5.5, list price) | $0.032 |
-| Speech-to-text API ($0.003/min, list price on 2026-12-01) | $0.007 per call |
-| **Weekly processing cost** | **≈ $47** (1,200 × $0.039) |
+| Model cost per call (measured, Sonnet 5.5, with prompt caching) | $0.032 |
+| Speech-to-text API ($0.003/min, list price on 2026-12-01; two channels billed separately) | $0.014 per call |
+| **Weekly processing cost** | **≈ $55** (1,200 × $0.046) |
 
 Running speech-to-text on your own hardware removes the second line. This is processing cost only. It does not include hosting, integration work or the time people spend on the check queue.
 </details>
@@ -222,17 +225,19 @@ tests/           offline unit tests
 - **Weakest items** are objection handling (kappa 0.74) and offer-matches-needs (0.82). Both need judgement about how well something was done, not only whether it was said.
 - **Synthetic voices.** The audio comes from the built-in macOS Polish voice. Real phone speech is harder. The [Polish ASR Leaderboard](https://huggingface.co/blog/michaljunczyk/introducing-polish-asr-leaderboard) reports a median word error rate of about 32% on conversational speech.
 - **Mono recordings** would need a speaker-separation model. The current setup assumes the phone system records two channels.
-- **Not built yet:** login and roles, a real HubSpot portal with the `scc_*` custom properties, a dashboard trend over many weeks, and monitoring for drift once the team's phrasing changes.
+- **Partly met must-says are not red flags.** A red flag means *not met*. A call where the documents were promised only after the contract (item 11, partly) shows up in the seller's coaching card and the weekly report. It reaches a person only through the 5% random sample. A stricter team could route partly met must-says to the queue too; it would make the queue longer.
+- **Personal data rules are patterns,** not a model. They catch IDs, phones, emails, IBANs, plates, postcodes and the customer's own name. Other people's names said in passing are not caught.
+- **Not built yet:** production storage (`scc purge` works on a file store; a real deployment would apply the retention periods in its database), login and roles, a real HubSpot portal with the `scc_*` custom properties, a dashboard trend over many weeks, and monitoring for drift once the team's phrasing changes.
 
 ## How this was built
 
 Built with AI coding agents (Claude Code). The agents wrote part of the code from my specs; I designed the logic and the scorecard, reviewed and corrected the code, and tested it.
 
-The commit history shows the work step by step. One example: in calibration round 1, the disagreements showed that the AI reviewer was right and the test data generator was wrong in three places. The generator was fixed before the prompt was frozen, and the held-out test ran only after that.
+The order of the work is in the [CHANGELOG](CHANGELOG.md) ("Calibration and test") and in `results/evals/calib-r*.json`. One example: in calibration round 1, the disagreements showed that the AI reviewer was right and the test data generator was wrong in three places. The generator was fixed before the prompt was frozen, and the held-out test ran only after that.
 
 ## About this project
 
-**Demo scenario: fictional company, synthetic data.** "TU Kalinowa", its sellers and its customers are invented. Personal data in the calls (ID numbers, phones, emails) is fake and made to fail validation. The project was made as a portfolio case study.
+**Demo scenario: fictional company, synthetic data.** "TU Kalinowa", its sellers and its customers are invented. Personal data in the calls is fake: ID numbers fail the PESEL checksum, phone numbers start with 999, emails use example.com. The project was made as a portfolio case study.
 
 The scorecard follows Polish insurance distribution rules and the EU AI Act. **This is a learning project, not legal advice.**
 
