@@ -448,7 +448,7 @@ function about() {
       <p style="margin-top:12px">This project scores every call against one 14-point scorecard, with a quote from the call for each item, updates the deal in the CRM without overwriting people, gives each seller a coaching card, gives the manager a weekly report with the calls a person should check, and lets sellers practise on an AI customer scored the same way.</p>
       <p style="margin-top:12px"><b>Principles.</b> The AI scores what was said, never tone or emotion (the EU AI Act bans emotion recognition at work). People decide disputed scores. Sellers see the quotes behind every score. Personal data is masked before anything is stored or sent to a model.</p>
       <p style="margin-top:12px"><b>The company is fictional</b> (TU Kalinowa) and all calls are synthetic. The scorecard follows Polish insurance distribution rules, but this is a learning project, not legal advice.</p>
-      <p style="margin-top:12px">Built by Dmytro Barinov with AI coding agents (Claude Code): the agents wrote most of the code from his specs; he designed the logic and the scorecard, reviewed and corrected the code, and tested it. <a href="https://github.com/barinov-web/sales-call-coach">Source, method and tests on GitHub</a>.</p>
+      <p style="margin-top:12px">Built by Dmytro Barinov with AI coding agents (Claude Code): the agents wrote part of the code from his specs; he designed the logic and the scorecard, reviewed and corrected the code, and tested it. <a href="https://github.com/barinov-web/sales-call-coach">Source, method and tests on GitHub</a>.</p>
     </div></div>`;
 }
 

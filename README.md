@@ -226,7 +226,7 @@ tests/           offline unit tests
 
 ## How this was built
 
-Built with AI coding agents (Claude Code). The agents wrote most of the code from my specs; I designed the logic and the scorecard, reviewed and corrected the code, and tested it.
+Built with AI coding agents (Claude Code). The agents wrote part of the code from my specs; I designed the logic and the scorecard, reviewed and corrected the code, and tested it.
 
 The commit history shows the work step by step. One example: in calibration round 1, the disagreements showed that the AI reviewer was right and the test data generator was wrong in three places. The generator was fixed before the prompt was frozen, and the held-out test ran only after that.
 
