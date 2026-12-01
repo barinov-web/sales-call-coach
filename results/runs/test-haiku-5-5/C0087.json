@@ -1,0 +1,198 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Nazywam się Karolina Mazur i dzwonię z TU Kalinowa. Mam ofertę ubezpieczeniową, która może pana zainteresować."
+     }
+    ],
+    "reason": "Gives own name and company, and states it is an insurance offer."
+   },
+   {
+    "id": 2,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Tylko dla porządku: rozmowa jest nagrywana."
+     }
+    ],
+    "reason": "Mentions recording early, but gives no purpose and no chance for the customer to object."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "zostawił pan prośbę o kontakt w formularzu na naszej stronie"
+     }
+    ],
+    "reason": "States the source (website form request) and the basis for the call."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "Do czego jest używany ten samochód na co dzień?"
+     },
+     {
+      "turn": 10,
+      "quote": "Jak wygląda aktualne ubezpieczenie tego pojazdu?"
+     }
+    ],
+    "reason": "Asks about usage, current cover and the object before offering; customer answers."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Jakie sytuacje na drodze budzą w panu największy niepokój?"
+     },
+     {
+      "turn": 15,
+      "quote": "W tym zakresie szkody w cudzym aucie, także na parkingu, pokrywa pana OC."
+     }
+    ],
+    "reason": "Asks about customer's risk concerns and checks parking damage against OC, naming the unlicensed-driver exclusion."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Najbardziej martwi mnie uszkodzenie cudzego auta na parkingu."
+     },
+     {
+      "turn": 15,
+      "quote": "W tym zakresie szkody w cudzym aucie, także na parkingu, pokrywa pana OC."
+     }
+    ],
+    "reason": "Links the customer's named worry about damaging others' cars in parking to OC coverage."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "Co obejmuje OC? Szkody wyrządzone innym, zarówno w mieniu, jak i na zdrowiu."
+     },
+     {
+      "turn": 19,
+      "quote": "Czego nie obejmuje? Własnego auta."
+     }
+    ],
+    "reason": "Describes what OC covers and names exclusions: own car and unlicensed-driver cases."
+   },
+   {
+    "id": 8,
+    "level": "0",
+    "evidence": [],
+    "reason": "No premium, policy period or payment method stated; price deferred to later."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Zwykle koszt jednej szkody jest wyższy niż składka za wiele lat."
+     }
+    ],
+    "reason": "Unsupported vague price comparison, not clearly false; no fake deadline. Lower level chosen as mandatory item."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 26,
+      "quote": "Cena jest naprawdę kwestią drugorzędną, ważniejsze jest, żeby pan był bezpieczny."
+     },
+     {
+      "turn": 28,
+      "quote": "Zależy od kalkulacji, za chwilę dojdziemy do tego etapu."
+     }
+    ],
+    "reason": "Dont_need_it handled well; repeated price request deflected twice without an answer or a check."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 29,
+      "quote": "Dokumenty trafią do pana jeszcze przed decyzją: karta produktu i ogólne warunki ubezpieczenia."
+     }
+    ],
+    "reason": "Names product info sheet and terms before the decision and asks e-mail or post; customer picks e-mail."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 31,
+      "quote": "nie zawieramy dziś umowy, a ja wyślę panu jeszcze dzisiaj ofertę"
+     }
+    ],
+    "reason": "Recaps outcome (no contract today) and sets concrete next step: offer sent today."
+   }
+  ],
+  "objections": [
+   {
+    "type": "dont_need_it",
+    "turn": 21,
+    "quote": "Nie widzę potrzeby, żeby to kupować."
+   },
+   {
+    "type": "price",
+    "turn": 27,
+    "quote": "Ale mimo wszystko, ile?"
+   }
+  ],
+  "crm": {
+   "product": "oc",
+   "outcome": "follow_up",
+   "premium_pln": null,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": "email",
+   "next_step": "Seller e-mails the offer today; customer reviews it and decides later."
+  },
+  "summary": "Outbound OC call: good needs analysis and exclusions check, but no price, weak recording notice, and offer deferred to email."
+ },
+ "usage": {
+  "input_tokens": 6493,
+  "output_tokens": 6877,
+  "cost_usd": 0.003953150000000001,
+  "latency_s": 27.707425667031202,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

@@ -1,0 +1,168 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "TU Kalinowa, dzień dobry, słucham."
+     }
+    ],
+    "reason": "Gives only the company name; the seller never states their own name. Purpose is stated as a home insurance offer at turn 7."
+   },
+   {
+    "id": 2,
+    "level": "0",
+    "evidence": [],
+    "reason": "Mandatory item: the seller never says the call is recorded and never asks for consent."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call; the customer contacted the hotline."
+   },
+   {
+    "id": 4,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Co panią najbardziej niepokoi, jeśli chodzi o lokal?"
+     }
+    ],
+    "reason": "Only one narrow needs question, followed by 'Przejdźmy dalej'. No questions on current cover or budget before the offer."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 5,
+      "quote": "Chodzi mi głównie o to: włamanie pod nieobecność domowników."
+     }
+    ],
+    "reason": "Customer's main risk was asked and named, but the seller never checked it against the policy's exclusions."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 7,
+      "quote": "Skoro najbardziej martwi panią włamanie pod nieobecność domowników, proponuję ubezpieczenie mieszkania, bo kradzież z włamaniem jest objęta ochroną."
+     }
+    ],
+    "reason": "Links the customer's named burglary worry directly to the burglary cover feature."
+   },
+   {
+    "id": 7,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "ochrona przed skutkami pożaru, zalania i włamania, w lokalu i w jego wyposażeniu."
+     }
+    ],
+    "reason": "Describes what is covered but names no exclusion or limit. The 'no limits' claim at turn 18 is judged under item 9."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Cena to 350 zł za 12 miesięcy. Płatność jest jednorazowa, a jeśli woli pani rozłożyć, to są 4 raty po 91 zł."
+     }
+    ],
+    "reason": "States the premium, the 12-month period, and both one-off and instalment payment options."
+   },
+   {
+    "id": 9,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "Proszę się nie martwić, rower z piwnicy i rzeczy z balkonu są objęte bez żadnych limitów, więc nie ma żadnych dodatkowych kosztów."
+     }
+    ],
+    "reason": "Mandatory: false claim that bicycle and balcony items are covered without any limits, with no extra costs. Cover is not supported by the product description."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "Proszę się nie martwić, rower z piwnicy i rzeczy z balkonu są objęte bez żadnych limitów, więc nie ma żadnych dodatkowych kosztów."
+     }
+    ],
+    "reason": "Price concern got a reassurance, not substance, and the seller never checked whether it helped. The answer rests on a misleading claim."
+   },
+   {
+    "id": 11,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Dostanie pani ode mnie dokument z informacjami o produkcie przed zawarciem umowy."
+     }
+    ],
+    "reason": "Mentions only the IPID before signing. The OWU is not mentioned and the customer is not asked how they want documents sent."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about the seller's status or how the seller is paid."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy was sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "0",
+    "evidence": [],
+    "reason": "Call ends with 'No dobrze, to wszystko. Do widzenia.' No recap and no dated next step."
+   }
+  ],
+  "objections": [
+   {
+    "type": "think_about_it",
+    "turn": 14,
+    "quote": "Potrzebuję trochę czasu, nie zdecyduję teraz."
+   },
+   {
+    "type": "price",
+    "turn": 17,
+    "quote": "Chyba głównie cena, ale chętnie wezmę ofertę."
+   }
+  ],
+  "crm": {
+   "product": "home",
+   "outcome": "follow_up",
+   "premium_pln": 350,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Seller to send product information document and offer; customer undecided, considering instalments."
+  },
+  "summary": "Inbound home insurance call. Customer needed time and cited price; seller made a misleading no-limits claim and ended without a next step or recording notice."
+ },
+ "usage": {
+  "input_tokens": 5891,
+  "output_tokens": 4910,
+  "cost_usd": 0.0028492500000000002,
+  "latency_s": 20.793696959037334,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

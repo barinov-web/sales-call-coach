@@ -1,0 +1,178 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "0",
+    "evidence": [],
+    "reason": "Seller gives neither own name nor company name; only says it has an insurance offer."
+   },
+   {
+    "id": 2,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Proszę pamiętać, że rozmowa jest nagrywana."
+     }
+    ],
+    "reason": "Recording mentioned near the start, but no purpose is given and no chance to object."
+   },
+   {
+    "id": 3,
+    "level": "0",
+    "evidence": [],
+    "reason": "Outbound call; seller never states where the customer's contact details or consent come from."
+   },
+   {
+    "id": 4,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Auto jest zarejestrowane na pana?"
+     }
+    ],
+    "reason": "Only one narrow question on vehicle ownership; no questions on usage, current cover or budget before the offer."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Czego pan się obawia?"
+     },
+     {
+      "turn": 11,
+      "quote": "Trzeba znać zastrzeżenie: zwykłe zużycie części, na przykład opon i klocków hamulcowych."
+     }
+    ],
+    "reason": "Asked about worries, but exclusions were named generically and not checked against the own-fault collision risk."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "To nasza najlepsza propozycja dla kierowców."
+     },
+     {
+      "turn": 11,
+      "quote": "AC chroni pana samochód, na przykład przy kolizji lub kradzieży."
+     }
+    ],
+    "reason": "Justified only as 'best for drivers'; collision mention is not explicitly tied to the own-fault collision the customer named."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 11,
+      "quote": "AC chroni pana samochód, na przykład przy kolizji lub kradzieży, a OC pokrywa cudze szkody."
+     },
+     {
+      "turn": 11,
+      "quote": "Trzeba znać zastrzeżenie: zwykłe zużycie części, na przykład opon i klocków hamulcowych."
+     }
+    ],
+    "reason": "Describes AC and OC coverage and names the wear-and-tear exclusion for tyres and brake pads."
+   },
+   {
+    "id": 8,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "To się liczy indywidualnie."
+     }
+    ],
+    "reason": "No premium stated despite the customer asking; policy start given but no price, period or payment method."
+   },
+   {
+    "id": 9,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Ta oferta wygasa dziś o północy, potem nie da się jej już przedłużyć."
+     }
+    ],
+    "reason": "Fake deadline: offer said to expire tonight at midnight and never extendable."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer only asked about the premium; no objection was raised."
+   },
+   {
+    "id": 11,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "Po zawarciu umowy wyślę panu wszystkie dokumenty."
+     }
+    ],
+    "reason": "Documents promised only after contract conclusion; medium not asked and IPID and OWU not named."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about the seller's status or how the seller is paid."
+   },
+   {
+    "id": 13,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "Dobrze, zakładam polisę, ochrona zaczyna się 10 grudnia."
+     },
+     {
+      "turn": 22,
+      "quote": "Eee, dobrze."
+     }
+    ],
+    "reason": "Policy set up without asking a direct decision question; customer only gave a weak 'Eee, dobrze'."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "Po zawarciu umowy wyślę panu wszystkie dokumenty."
+     }
+    ],
+    "reason": "No outcome summary at the end; only a vague next step (sending documents) with no timing."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "sold",
+   "premium_pln": null,
+   "policy_start": "2026-12-10",
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Seller sends all policy documents after contract conclusion; delivery channel not agreed."
+  },
+  "summary": "Outbound OC/AC pitch with a fake midnight deadline and no premium stated. Seller set up a policy from 10 December without a direct decision question; no recording consent or documents-before-signing."
+ },
+ "usage": {
+  "input_tokens": 5782,
+  "output_tokens": 6708,
+  "cost_usd": 0.0037264500000000005,
+  "latency_s": 27.63445483398391,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

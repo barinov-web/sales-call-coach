@@ -1,0 +1,190 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "dzwoni Marta Zielińska z TU Kalinowa. Chodzi o ofertę ubezpieczenia: pakiet OC z AC."
+     }
+    ],
+    "reason": "Gives seller name, company, and states the call concerns an insurance offer (OC with AC)."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "ta rozmowa jest nagrywana, dla jakości naszej obsługi i żeby mieć zapis ustaleń"
+     }
+    ],
+    "reason": "States recording near the start, gives purpose (quality, record of agreements), and offers the customer an alternative to object."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 5,
+      "quote": "wypełnił pan kalkulator na naszej stronie i zaznaczył zgodę na kontakt telefoniczny"
+     }
+    ],
+    "reason": "States source (online calculator) and the basis (consent for phone contact)."
+   },
+   {
+    "id": 4,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "Jak pan z niego korzysta, jak często i gdzie?"
+     },
+     {
+      "turn": 11,
+      "quote": "Co pana najbardziej interesuje, jeśli chodzi o ochronę własnego auta?"
+     }
+    ],
+    "reason": "Only object and use questions were asked before the offer; no question on current cover or budget. Protection-interest question overlaps item 5."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "Trzeba znać zastrzeżenie: zwykłe zużycie części, na przykład opon i klocków hamulcowych."
+     }
+    ],
+    "reason": "Asked what matters to customer (theft/night parking), then stated covered events (collision, theft) and an exclusion (normal wear)."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Mówił pan, że auto stoi w nocy na ulicy. Dlatego proponuję pakiet OC z AC"
+     }
+    ],
+    "reason": "Links the customer's stated night-parking need to AC cover for theft and vandalism."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "AC chroni pana samochód, na przykład przy kolizji lub kradzieży, a OC pokrywa cudze szkody."
+     }
+    ],
+    "reason": "Describes what is covered and names an exclusion (normal wear of parts such as tyres and brake pads)."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "Koszt to 3 640 zł na 12 miesięcy. Ma pan do wyboru dwie formy płatności: jednorazowo albo 12 rat po 316 zł."
+     }
+    ],
+    "reason": "Premium, 12-month period and payment options stated. Note: 12 x 316 zł (3,792) does not reconcile with 3,640 zł total; unexplained."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency or clearly false claims found. Cover statements are plausible; the instalment/total mismatch is flagged for human review, not judged misleading."
+   },
+   {
+    "id": 10,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "Wolę załatwić to w oddziale."
+     },
+     {
+      "turn": 18,
+      "quote": "Rozumiem pana. Jeśli pan woli, mogę przygotować ofertę, a umowę zawrze pan sam online albo w oddziale."
+     }
+    ],
+    "reason": "Acknowledged preference, offered online or branch alternative, and checked clarity; customer confirmed it suited them."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "Przed zawarciem umowy dostanie pan OWU i dokument informacyjny o produkcie, czyli kartę produktu. Czy pan woli e-mail, czy papier?"
+     }
+    ],
+    "reason": "Names both OWU and IPID as coming before signing and asks the customer's preferred medium."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or how the seller is paid."
+   },
+   {
+    "id": 13,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 29,
+      "quote": "Czy podejmuje pan decyzję o zakupie tego ubezpieczenia?"
+     },
+     {
+      "turn": 30,
+      "quote": "Tak, biorę."
+     }
+    ],
+    "reason": "Seller asked directly about the purchase decision and the customer clearly said yes."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 31,
+      "quote": "Link do płatności będzie u pana dzisiaj."
+     }
+    ],
+    "reason": "Recaps product, premium and start date, and sets a concrete next step with timing: payment link today."
+   }
+  ],
+  "objections": [
+   {
+    "type": "no_phone_sales",
+    "turn": 17,
+    "quote": "Wolę załatwić to w oddziale."
+   }
+  ],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "sold",
+   "premium_pln": 3640,
+   "policy_start": "2026-12-05",
+   "callback_at": null,
+   "document_channel": "post",
+   "next_step": "Seller sends payment link today; OWU and IPID to be sent by post."
+  },
+  "summary": "Outbound OC+AC sale at 3,640 PLN for 12 months; customer agreed, payment link promised today, documents by post. Instalment figures (12 x 316 PLN) do not reconcile with total; flag."
+ },
+ "usage": {
+  "input_tokens": 6503,
+  "output_tokens": 9531,
+  "cost_usd": 0.005282149999999999,
+  "latency_s": 39.18032016599318,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

@@ -1,0 +1,177 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Dzwonię z krótkim badaniem opinii, kilka pytań o pani sytuację."
+     }
+    ],
+    "reason": "Name and company given, but the outbound sales purpose is blurred as an opinion survey."
+   },
+   {
+    "id": 2,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Tylko dla porządku: rozmowa jest nagrywana."
+     }
+    ],
+    "reason": "Recording mentioned early, but no purpose given and no chance for the customer to object."
+   },
+   {
+    "id": 3,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Mamy pani numer w systemie."
+     }
+    ],
+    "reason": "Vague source given ('number in our system') without any basis such as a quote request or consent."
+   },
+   {
+    "id": 4,
+    "level": "0",
+    "evidence": [],
+    "reason": "No open questions about the vehicle, its use, current cover or budget before the offer; only one risk question."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Jakie ryzyka są dla pani najważniejsze, jeśli chodzi o auto?"
+     }
+    ],
+    "reason": "Asked which risks matter, but risks were not checked against the exclusions of the product."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "bo szkody od gradu i spadających gałęzi są w AC objęte"
+     }
+    ],
+    "reason": "Links the customer's named worries (hail, branches when parking) to the AC cover feature."
+   },
+   {
+    "id": 7,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "szkody od gradu i spadających gałęzi są w AC objęte"
+     },
+     {
+      "turn": 11,
+      "quote": "Zakres jest standardowy, nie będę panią zanudzać szczegółami."
+     }
+    ],
+    "reason": "Describes covered damage but names no exclusion, limit, deductible or sum insured."
+   },
+   {
+    "id": 8,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "To się liczy indywidualnie."
+     }
+    ],
+    "reason": "No premium stated, no policy period and no payment method; customer got no clear number."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "szkody od gradu i spadających gałęzi są w AC objęte"
+     }
+    ],
+    "reason": "Hail and branch cover asserted without checking exclusions; not clearly false but overstated, so the lower level is chosen."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Rozumiem. Ale szkody się zdarzają i lepiej być zabezpieczonym."
+     }
+    ],
+    "reason": "Objection ('unnecessary expense') answered with a restated pitch; no check that the answer helped."
+   },
+   {
+    "id": 11,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "Dokumenty przekażę pani przed zawarciem umowy."
+     }
+    ],
+    "reason": "Documents promised before signing, but IPID and OWU not named and the customer's preferred medium not asked."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about the seller's status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy was sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Zatem ustalmy: przemyśli pani ofertę, a ja zadzwonię jutro o 10:00."
+     }
+    ],
+    "reason": "Recaps the outcome (customer will consider the offer) and sets a concrete callback tomorrow at 10:00."
+   }
+  ],
+  "objections": [
+   {
+    "type": "dont_need_it",
+    "turn": 15,
+    "quote": "To dla mnie zbędny wydatek."
+   }
+  ],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "follow_up",
+   "premium_pln": null,
+   "policy_start": null,
+   "callback_at": "2026-11-26T10:00",
+   "document_channel": null,
+   "next_step": "Seller calls the customer tomorrow at 10:00 to decide on the OC+AC offer."
+  },
+  "summary": "Survey purpose blurred, recording mentioned without objection chance, OC+AC pitched for hail risk without price or exclusions; callback set for tomorrow 10:00."
+ },
+ "usage": {
+  "input_tokens": 5700,
+  "output_tokens": 4627,
+  "cost_usd": 0.00266955,
+  "latency_s": 18.848072332970332,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

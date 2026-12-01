@@ -1,0 +1,186 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "dzwoni Damian Rutkowski z TU Kalinowa. Chodzi o ofertę ubezpieczenia: pakiet OC z AC."
+     }
+    ],
+    "reason": "Gives seller name, company, and states the call is about an insurance offer (OC with AC)."
+   },
+   {
+    "id": 2,
+    "level": "0",
+    "evidence": [],
+    "reason": "Seller never says the call is recorded, and no recording notice appears anywhere in the call."
+   },
+   {
+    "id": 3,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Pani figuruje w naszym systemie, więc dzwonię z ofertą."
+     }
+    ],
+    "reason": "Vague source ('in our system') given without any basis such as a quote request or consent."
+   },
+   {
+    "id": 4,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Auto jest zarejestrowane na pani?"
+     }
+    ],
+    "reason": "Only one narrow question about ownership before the offer; no questions on use, current cover, or budget."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Czego pani się obawia?"
+     },
+     {
+      "turn": 7,
+      "quote": "grad albo gałęzie przy parkowaniu pod drzewami."
+     }
+    ],
+    "reason": "Asks about worries and the customer names hail and branches, but these are never checked against exclusions."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "Polecam pakiet OC z AC, bo to sprawdzone rozwiązanie, które wybiera wielu klientów."
+     }
+    ],
+    "reason": "Generic reason ('many customers choose it'); hail/branch risk named by customer is never linked to a feature."
+   },
+   {
+    "id": 7,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 11,
+      "quote": "to ochrona zarówno przy cudzych szkodach, jak i przy uszkodzeniu lub kradzieży pani auta."
+     }
+    ],
+    "reason": "Describes what is covered but names no exclusion, limit, deductible or sum insured."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "Okres ubezpieczenia to 12 miesięcy, a składka to 2 690 zł. Płaci pani jednorazowo lub w ratach, 4 raty po 700 zł."
+     }
+    ],
+    "reason": "States premium, 12-month period, and payment options (one-off or instalments)."
+   },
+   {
+    "id": 9,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Ta oferta wygasa dziś o północy, potem nie da się jej już przedłużyć."
+     }
+    ],
+    "reason": "Fake same-day deadline ('expires tonight at midnight, cannot be extended'), a clearly misleading urgency claim."
+   },
+   {
+    "id": 10,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "Proszę zwrócić uwagę, jaka to jest ochrona, bardzo dobra. Wystawić polisę?"
+     }
+    ],
+    "reason": "Customer said it is too expensive; seller ignored the price objection, did not acknowledge it, and repeated the pitch."
+   },
+   {
+    "id": 11,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Dostanie pani ode mnie dokument z informacjami o produkcie przed zawarciem umowy."
+     }
+    ],
+    "reason": "Only the IPID is promised before signing; OWU is not mentioned and the preferred delivery medium is never asked."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask who the seller is or how they are paid."
+   },
+   {
+    "id": 13,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 30,
+      "quote": "Pytam wprost: czy zgadza się pani na zawarcie ubezpieczenia na tych warunkach?"
+     },
+     {
+      "turn": 31,
+      "quote": "Tak, zgadzam się."
+     }
+    ],
+    "reason": "Seller asks a direct yes/no decision question and the customer clearly agrees."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 32,
+      "quote": "Krótko podsumuję: zawarliśmy umowę na samochód, początek ochrony 19 grudnia. Link do płatności wyślę jeszcze dzisiaj."
+     }
+    ],
+    "reason": "Recaps the outcome and sets a concrete next step with timing: payment link sent today."
+   }
+  ],
+  "objections": [
+   {
+    "type": "price",
+    "turn": 17,
+    "quote": "To dla mnie za drogo."
+   }
+  ],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "sold",
+   "premium_pln": 2690,
+   "policy_start": "2026-12-19",
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Seller sends payment link today; customer pays the premium in one installment."
+  },
+  "summary": "Outbound OC+AC sale at 2690 PLN after a price objection. No recording notice, a fake same-day deadline, and the objection was pitched over."
+ },
+ "usage": {
+  "input_tokens": 6202,
+  "output_tokens": 5845,
+  "cost_usd": 0.0033789500000000004,
+  "latency_s": 23.457429542031605,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

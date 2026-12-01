@@ -1,0 +1,195 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "TU Kalinowa, dzień dobry, nazywam się Michał Kubiak."
+     }
+    ],
+    "reason": "Gives own name and company; customer's OC quote request makes the insurance purpose clear."
+   },
+   {
+    "id": 2,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 3,
+      "quote": "Nie wiem, może system coś nagrywa, ale to nie ma znaczenia dla pani."
+     }
+    ],
+    "reason": "Customer asked about recording; seller brushed it off, did not confirm recording, purpose, or chance to object."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call; the customer called the hotline."
+   },
+   {
+    "id": 4,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 5,
+      "quote": "Jaki to samochód?"
+     },
+     {
+      "turn": 7,
+      "quote": "Jakie ryzyka są dla pani najważniejsze na drodze?"
+     }
+    ],
+    "reason": "Only two questions, one narrow about the car; none on usage, current cover, or budget before the offer."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 7,
+      "quote": "Jakie ryzyka są dla pani najważniejsze na drodze?"
+     }
+    ],
+    "reason": "Asks which risks matter, but never checks them against OC exclusions or states what is and is not covered."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "Skoro najbardziej martwi panią stłuczka z własnej winy i płacenie z własnej kieszeni, proponuję ubezpieczenie OC"
+     }
+    ],
+    "reason": "Links the named worries to OC, but OC does not cover own-fault collision damage, so the link is wrong."
+   },
+   {
+    "id": 7,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "OC pokrywa szkody, które wyrządzi pani innym kierowcom i pieszym."
+     }
+    ],
+    "reason": "Describes third-party coverage but says nothing about exclusions or limits; explicitly skips details."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "Cena to 710 zł za 12 miesięcy. Płatność jest jednorazowa, a jeśli woli pani rozłożyć, to są 12 rat po 62 zł."
+     }
+    ],
+    "reason": "States premium, 12-month period, and both one-off and instalment payment options."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "zakres, wysokość składki i warunki płatności są już ustalone, więc przy namyśle ma pani wszystko w jednym miejscu."
+     }
+    ],
+    "reason": "Implies complete information while exclusions were never described; vague, not clearly false, so mandatory item set lower."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "Rozumiem, nie chcę panią poganiać. Zanim zakończymy, powiem jeszcze, co pani dostaje"
+     }
+    ],
+    "reason": "Acknowledges the think-it-over objection and checks helpfulness, but mainly repeats the pitch without substantive answer."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Przed złożeniem podpisu pani zapozna się z kartą produktu i z OWU"
+     },
+     {
+      "turn": 22,
+      "quote": "Chce pani dostać je e-mailem, czy listownie?"
+     }
+    ],
+    "reason": "Names product card and OWU before signing and asks customer for the delivery medium."
+   },
+   {
+    "id": 12,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Dzwonię w imieniu firmy, a co do zarobków, to nie mam dokładnych danych."
+     }
+    ],
+    "reason": "States it is on behalf of the company, but does not say how paid or whether commission is included; half answer."
+   },
+   {
+    "id": 13,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 30,
+      "quote": "Pytam wprost: czy zgadza się pani na zawarcie ubezpieczenia na tych warunkach?"
+     },
+     {
+      "turn": 31,
+      "quote": "Tak, zgadzam się."
+     }
+    ],
+    "reason": "Seller asked a direct decision question and customer clearly said yes."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 32,
+      "quote": "Podsumuję: ubezpieczenie OC, składka 710 zł, ochrona od 17 grudnia. Link do płatności wyślę dziś SMS-em."
+     }
+    ],
+    "reason": "Recaps the outcome and sets a concrete next step with timing: payment link sent today."
+   }
+  ],
+  "objections": [
+   {
+    "type": "think_about_it",
+    "turn": 14,
+    "quote": "Nie podejmuję takich decyzji od razu."
+   }
+  ],
+  "crm": {
+   "product": "oc",
+   "outcome": "sold",
+   "premium_pln": 710,
+   "policy_start": "2026-12-17",
+   "callback_at": null,
+   "document_channel": "email",
+   "next_step": "Seller sends payment link by SMS today; IPID and OWU go to customer by email."
+  },
+  "summary": "Inbound OC quote; recording question brushed off, exclusions skipped, but customer agreed to OC at 710 zł in instalments, documents by email."
+ },
+ "usage": {
+  "input_tokens": 6352,
+  "output_tokens": 6982,
+  "cost_usd": 0.00397745,
+  "latency_s": 28.700151291966904,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

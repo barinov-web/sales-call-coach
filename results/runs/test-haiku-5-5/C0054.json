@@ -1,0 +1,183 @@
+{
+ "raw": {
+  "crm": {
+   "product": "oc",
+   "outcome": "follow_up",
+   "premium_pln": null,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": "post",
+   "next_step": "Seller to call back when there is news; product card and OWU to be sent by post before any decision."
+  },
+  "items": [
+   {
+    "id": 1,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Halo, dzień dobry, dodzwoniłem się do właściwej osoby?"
+     }
+    ],
+    "reason": "Opening gives no seller name or company. Company named only at turn 23, when asked about pay. Insurance offer stated at turn 2."
+   },
+   {
+    "id": 2,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Proszę się tym nie przejmować, to nic takiego."
+     }
+    ],
+    "reason": "Customer asked whether the call is recorded; seller brushed it off and never confirmed recording or its purpose."
+   },
+   {
+    "id": 3,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 3,
+      "quote": "Mamy pani numer w systemie."
+     }
+    ],
+    "reason": "Outbound call with vague source ('number in our system') and no basis such as consent or quote request."
+   },
+   {
+    "id": 4,
+    "level": "0",
+    "evidence": [],
+    "reason": "No needs questions before the offer; only a yes/no confirmation and one risk question. Went straight to product."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "Jakie ryzyka są dla pani najważniejsze na drodze?"
+     }
+    ],
+    "reason": "Asked which risks matter to the customer, but never checked them against OC exclusions."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Ta oferta, czyli ubezpieczenie OC, to w tej chwili nasza najlepsza propozycja."
+     }
+    ],
+    "reason": "Only generic 'best offer' reason. Customer's own-fault collision worry never linked to a product feature."
+   },
+   {
+    "id": 7,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "To standardowe OC, szczegóły są w umowie, nie będę panią zanudzać."
+     }
+    ],
+    "reason": "No coverage described and no exclusions or limits named; points to the contract instead."
+   },
+   {
+    "id": 8,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "Ceny są różne, wszystko zależy od indywidualnej kalkulacji."
+     }
+    ],
+    "reason": "No premium stated, no policy period, no payment method. Customer asked for the price and got no number."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 25,
+      "quote": "Wie pani, im później, tym zwykle drożej, dlatego nie ma co zbyt długo czekać."
+     }
+    ],
+    "reason": "Vague 'later usually costs more' urgency. Not clearly false, so level 1 rather than a fake deadline."
+   },
+   {
+    "id": 10,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "Mam to załatwione, mam OC w innej firmie, kończy się w grudniu."
+     }
+    ],
+    "reason": "Already-insured objection acknowledged and checked, but no substantive answer. Later hesitation 'Zobaczymy' was ignored."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 27,
+      "quote": "Dokumenty trafią do pani jeszcze przed decyzją: karta produktu i ogólne warunki ubezpieczenia."
+     }
+    ],
+    "reason": "Names product card and terms, says they come before decision, and asks e-mail or post."
+   },
+   {
+    "id": 12,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "Moje wynagrodzenie to prowizja płacona przez firmę, wliczona w cenę ubezpieczenia"
+     }
+    ],
+    "reason": "Clearly says agent of TU Kalinowa and that commission is included in the premium."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 29,
+      "quote": "W takim razie jeszcze zadzwonię, jak coś będzie."
+     }
+    ],
+    "reason": "Next step is vague ('I'll call when something happens') and there is no summary of the outcome."
+   }
+  ],
+  "objections": [
+   {
+    "type": "already_insured",
+    "turn": 17,
+    "quote": "Mam to załatwione, mam OC w innej firmie, kończy się w grudniu."
+   },
+   {
+    "type": "think_about_it",
+    "turn": 26,
+    "quote": "Zobaczymy."
+   }
+  ],
+  "summary": "Outbound OC pitch to customer with policy ending in December. Recording question brushed off, no needs analysis, price or exclusions. Documents by post; vague callback."
+ },
+ "usage": {
+  "input_tokens": 6167,
+  "output_tokens": 7184,
+  "cost_usd": 0.00404145,
+  "latency_s": 31.30333145800978,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

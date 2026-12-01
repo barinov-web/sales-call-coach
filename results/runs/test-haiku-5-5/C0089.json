@@ -1,0 +1,224 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "TU Kalinowa, dzień dobry, mówi Marta Zielińska."
+     },
+     {
+      "turn": 0,
+      "quote": "Chciałam przedstawić panu propozycję: ubezpieczenie OC."
+     }
+    ],
+    "reason": "Gives own name, company name and states the call is about an OC insurance offer."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "ta rozmowa jest nagrywana dla jakości obsługi i jako dokumentacja oferty"
+     },
+     {
+      "turn": 2,
+      "quote": "Jeżeli pan nie wyraża zgody, proszę dać znać."
+     }
+    ],
+    "reason": "Recording stated at start, with purpose (quality, documentation) and a chance to object."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "zostawił pan prośbę o kontakt w formularzu na naszej stronie"
+     }
+    ],
+    "reason": "States the source (website form request) and customer confirmed it; basis is the customer's own request."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Co dokładnie będziemy ubezpieczać?"
+     },
+     {
+      "turn": 8,
+      "quote": "Do czego jest używany ten samochód na co dzień?"
+     },
+     {
+      "turn": 10,
+      "quote": "Jak wygląda aktualne ubezpieczenie tego pojazdu?"
+     }
+    ],
+    "reason": "Three+ open questions on object, use and current cover before the offer; customer answered each."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Jakie ryzyka są dla pana najważniejsze na drodze?"
+     }
+    ],
+    "reason": "Asks which risks matter, but never checks them against OC exclusions; own-fault damage is not discussed as excluded."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "Skoro najbardziej martwi pana stłuczka z własnej winy i płacenie z własnej kieszeni, proponuję ubezpieczenie OC"
+     }
+    ],
+    "reason": "Links the customer's named worry to OC, but OC does not pay for the customer's own-fault damage, so the link does not answer the need."
+   },
+   {
+    "id": 7,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "To jest ochrona na wypadek, gdy pan spowoduje kolizję"
+     }
+    ],
+    "reason": "Describes what OC covers, but names no exclusions, sum insured or deductible."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "Koszt to 840 zł na 12 miesięcy. Ma pan do wyboru dwie formy płatności: jednorazowo albo 2 raty po 420 zł."
+     }
+    ],
+    "reason": "States premium, 12-month period and payment options (one-off or two instalments)."
+   },
+   {
+    "id": 9,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "Skoro najbardziej martwi pana stłuczka z własnej winy i płacenie z własnej kieszeni, proponuję ubezpieczenie OC"
+     }
+    ],
+    "reason": "Implies OC covers the customer's own-fault collision costs, which the product does not give; clearly misleading."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 25,
+      "quote": "To dla mnie zbędny wydatek."
+     },
+     {
+      "turn": 26,
+      "quote": "Czy to rozwiewa pana wątpliwość?"
+     },
+     {
+      "turn": 28,
+      "quote": "Gdzie indziej mam taniej, wychodzi 720 zł."
+     },
+     {
+      "turn": 29,
+      "quote": "Czy to rozwiewa pana wątpliwość?"
+     }
+    ],
+    "reason": "Dont-need-it answer rests on the misleading cover claim; competitor price answered with scope check but no comparison of the 720 zł offer."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 32,
+      "quote": "Dostanie pan je przed podpisaniem."
+     },
+     {
+      "turn": 32,
+      "quote": "Jak panu wygodniej, e-mailem czy pocztą?"
+     }
+    ],
+    "reason": "IPID and OWU named, promised before signing, and customer's preferred channel asked."
+   },
+   {
+    "id": 12,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Moje wynagrodzenie składa się z pensji i premii, a ta premia jest wliczona w cenę polisy."
+     }
+    ],
+    "reason": "Answers fully: salaried employee of TU Kalinowa, selling its products, premium included in price."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy was sold in this call; customer only chose payment form and document channel."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 34,
+      "quote": "Podsumuję: omówiliśmy ubezpieczenie OC, składka 840 zł na 12 miesięcy."
+     },
+     {
+      "turn": 34,
+      "quote": "Oddzwonię w sobotę o 17:00, a wtedy usłyszę, co pan postanowił."
+     }
+    ],
+    "reason": "Closing recap of the offer and a concrete callback time (Saturday 17:00) for the decision."
+   }
+  ],
+  "objections": [
+   {
+    "type": "dont_need_it",
+    "turn": 25,
+    "quote": "To dla mnie zbędny wydatek."
+   },
+   {
+    "type": "competitor_cheaper",
+    "turn": 28,
+    "quote": "Gdzie indziej mam taniej, wychodzi 720 zł."
+   }
+  ],
+  "crm": {
+   "product": "oc",
+   "outcome": "follow_up",
+   "premium_pln": 840,
+   "policy_start": null,
+   "callback_at": "2026-11-28T17:00",
+   "document_channel": "post",
+   "next_step": "Seller calls back Saturday 17:00 for the decision; IPID and OWU to be sent by post before signing."
+  },
+  "summary": "Outbound OC call: recording, needs analysis and documents handled well. Seller implied OC covers own-fault damage (misleading); no exclusions named; callback Saturday 17:00."
+ },
+ "usage": {
+  "input_tokens": 6827,
+  "output_tokens": 8211,
+  "cost_usd": 0.004686949999999999,
+  "latency_s": 32.22847658395767,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

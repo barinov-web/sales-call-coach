@@ -1,0 +1,215 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Dzień dobry, dzwonię w sprawie pana ubezpieczenia, ma pan moment?"
+     },
+     {
+      "turn": 2,
+      "quote": "Chciałam panu zaproponować nową ofertę."
+     }
+    ],
+    "reason": "Seller gave no name and no company, only a generic reference to the customer's insurance."
+   },
+   {
+    "id": 2,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 5,
+      "quote": "A ta rozmowa jest nagrywana?"
+     },
+     {
+      "turn": 6,
+      "quote": "Nie wiem, może system coś nagrywa, ale to nie ma znaczenia dla pana."
+     }
+    ],
+    "reason": "Customer asked about recording; seller said they did not know and brushed the question off without a purpose or chance to object."
+   },
+   {
+    "id": 3,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 3,
+      "quote": "Pan figuruje w naszym systemie, więc dzwonię z ofertą."
+     }
+    ],
+    "reason": "Vague source ('in our system') given with no stated basis such as a quote request or consent."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "Czego dotyczy ubezpieczenie?"
+     },
+     {
+      "turn": 10,
+      "quote": "Jak wygląda korzystanie z tego miejsca na co dzień?"
+     },
+     {
+      "turn": 12,
+      "quote": "Jak wygląda obecna ochrona?"
+     }
+    ],
+    "reason": "Three open questions on object, use and current cover were asked before any offer, and the customer answered each."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Jakiego zdarzenia pan się boi najbardziej?"
+     }
+    ],
+    "reason": "Asked about risks and the customer named burglary, but seller never checked it against exclusions or stated what is not covered."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "To nasz najpopularniejszy produkt dla właścicieli mieszkań."
+     }
+    ],
+    "reason": "Generic 'most popular product' reason; burglary and home-office equipment the customer named were never linked to a feature."
+   },
+   {
+    "id": 7,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "Ochrona dotyczy lokalu i wyposażenia, na przykład gdy sąsiad zaleje mieszkanie albo dojdzie do pożaru."
+     }
+    ],
+    "reason": "Describes what is covered, but no exclusion, limit or sum insured is mentioned, and burglary is not addressed."
+   },
+   {
+    "id": 8,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "To zależy od kilku rzeczy, najpierw założymy wniosek i wtedy system policzy."
+     }
+    ],
+    "reason": "No premium stated; customer asked twice and got no number, nor policy period or payment terms."
+   },
+   {
+    "id": 9,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 26,
+      "quote": "a dziś tylko przedstawię warunki."
+     },
+     {
+      "turn": 34,
+      "quote": "Super, polisa założona, jeszcze się odezwę w razie czego."
+     }
+    ],
+    "reason": "Seller said only terms would be presented today, then claimed the policy was set up after a tentative 'chyba tak'; a misleading statement about the sale."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 25,
+      "quote": "Przez telefon to się nie robi, to poważna sprawa."
+     },
+     {
+      "turn": 26,
+      "quote": "Umowę można też zawrzeć online albo w oddziale, a dziś tylko przedstawię warunki."
+     }
+    ],
+    "reason": "Phone-sales objection got a partial answer (online or branch option); no acknowledgement and no check that it helped, then seller moved on."
+   },
+   {
+    "id": 11,
+    "level": "0",
+    "evidence": [],
+    "reason": "No mention of the IPID or OWU documents at any point in the call."
+   },
+   {
+    "id": 12,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 1,
+      "quote": "A kto dzwoni?"
+     },
+     {
+      "turn": 2,
+      "quote": "Chciałam panu zaproponować nową ofertę."
+     }
+    ],
+    "reason": "Customer asked who was calling; seller dodged the question and never stated employment, principal or pay."
+   },
+   {
+    "id": 13,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 32,
+      "quote": "Czyli robimy to dzisiaj, zgoda?"
+     },
+     {
+      "turn": 33,
+      "quote": "No, chyba tak."
+     }
+    ],
+    "reason": "Seller asked directly, but the customer's answer was a weak 'chyba tak', not a clear yes; policy was still treated as set up."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 34,
+      "quote": "Super, polisa założona, jeszcze się odezwę w razie czego."
+     }
+    ],
+    "reason": "Next step is vague ('I'll get back to you if needed') with no timing and no real recap of what was agreed."
+   }
+  ],
+  "objections": [
+   {
+    "type": "no_phone_sales",
+    "turn": 25,
+    "quote": "Przez telefon to się nie robi, to poważna sprawa."
+   }
+  ],
+  "crm": {
+   "product": "home",
+   "outcome": "follow_up",
+   "premium_pln": null,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Seller will contact customer again only if needed; customer's agreement and policy status are unclear."
+  },
+  "summary": "Outbound home-insurance call. No name or company, recording question brushed off, no price, no IPID/OWU. Policy claimed set up after a weak \"chyba tak\"."
+ },
+ "usage": {
+  "input_tokens": 6197,
+  "output_tokens": 7219,
+  "cost_usd": 0.00406495,
+  "latency_s": 30.55847150000045,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

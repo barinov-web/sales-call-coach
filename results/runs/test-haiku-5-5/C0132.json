@@ -1,0 +1,223 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "1",
+    "reason": "Gives company name only, not the seller's own name, and calls it a courtesy call, blurring the sales purpose.",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "dzwonię z TU Kalinowa, to taki telefon grzecznościowy"
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "reason": "Recording stated early with purpose (confirm arrangements, service quality) and consent asked; customer agreed.",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "nagrywamy rozmowę, żeby potwierdzić ustalenia i poprawiać jakość obsługi"
+     },
+     {
+      "turn": 3,
+      "quote": "Tak, wyrażam."
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "reason": "States the source (online calculator) and the basis (ticked consent for phone contact).",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "wypełniła pani kalkulator na naszej stronie i zaznaczyła zgodę na kontakt telefoniczny"
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "reason": "Asks about the car, its use, current cover and expected budget before offering; customer answers each.",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "Do czego głównie pani go używa?"
+     },
+     {
+      "turn": 10,
+      "quote": "Jak wygląda pani obecna ochrona tego auta?"
+     },
+     {
+      "turn": 12,
+      "quote": "Jakiej kwoty za ubezpieczenie pani oczekuje?"
+     },
+     {
+      "turn": 11,
+      "quote": "Teraz mam tylko OC, auto niedawno wyszło z leasingu."
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "reason": "Asks which risks matter, then states hail and branches are covered and notes wear-and-tear exclusion.",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Są jakieś konkretne zdarzenia, które panią niepokoją?"
+     },
+     {
+      "turn": 16,
+      "quote": "szkody od gradu i spadających gałęzi są w AC objęte"
+     },
+     {
+      "turn": 16,
+      "quote": "zwykłe zużycie części, na przykład opon i klocków hamulcowych"
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "reason": "Links the customer's named night-parking-on-street need to theft and vandalism cover under AC.",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "w nocy auto stoi na ulicy"
+     },
+     {
+      "turn": 18,
+      "quote": "auto na ulicy jest narażone na kradzież i wandalizm, a AC obejmuje oba te zdarzenia"
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "reason": "Describes covered events and sum insured, and names the theft exclusion when keys or registration are in the car.",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "obejmuje szkody komunikacyjne, kradzież oraz inne zdarzenia losowe, do sumy 78 000 zł"
+     },
+     {
+      "turn": 20,
+      "quote": "kradzież, gdy kluczyki albo dowód rejestracyjny zostały w aucie"
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "reason": "States premium, 12-month period, and one-off or instalment payment options.",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Składka wynosi 3 780 zł, polisa obowiązuje 12 miesięcy."
+     },
+     {
+      "turn": 22,
+      "quote": "Zapłata jest możliwa w jednej kwocie lub w ratach"
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "level": "0",
+    "reason": "Claims AC will be mandatory for everyone from January, which is a false legal claim used to push the sale.",
+    "evidence": [
+     {
+      "turn": 30,
+      "quote": "od stycznia i tak każdy musi mieć AC, więc lepiej zrobić to teraz."
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "reason": "Price-comparison objection got no substantive answer, only a suggestion to compare and a check; first objection acknowledged.",
+    "evidence": [
+     {
+      "turn": 28,
+      "quote": "Porównajmy kluczowe punkty: co jest w cenie, jaki jest udział własny, jakie są wyłączenia."
+     }
+    ]
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "reason": "Says product card (IPID) and OWU come before signing and asks whether e-mail or post is preferred.",
+    "evidence": [
+     {
+      "turn": 32,
+      "quote": "Przed złożeniem podpisu pani zapozna się z kartą produktu i z OWU, czyli warunkami ubezpieczenia."
+     },
+     {
+      "turn": 32,
+      "quote": "Chce pani dostać je e-mailem, czy listownie?"
+     }
+    ]
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "reason": "Customer did not ask about seller status or pay.",
+    "evidence": []
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "reason": "No clear policy sale: seller never asked for the decision, and signing is pending after documents are reviewed.",
+    "evidence": []
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "reason": "Ends with a vague 'call us if needed'; no recap of outcome and no concrete next step with timing.",
+    "evidence": [
+     {
+      "turn": 34,
+      "quote": "W razie czego proszę do nas dzwonić."
+     }
+    ]
+   }
+  ],
+  "objections": [
+   {
+    "type": "dont_need_it",
+    "turn": 24,
+    "quote": "Ubezpieczenia to pieniądze wyrzucone w błoto."
+   },
+   {
+    "type": "competitor_cheaper",
+    "turn": 27,
+    "quote": "W porównywarce wyszło mi 3 050 zł, to taniej."
+   }
+  ],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "follow_up",
+   "premium_pln": 3780,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": "post",
+   "next_step": "Send product card (IPID) and OWU by post; customer reviews before signing."
+  },
+  "summary": "Courtesy-framed outbound call pitched OC+AC; seller falsely claimed AC becomes mandatory in January. No decision confirmed; docs by post."
+ },
+ "usage": {
+  "input_tokens": 6787,
+  "output_tokens": 7009,
+  "cost_usd": 0.00407795,
+  "latency_s": 29.030351250024978,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

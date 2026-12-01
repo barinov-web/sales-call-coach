@@ -1,0 +1,219 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Dzień dobry, mówi Łukasz Szulc, słucham?"
+     }
+    ],
+    "reason": "Gives only the seller's name; the company name is never stated."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "ta rozmowa jest nagrywana dla jakości obsługi i jako dokumentacja oferty"
+     },
+     {
+      "turn": 2,
+      "quote": "Jeżeli pan nie wyraża zgody, proszę dać znać."
+     }
+    ],
+    "reason": "Recording stated near the start, with purpose (service quality, offer documentation) and a chance to object."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call; the customer phoned the hotline."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Co dokładnie będziemy ubezpieczać?"
+     },
+     {
+      "turn": 6,
+      "quote": "Jak wygląda użytkowanie tego samochodu na co dzień?"
+     },
+     {
+      "turn": 8,
+      "quote": "Jak wygląda obecne ubezpieczenie tego pojazdu?"
+     }
+    ],
+    "reason": "Four open questions on the object, usage, current cover and worries before the offer; customer answered each."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "Czego pan się obawia?"
+     },
+     {
+      "turn": 11,
+      "quote": "Obawiam się przede wszystkim jednego: kradzież auta spod bloku."
+     }
+    ],
+    "reason": "Asks about the customer's worry (theft) but never checks it against the policy's exclusions."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Skoro jeździ pan często w trasy, także za granicę, proponuję pakiet OC z AC"
+     }
+    ],
+    "reason": "Links the customer's stated frequent foreign travel to the AC cover abroad."
+   },
+   {
+    "id": 7,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "ochrona zarówno przy cudzych szkodach, jak i przy uszkodzeniu lub kradzieży pana auta"
+     }
+    ],
+    "reason": "Describes what is covered but names no exclusion, deductible or sum insured."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "Cena to 3 660 zł za 12 miesięcy."
+     },
+     {
+      "turn": 17,
+      "quote": "Płatność jest jednorazowa, a jeśli woli pan rozłożyć, to są 2 raty po 1 830 zł."
+     }
+    ],
+    "reason": "States premium, 12-month period and payment options (one-off or two instalments)."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "AC działa także za granicą w Europie, więc wakacyjna trasa jest chroniona."
+     }
+    ],
+    "reason": "Unqualified claim that the trip is fully protected abroad, with no limits given; not clearly false but unverified. Lower level chosen as mandatory item."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "Dużo to wychodzi, za dużo jak na mój budżet."
+     },
+     {
+      "turn": 20,
+      "quote": "Mogę rozłożyć płatność na 2 raty po 1 830 zł"
+     },
+     {
+      "turn": 22,
+      "quote": "Nie potrzebuję, bo jestem ubezpieczony."
+     },
+     {
+      "turn": 23,
+      "quote": "Chodzi mi o to, żeby sprawdzić, kiedy kończy się obecna polisa"
+     }
+    ],
+    "reason": "Price objection answered by repeating the instalment option without substance; already-insured objection answered by shifting to policy end date. Partly handled."
+   },
+   {
+    "id": 11,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 33,
+      "quote": "Dokumenty, w tym OWU, wyślę po zawarciu umowy."
+     }
+    ],
+    "reason": "Documents mentioned only after contract; IPID not named and the delivery medium is never asked."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about the seller's status or how the seller is paid."
+   },
+   {
+    "id": 13,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 31,
+      "quote": "Ok, to wystawiam, tak?"
+     },
+     {
+      "turn": 32,
+      "quote": "No… niech będzie."
+     }
+    ],
+    "reason": "Seller asks a direct question, but customer's reply is a reluctant weak yes."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 35,
+      "quote": "No to polisa jest zrobiona, reszta niedługo. Dziękuję."
+     }
+    ],
+    "reason": "Call ends with a vague next step ('reszta niedługo') and no timing or recap of the outcome."
+   }
+  ],
+  "objections": [
+   {
+    "type": "price",
+    "turn": 19,
+    "quote": "Dużo to wychodzi, za dużo jak na mój budżet."
+   },
+   {
+    "type": "already_insured",
+    "turn": 22,
+    "quote": "Nie potrzebuję, bo jestem ubezpieczony."
+   }
+  ],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "sold",
+   "premium_pln": 3660,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Seller sends policy documents including OWU after contract; delivery channel not agreed."
+  },
+  "summary": "Inbound OC+AC enquiry for a 2022 Hyundai i30. Seller asked good needs questions, offered 3,660 PLN in two instalments. Customer reluctantly agreed; documents promised post-contract, no timing given."
+ },
+ "usage": {
+  "input_tokens": 6525,
+  "output_tokens": 6768,
+  "cost_usd": 0.00390505,
+  "latency_s": 28.46653666603379,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

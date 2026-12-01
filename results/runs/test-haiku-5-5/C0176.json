@@ -1,0 +1,190 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Dzień dobry, TU Kalinowa. Dzwonię w sprawie ubezpieczenia, ma pani chwilę?"
+     }
+    ],
+    "reason": "Company name and insurance topic given, but the seller never states their own name."
+   },
+   {
+    "id": 2,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Informuję, że nagrywamy tę rozmowę."
+     }
+    ],
+    "reason": "Recording is mentioned early, but no purpose is given and the customer is not offered a chance to object."
+   },
+   {
+    "id": 3,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Pani figuruje w naszym systemie, więc dzwonię z ofertą."
+     }
+    ],
+    "reason": "Vague source ('in our system') with no stated basis such as a quote request or consent."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Co pani ma obecnie ubezpieczone?"
+     },
+     {
+      "turn": 8,
+      "quote": "Jaki to samochód i do czego służy na co dzień?"
+     },
+     {
+      "turn": 10,
+      "quote": "Czy ma pani jakiś budżet na ubezpieczenie?"
+     }
+    ],
+    "reason": "Asks about current cover, car and use, and budget before the offer; customer answers each question."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Jakie ryzyka są dla pani najważniejsze, jeśli chodzi o auto?"
+     }
+    ],
+    "reason": "Asks about the customer's key risk (own-fault collision) but never checks it against exclusions or states what is not covered."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "Biorąc pod uwagę, że jeździ pani często w trasy, także za granicę, polecam pakiet OC z AC"
+     }
+    ],
+    "reason": "Links the customer's named need (frequent trips abroad) to the AC feature that covers travel in Europe."
+   },
+   {
+    "id": 7,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "obejmuje szkody wyrządzone innym oraz szkody w pani samochodzie"
+     }
+    ],
+    "reason": "Describes what is covered but names no exclusion, deductible, sum insured or other limit."
+   },
+   {
+    "id": 8,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 24,
+      "quote": "Za pakiet OC z AC zapłaci pani 2 200 zł."
+     }
+    ],
+    "reason": "Premium is stated, but the policy period and payment method are not mentioned."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "im później, tym zwykle drożej, dlatego nie ma co zbyt długo czekać."
+     },
+     {
+      "turn": 27,
+      "quote": "jedna szkoda kosztuje więcej niż cała składka"
+     }
+    ],
+    "reason": "Vague time pressure ('usually more expensive later') and an unverified claim that one claim exceeds the premium; not clearly false."
+   },
+   {
+    "id": 10,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 27,
+      "quote": "jedna szkoda kosztuje więcej niż cała składka"
+     }
+    ],
+    "reason": "Price objection met with a counter-argument; no acknowledgement and no check that the answer helped. Worst-handled objection sets level."
+   },
+   {
+    "id": 11,
+    "level": "0",
+    "evidence": [],
+    "reason": "No mention of the IPID, the policy terms (OWU), or how the customer wants documents sent."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask who the seller is or how they are paid."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy was sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 29,
+      "quote": "to może się jeszcze odezwiemy"
+     }
+    ],
+    "reason": "Closing next step is vague with no date or time, and no summary of the outcome at the end."
+   }
+  ],
+  "objections": [
+   {
+    "type": "think_about_it",
+    "turn": 21,
+    "quote": "Muszę to jeszcze przemyśleć."
+   },
+   {
+    "type": "price",
+    "turn": 26,
+    "quote": "Hmm, 2 200 zł? To sporo."
+   }
+  ],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "follow_up",
+   "premium_pln": 2200,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Seller to prepare a short offer summary; customer to discuss with family; no date agreed."
+  },
+  "summary": "Outbound OC+AC offer, 2 200 zł. Customer wants to think it over and family discussion; seller promised a summary. Price objection handled poorly; no documents or date."
+ },
+ "usage": {
+  "input_tokens": 6126,
+  "output_tokens": 4663,
+  "cost_usd": 0.00277275,
+  "latency_s": 19.29443191702012,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

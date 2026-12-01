@@ -1,0 +1,180 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "TU Kalinowa. W czym mogę pomóc?"
+     }
+    ],
+    "reason": "Gives only the company name (TU Kalinowa), no seller name. Insurance purpose is stated later, not at the start."
+   },
+   {
+    "id": 2,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "Aha, jeszcze informacja, że nagrywamy tę rozmowę."
+     }
+    ],
+    "reason": "Recording is mentioned only at 01:06, late, with no purpose given and no chance for the customer to object."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call; the reason-for-contact item does not apply."
+   },
+   {
+    "id": 4,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Rozumiem. Przejdźmy dalej."
+     }
+    ],
+    "reason": "No qualifying needs questions about object, use, current cover or budget; seller moved straight to the product after one narrow confirmation."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Co pana najbardziej niepokoi, jeśli chodzi o lokal?"
+     },
+     {
+      "turn": 8,
+      "quote": "Poza ochroną jest taka sytuacja: szkody powstające stopniowo, na przykład od wilgoci albo grzyba."
+     }
+    ],
+    "reason": "Asked which concerns matter, and named one exclusion, but never checked the customer's fire risk against the exclusions."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 5,
+      "quote": "Chodzi mi głównie o to: pożar od starej instalacji."
+     },
+     {
+      "turn": 8,
+      "quote": "Pokrywamy szkody takie jak zalanie, pożar czy wandalizm, do sumy 210 000 zł."
+     }
+    ],
+    "reason": "Fire cover matches the named concern, but the seller never explicitly linked the feature to the customer's need."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "Pokrywamy szkody takie jak zalanie, pożar czy wandalizm, do sumy 210 000 zł."
+     },
+     {
+      "turn": 8,
+      "quote": "Poza ochroną jest taka sytuacja: szkody powstające stopniowo, na przykład od wilgoci albo grzyba."
+     }
+    ],
+    "reason": "Describes covered perils and the sum insured, and names an exclusion (gradual damage from moisture or mould)."
+   },
+   {
+    "id": 8,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "To ubezpieczenie kosztuje 500 zł."
+     }
+    ],
+    "reason": "States the premium only; no policy period and no payment method mentioned."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Mogę tylko sprawdzić, czy nie płaci pan za dużo albo czy czegoś nie brakuje w obecnej polisie, bez zobowiązań."
+     }
+    ],
+    "reason": "No false urgency, no unsupported promises or legal claims; the 'no obligation' framing is not clearly false."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Rozumiem pana. To dobrze, że pan jest ubezpieczony."
+     }
+    ],
+    "reason": "Objection (already insured) acknowledged and a review offered, but the review never happened and no substantive answer was given."
+   },
+   {
+    "id": 11,
+    "level": "0",
+    "evidence": [],
+    "reason": "IPID and OWU are never mentioned in the call."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about the seller's status or how they are paid."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy was sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "Rozumiem pana. Kiedyś jeszcze się odezwę. Do widzenia."
+     }
+    ],
+    "reason": "Call ends with a vague next step ('sometime I will call again') and no summary of the outcome."
+   }
+  ],
+  "objections": [
+   {
+    "type": "already_insured",
+    "turn": 12,
+    "quote": "Mam już ubezpieczenie, nie szukam nowego."
+   }
+  ],
+  "crm": {
+   "product": "home",
+   "outcome": "follow_up",
+   "premium_pln": 500,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Seller to call back at an unspecified time to review the customer's existing policy."
+  },
+  "summary": "Inbound flat insurance inquiry. Customer already insured; seller offered a no-obligation review of the current policy, mentioned 500 zł premium, and ended with a vague callback. Recording notice came late; no documents mentioned."
+ },
+ "usage": {
+  "input_tokens": 5647,
+  "output_tokens": 5877,
+  "cost_usd": 0.0032839500000000003,
+  "latency_s": 25.06318995798938,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

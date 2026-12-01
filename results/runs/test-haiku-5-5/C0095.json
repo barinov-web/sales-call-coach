@@ -1,0 +1,196 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "TU Kalinowa, dzień dobry, słucham."
+     }
+    ],
+    "reason": "Gives only the company name; the seller never states their own name."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "ta rozmowa jest nagrywana, dla jakości naszej obsługi i żeby mieć zapis ustaleń."
+     },
+     {
+      "turn": 2,
+      "quote": "Jeśli pani nie chce, możemy się umówić na inny sposób kontaktu. Czy to w porządku?"
+     }
+    ],
+    "reason": "Recording stated early with purpose and a chance to object; customer agreed."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call initiated by the customer."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 5,
+      "quote": "Jakim samochodem pani jeździ?"
+     },
+     {
+      "turn": 7,
+      "quote": "A do czego głównie pani go używa?"
+     },
+     {
+      "turn": 9,
+      "quote": "Jak wygląda pani obecne ubezpieczenie?"
+     },
+     {
+      "turn": 11,
+      "quote": "Czy jest jakiś budżet, którego chciałaby pani się trzymać?"
+     }
+    ],
+    "reason": "Four questions on vehicle, use, current cover and budget before the offer; customer answered each."
+   },
+   {
+    "id": 5,
+    "level": "0",
+    "evidence": [],
+    "reason": "No questions about which risks matter to the customer and no exclusion check."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "przy wygasaniu obecnej polisy nie będzie luki w ochronie"
+     }
+    ],
+    "reason": "Links the expiring policy need to a service promise, but not to a product feature; reason is largely generic."
+   },
+   {
+    "id": 7,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "obejmuje szkody wyrządzone innym osobom, zarówno w mieniu, jak i na zdrowiu."
+     }
+    ],
+    "reason": "Describes what is covered but names no exclusions or limits."
+   },
+   {
+    "id": 8,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "Ceny są różne, wszystko zależy od indywidualnej kalkulacji."
+     }
+    ],
+    "reason": "No premium stated, and no policy period or payment terms given."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "przy wygasaniu obecnej polisy nie będzie luki w ochronie"
+     }
+    ],
+    "reason": "Unsupported claim of no coverage gap, not clearly false; mandatory item scored at the lower level under uncertainty."
+   },
+   {
+    "id": 10,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "Już coś mam: mam OC w innej firmie, kończy się w grudniu."
+     },
+     {
+      "turn": 19,
+      "quote": "Rozumiem, dobrze, że ma pani już ochronę."
+     },
+     {
+      "turn": 19,
+      "quote": "Czy to rozwiewa pani wątpliwość?"
+     }
+    ],
+    "reason": "Objection (already insured) acknowledged, answered with a comparison offer, and the seller checked the customer's reaction."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Przed złożeniem podpisu pani zapozna się z kartą produktu i z OWU, czyli warunkami ubezpieczenia. Chce pani dostać je e-mailem, czy listownie?"
+     },
+     {
+      "turn": 23,
+      "quote": "Proszę pocztą."
+     }
+    ],
+    "reason": "Names both IPID (product card) and OWU before signing and asks the preferred medium; customer chose post."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about the seller's status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 24,
+      "quote": "Czyli dziękuje pani za ofertę i dziś nie zawieramy umowy. Wyślę pani ofertę mailem jeszcze dzisiaj, bez dalszych telefonów."
+     }
+    ],
+    "reason": "Recaps outcome (no contract today) and sets a concrete next step with timing: offer sent today."
+   }
+  ],
+  "objections": [
+   {
+    "type": "already_insured",
+    "turn": 18,
+    "quote": "Już coś mam: mam OC w innej firmie, kończy się w grudniu."
+   }
+  ],
+  "crm": {
+   "product": "oc",
+   "outcome": "follow_up",
+   "premium_pln": null,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": "post",
+   "next_step": "Seller emails the offer today; no contract signed in this call."
+  },
+  "summary": "Inbound OC inquiry; customer has OC expiring in December. Needs asked and recording disclosed, but no price, no exclusions, no risk check. Offer to be emailed today."
+ },
+ "usage": {
+  "input_tokens": 6110,
+  "output_tokens": 3957,
+  "cost_usd": 0.00241655,
+  "latency_s": 18.211801500001457,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

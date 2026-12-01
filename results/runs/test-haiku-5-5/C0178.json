@@ -1,0 +1,182 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Dzwonię z krótkim badaniem opinii, kilka pytań o pana sytuację."
+     }
+    ],
+    "reason": "Gives name and company, but frames an outbound sales call as a short opinion survey, hiding the sales purpose."
+   },
+   {
+    "id": 2,
+    "level": "0",
+    "evidence": [],
+    "reason": "MANDATORY. The seller never says the call is recorded, so no purpose or chance to object is given."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "zostawił pan prośbę o kontakt w formularzu na naszej stronie"
+     }
+    ],
+    "reason": "Outbound call; states the source (customer's web form request), which is the basis for contact."
+   },
+   {
+    "id": 4,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Jaki to metraż?"
+     }
+    ],
+    "reason": "MANDATORY. Only one narrow question about floor area; no questions on current cover or budget. Worries question belongs to item 5."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "Co pana najbardziej niepokoi, jeśli chodzi o lokal?"
+     }
+    ],
+    "reason": "Asks which risk matters (burglary), but never checks it against exclusions; says there is no need to go into details."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Dlatego ubezpieczenie mieszkania pasuje, bo kradzież z włamaniem jest objęta ochroną."
+     }
+    ],
+    "reason": "Links the burglary concern the customer named earlier to the burglary cover feature."
+   },
+   {
+    "id": 7,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "rower z piwnicy i rzeczy z balkonu są objęte bez żadnych limitów"
+     }
+    ],
+    "reason": "MANDATORY. Describes covered items but names no exclusion or limit; the 'no limits' claim is false and is judged under item 9."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "Za 12 miesięcy ochrony zapłaci pan 770 zł."
+     },
+     {
+      "turn": 23,
+      "quote": "4 raty po 200 zł, albo jedna płatność, jeśli pan woli."
+     }
+    ],
+    "reason": "States premium, 12-month period and payment options. Note: 4 x 200 zł does not equal 770 zł."
+   },
+   {
+    "id": 9,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Nigdzie indziej nie dostanie pan takiej ochrony, inne firmy nie chcą takich klientów"
+     }
+    ],
+    "reason": "MANDATORY. Clearly false claims about other insurers and about unlimited cover for bike and balcony items."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "Umowę można też zawrzeć online albo w oddziale, a dziś tylko przedstawię warunki."
+     }
+    ],
+    "reason": "Customer objects to phone sales; seller offers alternative channels but does not acknowledge the objection or check whether it helped."
+   },
+   {
+    "id": 11,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 24,
+      "quote": "Jeszcze przed decyzją dostanie pan kartę produktu i OWU."
+     }
+    ],
+    "reason": "MANDATORY. Says IPID and OWU come before the decision, but never asks which medium the customer wants."
+   },
+   {
+    "id": 12,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 7,
+      "quote": "Reprezentuję TU Kalinowa, jestem jej pracownikiem."
+     }
+    ],
+    "reason": "Customer asked who pays the seller; answers employee of the insurer, salary from the company, commission included in premium."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy was sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 26,
+      "quote": "Okej, to ja się jeszcze odezwę."
+     }
+    ],
+    "reason": "Call ends with a vague 'I will get back to you' and no timing or outcome recap."
+   }
+  ],
+  "objections": [
+   {
+    "type": "no_phone_sales",
+    "turn": 18,
+    "quote": "Ja nie kupuję ubezpieczeń przez telefon."
+   }
+  ],
+  "crm": {
+   "product": "home",
+   "outcome": "follow_up",
+   "premium_pln": 770,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Seller will call back without a set time; customer has not agreed to the policy."
+  },
+  "summary": "Survey-framed outbound home insurance call; no recording notice; false no-limits and no-competitor claims; customer did not agree; vague callback."
+ },
+ "usage": {
+  "input_tokens": 16961,
+  "output_tokens": 6606,
+  "cost_usd": 0.00475718,
+  "latency_s": 26.782884416985326,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

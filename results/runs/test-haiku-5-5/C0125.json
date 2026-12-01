@@ -1,0 +1,163 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "0",
+    "evidence": [],
+    "reason": "Seller never gives own name or company; opens with only 'Słucham, w czym mogę pomóc?'."
+   },
+   {
+    "id": 2,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Na wstępie informuję, że ta rozmowa jest nagrywana."
+     }
+    ],
+    "reason": "Recording is mentioned early, but no purpose is given and the customer gets no chance to object. Mandatory item, so lower level chosen."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call; the customer called the hotline."
+   },
+   {
+    "id": 4,
+    "level": "0",
+    "evidence": [],
+    "reason": "No questions about the vehicle, use, current cover or budget; the seller moves straight to product and price. Mandatory item."
+   },
+   {
+    "id": 5,
+    "level": "0",
+    "evidence": [],
+    "reason": "No questions about the customer's risks; the only risk talk is the seller's own unprompted theft claim."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "To nasz najpopularniejszy pakiet."
+     }
+    ],
+    "reason": "Recommended with only a generic popularity reason; customer never named needs, so no need-to-feature link."
+   },
+   {
+    "id": 7,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "W pakiecie z AC chroni panią nie tylko OC, ale też pani własny pojazd."
+     }
+    ],
+    "reason": "Describes what is covered, but names no exclusion, deductible or sum insured. The theft claim is judged under item 9."
+   },
+   {
+    "id": 8,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "Cena wychodzi 3 890 zł."
+     }
+    ],
+    "reason": "Premium stated, but no policy period and no payment method (one-off or instalments)."
+   },
+   {
+    "id": 9,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "nawet jak zostawi pani kluczyki w aucie, to kradzież i tak pokryjemy, więc nie ma żadnych dodatkowych kosztów."
+     }
+    ],
+    "reason": "Promises theft cover even when keys are left in the car, with no exclusion check; a clearly misleading cover claim. Mandatory item, lowest level chosen."
+   },
+   {
+    "id": 10,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 11,
+      "quote": "Nie, to nie jest drogo. Wszyscy płacą podobnie. To co, zakładamy?"
+     }
+    ],
+    "reason": "Price and think-it-over objections were dismissed and the pitch repeated; no acknowledgement and no check that the answer helped."
+   },
+   {
+    "id": 11,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "Dokumenty przekażę pani przed zawarciem umowy."
+     }
+    ],
+    "reason": "Documents promised before signing, but IPID and OWU are not named and the customer is not asked how they want them."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask who the seller is or how they are paid."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy was sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "Dobrze, to się odezwę. Dziękuję."
+     }
+    ],
+    "reason": "Seller will call back, but no day or time is set and no outcome summary is given."
+   }
+  ],
+  "objections": [
+   {
+    "type": "price",
+    "turn": 10,
+    "quote": "Cena mi nie odpowiada, szczerze mówiąc."
+   },
+   {
+    "type": "think_about_it",
+    "turn": 12,
+    "quote": "Hm, zastanowię się."
+   }
+  ],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "follow_up",
+   "premium_pln": 3890,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Seller will call the customer back; no date or time agreed."
+  },
+  "summary": "Inbound OC+AC call: no seller name or company, no needs analysis, misleading theft-cover claim, price and think-it-over objections mishandled, vague follow-up."
+ },
+ "usage": {
+  "input_tokens": 5498,
+  "output_tokens": 3689,
+  "cost_usd": 0.00216015,
+  "latency_s": 15.419203916972037,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

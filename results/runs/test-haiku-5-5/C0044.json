@@ -1,0 +1,189 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "w TU Kalinowa mówi Karolina Mazur, dział sprzedaży ubezpieczeń"
+     }
+    ],
+    "reason": "Gives own name, company and sales department; the insurance offer purpose is clear from the opening."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "nagrywamy rozmowę, żeby potwierdzić ustalenia i poprawiać jakość obsługi"
+     }
+    ],
+    "reason": "States recording early, gives purpose, and asks for consent, giving the customer a chance to object."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call initiated by the customer; source-of-contact item does not apply."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Co dokładnie będziemy ubezpieczać?"
+     },
+     {
+      "turn": 6,
+      "quote": "Do czego jest używany ten samochód na co dzień?"
+     },
+     {
+      "turn": 8,
+      "quote": "Jak wygląda aktualne ubezpieczenie tego pojazdu?"
+     }
+    ],
+    "reason": "Asked about the vehicle, its use and current cover before presenting the offer; customer answered each question."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "Jakiego zdarzenia pani się boi najbardziej?"
+     },
+     {
+      "turn": 11,
+      "quote": "stłuczka z własnej winy i płacenie z własnej kieszeni"
+     }
+    ],
+    "reason": "Asked about key risks, but never checked them against OC exclusions; own-fault collision not explicitly stated as uncovered."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Mówiła pani, że jeździ pani głównie po mieście. Dlatego proponuję ubezpieczenie OC"
+     }
+    ],
+    "reason": "Links the customer's stated city use to OC cover for minor collisions; the own-fault risk link is weak, though."
+   },
+   {
+    "id": 7,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "obejmuje szkody wyrządzone innym osobom, zarówno w mieniu, jak i na zdrowiu"
+     }
+    ],
+    "reason": "Describes what OC covers (damage to others, property and health) but names no exclusion or limit."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "Składka za ubezpieczenie OC na 12 miesięcy wynosi 630 zł. Może pani zapłacić jednorazowo albo w ratach"
+     }
+    ],
+    "reason": "States premium, 12-month period and payment options (one-off or instalments)."
+   },
+   {
+    "id": 9,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "a z OC naprawa auta poszkodowanego nie idzie z pani kieszeni"
+     },
+     {
+      "turn": 22,
+      "quote": "im później, tym zwykle drożej, dlatego nie ma co zbyt długo czekać"
+     }
+    ],
+    "reason": "Implies OC covers the customer's own-fault collision costs, which it does not; also vague time pressure on price."
+   },
+   {
+    "id": 10,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Proszę zwrócić uwagę, jaka to jest ochrona, bardzo dobra."
+     }
+    ],
+    "reason": "Price objection ignored; seller repeats the pitch and asks for the policy without acknowledging or checking the answer."
+   },
+   {
+    "id": 11,
+    "level": "0",
+    "evidence": [],
+    "reason": "No mention of IPID or OWU documents at any point in the call."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about the seller's status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy was sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 24,
+      "quote": "Dobrze, to się odezwę. Dziękuję."
+     }
+    ],
+    "reason": "Next step is vague with no timing and no recap of the outcome; customer was undecided."
+   }
+  ],
+  "objections": [
+   {
+    "type": "price",
+    "turn": 19,
+    "quote": "Dużo to wychodzi, za dużo jak na mój budżet."
+   },
+   {
+    "type": "think_about_it",
+    "turn": 23,
+    "quote": "Zobaczymy."
+   }
+  ],
+  "crm": {
+   "product": "oc",
+   "outcome": "follow_up",
+   "premium_pln": 630,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Seller will call back at an unspecified time; customer undecided, price was too high."
+  },
+  "summary": "Inbound OC inquiry: needs asked, OC offered at 630 zł. Customer found price too high and was undecided. Price objection ignored, no documents, vague next step."
+ },
+ "usage": {
+  "input_tokens": 6080,
+  "output_tokens": 6195,
+  "cost_usd": 0.0043133,
+  "latency_s": 28.35098679200746,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

@@ -1,0 +1,234 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "w TU Kalinowa mówi Agnieszka Sikora, dział sprzedaży ubezpieczeń"
+     }
+    ],
+    "reason": "Gives own name, company, and says it is the insurance sales department, so the insurance purpose is plain."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "ta rozmowa jest nagrywana, dla jakości naszej obsługi"
+     },
+     {
+      "turn": 2,
+      "quote": "Jeśli pani nie chce, możemy się umówić na inny sposób kontaktu."
+     }
+    ],
+    "reason": "States recording near the start, gives purpose (quality, record of agreements), and offers the customer a chance to object."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call; the customer called the hotline, so the contact-source item does not apply."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 7,
+      "quote": "Do czego głównie pani go używa?"
+     },
+     {
+      "turn": 8,
+      "quote": "wożę dzieci do szkoły i jeżdżę na zakupy"
+     },
+     {
+      "turn": 9,
+      "quote": "Jak wygląda pani obecna ochrona tego auta?"
+     },
+     {
+      "turn": 10,
+      "quote": "Teraz mam samo OC, kończy się w grudniu."
+     },
+     {
+      "turn": 11,
+      "quote": "Jakiej kwoty za ubezpieczenie pani oczekuje?"
+     },
+     {
+      "turn": 12,
+      "quote": "konkretnego limitu nie mam"
+     }
+    ],
+    "reason": "Asked about usage, current cover and budget before the offer; customer answered each question."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Jakiego zdarzenia pani się boi najbardziej?"
+     },
+     {
+      "turn": 16,
+      "quote": "Dlatego pakiet OC z AC pasuje, bo kradzież auta jest w AC objęta ochroną."
+     }
+    ],
+    "reason": "Asked which risk matters, but never checked it against exclusions; it only asserted theft is covered."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "kradzież auta spod bloku"
+     },
+     {
+      "turn": 16,
+      "quote": "Dlatego pakiet OC z AC pasuje, bo kradzież auta jest w AC objęta ochroną."
+     }
+    ],
+    "reason": "Links the customer's named theft risk directly to the AC feature covering theft."
+   },
+   {
+    "id": 7,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "AC pokrywa naprawę samochodu po kolizji, a także szkody po zdarzeniach losowych czy wandalizmie"
+     }
+    ],
+    "reason": "Describes what is covered, but names no exclusion, deductible or sum insured; the keys remark is a false cover claim, not a limit."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Składka za pakiet OC z AC na 12 miesięcy wynosi 3 790 zł."
+     },
+     {
+      "turn": 22,
+      "quote": "mamy 4 raty po 986 zł"
+     }
+    ],
+    "reason": "States premium, 12-month period, and both one-off and instalment payment options."
+   },
+   {
+    "id": 9,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Nigdzie indziej nie dostanie pani takiej ochrony, inne firmy nie chcą takich klientów"
+     },
+     {
+      "turn": 20,
+      "quote": "nawet jak zostawi pani kluczyki w aucie, to kradzież i tak pokryjemy"
+     }
+    ],
+    "reason": "Claims no other insurer offers such cover and that theft is covered even with keys left inside, a clearly misleading cover claim."
+   },
+   {
+    "id": 10,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 24,
+      "quote": "To dla mnie za drogo."
+     },
+     {
+      "turn": 25,
+      "quote": "Czy to rozwiewa pani wątpliwość?"
+     },
+     {
+      "turn": 26,
+      "quote": "W ratach to wygląda lepiej."
+     }
+    ],
+    "reason": "Acknowledged the price concern, offered instalments as substance, and checked whether it helped; customer said it looks better."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 30,
+      "quote": "Przed podpisaniem umowy dostanie pani dokument z informacjami o produkcie"
+     },
+     {
+      "turn": 30,
+      "quote": "Wysłać pani je e-mailem czy pocztą?"
+     }
+    ],
+    "reason": "Says IPID and OWU come before signing and asks the customer which medium they want."
+   },
+   {
+    "id": 12,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 27,
+      "quote": "Czy dostaje się od tego prowizję?"
+     },
+     {
+      "turn": 28,
+      "quote": "Firma mi płaci, jak każdemu pracownikowi, ale nie wiem dokładnie, jak to się rozlicza."
+     }
+    ],
+    "reason": "Says it is the company paying an employee, but admits not knowing how commission works; the answer is only partial."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy was sold in this call; the seller left the decision to the customer."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 32,
+      "quote": "Krótko: pakiet OC z AC za 3 790 zł, decyzja po pani stronie, a ja odezwę się jutro o 15:30."
+     }
+    ],
+    "reason": "Closing recap of the offer and decision, with a concrete next step: a call tomorrow at 15:30."
+   }
+  ],
+  "objections": [
+   {
+    "type": "price",
+    "turn": 24,
+    "quote": "To dla mnie za drogo."
+   }
+  ],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "follow_up",
+   "premium_pln": 3790,
+   "policy_start": null,
+   "callback_at": "2026-11-27T15:30",
+   "document_channel": "email",
+   "next_step": "Seller calls the customer back on 27 Nov at 15:30; customer to decide on OC+AC offer."
+  },
+  "summary": "Inbound OC+AC inquiry; seller quoted 3,790 PLN and made misleading theft-cover and competitor claims. Callback set for 27 Nov 15:30."
+ },
+ "usage": {
+  "input_tokens": 6544,
+  "output_tokens": 6545,
+  "cost_usd": 0.00379735,
+  "latency_s": 25.507438624976203,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

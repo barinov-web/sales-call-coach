@@ -1,0 +1,184 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "0",
+    "evidence": [],
+    "reason": "Seller never gives a name or company, only 'mam ofertę ubezpieczenia dla pani'."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "nagrywamy rozmowę, żeby potwierdzić ustalenia i poprawiać jakość obsługi"
+     }
+    ],
+    "reason": "Recording stated at the start with purpose, and consent asked; customer agreed at turn 3."
+   },
+   {
+    "id": 3,
+    "level": "0",
+    "evidence": [],
+    "reason": "No source or basis for contacting the customer is given; customer did not ask."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Co dokładnie pani chce ubezpieczyć?"
+     },
+     {
+      "turn": 6,
+      "quote": "Jak pani z niego korzysta na co dzień?"
+     },
+     {
+      "turn": 8,
+      "quote": "Jak wygląda pani obecna ochrona?"
+     },
+     {
+      "turn": 10,
+      "quote": "Ile pani chciałaby przeznaczyć na takie ubezpieczenie?"
+     }
+    ],
+    "reason": "Four open questions on object, use, current cover and budget asked before the offer; customer answered each."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Jakie ryzyka są dla pani najważniejsze w mieszkaniu?"
+     }
+    ],
+    "reason": "Customer's main risk (burglary) was asked about and named, but never checked against the exclusions."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "To nasz najpopularniejszy produkt dla właścicieli mieszkań."
+     }
+    ],
+    "reason": "Justified only by popularity; the burglary concern the customer named is never linked to a feature."
+   },
+   {
+    "id": 7,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "pokrywa szkody po zdarzeniach losowych, takich jak zalanie, pożar czy wandalizm"
+     }
+    ],
+    "reason": "Describes covered events but names no exclusion, deductible or sum insured."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "Za 12 miesięcy ochrony zapłaci pani 750 zł."
+     }
+    ],
+    "reason": "Premium, 12-month period and payment options (2 instalments or one payment) are all stated."
+   },
+   {
+    "id": 9,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "od stycznia i tak każdy musi mieć AC, więc lepiej zrobić to teraz"
+     }
+    ],
+    "reason": "False legal claim that own-damage AC becomes mandatory for everyone from January, used as time pressure."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 24,
+      "quote": "Dużo to kosztuje, może być taniej?"
+     },
+     {
+      "turn": 25,
+      "quote": "Rozumiem, że cena ma znaczenie, każdy patrzy na budżet."
+     }
+    ],
+    "reason": "Acknowledged and checked whether it helped, but answered only by splitting payments; the question of a lower price was not addressed."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 27,
+      "quote": "Dostanie pani je przed podpisaniem. Jak pani wygodniej, e-mailem czy pocztą?"
+     }
+    ],
+    "reason": "Says IPID and OWU come before signing and asks the customer's preferred channel; customer chose e-mail."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about the seller's status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy was sold in this call; customer only agreed to think it over."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 29,
+      "quote": "przemyśli pani ofertę, a ja zadzwonię w środę o 17:00"
+     }
+    ],
+    "reason": "Recaps the outcome (customer will consider the offer) and sets a concrete call-back on Wednesday at 17:00."
+   }
+  ],
+  "objections": [
+   {
+    "type": "price",
+    "turn": 24,
+    "quote": "Dużo to kosztuje, może być taniej?"
+   }
+  ],
+  "crm": {
+   "product": "home",
+   "outcome": "follow_up",
+   "premium_pln": 750,
+   "policy_start": null,
+   "callback_at": "2026-12-02T17:00",
+   "document_channel": "email",
+   "next_step": "Seller calls back Wed 2 Dec at 17:00; IPID and OWU to be sent by e-mail before signing."
+  },
+  "summary": "Outbound flat offer, 750 PLN/year. Seller gave no name or company, and falsely claimed AC is mandatory from January. Customer to consider; callback set for Wed 17:00."
+ },
+ "usage": {
+  "input_tokens": 6298,
+  "output_tokens": 4793,
+  "cost_usd": 0.0028721500000000004,
+  "latency_s": 20.288674082956277,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

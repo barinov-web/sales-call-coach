@@ -1,0 +1,179 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "0",
+    "evidence": [],
+    "reason": "Seller never states his name or the company, only 'Tak, słucham?' and later 'Miłego dnia'."
+   },
+   {
+    "id": 2,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 24,
+      "quote": "Dla porządku dodam, że całość jest nagrywana."
+     }
+    ],
+    "reason": "Recording is mentioned only at 02:16, with no purpose given and no chance for the customer to object."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call initiated by the customer."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Jakim samochodem pan jeździ?"
+     },
+     {
+      "turn": 4,
+      "quote": "Do czego głównie pan go używa?"
+     },
+     {
+      "turn": 6,
+      "quote": "Jak wygląda pana obecna ochrona tego auta?"
+     },
+     {
+      "turn": 5,
+      "quote": "wożę dzieci do szkoły i jeżdżę na zakupy, auto jest na kredyt"
+     }
+    ],
+    "reason": "Several open questions on the car, its use, current cover and budget were asked before the offer, and answered."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "Są jakieś konkretne zdarzenia, które pana niepokoją?"
+     },
+     {
+      "turn": 12,
+      "quote": "W tym zakresie szkody od gradu i spadających gałęzi są w AC objęte."
+     }
+    ],
+    "reason": "Asked which risks matter (hail, branches), then checked them against AC coverage and the theft exclusion."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "W tym zakresie szkody od gradu i spadających gałęzi są w AC objęte."
+     }
+    ],
+    "reason": "Links the customer's named hail and falling-branch risks to AC coverage, which answers the stated need."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "Suma ubezpieczenia to 55 000 zł, a w szkodzie obowiązuje udział własny: 500 zł."
+     }
+    ],
+    "reason": "Describes what AC and OC cover and states the sum insured and the 500 zł deductible as limits."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "Cena to 1 920 zł za 12 miesięcy."
+     }
+    ],
+    "reason": "States the premium, the 12-month period, and both one-off payment and 12 instalments of 167 zł."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency, false legal claims or unsupported promises; exclusion was disclosed."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Dobrze, że pan podaje konkretną kwotę."
+     }
+    ],
+    "reason": "Acknowledged the competitor price and suggested a comparison, and checked understanding, but did not address the 360 zł gap."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Zanim cokolwiek zawrzemy, prześlę panu kartę produktu, czyli IPID, i OWU"
+     }
+    ],
+    "reason": "Both IPID and OWU promised before signing, and the seller asked whether e-mail or post is preferred."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask who the seller is or how they are paid."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy was sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 26,
+      "quote": "W takim razie jeszcze zadzwonię, jak coś będzie."
+     }
+    ],
+    "reason": "Next step is vague with no timing, and there is no recap of the outcome."
+   }
+  ],
+  "objections": [
+   {
+    "type": "competitor_cheaper",
+    "turn": 19,
+    "quote": "W porównywarce wyszło mi 1 530 zł, to taniej."
+   }
+  ],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "follow_up",
+   "premium_pln": 1920,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": "post",
+   "next_step": "Seller posts IPID and OWU to the customer; seller will call back when there is an update, no date set."
+  },
+  "summary": "Inbound OC+AC inquiry for a 2014 Opel Astra. Needs were asked and risks checked. Price 1 920 zł (or 12×167 zł) quoted. Customer cited a cheaper 1 530 zł offer. IPID/OWU to be posted; no sale."
+ },
+ "usage": {
+  "input_tokens": 6229,
+  "output_tokens": 4952,
+  "cost_usd": 0.00293785,
+  "latency_s": 20.7535338330199,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

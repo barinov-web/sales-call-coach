@@ -1,0 +1,214 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Dzień dobry, mówi Karolina Mazur z TU Kalinowa. Dzwonię z ofertą ubezpieczenia."
+     }
+    ],
+    "reason": "Gives own name, company name, and states the call is about an insurance offer."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi i udokumentowania oferty. Czy wyraża pani na to zgodę?"
+     }
+    ],
+    "reason": "Recording stated at the start with purpose and a consent question; customer agreed."
+   },
+   {
+    "id": 3,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Dostałam pani kontakt z naszego systemu, więc zadzwoniłam."
+     }
+    ],
+    "reason": "Vague source ('our system') given without any basis such as consent or a quote request."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Jakim autem pani jeździ?"
+     },
+     {
+      "turn": 8,
+      "quote": "Proszę powiedzieć, jak pani z niego korzysta."
+     },
+     {
+      "turn": 10,
+      "quote": "Co pani ma teraz, jeśli chodzi o ubezpieczenie?"
+     },
+     {
+      "turn": 12,
+      "quote": "A jakie ma pani oczekiwania co do kosztów?"
+     }
+    ],
+    "reason": "Four questions on car, use, current cover and budget before the offer; customer answered each."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "Jakie sytuacje na drodze budzą w pani największy niepokój?"
+     },
+     {
+      "turn": 19,
+      "quote": "Uwaga na wyłączenie: szkody w pani własnym samochodzie."
+     }
+    ],
+    "reason": "Asked which road risks worry the customer and checked them against OC: covered for others' cars, not own car."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "Mówiła pani, że dojeżdża pani codziennie do pracy. Dlatego proponuję ubezpieczenie OC"
+     }
+    ],
+    "reason": "Links the stated daily commute to OC cover for damage caused to others."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "To ubezpieczenie pokrywa koszty szkód, które pani spowoduje cudzemu pojazdowi lub zdrowiu innych osób, w granicach sum gwarancyjnych z ustawy."
+     },
+     {
+      "turn": 23,
+      "quote": "Uwaga na wyłączenie: jazda po alkoholu"
+     }
+    ],
+    "reason": "Describes what OC covers and names limits (statutory sums) and an exclusion (drunk driving)."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 29,
+      "quote": "Za 12 miesięcy ochrony zapłaci pani 780 zł."
+     },
+     {
+      "turn": 31,
+      "quote": "Jest też opcja rat, 12 rat po 68 zł, albo jedna płatność, jeśli pani woli."
+     }
+    ],
+    "reason": "States premium, 12-month period and both one-off and instalment payment options."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 31,
+      "quote": "Jest też opcja rat, 12 rat po 68 zł, albo jedna płatność, jeśli pani woli."
+     },
+     {
+      "turn": 26,
+      "quote": "przy wygasaniu obecnej polisy nie będzie luki w ochronie"
+     }
+    ],
+    "reason": "Instalments (12x68=816) exceed stated 780 with no explanation; 'no gap' promise unsupported by any start date. Not clearly false, so scored 1."
+   },
+   {
+    "id": 10,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 25,
+      "quote": "Mam już ubezpieczenie, nie szukam nowego."
+     },
+     {
+      "turn": 26,
+      "quote": "Rozumiem, dobrze, że ma pani już ochronę. Nie chcę nic zmieniać na siłę."
+     },
+     {
+      "turn": 26,
+      "quote": "Czy to rozwiewa pani wątpliwość?"
+     }
+    ],
+    "reason": "Acknowledged the already-insured objection, offered a comparison with substance, and checked whether it helped."
+   },
+   {
+    "id": 11,
+    "level": "0",
+    "evidence": [],
+    "reason": "No mention of IPID or OWU documents or how they would be sent."
+   },
+   {
+    "id": 12,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "Wynagrodzenie dostaję od firmy, a prowizja jest już zawarta w składce"
+     }
+    ],
+    "reason": "Customer asked about commission; seller stated employee of TU Kalinowa, paid by company, commission included in premium."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy was sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 32,
+      "quote": "No trudno, jakby pani zmieniła zdanie, to jesteśmy. Dziękuję."
+     }
+    ],
+    "reason": "Call ends with no summary and no concrete next step; the earlier comparison offer does not count."
+   }
+  ],
+  "objections": [
+   {
+    "type": "already_insured",
+    "turn": 25,
+    "quote": "Mam już ubezpieczenie, nie szukam nowego."
+   }
+  ],
+  "crm": {
+   "product": "oc",
+   "outcome": "lost",
+   "premium_pln": 780,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "No follow-up agreed; customer declined for now and may reconsider later."
+  },
+  "summary": "Outbound OC offer for a Dacia Duster; the customer already had cover. Recording notice and needs analysis were solid, but no documents were mentioned, the instalment total did not match, and the call ended with no next step."
+ },
+ "usage": {
+  "input_tokens": 6597,
+  "output_tokens": 6277,
+  "cost_usd": 0.00367395,
+  "latency_s": 24.84566666703904,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

@@ -1,0 +1,222 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "dzwoni Paweł Wróbel z TU Kalinowa. Chodzi o ofertę ubezpieczenia: pakiet OC z AC."
+     }
+    ],
+    "reason": "Gives seller name, company, and states plainly that the call concerns an insurance offer (OC with AC)."
+   },
+   {
+    "id": 2,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Proszę pamiętać, że rozmowa jest nagrywana."
+     }
+    ],
+    "reason": "Mentions recording but gives no purpose and no chance for the customer to object; said at the start."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "prosił pan wczoraj na czacie na naszej stronie o telefon z ofertą. Na tej podstawie dzwonię."
+     }
+    ],
+    "reason": "States the source (customer's website chat request for a call) and the basis for calling."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Co dokładnie będziemy ubezpieczać?"
+     },
+     {
+      "turn": 8,
+      "quote": "Jak wygląda użytkowanie tego samochodu na co dzień?"
+     },
+     {
+      "turn": 10,
+      "quote": "Jak wygląda obecne ubezpieczenie tego pojazdu?"
+     },
+     {
+      "turn": 11,
+      "quote": "Teraz mam samo OC, kończy się w grudniu."
+     }
+    ],
+    "reason": "Four needs questions (object, use, current cover, risks) asked before the offer, and the customer answered them."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Są jakieś konkretne zdarzenia, które pana niepokoją?"
+     },
+     {
+      "turn": 14,
+      "quote": "szkody od gradu i spadających gałęzi są w AC objęte"
+     },
+     {
+      "turn": 14,
+      "quote": "Warto też wiedzieć o wyłączeniu: szkody, gdy kierowca był pod wpływem alkoholu."
+     }
+    ],
+    "reason": "Asked which risks matter, then checked hail and falling branches against AC and named an exclusion."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "grad albo gałęzie przy parkowaniu pod drzewami"
+     },
+     {
+      "turn": 14,
+      "quote": "szkody od gradu i spadających gałęzi są w AC objęte"
+     }
+    ],
+    "reason": "Links the customer's named hail and branch risks to the AC cover feature that answers them."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "Pakiet obejmuje odpowiedzialność wobec innych i szkody w pana samochodzie."
+     },
+     {
+      "turn": 18,
+      "quote": "Udział własny wynosi 500 zł"
+     }
+    ],
+    "reason": "Describes what is covered and names a limit (500 zł deductible) and a theft exclusion."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "Cena to 4 030 zł za 12 miesięcy."
+     },
+     {
+      "turn": 21,
+      "quote": "2 raty po 2 015 zł"
+     }
+    ],
+    "reason": "States premium, 12-month period, and both one-off and two-instalment payment options."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Myślę, że po nowym roku stawki mogą być wyższe, więc rozsądnie byłoby zdecydować już teraz."
+     }
+    ],
+    "reason": "Time pressure based on a vague claim that prices may rise after New Year; not clearly false."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 24,
+      "quote": "Dobrze, że pan to mówi, nie chcę sprzedawać na siłę."
+     },
+     {
+      "turn": 24,
+      "quote": "Czy to panu pomaga?"
+     }
+    ],
+    "reason": "Acknowledges the 'don't need it' objection and checks helpfulness, but answers with a generic cost argument, not substance tied to his needs."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 26,
+      "quote": "Muszę jeszcze przekazać panu dwa dokumenty: kartę produktu, czyli IPID, i OWU. Dostanie pan je przed podpisaniem."
+     },
+     {
+      "turn": 26,
+      "quote": "Jak panu wygodniej, e-mailem czy pocztą?"
+     }
+    ],
+    "reason": "Names IPID and OWU, says they come before signing, and asks the customer's preferred channel."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask who the seller is or how they are paid."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy was sold in this call; customer did not confirm a decision."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 28,
+      "quote": "Podsumuję: omówiliśmy pakiet OC z AC, składka 4 030 zł na 12 miesięcy."
+     },
+     {
+      "turn": 28,
+      "quote": "Oddzwonię we wtorek o 15:30, a wtedy usłyszę, co pan postanowił."
+     }
+    ],
+    "reason": "Recaps the offer and sets a concrete callback date and time (Tuesday 15:30) at the end."
+   }
+  ],
+  "objections": [
+   {
+    "type": "dont_need_it",
+    "turn": 23,
+    "quote": "Nie potrzebuję tego."
+   }
+  ],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "follow_up",
+   "premium_pln": 4030,
+   "policy_start": null,
+   "callback_at": "2026-12-01T15:30",
+   "document_channel": "email",
+   "next_step": "Seller calls back Tuesday 15:30 for the decision; IPID and OWU to be sent by email before signing."
+  },
+  "summary": "Seller offered OC with AC at 4,030 PLN for 12 months; customer said he doesn't need it, chose instalments and email documents. Callback set for Tuesday 15:30."
+ },
+ "usage": {
+  "input_tokens": 6470,
+  "output_tokens": 6273,
+  "cost_usd": 0.00364655,
+  "latency_s": 24.756230208964553,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

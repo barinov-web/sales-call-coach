@@ -1,0 +1,199 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Dzień dobry, mówi Agnieszka Sikora z TU Kalinowa. Dzwonię z ofertą ubezpieczenia."
+     }
+    ],
+    "reason": "Gives seller name, company, and states the call is about an insurance offer."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "ta rozmowa jest nagrywana, dla jakości naszej obsługi i żeby mieć zapis ustaleń"
+     },
+     {
+      "turn": 2,
+      "quote": "Jeśli pani nie chce, możemy się umówić na inny sposób kontaktu."
+     }
+    ],
+    "reason": "Recording stated early with purpose (quality, documenting agreements) and a chance to object; customer agreed."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Dzwonię, ponieważ zostawiła pani prośbę o kontakt w formularzu na naszej stronie."
+     }
+    ],
+    "reason": "States the source (customer's web form request), which implies the basis for contact."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "Proszę powiedzieć, jak pani z niego korzysta."
+     },
+     {
+      "turn": 9,
+      "quote": "jeżdżę głównie po mieście, w weekendy do rodziców."
+     },
+     {
+      "turn": 10,
+      "quote": "Co pani ma teraz, jeśli chodzi o ubezpieczenie?"
+     },
+     {
+      "turn": 11,
+      "quote": "Teraz mam OC w innym towarzystwie, polisa kończy się za dwa tygodnie."
+     },
+     {
+      "turn": 12,
+      "quote": "A jakie ma pani oczekiwania co do kosztów?"
+     }
+    ],
+    "reason": "Asked about car use, current cover and budget before the offer; customer answered each question."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Na jakich zdarzeniach zależy pani najbardziej?"
+     },
+     {
+      "turn": 16,
+      "quote": "Pamiętajmy jednak o wyłączeniu: szkody w pani własnym samochodzie."
+     }
+    ],
+    "reason": "Asked which risks matter and checked them against the OC exclusion, saying what is and is not covered."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "Skoro najbardziej martwi panią stłuczka z własnej winy i płacenie z własnej kieszeni, proponuję ubezpieczenie OC"
+     }
+    ],
+    "reason": "Links OC to the named need, but the feature given (damage to others) does not answer own-fault damage to her own car, the stated concern."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "To ubezpieczenie pokrywa koszty szkód, które pani spowoduje cudzemu pojazdowi lub zdrowiu innych osób, w granicach sum gwarancyjnych z ustawy."
+     },
+     {
+      "turn": 20,
+      "quote": "Uwaga na wyłączenie: szkody w pani własnym samochodzie."
+     }
+    ],
+    "reason": "Describes what OC covers and names both a sum limit and an exclusion (own car damage)."
+   },
+   {
+    "id": 8,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "To zależy od kilku rzeczy, najpierw założymy wniosek i wtedy system policzy."
+     }
+    ],
+    "reason": "No premium stated; customer asked twice and received no number. Policy period and payment method also not stated."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "proponuję ubezpieczenie OC, bo OC pokrywa szkody, które wyrządzi pani innym kierowcom i pieszym."
+     }
+    ],
+    "reason": "Mandatory, unsure: framing implies OC answers her own-fault collision fear, which it does not; not clearly false since exclusion was stated later."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer asked about price but raised no objection (price question only)."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 26,
+      "quote": "Dokumenty trafią do pani jeszcze przed decyzją: karta produktu i ogólne warunki ubezpieczenia."
+     },
+     {
+      "turn": 26,
+      "quote": "Przesłać e-mailem czy pocztą?"
+     }
+    ],
+    "reason": "Product card (IPID) and OWU promised before decision, and seller asked for the delivery medium."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold in this call; customer only agreed to consider the offer."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 28,
+      "quote": "przemyśli pani ofertę na ubezpieczenie OC, a ja w poniedziałek o 18:00 dzwonię z odpowiedzią na pytania."
+     }
+    ],
+    "reason": "Recaps the outcome (customer will consider OC) and sets a concrete next step: Monday at 18:00."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "oc",
+   "outcome": "follow_up",
+   "premium_pln": null,
+   "policy_start": null,
+   "callback_at": "2026-11-30T18:00",
+   "document_channel": "email",
+   "next_step": "Seller calls Monday 18:00 with answers; customer to review OC offer and documents sent by email."
+  },
+  "summary": "Outbound OC offer from a web lead; recording notice and documents handled well. No price given; OC wrongly linked to own-fault collision fear. Callback Monday 18:00."
+ },
+ "usage": {
+  "input_tokens": 6407,
+  "output_tokens": 6742,
+  "cost_usd": 0.00386845,
+  "latency_s": 28.134732874983456,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

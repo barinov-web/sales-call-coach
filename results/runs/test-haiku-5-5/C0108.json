@@ -1,0 +1,186 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "TU Kalinowa, dzień dobry, nazywam się Natalia Górska. Słucham, w jakiej sprawie ubezpieczenia?"
+     }
+    ],
+    "reason": "Gives own name and company, and the insurance purpose is clear from the customer's request for a quote."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "ta rozmowa jest nagrywana, dla jakości naszej obsługi i żeby mieć zapis ustaleń"
+     },
+     {
+      "turn": 2,
+      "quote": "Jeśli pani nie chce, możemy się umówić na inny sposób kontaktu. Czy to w porządku?"
+     }
+    ],
+    "reason": "States recording near the start, gives purpose (quality, record of agreements) and asks for consent with an alternative offered."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call; the customer called the hotline, so source-of-contact item does not apply."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Proszę powiedzieć, jak pani z niego korzysta."
+     },
+     {
+      "turn": 8,
+      "quote": "Co pani ma teraz, jeśli chodzi o ubezpieczenie?"
+     },
+     {
+      "turn": 10,
+      "quote": "A jakie ma pani oczekiwania co do kosztów?"
+     }
+    ],
+    "reason": "Asks about car use, current cover and budget before the offer, and the customer answers each question."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Jakie ryzyka są dla pani najważniejsze, jeśli chodzi o auto?"
+     },
+     {
+      "turn": 15,
+      "quote": "Dlatego pakiet OC z AC pasuje, bo szkody od gradu i spadających gałęzi są w AC objęte."
+     }
+    ],
+    "reason": "Asks which risks matter and states they are covered, but does not check those specific risks against exclusions, e.g. parking-under-trees conditions."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "Dlatego pakiet OC z AC pasuje, bo szkody od gradu i spadających gałęzi są w AC objęte."
+     }
+    ],
+    "reason": "Links the customer's named worries (hail, branches when parking under trees) to a specific AC feature."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "Udział własny wynosi 500 zł, czyli tyle pani pokrywa sama w szkodzie."
+     },
+     {
+      "turn": 17,
+      "quote": "zwykłe zużycie części, na przykład opon i klocków hamulcowych"
+     }
+    ],
+    "reason": "Describes covered damage to own car and names a deductible and a wear-and-tear exclusion."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "Koszt to 1 800 zł na 12 miesięcy. Ma pani do wyboru dwie formy płatności"
+     }
+    ],
+    "reason": "States premium 1800 zł, 12-month period, and offers one-off or 12 instalments."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "Ceny pewnie niedługo pójdą w górę, więc lepiej nie zwlekać z decyzją."
+     }
+    ],
+    "reason": "Time pressure based on a hedged, vague price-rise claim ('pewnie'), not clearly false; not a fake deadline."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer raised no objection; only asked for a price-related preference and did not push back."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Przed złożeniem podpisu pani zapozna się z kartą produktu i z OWU, czyli warunkami ubezpieczenia."
+     },
+     {
+      "turn": 22,
+      "quote": "Chce pani dostać je e-mailem, czy listownie?"
+     }
+    ],
+    "reason": "Says both product card (IPID) and OWU come before signing and asks the customer's preferred medium."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about the seller's status or how the seller is paid."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy was sold in this call; the call ends with a follow-up meeting."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 24,
+      "quote": "omówiliśmy pakiet OC z AC za 1 800 zł, a rozmowę kontynuujemy w poniedziałek o 10:00."
+     }
+    ],
+    "reason": "Recaps the discussed package and price, and sets a concrete next step with day and time."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "follow_up",
+   "premium_pln": 1800,
+   "policy_start": null,
+   "callback_at": "2026-11-30T10:00",
+   "document_channel": "post",
+   "next_step": "Follow-up call Monday 10:00; IPID and OWU to be sent by post before signing."
+  },
+  "summary": "Inbound OC+AC quote; recording notice given early. Hail/branch cover linked to needs; 1800 zł annual; vague price-rise pressure; docs by post; callback Monday 10:00."
+ },
+ "usage": {
+  "input_tokens": 6204,
+  "output_tokens": 5119,
+  "cost_usd": 0.00301635,
+  "latency_s": 21.49663554201834,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

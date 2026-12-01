@@ -1,0 +1,157 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Dzwonię z krótkim badaniem opinii, kilka pytań o pani sytuację."
+     }
+    ],
+    "reason": "Gives name and company, but frames the sales call as an opinion survey, blurring the insurance purpose."
+   },
+   {
+    "id": 2,
+    "level": "0",
+    "evidence": [],
+    "reason": "The call is never said to be recorded; no recording notice at any point."
+   },
+   {
+    "id": 3,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Numer pani jest w naszej bazie, stąd ten telefon."
+     }
+    ],
+    "reason": "Vague source ('in our system') given without any consent or basis for contact."
+   },
+   {
+    "id": 4,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Rozumiem, że chce pani i OC, i AC razem, zgadza się?"
+     }
+    ],
+    "reason": "Only confirms the customer's wish to buy; no questions about the object, use, current cover or budget before the offer."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Jakiego zdarzenia pani się boi najbardziej?"
+     }
+    ],
+    "reason": "Asks which risk matters, but does not check that risk against the product's exclusions."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "Dlatego pakiet OC z AC pasuje, bo stłuczki z pani winy pokrywa AC."
+     }
+    ],
+    "reason": "Links the customer's named worry (own-fault collision) to the AC feature that covers it."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 11,
+      "quote": "Suma ubezpieczenia to 39 000 zł, a w szkodzie obowiązuje udział własny: 500 zł."
+     }
+    ],
+    "reason": "Describes OC and AC cover and names the sum insured and the 500 zł deductible as limits."
+   },
+   {
+    "id": 8,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Policzyłem pani ofertę. Kwota to 3 040 zł."
+     }
+    ],
+    "reason": "States the premium only; policy period and payment method are not mentioned."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency, unsupported promises or false legal claims; the stated cover is accurate and limits were disclosed."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "The customer raised no objection during the call."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Dokumenty trafią do pani jeszcze przed decyzją: karta produktu i ogólne warunki ubezpieczenia."
+     }
+    ],
+    "reason": "Names both the product card (IPID) and the terms (OWU) before the decision and asks for the medium; customer picks email."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "The customer did not ask about the seller's status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy was sold in this call; the customer did not confirm a decision."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "W takim razie jeszcze zadzwonię, jak coś będzie."
+     }
+    ],
+    "reason": "Next step is vague ('I'll call when there is news') with no timing and no summary of the outcome."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "follow_up",
+   "premium_pln": 3040,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": "email",
+   "next_step": "Customer to receive product card and OWU by email; seller to call back with no set date."
+  },
+  "summary": "Seller framed the insurance offer as an opinion survey and gave no recording notice. OC+AC offered at 3,040 PLN with no period or payment terms. Documents to be sent by email; vague callback."
+ },
+ "usage": {
+  "input_tokens": 5704,
+  "output_tokens": 4560,
+  "cost_usd": 0.00263685,
+  "latency_s": 18.90157495898893,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

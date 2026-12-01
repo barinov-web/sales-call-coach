@@ -1,0 +1,193 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Dzień dobry, TU Kalinowa. W czym mogę pomóc?"
+     }
+    ],
+    "reason": "Gives company name only; the seller never states their own name."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 3,
+      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty. Czy ma pani coś przeciwko?"
+     }
+    ],
+    "reason": "Recording stated early with purpose (quality, documenting the offer) and the customer is asked to object."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call; the customer called the hotline."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "To Renault Clio z 2013 roku."
+     },
+     {
+      "turn": 7,
+      "quote": "Proszę powiedzieć, jak pani z niego korzysta."
+     },
+     {
+      "turn": 9,
+      "quote": "Co pani ma teraz, jeśli chodzi o ubezpieczenie?"
+     },
+     {
+      "turn": 11,
+      "quote": "A jakie ma pani oczekiwania co do kosztów?"
+     }
+    ],
+    "reason": "Several questions on the car, its use, current cover and budget before the offer, all answered by the customer."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Czego pani się obawia w związku z jazdą?"
+     },
+     {
+      "turn": 14,
+      "quote": "stłuczka z własnej winy i płacenie z własnej kieszeni"
+     }
+    ],
+    "reason": "Asks about risks, but never checks the named risk (own-fault collision, own damage) against OC exclusions."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Polecam ubezpieczenie OC, bo to sprawdzone i popularne rozwiązanie."
+     }
+    ],
+    "reason": "Generic reason (popular and proven); no link to the own-fault collision concern the customer named."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "Uwaga na wyłączenie: jazda po alkoholu, bo wtedy towarzystwo może żądać od kierowcy zwrotu wypłaconej kwoty."
+     }
+    ],
+    "reason": "Describes what OC covers (damage to others, within statutory limits) and names an exclusion."
+   },
+   {
+    "id": 8,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "Cena wychodzi 850 zł."
+     }
+    ],
+    "reason": "Premium stated, but no policy period and no payment terms."
+   },
+   {
+    "id": 9,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 28,
+      "quote": "Jeśli nie wykupi pani tego do końca dnia, to według przepisów grozi pani kara, a cena będzie wyższa."
+     }
+    ],
+    "reason": "Fake same-day deadline and false legal claim of a penalty and higher price for not buying today."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Wolę załatwić to w oddziale."
+     },
+     {
+      "turn": 21,
+      "quote": "Umowę można też zawrzeć online albo w oddziale, a dziś tylko przedstawię warunki."
+     }
+    ],
+    "reason": "Customer's branch preference was answered with facts, but not acknowledged and no check that the answer helped."
+   },
+   {
+    "id": 11,
+    "level": "0",
+    "evidence": [],
+    "reason": "Neither the IPID nor the OWU is mentioned at any point, and the delivery medium is never asked."
+   },
+   {
+    "id": 12,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 26,
+      "quote": "Pracuję w TU Kalinowa, ale to szczegóły. Nie musi pani się tym martwić."
+     }
+    ],
+    "reason": "Discloses employee status with TU Kalinowa only; commission and payment question left unanswered and dismissed."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy was sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 30,
+      "quote": "W razie czego proszę do nas dzwonić. Dziękuję."
+     }
+    ],
+    "reason": "No summary and no concrete next step with timing; only a generic invitation to call back."
+   }
+  ],
+  "objections": [
+   {
+    "type": "no_phone_sales",
+    "turn": 20,
+    "quote": "Wolę załatwić to w oddziale."
+   }
+  ],
+  "crm": {
+   "product": "oc",
+   "outcome": "lost",
+   "premium_pln": 850,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "No next step agreed; customer prefers to arrange OC at a branch."
+  },
+  "summary": "Customer asked about OC, seller quoted 850 PLN but gave a false same-day penalty deadline. Customer preferred a branch and left with no next step."
+ },
+ "usage": {
+  "input_tokens": 6241,
+  "output_tokens": 5968,
+  "cost_usd": 0.0034482500000000004,
+  "latency_s": 24.15659545804374,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

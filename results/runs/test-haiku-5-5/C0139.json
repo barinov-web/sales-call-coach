@@ -1,0 +1,168 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "TU Kalinowa, dzień dobry, mówi Kamil Wieczorek. Chciałem przedstawić pani propozycję: ubezpieczenie OC."
+     }
+    ],
+    "reason": "Gives own name, company, and states the call is about an OC insurance offer."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "nagrywamy rozmowę, żeby potwierdzić ustalenia i poprawiać jakość obsługi. Czy pani wyraża zgodę na nagrywanie?"
+     }
+    ],
+    "reason": "Recording stated early with purpose and the customer was asked for consent, which she gave."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Dzwonię, ponieważ prosiła pani wczoraj na czacie na naszej stronie o telefon z ofertą."
+     }
+    ],
+    "reason": "Gives the source (online chat request from the day before) as the basis for the call."
+   },
+   {
+    "id": 4,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Jaki to samochód?"
+     }
+    ],
+    "reason": "Only one narrow question about the vehicle; no questions on usage, current cover, or budget before the offer."
+   },
+   {
+    "id": 5,
+    "level": "0",
+    "evidence": [],
+    "reason": "No discussion of the customer's risks at all."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "Ta oferta, czyli ubezpieczenie OC, to w tej chwili nasza najlepsza propozycja."
+     }
+    ],
+    "reason": "Recommends the product only as the best offer, a generic reason with no link to a customer need."
+   },
+   {
+    "id": 7,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "To normalne OC, jak każde inne. Jest po prostu dobre."
+     }
+    ],
+    "reason": "No real product information on coverage, limits, or exclusions; only generic praise."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Składka za ubezpieczenie OC na 12 miesięcy wynosi 1 010 zł."
+     }
+    ],
+    "reason": "States premium, 12-month period, and payment options (one-off or 4 instalments of 263 zł)."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency, false cover claims, or false legal claims; only vague praise of the offer."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Obecną polisę można zestawić z naszą, kiedy będzie się kończyć, i wtedy wybrać lepszą."
+     }
+    ],
+    "reason": "Answers the already-insured objection in part, without acknowledging it or checking that the answer helped."
+   },
+   {
+    "id": 11,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "Dokumenty przekażę pani przed zawarciem umowy."
+     }
+    ],
+    "reason": "Mentions documents before signing but does not name IPID or OWU and does not ask the preferred medium."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy was sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "W takim razie jeszcze zadzwonię, jak coś będzie."
+     }
+    ],
+    "reason": "Next step is vague with no timing and no summary of the outcome."
+   }
+  ],
+  "objections": [
+   {
+    "type": "already_insured",
+    "turn": 15,
+    "quote": "Mam to załatwione, mam OC w innym towarzystwie, polisa kończy się za dwa tygodnie."
+   }
+  ],
+  "crm": {
+   "product": "oc",
+   "outcome": "follow_up",
+   "premium_pln": 1010,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Seller will call back when there is an update; no date agreed."
+  },
+  "summary": "OC offer call: recording and source given, price 1010 zł stated. Weak needs analysis, no risks or exclusions, customer already insured elsewhere; follow-up only."
+ },
+ "usage": {
+  "input_tokens": 5747,
+  "output_tokens": 4723,
+  "cost_usd": 0.00272695,
+  "latency_s": 19.83393837499898,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

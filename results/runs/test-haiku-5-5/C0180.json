@@ -1,0 +1,176 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "0",
+    "evidence": [],
+    "reason": "Seller never gave a name or company; opened with only 'Słucham, w czym mogę pomóc?'."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi i udokumentowania oferty"
+     }
+    ],
+    "reason": "Recording stated at the start with purpose (quality, documenting offer) and consent asked; customer agreed."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call; customer phoned the hotline."
+   },
+   {
+    "id": 4,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Jaki to samochód?"
+     }
+    ],
+    "reason": "Only one narrow question about the vehicle before the offer; no questions on usage, current cover or budget. Not zero, as some questions were asked."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Czego pan najbardziej się obawia w związku z jazdą?"
+     },
+     {
+      "turn": 8,
+      "quote": "szkody w cudzym aucie, także na parkingu, pokrywa pana OC. Natomiast ochrona nie zadziała w takiej sytuacji"
+     }
+    ],
+    "reason": "Asked which risk worries the customer, then checked it against cover: parking damage to others covered, own-car damage not."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "szkody w cudzym aucie, także na parkingu, pokrywa pana OC"
+     }
+    ],
+    "reason": "Links the customer's named worry (damage to another car in a parking lot) directly to the OC cover feature."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Szkody wyrządzone innym, zarówno w mieniu, jak i na zdrowiu. Czego nie obejmuje? Własnego auta."
+     }
+    ],
+    "reason": "Describes what OC covers and names an exclusion (damage to own car)."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Cena to 1 250 zł za 12 miesięcy. Płatność jest jednorazowa, a jeśli woli pan rozłożyć, to są 2 raty po 625 zł."
+     }
+    ],
+    "reason": "States premium, 12-month period, and one-off or two-instalment payment."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "To nasz podstawowy produkt, klienci są z niego zadowoleni."
+     }
+    ],
+    "reason": "No false urgency or false claims; only vague praise of own product, which is not misleading."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Inna firma policzyła mi 1 050 zł, więc u was jest drożej."
+     },
+     {
+      "turn": 17,
+      "quote": "Czy to panu pomaga?"
+     }
+    ],
+    "reason": "Acknowledged and checked if helpful, but did not address the price gap; only restated coverage point by point."
+   },
+   {
+    "id": 11,
+    "level": "0",
+    "evidence": [],
+    "reason": "No mention of IPID or OWU at any point in the call."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask who the seller is or how they are paid."
+   },
+   {
+    "id": 13,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 27,
+      "quote": "Czy podejmuje pan decyzję o zakupie tego ubezpieczenia?"
+     }
+    ],
+    "reason": "Direct question on the purchase decision; customer clearly answered yes ('Tak, biorę.')."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 29,
+      "quote": "Super, polisa założona, jeszcze się odezwę w razie czego."
+     }
+    ],
+    "reason": "Call closes with a vague follow-up ('I'll reach out if needed'), no timing and no recap of the outcome."
+   }
+  ],
+  "objections": [
+   {
+    "type": "competitor_cheaper",
+    "turn": 16,
+    "quote": "Inna firma policzyła mi 1 050 zł, więc u was jest drożej."
+   }
+  ],
+  "crm": {
+   "product": "oc",
+   "outcome": "sold",
+   "premium_pln": 1250,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Policy set up on the spot in two instalments of 625 PLN; no concrete follow-up scheduled."
+  },
+  "summary": "Inbound OC sale for a 2021 Toyota Corolla, 1250 PLN, paid in two instalments. Recording consent obtained; competitor-price objection only partly handled; no documents mentioned; vague close."
+ },
+ "usage": {
+  "input_tokens": 6156,
+  "output_tokens": 5273,
+  "cost_usd": 0.00308375,
+  "latency_s": 22.42764058400644,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

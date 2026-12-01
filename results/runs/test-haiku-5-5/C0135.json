@@ -1,0 +1,172 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Dzwonię z ofertą ubezpieczenia."
+     }
+    ],
+    "reason": "Gives seller name and company (TU Kalinowa) and plainly states the call is an insurance offer."
+   },
+   {
+    "id": 2,
+    "level": "0",
+    "evidence": [],
+    "reason": "Recording is never mentioned anywhere in the call. Mandatory item."
+   },
+   {
+    "id": 3,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Mamy pana dane w naszym systemie, dlatego dzwonię."
+     }
+    ],
+    "reason": "Outbound call. Vague source ('our system') given with no basis such as a quote request or consent."
+   },
+   {
+    "id": 4,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Czyli chce pan ubezpieczyć mieszkanie, zgadza się?"
+     }
+    ],
+    "reason": "Only a confirmation of the stated wish to insure a flat. No open questions on use, current cover or budget before the offer. Mandatory item, so lower level chosen."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Co pana najbardziej niepokoi, jeśli chodzi o lokal?"
+     }
+    ],
+    "reason": "Asked about the customer's worries and the customer named one. Risks were not checked against exclusions, only asserted as covered."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "Dlatego ubezpieczenie mieszkania pasuje, bo zalanie przez sąsiada jest objęte ochroną."
+     }
+    ],
+    "reason": "Links the flood-from-upstairs-neighbour worry the customer named earlier directly to the cover feature."
+   },
+   {
+    "id": 7,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 11,
+      "quote": "Ochrona dotyczy lokalu i wyposażenia, na przykład gdy sąsiad zaleje mieszkanie albo dojdzie do pożaru."
+     }
+    ],
+    "reason": "Describes what is covered (premises, equipment, flood, fire) but names no exclusion, deductible or sum insured."
+   },
+   {
+    "id": 8,
+    "level": "0",
+    "evidence": [],
+    "reason": "No premium, policy period or payment method was stated; the seller declined to give any figure."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Takie stawki nie zawsze się utrzymują, radzę zdecydować się szybko."
+     }
+    ],
+    "reason": "Time pressure built on a vague claim about rates that is not clearly false. Not a fake deadline."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "Nie widzę potrzeby, żeby to kupować."
+     },
+     {
+      "turn": 19,
+      "quote": "To uczciwa uwaga. Sprawdźmy razem, jakie ryzyko pana faktycznie dotyczy"
+     }
+    ],
+    "reason": "Objection (dont_need_it) acknowledged and a risk check offered, but no check that the answer helped; risk check not completed."
+   },
+   {
+    "id": 11,
+    "level": "0",
+    "evidence": [],
+    "reason": "No mention of IPID, OWU or any documents at any point in the call."
+   },
+   {
+    "id": 12,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Dzwonię w imieniu firmy, a co do zarobków, to nie mam dokładnych danych."
+     }
+    ],
+    "reason": "Customer asked about commission. Seller answered on whose behalf but said he lacks exact pay data, so only half answered."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy was sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 24,
+      "quote": "Dobrze, to się odezwę. Dziękuję."
+     }
+    ],
+    "reason": "Call ends with a vague next step ('I'll get back to you') with no date or time and no summary of the outcome."
+   }
+  ],
+  "objections": [
+   {
+    "type": "dont_need_it",
+    "turn": 18,
+    "quote": "Nie widzę potrzeby, żeby to kupować."
+   }
+  ],
+  "crm": {
+   "product": "home",
+   "outcome": "follow_up",
+   "premium_pln": null,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Seller will call back; no date or time agreed and no premium quoted."
+  },
+  "summary": "Outbound home-insurance call. Seller pitched flood cover without a needs analysis, price, recording notice or documents. Customer said no need; seller promised a callback."
+ },
+ "usage": {
+  "input_tokens": 5952,
+  "output_tokens": 4669,
+  "cost_usd": 0.0027409500000000002,
+  "latency_s": 19.672048583975993,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

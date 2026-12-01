@@ -1,0 +1,206 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Nazywam się Michał Kubiak i dzwonię z TU Kalinowa."
+     },
+     {
+      "turn": 0,
+      "quote": "Mam ofertę ubezpieczeniową, która może pani zainteresować."
+     }
+    ],
+    "reason": "Gives own name and company, and says the call is about an insurance offer."
+   },
+   {
+    "id": 2,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 35,
+      "quote": "Dla porządku dodam, że całość jest nagrywana."
+     }
+    ],
+    "reason": "Recording mentioned only at the very end, with no purpose given and no chance for the customer to object."
+   },
+   {
+    "id": 3,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Mamy pani numer w systemie."
+     }
+    ],
+    "reason": "Vague source ('number in our system') given without any basis such as consent or a quote request."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Co dokładnie będziemy ubezpieczać?"
+     },
+     {
+      "turn": 6,
+      "quote": "Jak wygląda użytkowanie tego samochodu na co dzień?"
+     },
+     {
+      "turn": 8,
+      "quote": "Jak wygląda obecne ubezpieczenie tego pojazdu?"
+     }
+    ],
+    "reason": "Three open questions on the object, use and current cover before the offer, all answered by the customer."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "Jakie ryzyka są dla pani najważniejsze, jeśli chodzi o auto?"
+     },
+     {
+      "turn": 12,
+      "quote": "Rozumiem, dziękuję. Idziemy dalej."
+     }
+    ],
+    "reason": "Asked about key risks (hail, branches) but never checked them against exclusions; moved on immediately."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "To nasza najlepsza propozycja dla kierowców."
+     }
+    ],
+    "reason": "Generic praise of the product; no link to the hail or branch risks the customer named."
+   },
+   {
+    "id": 7,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Typowy zakres jak w każdym AC, szczegóły to formalność."
+     }
+    ],
+    "reason": "No real coverage described and no exclusions or limits named, even when asked what is included."
+   },
+   {
+    "id": 8,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Nie chcę zgadywać."
+     }
+    ],
+    "reason": "No premium, policy period or payment method stated; customer was deferred to a future form."
+   },
+   {
+    "id": 9,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "zakres, wysokość składki i warunki płatności są już ustalone, więc przy namyśle ma pani wszystko w jednym miejscu."
+     },
+     {
+      "turn": 16,
+      "quote": "Typowy zakres jak w każdym AC, szczegóły to formalność."
+     }
+    ],
+    "reason": "Claims scope, premium and payment terms are fixed and complete though none were shown; dismisses coverage details. Mandatory, so lower level chosen."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "Nie podejmuję takich decyzji od razu."
+     },
+     {
+      "turn": 22,
+      "quote": "Rozumiem, nie chcę panią poganiać."
+     }
+    ],
+    "reason": "Acknowledged and checked understanding, but the answer had no substance, just assurances that everything is settled."
+   },
+   {
+    "id": 11,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 25,
+      "quote": "Przed zawarciem umowy pani dostanie ogólne warunki ubezpieczenia, żeby je przejrzeć."
+     }
+    ],
+    "reason": "Only OWU mentioned, before signing; no IPID and the customer was not asked how she wants documents sent."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about the seller's status or how the seller is paid."
+   },
+   {
+    "id": 13,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 33,
+      "quote": "Czy zdecydowała się pani na zawarcie tej umowy?"
+     },
+     {
+      "turn": 34,
+      "quote": "Tak, zdecydowałam się."
+     }
+    ],
+    "reason": "Seller asked a direct decision question and the customer clearly said yes."
+   },
+   {
+    "id": 14,
+    "level": "0",
+    "evidence": [],
+    "reason": "Call ends with goodbyes; no summary of the outcome and no next step with timing."
+   }
+  ],
+  "objections": [
+   {
+    "type": "think_about_it",
+    "turn": 21,
+    "quote": "Nie podejmuję takich decyzji od razu."
+   }
+  ],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "sold",
+   "premium_pln": null,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "No next step set; customer agreed, terms and OWU to be sent before signing."
+  },
+  "summary": "Outbound AC offer; customer agreed to purchase after a generic pitch. Weak needs check, no price or IPID, recording notice late, no next step."
+ },
+ "usage": {
+  "input_tokens": 6344,
+  "output_tokens": 6536,
+  "cost_usd": 0.0037528500000000003,
+  "latency_s": 26.638726334029343,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

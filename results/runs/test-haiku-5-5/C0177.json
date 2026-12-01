@@ -1,0 +1,176 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "TU Kalinowa, dzień dobry, mówi Tomasz Pawlak. Chciałem przedstawić pani propozycję: ubezpieczenie OC."
+     }
+    ],
+    "reason": "Gives own name, company, and says plainly it is an OC insurance offer."
+   },
+   {
+    "id": 2,
+    "level": "0",
+    "evidence": [],
+    "reason": "Mandatory item: the seller never says the call is recorded, and no recording notice appears anywhere in the call."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "zostawiła pani prośbę o kontakt w formularzu na naszej stronie"
+     }
+    ],
+    "reason": "Outbound call; states the source (customer's web form request) which is the basis for contact."
+   },
+   {
+    "id": 4,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Jakiego zdarzenia pani się boi najbardziej?"
+     }
+    ],
+    "reason": "Mandatory item: only one risk-related question was asked. No questions on the object, usage, current cover or budget before the price."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Jakiego zdarzenia pani się boi najbardziej?"
+     },
+     {
+      "turn": 5,
+      "quote": "Z ryzyk liczy się dla mnie głównie: stłuczka z własnej winy i płacenie z własnej kieszeni."
+     }
+    ],
+    "reason": "Asked which risks matter and got an answer, but never checked those risks against the product's exclusions."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 7,
+      "quote": "To najczęściej wybierane przez kierowców ubezpieczenie."
+     }
+    ],
+    "reason": "Generic popularity reason; the seller never links the product to the customer's named own-fault collision or out-of-pocket risks."
+   },
+   {
+    "id": 7,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "To normalne OC, jak każde inne. Jest po prostu dobre."
+     }
+    ],
+    "reason": "Mandatory item: no coverage described and no exclusions or limits named; only vague praise."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 11,
+      "quote": "Składka za ubezpieczenie OC na 12 miesięcy wynosi 1 420 zł."
+     }
+    ],
+    "reason": "States premium 1420 PLN, 12-month period, and payment options (one-off or 4 instalments of 369 PLN)."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 7,
+      "quote": "To najczęściej wybierane przez kierowców ubezpieczenie."
+     },
+     {
+      "turn": 10,
+      "quote": "Jest po prostu dobre."
+     }
+    ],
+    "reason": "Mandatory item, unsure: vague popularity and quality claims, not clearly false, but the customer's own-fault collision need is left unaddressed and uncorrected."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Jeśli tamta oferta obejmuje to samo, to jest po prostu tańsza i nie będę temu zaprzeczać."
+     }
+    ],
+    "reason": "Acknowledges the cheaper competitor price and asks if it is clearer, but gives no substantive coverage comparison, only a vague note about lower premiums."
+   },
+   {
+    "id": 11,
+    "level": "0",
+    "evidence": [],
+    "reason": "Mandatory item: no mention of the IPID or OWU documents at all."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about the seller's status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy was sold in this call; the customer only asked to pay in one go and the seller set a callback."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Zatem ustalmy: przemyśli pani ofertę, a ja zadzwonię w poniedziałek o 12:00."
+     }
+    ],
+    "reason": "Recaps the outcome (customer will consider the offer) and sets a concrete next step: a call on Monday at 12:00."
+   }
+  ],
+  "objections": [
+   {
+    "type": "competitor_cheaper",
+    "turn": 13,
+    "quote": "W porównywarce wyszło mi 1 170 zł, to taniej."
+   }
+  ],
+  "crm": {
+   "product": "oc",
+   "outcome": "follow_up",
+   "premium_pln": 1420,
+   "policy_start": null,
+   "callback_at": "2026-11-30T12:00",
+   "document_channel": null,
+   "next_step": "Seller calls back Monday 30 Nov at 12:00 after the customer considers the offer."
+  },
+  "summary": "Outbound OC call from web-form lead. Premium 1420 PLN quoted with no recording notice, no needs analysis, no exclusions or documents. Customer cited cheaper comparison site offer; callback set for Monday 12:00."
+ },
+ "usage": {
+  "input_tokens": 5707,
+  "output_tokens": 5001,
+  "cost_usd": 0.00285795,
+  "latency_s": 21.44510370795615,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

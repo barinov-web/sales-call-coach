@@ -1,0 +1,163 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Dzień dobry, TU Kalinowa, infolinia ubezpieczeń, mówi Tomasz Pawlak."
+     }
+    ],
+    "reason": "Gives own name, company, and states it is an insurance hotline. Purpose is plain."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "ta rozmowa jest nagrywana, dla jakości naszej obsługi i żeby mieć zapis ustaleń"
+     }
+    ],
+    "reason": "States recording, gives purpose, and offers the customer a choice of other contact. Near the start."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call; the customer called the hotline, so the contact-source item does not apply."
+   },
+   {
+    "id": 4,
+    "level": "0",
+    "evidence": [],
+    "reason": "No needs questions about use, current cover, or budget before the offer. Only personal and vehicle data requested."
+   },
+   {
+    "id": 5,
+    "level": "0",
+    "evidence": [],
+    "reason": "No question about customer risks. Seller says the scope is standard and skips details."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 7,
+      "quote": "Polecam pakiet OC z AC, bo to sprawdzone rozwiązanie, które wybiera wielu klientów."
+     }
+    ],
+    "reason": "Recommendation rests only on popularity; no customer need was named or linked to a feature."
+   },
+   {
+    "id": 7,
+    "level": "0",
+    "evidence": [],
+    "reason": "No coverage described and no exclusion or limit named. Only 'standard scope' is said, which is not product information."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 11,
+      "quote": "Za 12 miesięcy ochrony zapłaci pan 2 880 zł."
+     }
+    ],
+    "reason": "Premium, 12-month period, and payment options (instalments or one payment) are all stated."
+   },
+   {
+    "id": 9,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "nawet jak zostawi pan kluczyki w aucie, to kradzież i tak pokryjemy"
+     }
+    ],
+    "reason": "Claims theft is covered even with keys left in the car, an unsupported cover claim, with no exclusion mentioned."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "Rozumiem. Jest opcja rat, 2 raty po 1 440 zł."
+     }
+    ],
+    "reason": "Acknowledges price objection and repeats the instalment option. No check whether it helped; affordability not addressed."
+   },
+   {
+    "id": 11,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "Dokumenty przekażę panu przed zawarciem umowy."
+     }
+    ],
+    "reason": "Documents promised before signing, but IPID and OWU not named and the delivery channel is not asked."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask who the seller is or how they are paid."
+   },
+   {
+    "id": 13,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 25,
+      "quote": "To ja już zakładam, dobrze?"
+     }
+    ],
+    "reason": "Seller assumed the yes and set up the policy; customer gave only a weak 'Mhm, dobrze'."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 27,
+      "quote": "Jeszcze dziś wyślę panu link do zapłaty."
+     }
+    ],
+    "reason": "Closing recap of product, price, and start date, with a concrete next step today: payment link."
+   }
+  ],
+  "objections": [
+   {
+    "type": "price",
+    "turn": 14,
+    "quote": "Nie mam teraz tyle pieniędzy na takie ubezpieczenie."
+   }
+  ],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "sold",
+   "premium_pln": 2880,
+   "policy_start": "2026-12-10",
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Seller sends the payment link to the customer today."
+  },
+  "summary": "Inbound OC+AC inquiry. Seller quoted 2,880 PLN for 12 months, made an unsupported theft-with-keys cover claim, skipped needs analysis. Customer weakly agreed; payment link promised today."
+ },
+ "usage": {
+  "input_tokens": 6053,
+  "output_tokens": 4868,
+  "cost_usd": 0.00286065,
+  "latency_s": 20.37704345799284,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

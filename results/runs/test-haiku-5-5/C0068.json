@@ -1,0 +1,171 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Mówi Agnieszka Sikora z TU Kalinowa. Dzwonię z ofertą ubezpieczenia."
+     }
+    ],
+    "reason": "Gives seller name, company, and states the call is about an insurance offer."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "ta rozmowa jest nagrywana, dla jakości naszej obsługi i żeby mieć zapis ustaleń"
+     }
+    ],
+    "reason": "Recording stated early, with purpose and an offer to choose another contact method if the customer objects."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "prosiła pani wczoraj na czacie na naszej stronie o telefon z ofertą"
+     }
+    ],
+    "reason": "Outbound call; source (chat request on website, customer asked for call) is stated and confirmed by the customer."
+   },
+   {
+    "id": 4,
+    "level": "0",
+    "evidence": [],
+    "reason": "No open questions about the object, usage, current cover or budget before offering; the only question asked was about risks (item 5)."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Jakiego ryzyka pani chciałaby się koniecznie zabezpieczyć?"
+     },
+     {
+      "turn": 8,
+      "quote": "Pamiętajmy o jednym wyłączeniu: szkody w pani własnym samochodzie."
+     }
+    ],
+    "reason": "Asks about risks and mentions own-car exclusion, but never checks the named own-fault collision damage against the exclusions."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "Dlatego ubezpieczenie OC pasuje, bo OC pokrywa szkody, które wyrządzi pani innym kierowcom i pieszym."
+     }
+    ],
+    "reason": "Links the need to OC explicitly, but the named need (own-fault collision damage to own car) is not what OC covers, so the fit is inaccurate."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Poza ochroną jest też takie zdarzenie: jazda po alkoholu"
+     }
+    ],
+    "reason": "Describes what OC covers (property and health of others) and names exclusions (own car, drunk driving with recourse)."
+   },
+   {
+    "id": 8,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Za ubezpieczenie OC zapłaci pani 920 zł."
+     }
+    ],
+    "reason": "Premium stated, but policy period and payment method (one-off or instalments) are not mentioned."
+   },
+   {
+    "id": 9,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "Dlatego ubezpieczenie OC pasuje, bo OC pokrywa szkody, które wyrządzi pani innym kierowcom i pieszym."
+     }
+    ],
+    "reason": "Implies OC fits the customer's own-fault collision worry, which OC does not cover; a cover claim the product does not give (mandatory, lower level chosen)."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer asked who sells the product but raised no objection."
+   },
+   {
+    "id": 11,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Jeszcze przed decyzją dostanie pani kartę produktu i OWU."
+     }
+    ],
+    "reason": "Both IPID and OWU named before decision, but the seller never asks how the customer wants them sent."
+   },
+   {
+    "id": 12,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "Pracuję w TU Kalinowa, na etacie, i sprzedaję produkty tej firmy."
+     }
+    ],
+    "reason": "Clearly states employee status, the company it sells for, and that a bonus is included in the premium."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy was sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Dobrze, to może się jeszcze odezwiemy."
+     }
+    ],
+    "reason": "Next step is vague with no timing and no recap of the outcome."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "oc",
+   "outcome": "follow_up",
+   "premium_pln": 920,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "No concrete call-back agreed; seller will send IPID and OWU before any decision."
+  },
+  "summary": "Outbound OC offer after website chat request. Recording notice and seller status were well handled. Seller wrongly implied OC fits the customer's own-fault collision concern; no needs analysis, vague next step."
+ },
+ "usage": {
+  "input_tokens": 6105,
+  "output_tokens": 5758,
+  "cost_usd": 0.00331605,
+  "latency_s": 23.759198790998198,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

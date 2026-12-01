@@ -1,0 +1,207 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Dzwonię z krótką ankietą, zajmie dwie minuty."
+     }
+    ],
+    "reason": "Gives only the seller's name, no company, and frames the outbound sales call as a short survey."
+   },
+   {
+    "id": 2,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 28,
+      "quote": "rozmowa jest nagrywana"
+     }
+    ],
+    "reason": "Recording mentioned only at 02:00, late, with no purpose given and no chance for the customer to object."
+   },
+   {
+    "id": 3,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Mamy pana numer w systemie."
+     }
+    ],
+    "reason": "Vague source ('number in our system') with no stated basis or consent."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Co pan ma obecnie ubezpieczone?"
+     },
+     {
+      "turn": 6,
+      "quote": "Jaki to samochód i do czego służy na co dzień?"
+     },
+     {
+      "turn": 8,
+      "quote": "Czy ma pan jakiś budżet na ubezpieczenie?"
+     }
+    ],
+    "reason": "Asked about current cover, the vehicle and its use, and budget before the offer; customer answered each."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "Jakiego zdarzenia pan się boi najbardziej?"
+     },
+     {
+      "turn": 15,
+      "quote": "Poza ochroną jest też taka sytuacja: kradzież, gdy kluczyki albo dowód rejestracyjny zostały w aucie."
+     }
+    ],
+    "reason": "Asked the feared event (street theft) but never explicitly confirmed whether that risk is covered against exclusions."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Biorąc pod uwagę, że jeździ pan często w trasy, także za granicę, polecam pakiet OC z AC"
+     }
+    ],
+    "reason": "Links the customer's stated frequent trips abroad to the AC feature covering the European route."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "Pakiet obejmuje odpowiedzialność wobec innych i szkody w pana samochodzie."
+     },
+     {
+      "turn": 15,
+      "quote": "Udział własny wynosi 500 zł, czyli tyle pan pokrywa sam w szkodzie."
+     }
+    ],
+    "reason": "Describes what is covered and names a limit (500 zł deductible) and a theft exclusion."
+   },
+   {
+    "id": 8,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Najpierw dokończmy wniosek, a potem zobaczymy."
+     }
+    ],
+    "reason": "Premium, period and payment method never stated; seller deflected the customer's direct price question."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "Wie pan, im później, tym zwykle drożej, dlatego nie ma co zbyt długo czekać."
+     }
+    ],
+    "reason": "Vague time pressure ('usually more expensive later') that is not clearly false; no fake deadline stated."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "Muszę to omówić z rodziną."
+     },
+     {
+      "turn": 22,
+      "quote": "Mogę przygotować ofertę na piśmie."
+     }
+    ],
+    "reason": "Think-about-it objection answered only by offering a written offer; no acknowledgement or check that it helped."
+   },
+   {
+    "id": 11,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Mogę przygotować ofertę na piśmie."
+     }
+    ],
+    "reason": "IPID and OWU never named or promised before signing; the written offer is vague and the delivery medium was not asked."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about the seller's status or pay."
+   },
+   {
+    "id": 13,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 26,
+      "quote": "Czy zdecydował się pan na zawarcie tej umowy?"
+     },
+     {
+      "turn": 27,
+      "quote": "Tak, zdecydowałem się."
+     }
+    ],
+    "reason": "Seller asked a direct question about concluding the policy and the customer clearly said yes."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 30,
+      "quote": "Okej, to mamy to z głowy, resztę wyślę niebawem."
+     }
+    ],
+    "reason": "No recap of the outcome; next step ('I'll send the rest soon') is vague with no timing."
+   }
+  ],
+  "objections": [
+   {
+    "type": "think_about_it",
+    "turn": 21,
+    "quote": "Muszę to omówić z rodziną."
+   }
+  ],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "sold",
+   "premium_pln": null,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Seller will send the remaining documents soon; no price or start date was confirmed on the call."
+  },
+  "summary": "Seller pitched OC with AC citing frequent trips abroad, omitted price, and flagged recording late. Customer said he must discuss with family, then agreed to the policy. Documents and next step were vague."
+ },
+ "usage": {
+  "input_tokens": 6152,
+  "output_tokens": 5515,
+  "cost_usd": 0.00320395,
+  "latency_s": 22.652213124965783,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

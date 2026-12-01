@@ -1,0 +1,170 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "TU Kalinowa, dzień dobry, słucham."
+     }
+    ],
+    "reason": "Gives only the company name (TU Kalinowa); no personal name. Purpose is clear from the OC with AC offer discussion."
+   },
+   {
+    "id": 2,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 3,
+      "quote": "Ee, to tylko formalność, nieważne. Wróćmy do oferty."
+     }
+    ],
+    "reason": "Customer asked whether the call is recorded; seller brushed it off and never confirmed recording, purpose or consent."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call; customer called the hotline."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 7,
+      "quote": "Jak wygląda użytkowanie tego samochodu na co dzień?"
+     },
+     {
+      "turn": 9,
+      "quote": "Jak wygląda obecne ubezpieczenie tego pojazdu?"
+     }
+    ],
+    "reason": "Asked several open questions on vehicle, daily use and current cover before the offer; customer answered each."
+   },
+   {
+    "id": 5,
+    "level": "0",
+    "evidence": [],
+    "reason": "Seller never asked which risks matter to the customer (e.g. parking outdoors) and did not check risks against exclusions."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 11,
+      "quote": "Zaproponuję pani pakiet OC z AC."
+     }
+    ],
+    "reason": "Product given with only generic feature description; no link to the commute or street parking the customer mentioned."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "a w szkodzie obowiązuje udział własny: 500 zł."
+     }
+    ],
+    "reason": "Describes covered risks (OC, AC: collision, theft, fire, weather) and states sum insured 82,000 zł and 500 zł deductible."
+   },
+   {
+    "id": 8,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Kwota to 4 080 zł."
+     },
+     {
+      "turn": 24,
+      "quote": "to wystawiam polisę od 2 grudnia"
+     }
+    ],
+    "reason": "Premium of 4,080 zł stated; policy start date given but no policy period length and no payment method."
+   },
+   {
+    "id": 9,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Ta oferta wygasa dziś o północy, potem nie da się jej już przedłużyć."
+     }
+    ],
+    "reason": "Fake same-day deadline claim: the offer is said to expire tonight and cannot be extended, which is not supported."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "No customer objection was raised; the customer only asked about recording and accepted the information."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "Dostanie pani je przed podpisaniem. Jak pani wygodniej, e-mailem czy pocztą?"
+     }
+    ],
+    "reason": "Names both IPID and OWU, says they come before signing, and asks the customer's preferred channel; customer chose post."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask who the seller is or how they are paid."
+   },
+   {
+    "id": 13,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 24,
+      "quote": "Dobrze, to wystawiam polisę od 2 grudnia."
+     }
+    ],
+    "reason": "Policy was set up without asking the customer for a direct decision; customer never clearly said yes."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 25,
+      "quote": "Okej, to mamy to z głowy, resztę wyślę niebawem."
+     }
+    ],
+    "reason": "Closing gives no real recap of the decision and the next step (sending the rest) has no concrete timing."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "follow_up",
+   "premium_pln": 4080,
+   "policy_start": "2026-12-02",
+   "callback_at": null,
+   "document_channel": "post",
+   "next_step": "Seller to send IPID and OWU by post; policy start set for 2 December 2026."
+  },
+  "summary": "Inbound OC+AC inquiry for a 2014 Opel Astra. Seller dismissed the recording question, gave a fake same-day deadline, and skipped the risk check. Customer never clearly agreed; documents go by post."
+ },
+ "usage": {
+  "input_tokens": 5999,
+  "output_tokens": 4871,
+  "cost_usd": 0.0028513500000000003,
+  "latency_s": 20.686621292028576,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

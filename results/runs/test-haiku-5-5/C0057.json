@@ -1,0 +1,199 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "dzwoni Marta Zielińska z TU Kalinowa. Chodzi o ofertę ubezpieczenia: ubezpieczenie mieszkania."
+     }
+    ],
+    "reason": "Gives seller name, company, and states plainly the call concerns an insurance offer for a flat."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "nagrywamy rozmowę, żeby potwierdzić ustalenia i poprawiać jakość obsługi"
+     }
+    ],
+    "reason": "Recording stated at the start with purpose (confirm agreements, service quality) and customer asked for consent, got a yes."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Dzwonię, ponieważ prosił pan wczoraj na czacie na naszej stronie o telefon z ofertą."
+     }
+    ],
+    "reason": "Source and basis given: customer requested a callback via website chat the previous day."
+   },
+   {
+    "id": 4,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "Co dokładnie jest do ubezpieczenia?"
+     }
+    ],
+    "reason": "Asked about cover, object and budget, all answered, but only one question was open; fewer than three open questions. Lower level chosen as mandatory item."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "bo zalanie przez sąsiada jest objęte ochroną"
+     }
+    ],
+    "reason": "Asked which risk matters (flooding), but the risk was only asserted as covered, not checked against exclusions."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "bo zalanie przez sąsiada jest objęte ochroną"
+     }
+    ],
+    "reason": "Links the flooding-from-upstairs risk the customer named earlier to the flood cover feature."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "Udział własny w szkodzie to 200 zł, a z wyłączeń trzeba pamiętać o tym: kradzież, gdy drzwi nie były zamknięte na zamek."
+     }
+    ],
+    "reason": "Describes covered perils (fire, flood, burglary theft) and states a deductible and a theft exclusion."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "Za 12 miesięcy ochrony zapłaci pan 740 zł."
+     },
+     {
+      "turn": 25,
+      "quote": "12 rat po 65 zł, albo jedna płatność, jeśli pan woli."
+     }
+    ],
+    "reason": "States premium, 12-month period, and both one-off and instalment payment options."
+   },
+   {
+    "id": 9,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "Za 12 miesięcy ochrony zapłaci pan 740 zł."
+     },
+     {
+      "turn": 25,
+      "quote": "12 rat po 65 zł, albo jedna płatność, jeśli pan woli."
+     }
+    ],
+    "reason": "12 instalments of 65 zł total 780 zł, above the stated 740 zł, with no explanation. Possibly misleading price; flagged for human review."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Przez telefon nic nie podpiszę."
+     },
+     {
+      "turn": 21,
+      "quote": "Nie musi pan nic podpisywać teraz."
+     }
+    ],
+    "reason": "Acknowledged and checked if it helps, but ignored the customer's 'no pressure' condition and then offered a same-day payment link."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 26,
+      "quote": "Dokumenty trafią do pana jeszcze przed decyzją: karta produktu i ogólne warunki ubezpieczenia."
+     }
+    ],
+    "reason": "Product card and terms promised before the decision, and the seller asked whether e-mail or post; customer chose e-mail."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask who the seller is or how the seller is paid."
+   },
+   {
+    "id": 13,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 34,
+      "quote": "Czy chce pan zawrzeć tę umowę na przedstawionych warunkach?"
+     },
+     {
+      "turn": 35,
+      "quote": "Tak, chcę."
+     }
+    ],
+    "reason": "Direct question about concluding the contract, and the customer clearly said yes."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 36,
+      "quote": "Jeszcze dziś wyślę panu link do zapłaty."
+     }
+    ],
+    "reason": "Closing recap of product, price and cover start, with a concrete next step: payment link sent today."
+   }
+  ],
+  "objections": [
+   {
+    "type": "no_phone_sales",
+    "turn": 20,
+    "quote": "Przez telefon nic nie podpiszę."
+   }
+  ],
+  "crm": {
+   "product": "home",
+   "outcome": "sold",
+   "premium_pln": 740,
+   "policy_start": "2026-12-09",
+   "callback_at": null,
+   "document_channel": "email",
+   "next_step": "Seller sends payment link today; product card and terms to be sent by e-mail."
+  },
+  "summary": "Home policy sold for 740 PLN. Recording notice and source given. Needs analysis thin; 12×65 instalments exceed 740, needs review."
+ },
+ "usage": {
+  "input_tokens": 6664,
+  "output_tokens": 8066,
+  "cost_usd": 0.004581849999999999,
+  "latency_s": 33.37640858301893,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

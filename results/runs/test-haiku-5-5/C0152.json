@@ -1,0 +1,175 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "TU Kalinowa, dzień dobry, mówi Paweł Wróbel. Chciałem przedstawić pani propozycję: ubezpieczenie OC."
+     }
+    ],
+    "reason": "Gives seller name, company, and states the call is about an OC insurance offer."
+   },
+   {
+    "id": 2,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Zapomniałem powiedzieć, że ta rozmowa jest nagrywana."
+     }
+    ],
+    "reason": "Recording is mentioned only at 01:17 of 01:28, with no purpose given and no chance for the customer to object."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "prosiła pani wczoraj na czacie na naszej stronie o telefon z ofertą"
+     }
+    ],
+    "reason": "Outbound call; source is the customer's chat request on the website the day before, which gives the basis."
+   },
+   {
+    "id": 4,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "To ja pani zaproponuję ubezpieczenie OC."
+     }
+    ],
+    "reason": "No needs questions about use, current cover or budget; only a confirmation and a risk question (item 5). Mandatory item, so the lower level is chosen."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Jakiego zdarzenia pani się boi najbardziej?"
+     },
+     {
+      "turn": 10,
+      "quote": "Nie obejmuje szkód we własnym samochodzie, to ważne ograniczenie."
+     }
+    ],
+    "reason": "Asks which risk matters, but never checks the named parking-damage risk against the exclusions and says it is covered or not."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 7,
+      "quote": "uszkodzenie cudzego auta na parkingu."
+     },
+     {
+      "turn": 10,
+      "quote": "Ta ochrona obejmuje szkody na osobie i w mieniu wyrządzone innym osobom."
+     }
+    ],
+    "reason": "The link between the customer's parking-damage need and the feature is only implied; seller never states it explicitly."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "Nie obejmuje szkód we własnym samochodzie, to ważne ograniczenie."
+     }
+    ],
+    "reason": "Describes coverage for damage to persons and property of others and names the own-car damage exclusion."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Składka za ubezpieczenie OC na 12 miesięcy wynosi 1 360 zł."
+     }
+    ],
+    "reason": "States premium, 12-month period, and one-off or instalment payment options. Note: 4 x 354 PLN does not equal 1 360 PLN."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "Ta ochrona obejmuje szkody na osobie i w mieniu wyrządzone innym osobom."
+     }
+    ],
+    "reason": "No fake deadline, no false coverage claim, and no misleading claims about law or other insurers found."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer raised no objection during the call."
+   },
+   {
+    "id": 11,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Dostanie pani ode mnie dokument z informacjami o produkcie przed zawarciem umowy."
+     }
+    ],
+    "reason": "Only the IPID is mentioned before signing; OWU are not mentioned and the customer is not asked about the delivery medium."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask who the seller is or how they are paid."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy was concluded in this call; seller said the customer will receive documents before signing and may call back."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "to może się jeszcze odezwiemy. Miłego dnia."
+     }
+    ],
+    "reason": "Call ends with a vague next step, no timing, and no recap of the outcome."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "oc",
+   "outcome": "follow_up",
+   "premium_pln": 1360,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Seller to send IPID before contract; no concrete callback time agreed."
+  },
+  "summary": "Seller offered OC for 1 360 PLN/12 months after a chat request. Needs analysis was minimal, recording was mentioned late, no OWU or delivery medium, and the next step is vague."
+ },
+ "usage": {
+  "input_tokens": 5739,
+  "output_tokens": 5811,
+  "cost_usd": 0.0032693500000000003,
+  "latency_s": 24.618204540980514,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

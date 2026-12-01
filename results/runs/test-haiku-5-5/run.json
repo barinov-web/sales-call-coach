@@ -1,0 +1,6 @@
+{
+ "run": "test-haiku-5-5",
+ "brain": "claude-code-cli",
+ "model": "claude-haiku-5-5",
+ "n": 140
+}

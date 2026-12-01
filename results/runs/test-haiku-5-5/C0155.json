@@ -1,0 +1,173 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "nazywam się Ewelina Kaczmarek, jestem konsultantem w TU Kalinowa"
+     }
+    ],
+    "reason": "Gives own name and company, and says the call is about insurance ('Dzwonię w sprawie ubezpieczenia')."
+   },
+   {
+    "id": 2,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Zapomniałam powiedzieć, że ta rozmowa jest nagrywana."
+     }
+    ],
+    "reason": "Recording mentioned only at the end of the call, with no purpose given and no real chance to object."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "prosiła pani wczoraj na czacie na naszej stronie o telefon z ofertą."
+     }
+    ],
+    "reason": "States the source: the customer requested a call with an offer via website chat the day before."
+   },
+   {
+    "id": 4,
+    "level": "0",
+    "evidence": [],
+    "reason": "No questions about the object, use, current cover or budget; moves straight to product and price after only confirming the product."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Jakiego zdarzenia pani się boi najbardziej?"
+     }
+    ],
+    "reason": "Asks which risk matters most and gets an answer, but never checks it against exclusions."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "To nasz najpopularniejszy pakiet."
+     }
+    ],
+    "reason": "Generic 'most popular package' reason; the customer's stated worry (own-fault fender bender) is never linked to a feature."
+   },
+   {
+    "id": 7,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 11,
+      "quote": "Zakres jest standardowy, nie będę panią zanudzać szczegółami."
+     }
+    ],
+    "reason": "No product coverage described and no exclusions or limits named; refuses to give details."
+   },
+   {
+    "id": 8,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "Za pakiet OC z AC zapłaci pani 2 690 zł."
+     }
+    ],
+    "reason": "Premium of 2690 PLN stated, but policy period and payment method (one-off or instalments) are not mentioned."
+   },
+   {
+    "id": 9,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Ta oferta wygasa dziś o północy, potem nie da się jej już przedłużyć."
+     }
+    ],
+    "reason": "Fake deadline: claims the offer expires tonight and cannot be extended, with no basis given."
+   },
+   {
+    "id": 10,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "Rozumiem, że woli pani kontakt osobisty."
+     }
+    ],
+    "reason": "Acknowledges the no-phone objection, offers a branch alternative, and checks whether the answer clears things up."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Przed złożeniem podpisu pani zapozna się z kartą produktu i z OWU"
+     }
+    ],
+    "reason": "Names the product card (IPID) and OWU as coming before signing, and asks whether email or post is preferred."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about the seller's status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy was sold in this call; customer did not agree to buy."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 24,
+      "quote": "W razie czego proszę do nas dzwonić."
+     }
+    ],
+    "reason": "No summary of the outcome and no concrete next step with timing; only a vague invitation to call back."
+   }
+  ],
+  "objections": [
+   {
+    "type": "no_phone_sales",
+    "turn": 17,
+    "quote": "Przez telefon nic nie podpiszę."
+   }
+  ],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "follow_up",
+   "premium_pln": 2690,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": "email",
+   "next_step": "Seller sends product card and OWU by email; customer reviews them before any signing, no call-back set."
+  },
+  "summary": "Outbound OC+AC sale call. Seller quoted 2690 PLN with a fake same-day deadline and no exclusions; customer objected to phone signing, asked for documents by email."
+ },
+ "usage": {
+  "input_tokens": 5902,
+  "output_tokens": 4736,
+  "cost_usd": 0.00276445,
+  "latency_s": 19.6646927910042,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

@@ -1,0 +1,180 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Dzień dobry, TU Kalinowa. W czym mogę pomóc?"
+     }
+    ],
+    "reason": "Gives only the company name; the seller never states their own name."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi i udokumentowania oferty"
+     }
+    ],
+    "reason": "Recording stated at 00:10 with purpose, and the customer was asked for consent and agreed."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call; the customer called the hotline."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Co pani ma obecnie ubezpieczone?"
+     },
+     {
+      "turn": 6,
+      "quote": "Jaki to samochód i do czego służy na co dzień?"
+     },
+     {
+      "turn": 8,
+      "quote": "Czy ma pani jakiś budżet na ubezpieczenie?"
+     }
+    ],
+    "reason": "Asks several open questions on current cover, car use and budget before the offer; customer answers each."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "Czego pani się obawia?"
+     }
+    ],
+    "reason": "Asks about risks (own-fault collision), but never checks which risks are or are not covered by exclusions."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Dlatego proponuję pakiet OC z AC: AC działa także za granicą w Europie, więc wakacyjna trasa jest chroniona."
+     }
+    ],
+    "reason": "Links the customer's stated trips abroad to the AC feature covering travel in Europe."
+   },
+   {
+    "id": 7,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "obejmuje szkody wyrządzone innym oraz szkody w pani samochodzie, na przykład po kolizji, kradzieży czy pożarze."
+     }
+    ],
+    "reason": "Describes what is covered but names no exclusion, deductible or sum insured."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "Składka wynosi 2 000 zł, polisa obowiązuje 12 miesięcy."
+     },
+     {
+      "turn": 17,
+      "quote": "Zapłata jest możliwa w jednej kwocie lub w ratach: 12 rat po 174 zł."
+     }
+    ],
+    "reason": "States premium, 12-month period and both one-off and instalment payment options."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "AC działa także za granicą w Europie, więc wakacyjna trasa jest chroniona"
+     }
+    ],
+    "reason": "Broad claim that a holiday trip abroad is protected, with no limits stated; not clearly false but unqualified."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Czy teraz jest to dla pani jaśniejsze?"
+     }
+    ],
+    "reason": "Acknowledges and checks understanding, but answers only partly; never compares what the cheaper offer covers."
+   },
+   {
+    "id": 11,
+    "level": "0",
+    "evidence": [],
+    "reason": "No mention of the IPID, the policy terms (OWU), or how documents would be sent."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask who the seller is or how they are paid."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy was sold in this call; the customer said they would check the offer first."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Oddzwonię w niedzielę o 17:00, a wtedy usłyszę, co pani postanowiła."
+     }
+    ],
+    "reason": "Recaps the offer and sets a concrete callback time (Sunday 17:00) for the customer's decision."
+   }
+  ],
+  "objections": [
+   {
+    "type": "competitor_cheaper",
+    "turn": 19,
+    "quote": "Inna firma policzyła mi 1 760 zł, więc u was jest drożej."
+   }
+  ],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "follow_up",
+   "premium_pln": 2000,
+   "policy_start": null,
+   "callback_at": "2026-11-29T17:00",
+   "document_channel": null,
+   "next_step": "Seller calls back Sunday 17:00 to learn whether the customer accepts the OC with AC offer."
+  },
+  "summary": "Inbound OC+AC inquiry for a 2021 Dacia Duster; the seller quoted 2,000 zł yearly. Customer cited a 1,760 zł competitor. Callback set for Sunday 17:00. Documents were not mentioned."
+ },
+ "usage": {
+  "input_tokens": 6110,
+  "output_tokens": 5336,
+  "cost_usd": 0.00310605,
+  "latency_s": 22.01838070800295,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

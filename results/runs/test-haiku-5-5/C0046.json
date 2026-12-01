@@ -1,0 +1,178 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Dzień dobry, mówi Karolina Mazur z TU Kalinowa. Dzwonię z ofertą ubezpieczenia."
+     }
+    ],
+    "reason": "Gives own name, company, and states the call is about an insurance offer."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "ta rozmowa jest nagrywana dla jakości obsługi i jako dokumentacja oferty"
+     }
+    ],
+    "reason": "States recording early, gives purpose (service quality, documenting the offer), and invites objection."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Mam pani kontakt, bo prosiła pani wczoraj na czacie na naszej stronie o telefon z ofertą."
+     }
+    ],
+    "reason": "States source (website chat request yesterday) and basis for the call."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "W jaki sposób pani z niego korzysta, jak często i na jakich trasach?"
+     },
+     {
+      "turn": 10,
+      "quote": "Co pani ma teraz, jeśli chodzi o OC?"
+     },
+     {
+      "turn": 12,
+      "quote": "Jakie ryzyka są dla pani najważniejsze na drodze?"
+     }
+    ],
+    "reason": "Three open questions on usage, current cover and risks asked before the offer; customer answered each."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Jakie ryzyka są dla pani najważniejsze na drodze?"
+     },
+     {
+      "turn": 14,
+      "quote": "Rozumiem, dziękuję. Idziemy dalej."
+     }
+    ],
+    "reason": "Asked about risks, but the customer's own-fault collision risk was never checked against exclusions."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "to w tej chwili nasza najlepsza propozycja"
+     }
+    ],
+    "reason": "Recommends OC with only a generic 'best offer' reason; no link to the customer's named own-fault collision worry."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "pokrywa szkody, które wyrządzi pani innym w ruchu drogowym"
+     },
+     {
+      "turn": 17,
+      "quote": "szkody wyrządzone przez kierowcę bez prawa jazdy, tu też jest regres."
+     }
+    ],
+    "reason": "Describes what OC covers and names an exclusion/limit (unlicensed driver, recourse)."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "Cena to 600 zł za 12 miesięcy. Płatność jest jednorazowa, a jeśli woli pani rozłożyć, to są 4 raty po 156 zł."
+     }
+    ],
+    "reason": "States premium, 12-month period, and one-off or instalment payment."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "4 raty po 156 zł"
+     }
+    ],
+    "reason": "No false claim or time pressure, but 4x156 = 624 vs stated 600 with no explanation; unsure, so lower level."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer raised no objection; only asked about instalments."
+   },
+   {
+    "id": 11,
+    "level": "0",
+    "evidence": [],
+    "reason": "Neither IPID nor OWU is mentioned at any point in the call."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy was set up in this call; seller said they would call again."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "Okej, to ja się jeszcze odezwę."
+     }
+    ],
+    "reason": "Closes with a vague 'I'll call back' and no day or time; no recap of outcome."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "oc",
+   "outcome": "follow_up",
+   "premium_pln": 600,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Seller will call the customer back; no date or time agreed. Instalments (4x156 PLN) were discussed."
+  },
+  "summary": "Seller called after a website chat request, covered needs and OC, quoted 600 PLN. No documents mentioned, no call-back time set."
+ },
+ "usage": {
+  "input_tokens": 6016,
+  "output_tokens": 5023,
+  "cost_usd": 0.00293075,
+  "latency_s": 23.02286033402197,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

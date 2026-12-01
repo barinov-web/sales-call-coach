@@ -1,0 +1,185 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Nazywam się Ewelina Kaczmarek i dzwonię z TU Kalinowa."
+     },
+     {
+      "turn": 0,
+      "quote": "Mam ofertę ubezpieczeniową, która może pani zainteresować."
+     }
+    ],
+    "reason": "Gives own name, company, and states plainly that it is an insurance offer."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "ta rozmowa jest nagrywana dla jakości obsługi i jako dokumentacja oferty"
+     }
+    ],
+    "reason": "Recording stated at 00:13 with purpose and an explicit chance to object."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "prosiła pani wczoraj na czacie na naszej stronie o telefon z ofertą"
+     }
+    ],
+    "reason": "Source given (website chat request the day before), which is the customer's own request basis."
+   },
+   {
+    "id": 4,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Jakie ryzyka są dla pani najważniejsze w mieszkaniu?"
+     }
+    ],
+    "reason": "Only one question, about risks. No questions on use, current cover, or budget before the product was offered."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "bo zalanie przez sąsiada jest objęte ochroną"
+     }
+    ],
+    "reason": "Asked about the main risk and stated it is covered, but did not check it against exclusions; the only exclusion given concerns theft."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "Skoro najbardziej martwi panią zalanie przez sąsiada z góry, proponuję ubezpieczenie mieszkania"
+     }
+    ],
+    "reason": "Links the customer's named worry (neighbour flooding) directly to the offered home policy and its cover."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 11,
+      "quote": "Pokrywamy szkody takie jak zalanie, pożar czy wandalizm, do sumy 560 000 zł."
+     },
+     {
+      "turn": 11,
+      "quote": "Poza ochroną jest taka sytuacja: kradzież, gdy drzwi nie były zamknięte na zamek."
+     }
+    ],
+    "reason": "Describes covered perils and sum insured, and names an exclusion (theft with door unlocked)."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Cena to 280 zł za 12 miesięcy. Płatność jest jednorazowa, a jeśli woli pani rozłożyć, to są 12 rat po 25 zł."
+     }
+    ],
+    "reason": "States premium, 12-month period, and both one-off and instalment payment options."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "im później, tym zwykle drożej, dlatego nie ma co zbyt długo czekać."
+     }
+    ],
+    "reason": "Time pressure based on a vague claim that prices usually rise later; not clearly false but pressuring."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Muszę to omówić z rodziną."
+     },
+     {
+      "turn": 14,
+      "quote": "Rozumiem, nie chcę panią poganiać."
+     }
+    ],
+    "reason": "Acknowledged the family concern and checked understanding, but gave no substantive answer, only a recap and urgency."
+   },
+   {
+    "id": 11,
+    "level": "0",
+    "evidence": [],
+    "reason": "No mention of IPID or OWU anywhere in the call."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask who the seller is or how they are paid."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy was sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "W takim razie jeszcze zadzwonię, jak coś będzie."
+     }
+    ],
+    "reason": "Next step is vague with no date or time and no summary of the outcome."
+   }
+  ],
+  "objections": [
+   {
+    "type": "think_about_it",
+    "turn": 13,
+    "quote": "Muszę to omówić z rodziną."
+   }
+  ],
+  "crm": {
+   "product": "home",
+   "outcome": "follow_up",
+   "premium_pln": 280,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Seller will call back when the customer decides; no date agreed."
+  },
+  "summary": "Home insurance offer after chat request. No needs analysis or IPID/OWU mention; time pressure used. Customer will discuss with family; vague callback, no date."
+ },
+ "usage": {
+  "input_tokens": 5996,
+  "output_tokens": 6808,
+  "cost_usd": 0.00381925,
+  "latency_s": 28.446923583978787,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

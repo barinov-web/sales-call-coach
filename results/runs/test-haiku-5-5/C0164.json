@@ -1,0 +1,177 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Nazywam się Ewelina Kaczmarek i dzwonię z TU Kalinowa"
+     },
+     {
+      "turn": 0,
+      "quote": "Mam ofertę ubezpieczeniową, która może pana zainteresować"
+     }
+    ],
+    "reason": "Gives seller name, company name, and states it is an insurance offer."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "nagrywamy rozmowę, żeby potwierdzić ustalenia i poprawiać jakość obsługi"
+     },
+     {
+      "turn": 2,
+      "quote": "Czy pan wyraża zgodę na nagrywanie?"
+     }
+    ],
+    "reason": "Recording stated early with purpose and a consent question giving the customer a chance to object."
+   },
+   {
+    "id": 3,
+    "level": "0",
+    "evidence": [],
+    "reason": "Outbound call, but the seller never states where the number or contact basis comes from."
+   },
+   {
+    "id": 4,
+    "level": "0",
+    "evidence": [],
+    "reason": "No questions about current cover, object use, or budget before pitching OC; only a single risk question and data collection."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Jakie ryzyka są dla pana najważniejsze na drodze?"
+     },
+     {
+      "turn": 5,
+      "quote": "Najbardziej martwi mnie uszkodzenie cudzego auta na parkingu."
+     }
+    ],
+    "reason": "Asks about the customer's key risk, but never checks that risk against OC exclusions or confirms it is covered."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 7,
+      "quote": "Polecam ubezpieczenie OC, bo to sprawdzone i popularne rozwiązanie."
+     }
+    ],
+    "reason": "Recommendation uses a generic reason (popular, proven); no explicit link to the parking-damage need the customer named."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "Ta ochrona obejmuje szkody na osobie i w mieniu wyrządzone innym osobom."
+     },
+     {
+      "turn": 9,
+      "quote": "Nie obejmuje szkód we własnym samochodzie, to ważne ograniczenie."
+     }
+    ],
+    "reason": "Describes what OC covers and names an exclusion (own car damage not covered)."
+   },
+   {
+    "id": 8,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "To ubezpieczenie kosztuje 1 200 zł."
+     },
+     {
+      "turn": 18,
+      "quote": "za chwilę przyjdzie link do płatności"
+     }
+    ],
+    "reason": "Premium stated; policy period length is not stated and payment is only hinted via a link."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 11,
+      "quote": "Takie stawki nie zawsze się utrzymują, radzę zdecydować się szybko."
+     }
+    ],
+    "reason": "Vague time pressure about rates changing, not clearly false; no fake deadline stated."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer raised no objection; only neutral acknowledgements."
+   },
+   {
+    "id": 11,
+    "level": "0",
+    "evidence": [],
+    "reason": "IPID and OWU are never mentioned, and the customer is not asked about delivery medium."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "To wprowadzam dane i wystawiam polisę od 5 grudnia, za chwilę przyjdzie link do płatności."
+     }
+    ],
+    "reason": "Policy set up without asking the customer for a decision; no explicit yes obtained."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "Super, polisa założona, jeszcze się odezwę w razie czego. Dziękuję."
+     }
+    ],
+    "reason": "No recap of outcome and no concrete timed next step; only a vague 'I'll get back to you'."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "oc",
+   "outcome": "follow_up",
+   "premium_pln": 1200,
+   "policy_start": "2026-12-05",
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Payment link to be sent shortly; seller will follow up only if needed."
+  },
+  "summary": "Outbound OC sale: recording notice and intro were good, but no needs analysis, no IPID/OWU, and the policy was set up without an explicit customer yes."
+ },
+ "usage": {
+  "input_tokens": 5808,
+  "output_tokens": 5963,
+  "cost_usd": 0.0033591500000000004,
+  "latency_s": 25.506446665967815,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

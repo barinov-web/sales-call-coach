@@ -1,0 +1,204 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "nazywam się Joanna Baran, jestem konsultantem w TU Kalinowa. Dzwonię w sprawie ubezpieczenia."
+     }
+    ],
+    "reason": "Gives own name, company, and says the call concerns an insurance offer."
+   },
+   {
+    "id": 2,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 39,
+      "quote": "A, i jeszcze jedno, rozmowa jest nagrywana."
+     }
+    ],
+    "reason": "Recording mentioned only at the end, with no purpose given and no chance for the customer to object."
+   },
+   {
+    "id": 3,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Mamy pana numer w systemie."
+     }
+    ],
+    "reason": "Outbound call; vague source given ('number in our system') with no basis such as a quote request or consent."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Co dokładnie będziemy ubezpieczać?"
+     },
+     {
+      "turn": 6,
+      "quote": "Jak wygląda użytkowanie tego samochodu na co dzień?"
+     },
+     {
+      "turn": 8,
+      "quote": "Jak wygląda obecne ubezpieczenie tego pojazdu?"
+     }
+    ],
+    "reason": "Three open questions on the object, usage and current cover before the offer; customer answered each."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Co pana najbardziej niepokoi w związku z samochodem?"
+     }
+    ],
+    "reason": "Asks about the customer's worries, but never checks them against exclusions or states what is and is not covered for them."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "to ochrona zarówno przy cudzych szkodach, jak i przy uszkodzeniu lub kradzieży pana auta."
+     }
+    ],
+    "reason": "Customer named own-fault collision, but the seller never explicitly links it to a feature; the reasons given are largely generic."
+   },
+   {
+    "id": 7,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "to ochrona zarówno przy cudzych szkodach, jak i przy uszkodzeniu lub kradzieży pana auta."
+     }
+    ],
+    "reason": "Describes what is covered but names no exclusion, deductible or sum insured."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Składka za pakiet OC z AC na 12 miesięcy wynosi 3 230 zł. Może pan zapłacić jednorazowo albo w ratach"
+     }
+    ],
+    "reason": "States premium, 12-month period, and payment options (one-off or 12 instalments)."
+   },
+   {
+    "id": 9,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Nigdzie indziej nie dostanie pan takiej ochrony, inne firmy nie chcą takich klientów"
+     }
+    ],
+    "reason": "Clearly false claim about other insurers and the cover available elsewhere."
+   },
+   {
+    "id": 10,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 25,
+      "quote": "Rozumiem, że to wydatek, który trudno uzasadnić, dopóki nic się nie dzieje."
+     },
+     {
+      "turn": 25,
+      "quote": "Czy to odpowiada na pana wątpliwość?"
+     }
+    ],
+    "reason": "Acknowledges the 'don't need it' objection, answers with a single-claim example, and checks whether it helped."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 27,
+      "quote": "Przed złożeniem podpisu pan zapozna się z kartą produktu i z OWU, czyli warunkami ubezpieczenia. Chce pan dostać je e-mailem, czy listownie?"
+     }
+    ],
+    "reason": "Product card and OWU are mentioned before signing, and the seller asks which medium the customer wants."
+   },
+   {
+    "id": 12,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 11,
+      "quote": "Reprezentuję TU Kalinowa. Jakaś prowizja jest, ale nic konkretnego nie powiem."
+     }
+    ],
+    "reason": "States the company but answers the pay question only vaguely and does not clarify employee or agent status."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [
+     {
+      "turn": 37,
+      "quote": "Czyli robimy to dzisiaj, zgoda?"
+     },
+     {
+      "turn": 38,
+      "quote": "No, chyba tak."
+     }
+    ],
+    "reason": "No policy confirmed as sold; the customer's hedged agreement comes before documents are reviewed and signed."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 41,
+      "quote": "wszystko załatwione, wkrótce coś pan dostanie"
+     }
+    ],
+    "reason": "Closes with a vague next step ('something will arrive soon') and no timing or concrete recap of the decision."
+   }
+  ],
+  "objections": [
+   {
+    "type": "dont_need_it",
+    "turn": 24,
+    "quote": "Nie potrzebuję tego."
+   }
+  ],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "follow_up",
+   "premium_pln": 3230,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": "email",
+   "next_step": "Send the product card and OWU by email for review before signing."
+  },
+  "summary": "Seller pitched OC+AC at 3,230 PLN/year; customer hesitated (\"chyba tak\"). Misleading claim about other insurers; docs to be emailed before signing."
+ },
+ "usage": {
+  "input_tokens": 6697,
+  "output_tokens": 6321,
+  "cost_usd": 0.0037159500000000004,
+  "latency_s": 28.43087475001812,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

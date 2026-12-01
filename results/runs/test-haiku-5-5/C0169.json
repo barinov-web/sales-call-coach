@@ -1,0 +1,168 @@
+{
+ "raw": {
+  "crm": {
+   "product": "oc",
+   "outcome": "follow_up",
+   "premium_pln": 870,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": "email",
+   "next_step": "Seller emails the OC offer at 870 PLN today; no phone call planned."
+  },
+  "items": [
+   {
+    "id": 1,
+    "level": "0",
+    "evidence": [],
+    "reason": "Seller gave neither their name nor the company name, only said they have an insurance offer."
+   },
+   {
+    "id": 2,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Tylko dla porządku: rozmowa jest nagrywana."
+     }
+    ],
+    "reason": "Recording is mentioned near the start, but no purpose is given and the customer gets no chance to object."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "prosiła pani wczoraj na czacie na naszej stronie o telefon z ofertą"
+     }
+    ],
+    "reason": "States the source (website chat request from the day before) and the basis for calling."
+   },
+   {
+    "id": 4,
+    "level": "0",
+    "evidence": [],
+    "reason": "No open questions about the vehicle, its use, current cover or budget; the only question just confirms the product."
+   },
+   {
+    "id": 5,
+    "level": "0",
+    "evidence": [],
+    "reason": "No questions about the customer's risks and no check against exclusions."
+   },
+   {
+    "id": 6,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "Zaproponuję pani ubezpieczenie OC."
+     }
+    ],
+    "reason": "Product recommended with no reason tied to any customer need; the price-rise remark is not a need."
+   },
+   {
+    "id": 7,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "To standardowe OC, szczegóły są w umowie, nie będę panią zanudzać."
+     }
+    ],
+    "reason": "When asked what is covered, the seller gave no product information and mentioned no exclusions or limits."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Koszt to 870 zł na 12 miesięcy."
+     }
+    ],
+    "reason": "Premium, 12-month period and payment options (one-off or 4 instalments) are all stated."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 11,
+      "quote": "Słyszałem, że od nowego roku składki mają rosnąć, więc lepiej nie odkładać tego za długo."
+     }
+    ],
+    "reason": "Time pressure based on a vague, unverified claim about future price rises; not clearly false, so partly met."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "Sama cena to jednak jedno, proszę sprawdzić, czy tamta oferta ma ten sam zakres"
+     }
+    ],
+    "reason": "Competitor objection answered only by pointing to a check; no substance given and the promised scope reduction was never shown."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "Dokumenty trafią do pani jeszcze przed decyzją: karta produktu i ogólne warunki ubezpieczenia."
+     }
+    ],
+    "reason": "Product card (IPID) and terms (OWU) promised before the decision, and the seller asked e-mail or post."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about the seller's status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy was sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "Wyślę pani jeszcze dziś ofertę z ceną 870 zł na e-mail i nie będę dzwonić."
+     }
+    ],
+    "reason": "Recaps the non-decision and sets a concrete next step: offer emailed today."
+   }
+  ],
+  "objections": [
+   {
+    "type": "price",
+    "turn": 15,
+    "quote": "Hmm, 870 zł? To sporo."
+   },
+   {
+    "type": "competitor_cheaper",
+    "turn": 18,
+    "quote": "W porównywarce wyszło mi 750 zł, to taniej."
+   }
+  ],
+  "summary": "Outbound OC call from a chat lead; no seller name or company, recording notice weak, no needs analysis. Price and cheaper-quote objections only partly handled. Offer to be emailed today."
+ },
+ "usage": {
+  "input_tokens": 6083,
+  "output_tokens": 5458,
+  "cost_usd": 0.0031616500000000002,
+  "latency_s": 22.9886739589856,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

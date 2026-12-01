@@ -1,0 +1,162 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Dzwonię z krótkim badaniem opinii, kilka pytań o pana sytuację."
+     }
+    ],
+    "reason": "Gives name and company, but frames the outbound sales call as a short opinion survey, blurring the purpose."
+   },
+   {
+    "id": 2,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Proszę pamiętać, że rozmowa jest nagrywana. Przejdźmy do tematu."
+     }
+    ],
+    "reason": "Recording is mentioned early, but no purpose is given and the customer gets no chance to object."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "wypełnił pan kalkulator na naszej stronie i zaznaczył zgodę na kontakt telefoniczny"
+     }
+    ],
+    "reason": "States the source (online calculator) and the basis (consent to phone contact)."
+   },
+   {
+    "id": 4,
+    "level": "0",
+    "evidence": [],
+    "reason": "No questions about the object, its use, current cover or budget; the seller moves straight to the product and price."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "Jakie ryzyka są dla pana najważniejsze w mieszkaniu?"
+     }
+    ],
+    "reason": "Asks which risks matter, but never checks them against the product's exclusions."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Polecam ubezpieczenie mieszkania, bo to sprawdzone rozwiązanie, które wybiera wielu klientów."
+     }
+    ],
+    "reason": "Main reason is generic popularity; the flood risk the customer named is only listed among covers, not explicitly linked."
+   },
+   {
+    "id": 7,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "To ochrona przed skutkami pożaru, zalania i włamania, w lokalu i w jego wyposażeniu."
+     }
+    ],
+    "reason": "Describes what is covered, but no exclusions or limits are mentioned."
+   },
+   {
+    "id": 8,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "Wie pan, są różne warianty. Najpierw dokończmy wniosek, a potem zobaczymy."
+     }
+    ],
+    "reason": "Customer asked the price directly; seller gave no premium, period or payment terms."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "Ceny pewnie niedługo pójdą w górę, więc lepiej nie zwlekać z decyzją."
+     }
+    ],
+    "reason": "Vague 'prices will probably rise' pressure, not clearly false; matches the level-1 example closely."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer raised no objection; only questions about price and seller pay were asked."
+   },
+   {
+    "id": 11,
+    "level": "0",
+    "evidence": [],
+    "reason": "No mention of IPID, OWU or how documents will be sent."
+   },
+   {
+    "id": 12,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 7,
+      "quote": "Firma mi płaci, jak każdemu pracownikowi, ale nie wiem dokładnie, jak to się rozlicza."
+     }
+    ],
+    "reason": "Says the company pays staff, but admits not knowing how commission works; answer is only half of the question."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy was sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "Dobrze, czyli jesteśmy umówieni: przemyśli pan ofertę na ubezpieczenie mieszkania, a ja w piątek o 17:00 dzwonię z odpowiedzią na pytania."
+     }
+    ],
+    "reason": "Closes with a recap of what the customer will consider and a concrete Friday 17:00 call-back."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "home",
+   "outcome": "follow_up",
+   "premium_pln": null,
+   "policy_start": null,
+   "callback_at": "2026-11-27T17:00",
+   "document_channel": null,
+   "next_step": "Seller calls customer Friday 17:00 to answer questions about the home insurance offer."
+  },
+  "summary": "Outbound home insurance call: survey framing, recording notice without purpose, no needs analysis or price, callback agreed for Friday 17:00."
+ },
+ "usage": {
+  "input_tokens": 5828,
+  "output_tokens": 5260,
+  "cost_usd": 0.0030116500000000003,
+  "latency_s": 21.224457041011192,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

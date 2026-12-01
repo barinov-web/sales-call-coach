@@ -1,0 +1,186 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Dzień dobry, dzwoni Karolina Mazur z TU Kalinowa. Chodzi o ofertę ubezpieczenia: ubezpieczenie OC."
+     }
+    ],
+    "reason": "Gives seller name, company, and states the call concerns an OC insurance offer."
+   },
+   {
+    "id": 2,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Zapomniałam powiedzieć, że ta rozmowa jest nagrywana."
+     }
+    ],
+    "reason": "Recording mentioned only after the pitch, with no purpose given and no chance for the customer to object."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Dzwonię, ponieważ zostawił pan prośbę o kontakt w formularzu na naszej stronie."
+     }
+    ],
+    "reason": "States the source (customer's web form request) as the basis for the outbound call."
+   },
+   {
+    "id": 4,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Na jakich zdarzeniach zależy panu najbardziej?"
+     }
+    ],
+    "reason": "Only about two questions asked, one narrow; no questions on current cover, usage or budget before the offer."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Na jakich zdarzeniach zależy panu najbardziej?"
+     },
+     {
+      "turn": 8,
+      "quote": "Pamiętajmy jednak o wyłączeniu: szkody w pana własnym samochodzie."
+     }
+    ],
+    "reason": "Asked which risks matter to the customer and checked them against the exclusion for own-car damage."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "Dlatego ubezpieczenie OC pasuje, bo szkody w cudzym aucie, także na parkingu, pokrywa pana OC."
+     }
+    ],
+    "reason": "Links the customer's named worry (damage to another car in a car park) to the OC coverage feature."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Trzeba jednak znać zastrzeżenie: szkody w pana własnym samochodzie."
+     }
+    ],
+    "reason": "Describes what OC covers and names an exclusion (damage to the insured's own car)."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Składka za ubezpieczenie OC na 12 miesięcy wynosi 600 zł."
+     }
+    ],
+    "reason": "States premium 600 PLN, 12-month period, and offers one-off or four instalments."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "Myślę, że po nowym roku stawki mogą być wyższe, więc rozsądnie byłoby zdecydować już teraz."
+     }
+    ],
+    "reason": "Time pressure based on a vague, not clearly false claim that rates may rise after New Year."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "W poprzednim towarzystwie płaciłem mniej, 470 zł."
+     },
+     {
+      "turn": 17,
+      "quote": "Różnica w cenie zwykle wynika z udziału własnego i sumy ubezpieczenia, warto je porównać."
+     }
+    ],
+    "reason": "Price objection answered with a generic explanation, without acknowledging it or checking whether the answer helped."
+   },
+   {
+    "id": 11,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Przed zawarciem umowy pan dostanie ogólne warunki ubezpieczenia, żeby je przejrzeć."
+     }
+    ],
+    "reason": "Only OWU mentioned before signing; IPID not named and the customer's preferred delivery medium is not asked."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about the seller's status or how the seller is paid."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy was sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 24,
+      "quote": "Wyślę panu jeszcze dziś ofertę z ceną 600 zł na e-mail i nie będę dzwonić."
+     }
+    ],
+    "reason": "Closes with a recap of the outcome and a concrete next step with timing: offer sent by email today."
+   }
+  ],
+  "objections": [
+   {
+    "type": "competitor_cheaper",
+    "turn": 16,
+    "quote": "W poprzednim towarzystwie płaciłem mniej, 470 zł."
+   }
+  ],
+  "crm": {
+   "product": "oc",
+   "outcome": "follow_up",
+   "premium_pln": 600,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Seller emails the 600 PLN OC offer today; no call-back agreed and the customer has not decided."
+  },
+  "summary": "Seller called after a web form request, pitched OC at 600 PLN with an own-car exclusion, and emailed the offer; the customer did not commit."
+ },
+ "usage": {
+  "input_tokens": 6199,
+  "output_tokens": 5333,
+  "cost_usd": 0.0031223500000000003,
+  "latency_s": 21.65348866698332,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

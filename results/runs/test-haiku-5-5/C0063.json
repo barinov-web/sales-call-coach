@@ -1,0 +1,162 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "mówi Damian Rutkowski, słucham?"
+     }
+    ],
+    "reason": "Gives own name only; no company name stated. The insurance purpose was raised by the customer, not stated by the seller."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty. Czy ma pan coś przeciwko?"
+     }
+    ],
+    "reason": "Recording stated early, with purpose (quality, documenting the offer) and a chance to object."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call; customer phoned the hotline."
+   },
+   {
+    "id": 4,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Czyli chodzi o mieszkanie, tak?"
+     }
+    ],
+    "reason": "No needs questions on object, use, current cover or budget; the only worry question is item 5 material. Mandatory, so scored lower."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "Natomiast ochrona nie zadziała w takiej sytuacji: szkody od nieszczelnych okien, które były znaną usterką."
+     }
+    ],
+    "reason": "Asked what worries the customer (fire from old wiring) and stated covered fire and an uncovered known-defect exclusion."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "Dlatego ubezpieczenie mieszkania pasuje, bo pożar, także od zwarcia instalacji, jest objęty."
+     }
+    ],
+    "reason": "Links the customer's named fear of fire from old wiring to the covered fire feature."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "w szkodzie obowiązuje udział własny: 200 zł."
+     }
+    ],
+    "reason": "Describes covered events (fire, flood, burglary, other perils) and states a sum insured and a 200 zł deductible."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "Składka wynosi 410 zł, polisa obowiązuje 12 miesięcy."
+     }
+    ],
+    "reason": "States premium, 12-month period, and both one-off and 4-instalment payment options."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Takie stawki nie zawsze się utrzymują, radzę zdecydować się szybko."
+     }
+    ],
+    "reason": "Time pressure built on a vague claim about rates not always lasting; not clearly false, so level 1, mandatory item."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "No objection raised by the customer."
+   },
+   {
+    "id": 11,
+    "level": "0",
+    "evidence": [],
+    "reason": "No mention of IPID, OWU or how documents would be sent."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about the seller's status or pay."
+   },
+   {
+    "id": 13,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "Świetnie, w takim razie zakładam ubezpieczenie od 18 grudnia."
+     }
+    ],
+    "reason": "Assumes the yes by setting up the policy; customer gives only a weak 'Aha'. No direct decision question was asked."
+   },
+   {
+    "id": 14,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "Dobrze, dziękuję, do widzenia."
+     }
+    ],
+    "reason": "Call ends with no summary of the outcome and no concrete next step or timing."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "home",
+   "outcome": "sold",
+   "premium_pln": 410,
+   "policy_start": "2026-12-18",
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Policy set up with 18 Dec start; no documents or follow-up step agreed on the call."
+  },
+  "summary": "Inbound home insurance call. Recording notice given early. Fire risk linked to offer, premium 410 zł, single payment chosen. No needs questions, no documents, no closing next step."
+ },
+ "usage": {
+  "input_tokens": 5954,
+  "output_tokens": 5309,
+  "cost_usd": 0.0030613500000000004,
+  "latency_s": 23.439807957969606,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

@@ -1,0 +1,178 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Dzień dobry, TU Kalinowa. W czym mogę pomóc?"
+     }
+    ],
+    "reason": "Gives only the company name; the seller never states his own name."
+   },
+   {
+    "id": 2,
+    "level": "0",
+    "evidence": [],
+    "reason": "Mandatory item. The seller never says the call is recorded."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call; the customer called the hotline."
+   },
+   {
+    "id": 4,
+    "level": "0",
+    "evidence": [],
+    "reason": "Mandatory item. No questions about object use, current cover or budget; the only question was about risks, which belongs to item 5."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 7,
+      "quote": "Dlatego pakiet OC z AC pasuje, bo kradzież auta jest w AC objęta ochroną."
+     }
+    ],
+    "reason": "Asked which risks matter and linked theft to AC, but never checked exclusions or stated what is not covered."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 7,
+      "quote": "Dlatego pakiet OC z AC pasuje, bo kradzież auta jest w AC objęta ochroną."
+     }
+    ],
+    "reason": "Links the customer's named concern (car theft from the street) to the AC feature that covers theft."
+   },
+   {
+    "id": 7,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "W pakiecie z AC chroni pana nie tylko OC, ale też pana własny pojazd."
+     }
+    ],
+    "reason": "Mandatory item. Describes coverage of own vehicle but names no exclusion, deductible or sum insured."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 11,
+      "quote": "Koszt to 2 110 zł na 12 miesięcy. Ma pan do wyboru dwie formy płatności: jednorazowo albo 4 raty po 549 zł."
+     }
+    ],
+    "reason": "States premium, 12-month period and payment options (one-off or instalments)."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "to naprawdę dobra cena. Warto to zrobić od razu."
+     }
+    ],
+    "reason": "Mandatory item. Urgency ('do it right away') and vague praise of price, no false deadline or clearly false claim; borderline, scored lower."
+   },
+   {
+    "id": 10,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "Warto to zrobić od razu."
+     }
+    ],
+    "reason": "After the family objection, the seller only repeated the pitch and pushed for immediate action; no acknowledgement or check."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "Dostanie pan je przed podpisaniem. Jak panu wygodniej, e-mailem czy pocztą?"
+     }
+    ],
+    "reason": "Names both IPID and OWU, says they come before signing, and asks the customer's preferred channel."
+   },
+   {
+    "id": 12,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "Pracuję w TU Kalinowa, to ona mi płaci."
+     }
+    ],
+    "reason": "Answers who employs him, on whose behalf, and that sales-linked pay is included in the premium."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy was sold in this call; customer wants to discuss with family."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 25,
+      "quote": "dziś bez umowy, a ja prześlę podsumowanie oferty mailem jeszcze dziś."
+     }
+    ],
+    "reason": "Recaps that no contract is signed today and sets a concrete next step: emailing the offer summary today."
+   }
+  ],
+  "objections": [
+   {
+    "type": "no_phone_sales",
+    "turn": 13,
+    "quote": "Takie rzeczy załatwiam tylko osobiście."
+   },
+   {
+    "type": "think_about_it",
+    "turn": 17,
+    "quote": "Muszę to omówić z rodziną."
+   },
+   {
+    "type": "think_about_it",
+    "turn": 19,
+    "quote": "Ale ja chcę to przemyśleć."
+   }
+  ],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "follow_up",
+   "premium_pln": 2110,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": "email",
+   "next_step": "Seller emails the offer summary today; customer decides after discussing with family."
+  },
+  "summary": "Inbound OC+AC call: no recording notice, seller pushed after three objections, and no sale. Offer summary to be emailed today."
+ },
+ "usage": {
+  "input_tokens": 17763,
+  "output_tokens": 6840,
+  "cost_usd": 0.0050161500000000005,
+  "latency_s": 26.945775708009023,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

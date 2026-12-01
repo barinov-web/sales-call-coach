@@ -1,0 +1,191 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "mam ofertę ubezpieczenia dla pana, ma pan chwilę?"
+     }
+    ],
+    "reason": "Seller never gives own name or company; only says there is an insurance offer."
+   },
+   {
+    "id": 2,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Uprzedzam, że nagrywamy rozmowę, a teraz do rzeczy."
+     }
+    ],
+    "reason": "Recording is mentioned, but no purpose is given and the customer gets no chance to object."
+   },
+   {
+    "id": 3,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 5,
+      "quote": "Hm, trudno powiedzieć, to się dzieje automatycznie."
+     }
+    ],
+    "reason": "Outbound call; seller dodges the customer's question about where the number came from."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "Do czego głównie pan go używa?"
+     },
+     {
+      "turn": 11,
+      "quote": "Jak wygląda pana obecna ochrona tego auta?"
+     }
+    ],
+    "reason": "Asks car model, use, current cover and budget before the offer; customer answers each question."
+   },
+   {
+    "id": 5,
+    "level": "0",
+    "evidence": [],
+    "reason": "Seller never asks which risks matter to the customer, despite mention of foreign trips; no risk check."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "Polecam pakiet OC z AC, bo to sprawdzone rozwiązanie, które wybiera wielu klientom."
+     }
+    ],
+    "reason": "Recommends OC with AC for being popular; does not link it to the trips abroad or leasing exit."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "OC za cudze szkody i AC za szkody we własnym aucie, do wartości 66 000 zł."
+     },
+     {
+      "turn": 17,
+      "quote": "kradzież, gdy kluczyki albo dowód rejestracyjny zostały w aucie."
+     }
+    ],
+    "reason": "Describes covered risks with a sum insured limit and names a theft exclusion."
+   },
+   {
+    "id": 8,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 24,
+      "quote": "Za pakiet OC z AC zapłaci pan 3 200 zł."
+     }
+    ],
+    "reason": "Premium stated, but policy period and payment method (one-off or instalments) are not mentioned."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "im później, tym zwykle drożej, dlatego nie ma co zbyt długo czekać"
+     }
+    ],
+    "reason": "Vague time pressure ('prices usually rise later'), not clearly false, so level 1."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Słusznie, nie ma sensu dublować ochrony."
+     }
+    ],
+    "reason": "Objections answered partly; 'Zobaczymy' was met with pressure, and the already-insured answer was thin."
+   },
+   {
+    "id": 11,
+    "level": "0",
+    "evidence": [],
+    "reason": "IPID and OWU are never mentioned; only an offer summary by email is promised, with no medium asked."
+   },
+   {
+    "id": 12,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 31,
+      "quote": "To nie ma znaczenia, ważne, że oferta jest dobra."
+     }
+    ],
+    "reason": "Customer asked about commission; seller dismissed the question and never answered it."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 33,
+      "quote": "dziś bez umowy, a ja prześlę podsumowanie oferty mailem jeszcze dziś."
+     }
+    ],
+    "reason": "Recaps that no contract was signed and sets a concrete next step: email summary today."
+   }
+  ],
+  "objections": [
+   {
+    "type": "think_about_it",
+    "turn": 20,
+    "quote": "Zobaczymy."
+   },
+   {
+    "type": "already_insured",
+    "turn": 21,
+    "quote": "Mam to załatwione, mam tylko OC, auto niedawno wyszło z leasingu."
+   },
+   {
+    "type": "price",
+    "turn": 26,
+    "quote": "Hmm, 3 200 zł? To sporo."
+   }
+  ],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "follow_up",
+   "premium_pln": 3200,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Seller emails an offer summary today; customer decides whether to proceed."
+  },
+  "summary": "No name or company given; weak recording notice; source and commission questions dodged. OC+AC quoted at 3,200 PLN; customer undecided, email summary promised."
+ },
+ "usage": {
+  "input_tokens": 6443,
+  "output_tokens": 7049,
+  "cost_usd": 0.0040291500000000004,
+  "latency_s": 29.857598833972588,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}
