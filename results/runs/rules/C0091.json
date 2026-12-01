@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, tu Damian Rutkowski z TU Kalinowa, infolinia ubezpieczeniowa. Słucham pana."
+      "quote": "TU Kalinowa, dzień dobry, nazywam się Damian Rutkowski. Słucham, w jakiej sprawie"
      }
     ],
     "reason": "keyword rule"
@@ -31,14 +31,24 @@
    },
    {
     "id": 4,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Jaki to samochód?"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Jakie ryzyka są dla pana najważniejsze na drodze?"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -94,8 +104,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 20,
-      "quote": "No trudno, jakby pan zmienił zdanie, to jesteśmy. Dziękuję."
+      "turn": 21,
+      "quote": "Rozumiem pana. Kiedyś jeszcze się odezwę. Do widzenia."
      }
     ],
     "reason": "keyword rule"
@@ -104,8 +114,8 @@
   "objections": [
    {
     "type": "already_insured",
-    "turn": 16,
-    "quote": "Nie potrzebuję, bo jestem ubezpieczony."
+    "turn": 17,
+    "quote": "Mam już ubezpieczenie, nie szukam nowego."
    }
   ],
   "crm": {

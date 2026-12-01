@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry. Nazywam się Tomasz Pawlak i dzwonię z TU Kalinowa. Mam"
+      "quote": "Dzień dobry, Tomasz Pawlak z TU Kalinowa, dzwonię w sprawie ubezpieczenia. Czy"
      }
     ],
     "reason": "keyword rule"
@@ -24,7 +24,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Pan figuruje w naszym systemie, więc dzwonię z ofertą."
+      "quote": "Mamy pana numer w systemie."
      }
     ],
     "reason": "keyword rule"
@@ -69,7 +69,7 @@
     "evidence": [
      {
       "turn": 17,
-      "quote": "Podam panu konkrety. Za 12 miesięcy ochrony zapłaci pan 2 120 zł."
+      "quote": "Podam panu konkrety. Za 12 miesięcy ochrony zapłaci pan 3 620 zł."
      }
     ],
     "reason": "keyword rule"
@@ -115,7 +115,7 @@
     "evidence": [
      {
       "turn": 23,
-      "quote": "Zatem ustalmy: przemyśli pan ofertę, a ja zadzwonię w sobotę o 10:00."
+      "quote": "Zatem ustalmy: przemyśli pan ofertę, a ja zadzwonię w czwartek o 12:00."
      }
     ],
     "reason": "keyword rule"
@@ -131,9 +131,9 @@
   "crm": {
    "product": "oc_ac",
    "outcome": "follow_up",
-   "premium_pln": 2120,
+   "premium_pln": 3620,
    "policy_start": null,
-   "callback_at": "2026-11-28T10:00",
+   "callback_at": "2026-11-26T12:00",
    "document_channel": null,
    "next_step": ""
   },

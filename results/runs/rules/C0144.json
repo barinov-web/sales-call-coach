@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, tu Karolina Mazur z TU Kalinowa, infolinia ubezpieczeniowa. Słucham panią."
+      "quote": "Dzień dobry, TU Kalinowa, infolinia ubezpieczeń, mówi Karolina Mazur. W czym mogę"
      }
     ],
     "reason": "keyword rule"
@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Zanim zaczniemy, informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi"
+      "quote": "Chciałam uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
      }
     ],
     "reason": "keyword rule"
@@ -37,8 +37,13 @@
    },
    {
     "id": 5,
-    "level": "0",
-    "evidence": [],
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Jakiego ryzyka pani chciałaby się koniecznie zabezpieczyć?"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -47,7 +52,7 @@
     "evidence": [
      {
       "turn": 8,
-      "quote": "To nasza najlepsza propozycja dla kierowców."
+      "quote": "To nasz najpopularniejszy pakiet."
      }
     ],
     "reason": "keyword rule"
@@ -58,7 +63,7 @@
     "evidence": [
      {
       "turn": 10,
-      "quote": "Pakiet obejmuje odpowiedzialność wobec innych i szkody w pani samochodzie. Udział własny"
+      "quote": "W pakiecie mamy OC, które pokrywa szkody wyrządzone innym, oraz AC, które"
      }
     ],
     "reason": "keyword rule"
@@ -69,7 +74,7 @@
     "evidence": [
      {
       "turn": 10,
-      "quote": "Pakiet obejmuje odpowiedzialność wobec innych i szkody w pani samochodzie. Udział własny"
+      "quote": "W pakiecie mamy OC, które pokrywa szkody wyrządzone innym, oraz AC, które"
      }
     ],
     "reason": "keyword rule"
@@ -79,8 +84,8 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 18,
-      "quote": "Do tego auto zastępcze ma pani w pakiecie zawsze na cały miesiąc."
+      "turn": 13,
+      "quote": "Ta cena jest ważna tylko dzisiaj, od jutra obowiązuje już wyższa."
      }
     ],
     "reason": "keyword rule"
@@ -97,7 +102,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Zanim zaczniemy, informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi"
+      "quote": "Chciałam uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
      }
     ],
     "reason": "keyword rule"
@@ -116,11 +121,11 @@
    },
    {
     "id": 14,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 22,
-      "quote": "Rozumiem panią. Zatem: dziś bez umowy, a ja prześlę podsumowanie oferty mailem"
+      "turn": 23,
+      "quote": "Czyli dziękuje pani za ofertę i dziś nie zawieramy umowy. Wyślę pani"
      }
     ],
     "reason": "keyword rule"
@@ -130,13 +135,13 @@
    {
     "type": "already_insured",
     "turn": 15,
-    "quote": "Mam to załatwione, mam samo OC, kończy się w grudniu."
+    "quote": "Mam już ubezpieczenie, nie szukam nowego."
    }
   ],
   "crm": {
    "product": "oc_ac",
    "outcome": "lost",
-   "premium_pln": 500,
+   "premium_pln": 108000,
    "policy_start": null,
    "callback_at": null,
    "document_channel": "email",

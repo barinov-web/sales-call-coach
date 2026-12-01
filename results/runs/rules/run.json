@@ -2,5 +2,6 @@
  "run": "rules",
  "brain": "rules",
  "model": "keyword-rules",
- "n": 180
+ "n": 180,
+ "transcript": "text"
 }

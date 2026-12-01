@@ -57,7 +57,7 @@
     "evidence": [
      {
       "turn": 10,
-      "quote": "Skoro martwi pana kradzież auta spod bloku, to warto wziąć pakiet z"
+      "quote": "Skoro najbardziej martwi pana stłuczka z własnej winy, proponuję pakiet OC z"
      }
     ],
     "reason": "keyword rule"
@@ -67,8 +67,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 12,
-      "quote": "Pakiet obejmuje odpowiedzialność wobec innych i szkody w pana samochodzie. Udział własny"
+      "turn": 8,
+      "quote": "Dobrze. Co do tego: stłuczki z pana winy pokrywa AC. Natomiast ochrona"
      }
     ],
     "reason": "keyword rule"

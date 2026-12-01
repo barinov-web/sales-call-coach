@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "TU Kalinowa, dzień dobry, nazywam się Tomasz Pawlak. Słucham, w jakiej sprawie"
+      "quote": "Dzień dobry, TU Kalinowa, infolinia ubezpieczeń, mówi Tomasz Pawlak. W czym mogę"
      }
     ],
     "reason": "keyword rule"
@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Na początku ważna informacja: nagrywamy rozmowę, żeby potwierdzić ustalenia i poprawiać jakość"
+      "quote": "Jedna ważna rzecz na początek: ta rozmowa jest nagrywana, dla jakości naszej"
      }
     ],
     "reason": "keyword rule"
@@ -37,8 +37,13 @@
    },
    {
     "id": 5,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "Proszę się nie martwić, nawet jak zostawi pan kluczyki w aucie, to"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -46,8 +51,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 6,
-      "quote": "To nasz najpopularniejszy pakiet."
+      "turn": 7,
+      "quote": "Polecam pakiet OC z AC, bo to sprawdzone rozwiązanie, które wybiera wielu"
      }
     ],
     "reason": "keyword rule"
@@ -63,8 +68,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 10,
-      "quote": "Okres ubezpieczenia to 12 miesięcy, a składka to 3 510 zł. Płaci"
+      "turn": 11,
+      "quote": "Podam panu konkrety. Za 12 miesięcy ochrony zapłaci pan 2 880 zł."
      }
     ],
     "reason": "keyword rule"
@@ -74,8 +79,8 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 15,
-      "quote": "Ta oferta wygasa dziś o północy, potem nie da się jej już"
+      "turn": 17,
+      "quote": "Proszę się nie martwić, nawet jak zostawi pan kluczyki w aucie, to"
      }
     ],
     "reason": "keyword rule"
@@ -91,8 +96,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 17,
-      "quote": "Jeszcze przed decyzją dostanie pan kartę produktu i OWU."
+      "turn": 19,
+      "quote": "Dokumenty przekażę panu przed zawarciem umowy."
      }
     ],
     "reason": "keyword rule"
@@ -108,8 +113,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 4,
-      "quote": "Dobrze, czyli ubezpieczamy samochód w pakiecie z AC, tak?"
+      "turn": 5,
+      "quote": "Czyli chodzi o pakiet OC z AC, tak?"
      }
     ],
     "reason": "keyword rule"
@@ -119,8 +124,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 25,
-      "quote": "Czyli mamy: pakiet OC z AC, składka 3 510 zł, start 11"
+      "turn": 27,
+      "quote": "Zamykając: ubezpieczenie na samochód, płatność 2 880 zł, ochrona od 10 grudnia."
      }
     ],
     "reason": "keyword rule"
@@ -129,15 +134,15 @@
   "objections": [
    {
     "type": "price",
-    "turn": 12,
-    "quote": "To dla mnie za drogo."
+    "turn": 14,
+    "quote": "Nie mam teraz tyle pieniędzy na takie ubezpieczenie."
    }
   ],
   "crm": {
    "product": "oc_ac",
    "outcome": "sold",
-   "premium_pln": 3510,
-   "policy_start": "2026-12-11",
+   "premium_pln": 2880,
+   "policy_start": "2026-12-10",
    "callback_at": null,
    "document_channel": null,
    "next_step": ""

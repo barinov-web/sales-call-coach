@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, nazywam się Joanna Baran, jestem konsultantem w TU Kalinowa. Dzwonię"
+      "quote": "Dzień dobry, mówi Joanna Baran z TU Kalinowa. Dzwonię z ofertą ubezpieczenia."
      }
     ],
     "reason": "keyword rule"
@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Tylko dla porządku: rozmowa jest nagrywana."
+      "quote": "Proszę pamiętać, że rozmowa jest nagrywana. Przejdźmy do tematu."
      }
     ],
     "reason": "keyword rule"
@@ -29,7 +29,7 @@
     "evidence": [
      {
       "turn": 4,
-      "quote": "Powód mojego telefonu jest taki: zostawił pan prośbę o kontakt w formularzu"
+      "quote": "Jeśli pan się zastanawia, skąd ten telefon: zostawił pan prośbę o kontakt"
      }
     ],
     "reason": "keyword rule"
@@ -39,8 +39,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 6,
-      "quote": "Zadam kilka pytań, żeby dopasować ofertę. Co pan chce ubezpieczyć?"
+      "turn": 0,
+      "quote": "Dzień dobry, mówi Joanna Baran z TU Kalinowa. Dzwonię z ofertą ubezpieczenia."
      }
     ],
     "reason": "keyword rule"
@@ -50,7 +50,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 17,
+      "turn": 15,
       "quote": "Czego pan się obawia?"
      }
     ],
@@ -58,24 +58,14 @@
    },
    {
     "id": 6,
-    "level": "2",
-    "evidence": [
-     {
-      "turn": 20,
-      "quote": "Biorąc pod uwagę, że mieszkanie jest świeżo po remoncie i mieszka tam"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
     "id": 7,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 29,
-      "quote": "Rozumiem pana. Wielu klientów tak myśli, dopóki nie zdarzy się szkoda. Jeśli"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -89,7 +79,7 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 31,
+      "turn": 29,
       "quote": "Ta cena jest ważna tylko dzisiaj, od jutra obowiązuje już wyższa."
      }
     ],
@@ -106,7 +96,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 33,
+      "turn": 31,
       "quote": "Muszę jeszcze o czymś powiedzieć. Przed zawarciem umowy dostanie pan OWU i"
      }
     ],
@@ -117,8 +107,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 15,
-      "quote": "Dobre pytanie. Jestem pracownikiem TU Kalinowa i działam w jej imieniu. Mam"
+      "turn": 13,
+      "quote": "Jasne. Reprezentuję TU Kalinowa, jestem jej pracownikiem. Wynagrodzenie dostaję od firmy, a"
      }
     ],
     "reason": "keyword rule"
@@ -139,7 +129,7 @@
   "objections": [
    {
     "type": "dont_need_it",
-    "turn": 28,
+    "turn": 26,
     "quote": "Nie widzę potrzeby, żeby to kupować."
    }
   ],
@@ -147,7 +137,7 @@
    "product": "home",
    "outcome": "sold",
    "premium_pln": null,
-   "policy_start": "2026-12-15",
+   "policy_start": "2026-11-30",
    "callback_at": null,
    "document_channel": "email",
    "next_step": ""

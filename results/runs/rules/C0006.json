@@ -47,19 +47,19 @@
    },
    {
     "id": 5,
-    "level": "0",
-    "evidence": [],
-    "reason": "keyword rule"
-   },
-   {
-    "id": 6,
     "level": "2",
     "evidence": [
      {
       "turn": 19,
-      "quote": "Biorąc pod uwagę, że mieszkanie często stoi puste, gdy pan wyjeżdża, polecam"
+      "quote": "Wspomniał pan, co pana martwi: zalanie przez sąsiada z góry. Dlatego ubezpieczenie"
      }
     ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 6,
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {

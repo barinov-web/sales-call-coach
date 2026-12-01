@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, mówi Michał Kubiak. Dzwonię z krótką ankietą, zajmie dwie minuty."
+      "quote": "Dzień dobry, Michał Kubiak z TU Kalinowa. Dzwonię z krótkim badaniem opinii,"
      }
     ],
     "reason": "keyword rule"
@@ -31,35 +31,25 @@
    },
    {
     "id": 4,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 9,
-      "quote": "Jakie ryzyka są dla pani najważniejsze, jeśli chodzi o auto?"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
       "turn": 9,
-      "quote": "Jakie ryzyka są dla pani najważniejsze, jeśli chodzi o auto?"
+      "quote": "Wspomniała pani, co panią martwi: stłuczka z własnej winy. Dlatego pakiet OC"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 6,
-    "level": "2",
-    "evidence": [
-     {
-      "turn": 12,
-      "quote": "Skoro martwi panią kradzież auta spod bloku, to warto wziąć pakiet z"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -67,8 +57,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 14,
-      "quote": "AC chroni pani samochód, na przykład przy kolizji lub kradzieży, a OC"
+      "turn": 9,
+      "quote": "Wspomniała pani, co panią martwi: stłuczka z własnej winy. Dlatego pakiet OC"
      }
     ],
     "reason": "keyword rule"
@@ -78,8 +68,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 16,
-      "quote": "Cena wychodzi 2 470 zł."
+      "turn": 11,
+      "quote": "W pakiecie mamy OC, które pokrywa szkody wyrządzone innym, oraz AC, które"
      }
     ],
     "reason": "keyword rule"
@@ -98,11 +88,11 @@
    },
    {
     "id": 11,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
-      "turn": 18,
-      "quote": "Zanim cokolwiek zawrzemy, prześlę pani kartę produktu, czyli IPID, i OWU, czyli"
+      "turn": 16,
+      "quote": "Dokumenty trafią do pani jeszcze przed decyzją: karta produktu i ogólne warunki"
      }
     ],
     "reason": "keyword rule"
@@ -124,7 +114,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 20,
+      "turn": 18,
       "quote": "W takim razie jeszcze zadzwonię, jak coś będzie. Miłego dnia."
      }
     ],
@@ -135,10 +125,10 @@
   "crm": {
    "product": "oc_ac",
    "outcome": "follow_up",
-   "premium_pln": 2470,
+   "premium_pln": 39000,
    "policy_start": null,
    "callback_at": null,
-   "document_channel": "post",
+   "document_channel": "email",
    "next_step": ""
   },
   "summary": "Keyword baseline (no language model)."

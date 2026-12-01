@@ -3,11 +3,11 @@
   "items": [
    {
     "id": 1,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, mówi Łukasz Szulc z TU Kalinowa. Dzwonię z ofertą ubezpieczenia."
+      "quote": "Dzień dobry. Nazywam się Łukasz Szulc i dzwonię z TU Kalinowa. Mam"
      }
     ],
     "reason": "keyword rule"
@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Na początku ważna informacja: nagrywamy rozmowę, żeby potwierdzić ustalenia i poprawiać jakość"
+      "quote": "Chciałem uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
      }
     ],
     "reason": "keyword rule"
@@ -28,41 +28,31 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 4,
-      "quote": "Dzwonię, ponieważ zostawił pan prośbę o kontakt w formularzu na naszej stronie."
+      "turn": 5,
+      "quote": "Dzwonię w związku z tym, że zostawił pan prośbę o kontakt w"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 4,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 0,
-      "quote": "Dzień dobry, mówi Łukasz Szulc z TU Kalinowa. Dzwonię z ofertą ubezpieczenia."
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 11,
-      "quote": "Czego pan się obawia w związku z jazdą?"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
     "id": 6,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 4,
-      "quote": "Dzwonię, ponieważ zostawił pan prośbę o kontakt w formularzu na naszej stronie."
+      "turn": 12,
+      "quote": "Ta oferta, czyli ubezpieczenie OC, to w tej chwili nasza najlepsza propozycja."
      }
     ],
     "reason": "keyword rule"
@@ -78,8 +68,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 18,
-      "quote": "Składka wynosi 1 400 zł, polisa obowiązuje 12 miesięcy. Zapłata jest możliwa"
+      "turn": 16,
+      "quote": "Składka za ubezpieczenie OC na 12 miesięcy wynosi 1 380 zł. Może"
      }
     ],
     "reason": "keyword rule"
@@ -101,8 +91,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 20,
-      "quote": "Muszę jeszcze o czymś powiedzieć. Przed zawarciem umowy dostanie pan OWU i"
+      "turn": 2,
+      "quote": "Chciałem uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
      }
     ],
     "reason": "keyword rule"
@@ -112,8 +102,8 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 9,
-      "quote": "Proszę się tym nie przejmować, wróćmy do oferty."
+      "turn": 19,
+      "quote": "To nie ma znaczenia, ważne, że oferta jest dobra."
      }
     ],
     "reason": "keyword rule"
@@ -135,10 +125,10 @@
   "crm": {
    "product": "oc",
    "outcome": "lost",
-   "premium_pln": 1400,
+   "premium_pln": 1380,
    "policy_start": null,
    "callback_at": null,
-   "document_channel": "post",
+   "document_channel": "email",
    "next_step": ""
   },
   "summary": "Keyword baseline (no language model)."

@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, nazywam się Natalia Górska, jestem konsultantem w TU Kalinowa. Dzwonię"
+      "quote": "Dzień dobry, dzwoni Natalia Górska z TU Kalinowa. Chodzi o ofertę ubezpieczenia:"
      }
     ],
     "reason": "keyword rule"
@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
+      "quote": "Zanim zaczniemy, informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi"
      }
     ],
     "reason": "keyword rule"
@@ -29,7 +29,7 @@
     "evidence": [
      {
       "turn": 4,
-      "quote": "Mam pani kontakt, bo zostawiła pani prośbę o kontakt w formularzu na"
+      "quote": "Powód mojego telefonu jest taki: prosiła pani wczoraj na czacie na naszej"
      }
     ],
     "reason": "keyword rule"
@@ -39,27 +39,27 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
+      "turn": 10,
+      "quote": "Co pani ma teraz, jeśli chodzi o ubezpieczenie?"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "0",
-    "evidence": [],
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "Wspomniała pani, co panią martwi: kradzież auta spod bloku. Dlatego pakiet OC"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
     "id": 6,
-    "level": "2",
-    "evidence": [
-     {
-      "turn": 19,
-      "quote": "Skoro jeździ pani często w trasy, także za granicę, to pakiet z"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -67,8 +67,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 16,
-      "quote": "Jasne. W tym zakresie stłuczki z pani winy pokrywa AC. Uwaga na"
+      "turn": 20,
+      "quote": "Pakiet obejmuje odpowiedzialność wobec innych i szkody w pani samochodzie. Udział własny"
      }
     ],
     "reason": "keyword rule"
@@ -78,8 +78,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 21,
-      "quote": "Co dostaje pani w pakiecie? OC za cudze szkody i AC za"
+      "turn": 20,
+      "quote": "Pakiet obejmuje odpowiedzialność wobec innych i szkody w pani samochodzie. Udział własny"
      }
     ],
     "reason": "keyword rule"
@@ -92,7 +92,7 @@
    },
    {
     "id": 10,
-    "level": "2",
+    "level": "1",
     "evidence": [],
     "reason": "keyword rule"
    },
@@ -102,7 +102,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
+      "quote": "Zanim zaczniemy, informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi"
      }
     ],
     "reason": "keyword rule"
@@ -124,8 +124,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 38,
-      "quote": "Podsumuję: pakiet OC z AC, składka 2 810 zł, ochrona od 13"
+      "turn": 39,
+      "quote": "Zamykając: ubezpieczenie na samochód, płatność 1 890 zł, ochrona od 9 grudnia."
      }
     ],
     "reason": "keyword rule"
@@ -133,16 +133,21 @@
   ],
   "objections": [
    {
+    "type": "competitor_cheaper",
+    "turn": 11,
+    "quote": "Teraz nie mam AC, tylko OC w innej firmie."
+   },
+   {
     "type": "price",
-    "turn": 25,
-    "quote": "Dużo to wychodzi, za dużo jak na mój budżet."
+    "turn": 24,
+    "quote": "Hmm, 1 890 zł? To sporo."
    }
   ],
   "crm": {
    "product": "oc_ac",
    "outcome": "lost",
-   "premium_pln": 79000,
-   "policy_start": "2026-12-13",
+   "premium_pln": 500,
+   "policy_start": "2026-12-09",
    "callback_at": null,
    "document_channel": "post",
    "next_step": ""

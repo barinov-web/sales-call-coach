@@ -54,12 +54,7 @@
    {
     "id": 6,
     "level": "0",
-    "evidence": [
-     {
-      "turn": 15,
-      "quote": "Wspomniał pan, że martwi pana stłuczka z mojej winy. Samo OC tego"
-     }
-    ],
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -67,8 +62,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 17,
-      "quote": "Ta oferta, czyli pakiet OC z AC, obejmuje szkody wyrządzone innym oraz"
+      "turn": 15,
+      "quote": "Wspomniał pan, co pana martwi: stłuczka z własnej winy. Dlatego pakiet OC"
      }
     ],
     "reason": "keyword rule"
@@ -125,7 +120,7 @@
     "evidence": [
      {
       "turn": 27,
-      "quote": "Dobrze, czyli jesteśmy umówieni: w środę o 18:00 dzwonię z odpowiedzią na"
+      "quote": "Dobrze, czyli jesteśmy umówieni: przemyśli pan ofertę na pakiet OC z AC,"
      }
     ],
     "reason": "keyword rule"

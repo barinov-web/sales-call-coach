@@ -7,18 +7,18 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "TU Kalinowa, dzień dobry, słucham."
+      "quote": "Dzień dobry, mówi Paweł Wróbel, słucham?"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 2,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
       "turn": 2,
-      "quote": "Jedna ważna rzecz na początek: ta rozmowa jest nagrywana, dla jakości naszej"
+      "quote": "Informuję, że rozmowa jest nagrywana, po to, żebyśmy mieli dokładny zapis tego,"
      }
     ],
     "reason": "keyword rule"
@@ -31,8 +31,13 @@
    },
    {
     "id": 4,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Informuję, że rozmowa jest nagrywana, po to, żebyśmy mieli dokładny zapis tego,"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -43,8 +48,13 @@
    },
    {
     "id": 6,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "To nasz najpopularniejszy produkt dla właścicieli mieszkań."
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -52,8 +62,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 11,
-      "quote": "Ochrona dotyczy lokalu i wyposażenia, w razie pożaru, zalania czy włamania. Trzeba"
+      "turn": 8,
+      "quote": "Ta oferta, czyli ubezpieczenie mieszkania, chroni mienie i lokal przed typowymi zdarzeniami"
      }
     ],
     "reason": "keyword rule"
@@ -63,8 +73,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 17,
-      "quote": "Za ubezpieczenie mieszkania zapłaci pan 920 zł."
+      "turn": 8,
+      "quote": "Ta oferta, czyli ubezpieczenie mieszkania, chroni mienie i lokal przed typowymi zdarzeniami"
      }
     ],
     "reason": "keyword rule"
@@ -74,8 +84,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 13,
-      "quote": "Ceny pewnie niedługo pójdą w górę, więc lepiej nie zwlekać z decyzją."
+      "turn": 10,
+      "quote": "Wie pan, im później, tym zwykle drożej, dlatego nie ma co zbyt"
      }
     ],
     "reason": "keyword rule"
@@ -91,7 +101,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 23,
+      "turn": 24,
       "quote": "Dokumenty dostanie pan już po podpisaniu, razem z polisą."
      }
     ],
@@ -99,11 +109,11 @@
    },
    {
     "id": 12,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
-      "turn": 7,
-      "quote": "Odpowiem wprost. Pracuję w TU Kalinowa, to ona mi płaci. Część mojego"
+      "turn": 18,
+      "quote": "Jasne. Reprezentuję TU Kalinowa, jestem jej pracownikiem. Wynagrodzenie dostaję od firmy, a"
      }
     ],
     "reason": "keyword rule"
@@ -124,14 +134,14 @@
   "objections": [
    {
     "type": "no_phone_sales",
-    "turn": 14,
-    "quote": "Przez telefon to się nie robi, to poważna sprawa."
+    "turn": 12,
+    "quote": "Ja nie kupuję ubezpieczeń przez telefon."
    }
   ],
   "crm": {
    "product": "home",
    "outcome": "lost",
-   "premium_pln": 920,
+   "premium_pln": 330000,
    "policy_start": null,
    "callback_at": null,
    "document_channel": null,

@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "TU Kalinowa, dzień dobry, z tej strony Joanna Baran. W czym mogę"
+      "quote": "Dzień dobry, w TU Kalinowa mówi Joanna Baran, dział sprzedaży ubezpieczeń. W"
      }
     ],
     "reason": "keyword rule"
@@ -17,8 +17,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 3,
-      "quote": "Jedna ważna rzecz na początek: ta rozmowa jest nagrywana, dla jakości naszej"
+      "turn": 2,
+      "quote": "Zanim zaczniemy, informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi"
      }
     ],
     "reason": "keyword rule"
@@ -34,21 +34,16 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 6,
-      "quote": "Najpierw sprawdźmy, jak jest teraz. Jak wygląda pani obecna ochrona?"
+      "turn": 4,
+      "quote": "Chciałam lepiej poznać pani sytuację. Co dokładnie będziemy ubezpieczać?"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "2",
-    "evidence": [
-     {
-      "turn": 16,
-      "quote": "Skoro robi pani duże przebiegi służbowo, to ubezpieczenie OC będzie dobrym wyborem,"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -56,8 +51,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 16,
-      "quote": "Skoro robi pani duże przebiegi służbowo, to ubezpieczenie OC będzie dobrym wyborem,"
+      "turn": 17,
+      "quote": "Biorąc pod uwagę, że dojeżdża pani codziennie do pracy, polecam ubezpieczenie OC,"
      }
     ],
     "reason": "keyword rule"
@@ -67,8 +62,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 14,
-      "quote": "Rozumiem. W tym zakresie OC pokrywa szkody, które wyrządzi pani innym kierowcom"
+      "turn": 15,
+      "quote": "Rozumiem. W tym zakresie szkody w cudzym aucie, także na parkingu, pokrywa"
      }
     ],
     "reason": "keyword rule"
@@ -78,8 +73,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 21,
-      "quote": "Proszę posłuchać, nasza oferta jest bardzo dobra, a cena to 1 370"
+      "turn": 22,
+      "quote": "Proszę posłuchać, nasza oferta jest bardzo dobra, a cena to 810 zł."
      }
     ],
     "reason": "keyword rule"
@@ -101,8 +96,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 31,
-      "quote": "Przed złożeniem podpisu pani zapozna się z kartą produktu i z OWU,"
+      "turn": 2,
+      "quote": "Zanim zaczniemy, informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi"
      }
     ],
     "reason": "keyword rule"
@@ -112,8 +107,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 29,
-      "quote": "Oczywiście. Pracuję w TU Kalinowa, na etacie, i sprzedaję produkty tej firmy."
+      "turn": 11,
+      "quote": "To uczciwe pytanie. Działam w imieniu TU Kalinowa jako jej agent. Moje"
      }
     ],
     "reason": "keyword rule"
@@ -129,8 +124,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 33,
-      "quote": "Rozumiem panią. Zatem: dziś bez umowy, a ja prześlę podsumowanie oferty mailem"
+      "turn": 32,
+      "quote": "Rozumiem. Podsumowując: nie zawieramy dziś umowy, a ja wyślę pani jeszcze dzisiaj"
      }
     ],
     "reason": "keyword rule"
@@ -139,27 +134,27 @@
   "objections": [
    {
     "type": "competitor_cheaper",
-    "turn": 7,
-    "quote": "Obecnie mam OC w innej firmie, kończy się w grudniu."
+    "turn": 9,
+    "quote": "Teraz mam OC w innej firmie, kończy się w grudniu."
    },
    {
     "type": "already_insured",
-    "turn": 20,
-    "quote": "Mam to załatwione, mam OC w innej firmie, kończy się"
+    "turn": 21,
+    "quote": "Mam już ubezpieczenie, nie szukam nowego."
    },
    {
     "type": "dont_need_it",
-    "turn": 25,
-    "quote": "Dawałam sobie radę bez tego do tej pory."
+    "turn": 27,
+    "quote": "Nie potrzebuję tego."
    }
   ],
   "crm": {
    "product": "oc",
    "outcome": "sold",
-   "premium_pln": 1370,
+   "premium_pln": 810,
    "policy_start": null,
    "callback_at": null,
-   "document_channel": "post",
+   "document_channel": "email",
    "next_step": ""
   },
   "summary": "Keyword baseline (no language model)."

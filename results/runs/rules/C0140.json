@@ -29,8 +29,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 3,
-      "quote": "A to nieistotne, nagrywanie czy nie. Ważne, co pani ma z tej"
+      "turn": 5,
+      "quote": "Chciałam lepiej poznać pani sytuację. Co dokładnie będziemy ubezpieczać?"
      }
     ],
     "reason": "keyword rule"
@@ -46,8 +46,8 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 13,
-      "quote": "To ja pani zaproponuję pakiet OC z AC."
+      "turn": 11,
+      "quote": "Zaproponuję pani pakiet OC z AC."
      }
     ],
     "reason": "keyword rule"
@@ -57,8 +57,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 14,
-      "quote": "Pakiet obejmuje odpowiedzialność wobec innych i szkody w pani samochodzie. Udział własny"
+      "turn": 12,
+      "quote": "W pakiecie mamy OC, które pokrywa szkody wyrządzone innym, oraz AC, które"
      }
     ],
     "reason": "keyword rule"
@@ -68,8 +68,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 14,
-      "quote": "Pakiet obejmuje odpowiedzialność wobec innych i szkody w pani samochodzie. Udział własny"
+      "turn": 12,
+      "quote": "W pakiecie mamy OC, które pokrywa szkody wyrządzone innym, oraz AC, które"
      }
     ],
     "reason": "keyword rule"
@@ -79,8 +79,8 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 18,
-      "quote": "Jeśli nie wykupi pani tego do końca dnia, to według przepisów grozi"
+      "turn": 16,
+      "quote": "Ta oferta wygasa dziś o północy, potem nie da się jej już"
      }
     ],
     "reason": "keyword rule"
@@ -93,11 +93,11 @@
    },
    {
     "id": 11,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
-      "turn": 20,
-      "quote": "Przed podpisaniem umowy dostanie pani dokument z informacjami o produkcie, czyli kartę"
+      "turn": 18,
+      "quote": "Muszę jeszcze przekazać pani dwa dokumenty: kartę produktu, czyli IPID, i OWU."
      }
     ],
     "reason": "keyword rule"
@@ -125,10 +125,10 @@
   "crm": {
    "product": "oc_ac",
    "outcome": "sold",
-   "premium_pln": 500,
-   "policy_start": "2026-12-20",
+   "premium_pln": 82000,
+   "policy_start": "2026-12-02",
    "callback_at": null,
-   "document_channel": "email",
+   "document_channel": "post",
    "next_step": ""
   },
   "summary": "Keyword baseline (no language model)."

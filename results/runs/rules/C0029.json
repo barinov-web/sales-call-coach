@@ -31,7 +31,7 @@
    },
    {
     "id": 4,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
       "turn": 6,
@@ -51,8 +51,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 11,
-      "quote": "Zapamiętałem, że jeździ pan głównie po mieście. Dlatego proponuję ubezpieczenie OC, bo"
+      "turn": 10,
+      "quote": "Biorąc pod uwagę, że jeździ pan głównie po mieście, polecam ubezpieczenie OC,"
      }
     ],
     "reason": "keyword rule"
@@ -62,8 +62,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 13,
-      "quote": "Co obejmuje OC? Szkody wyrządzone innym, zarówno w mieniu, jak i na"
+      "turn": 12,
+      "quote": "Ta ochrona obejmuje szkody na osobie i w mieniu wyrządzone innym osobom."
      }
     ],
     "reason": "keyword rule"
@@ -92,7 +92,7 @@
     "evidence": [
      {
       "turn": 19,
-      "quote": "Dostanie pan ode mnie dokument z informacjami o produkcie przed zawarciem umowy."
+      "quote": "Przed podpisaniem dostanie pan dokumenty do wglądu."
      }
     ],
     "reason": "keyword rule"
@@ -115,7 +115,7 @@
     "evidence": [
      {
       "turn": 21,
-      "quote": "Dobrze, czyli jesteśmy umówieni: w piątek o 18:00 dzwonię z odpowiedzią na"
+      "quote": "Dobrze, czyli jesteśmy umówieni: przemyśli pan ofertę na ubezpieczenie OC, a ja"
      }
     ],
     "reason": "keyword rule"

@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Tylko dla porządku: rozmowa jest nagrywana."
+      "quote": "Uprzedzam, że nagrywamy rozmowę, a teraz do rzeczy."
      }
     ],
     "reason": "keyword rule"
@@ -29,7 +29,7 @@
     "evidence": [
      {
       "turn": 4,
-      "quote": "Pozwolę sobie wyjaśnić, skąd mam pani kontakt: wypełniła pani kalkulator na naszej"
+      "quote": "Mam pani kontakt, bo wypełniła pani kalkulator na naszej stronie i zaznaczyła"
      }
     ],
     "reason": "keyword rule"
@@ -53,11 +53,11 @@
    },
    {
     "id": 6,
-    "level": "2",
+    "level": "0",
     "evidence": [
      {
       "turn": 14,
-      "quote": "Zapamiętałam, że pracuje pani z domu i ma tam sporo sprzętu. Dlatego"
+      "quote": "Mówiła pani, że mieszka pani na parterze w starej kamienicy. Dlatego proponuję"
      }
     ],
     "reason": "keyword rule"
@@ -68,7 +68,7 @@
     "evidence": [
      {
       "turn": 16,
-      "quote": "Ochrona dotyczy lokalu i wyposażenia, w razie pożaru, zalania czy włamania. Trzeba"
+      "quote": "Ta oferta, czyli ubezpieczenie mieszkania, obejmuje pożar, zalanie, kradzież z włamaniem oraz"
      }
     ],
     "reason": "keyword rule"
@@ -78,8 +78,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 18,
-      "quote": "Składka wynosi 510 zł, polisa obowiązuje 12 miesięcy. Zapłata jest możliwa w"
+      "turn": 16,
+      "quote": "Ta oferta, czyli ubezpieczenie mieszkania, obejmuje pożar, zalanie, kradzież z włamaniem oraz"
      }
     ],
     "reason": "keyword rule"
@@ -98,11 +98,11 @@
    },
    {
     "id": 11,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
       "turn": 23,
-      "quote": "Zanim cokolwiek zawrzemy, prześlę pani kartę produktu, czyli IPID, i OWU, czyli"
+      "quote": "Muszę jeszcze przekazać pani dwa dokumenty: kartę produktu, czyli IPID, i OWU."
      }
     ],
     "reason": "keyword rule"
@@ -125,7 +125,7 @@
     "evidence": [
      {
       "turn": 25,
-      "quote": "Dobrze. Podsumowując, omówiliśmy ubezpieczenie mieszkania za 510 zł, a rozmowę kontynuujemy w"
+      "quote": "Krótko: ubezpieczenie mieszkania za 510 zł, decyzja po pani stronie, a ja"
      }
     ],
     "reason": "keyword rule"
@@ -141,9 +141,9 @@
   "crm": {
    "product": "home",
    "outcome": "lost",
-   "premium_pln": 510,
+   "premium_pln": 300000,
    "policy_start": null,
-   "callback_at": "2026-11-30T18:00",
+   "callback_at": "2026-12-01T12:00",
    "document_channel": "post",
    "next_step": ""
   },

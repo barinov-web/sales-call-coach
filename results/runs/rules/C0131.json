@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, tu Joanna Baran. Mam dla pani propozycję ubezpieczenia. Można chwilę?"
+      "quote": "Dzień dobry, dzwonię z TU Kalinowa, to taki telefon grzecznościowy, chciałam się"
      }
     ],
     "reason": "keyword rule"
@@ -17,8 +17,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 23,
-      "quote": "Dla porządku dodam, że całość jest nagrywana."
+      "turn": 2,
+      "quote": "Uprzedzam, że nagrywamy rozmowę, a teraz do rzeczy."
      }
     ],
     "reason": "keyword rule"
@@ -28,16 +28,21 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Mam pani kontakt, bo wypełniła pani kalkulator na naszej stronie i zaznaczyła"
+      "turn": 4,
+      "quote": "Pozwolę sobie wyjaśnić, skąd mam pani kontakt: zostawiła pani prośbę o kontakt"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 4,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "Co panią najbardziej niepokoi?"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -45,8 +50,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 12,
-      "quote": "Skoro najbardziej martwi panią stłuczka z mojej winy i płacenie z własnej"
+      "turn": 8,
+      "quote": "Co panią najbardziej niepokoi?"
      }
     ],
     "reason": "keyword rule"
@@ -56,8 +61,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 12,
-      "quote": "Skoro najbardziej martwi panią stłuczka z mojej winy i płacenie z własnej"
+      "turn": 11,
+      "quote": "Skoro najbardziej martwi panią uszkodzenie cudzego auta na parkingu, proponuję ubezpieczenie OC,"
      }
     ],
     "reason": "keyword rule"
@@ -67,8 +72,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 12,
-      "quote": "Skoro najbardziej martwi panią stłuczka z mojej winy i płacenie z własnej"
+      "turn": 11,
+      "quote": "Skoro najbardziej martwi panią uszkodzenie cudzego auta na parkingu, proponuję ubezpieczenie OC,"
      }
     ],
     "reason": "keyword rule"
@@ -78,8 +83,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 19,
-      "quote": "Okres ubezpieczenia to 12 miesięcy, a składka to 1 330 zł. Płaci"
+      "turn": 15,
+      "quote": "Koszt to 690 zł na 12 miesięcy. Ma pani do wyboru dwie"
      }
     ],
     "reason": "keyword rule"
@@ -92,7 +97,7 @@
    },
    {
     "id": 10,
-    "level": "2",
+    "level": "1",
     "evidence": [],
     "reason": "keyword rule"
    },
@@ -101,19 +106,19 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 21,
-      "quote": "Przed podpisaniem dostanie pani dokumenty do wglądu."
+      "turn": 23,
+      "quote": "Przed zawarciem umowy pani dostanie ogólne warunki ubezpieczenia, żeby je przejrzeć."
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 12,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
-      "turn": 7,
-      "quote": "Odpowiem wprost. Pracuję w TU Kalinowa, to ona mi płaci. Część mojego"
+      "turn": 21,
+      "quote": "Jasne. Reprezentuję TU Kalinowa, jestem jej pracownikiem. Wynagrodzenie dostaję od firmy, a"
      }
     ],
     "reason": "keyword rule"
@@ -134,14 +139,14 @@
   "objections": [
    {
     "type": "dont_need_it",
-    "turn": 16,
-    "quote": "Ubezpieczenia to pieniądze wyrzucone w błoto."
+    "turn": 17,
+    "quote": "Nie potrzebuję tego."
    }
   ],
   "crm": {
    "product": "oc",
    "outcome": "lost",
-   "premium_pln": 1330,
+   "premium_pln": 690,
    "policy_start": null,
    "callback_at": null,
    "document_channel": null,

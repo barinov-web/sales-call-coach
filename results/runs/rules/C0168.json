@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, Kamil Wieczorek z TU Kalinowa, dzwonię w sprawie ubezpieczenia. Czy"
+      "quote": "Dzień dobry. Nazywam się Kamil Wieczorek i dzwonię z TU Kalinowa. Mam"
      }
     ],
     "reason": "keyword rule"
@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Zanim zaczniemy, informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi"
+      "quote": "Chciałem uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
      }
     ],
     "reason": "keyword rule"
@@ -29,18 +29,18 @@
     "evidence": [
      {
       "turn": 4,
-      "quote": "Numer pani jest w naszej bazie, stąd ten telefon."
+      "quote": "Dostałem pani kontakt z naszego systemu, więc zadzwoniłem."
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 4,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 6,
-      "quote": "Zadam kilka pytań, żeby dopasować ofertę. Co pani chce ubezpieczyć?"
+      "turn": 8,
+      "quote": "Jak wygląda korzystanie z tego miejsca na co dzień?"
      }
     ],
     "reason": "keyword rule"
@@ -56,16 +56,21 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 14,
-      "quote": "To nasz najpopularniejszy produkt dla właścicieli mieszkań."
+      "turn": 12,
+      "quote": "To nasza najlepsza propozycja w tej kategorii."
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 7,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Ta oferta, czyli ubezpieczenie mieszkania, pokrywa szkody po zdarzeniach losowych, takich jak"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -73,8 +78,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 18,
-      "quote": "Podam pani konkrety. Za 12 miesięcy ochrony zapłaci pani 910 zł."
+      "turn": 16,
+      "quote": "Składka wynosi 740 zł, polisa obowiązuje 12 miesięcy. Zapłata jest możliwa w"
      }
     ],
     "reason": "keyword rule"
@@ -84,8 +89,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 24,
-      "quote": "Słyszałem, że od nowego roku składki mają rosnąć, więc lepiej nie odkładać"
+      "turn": 21,
+      "quote": "Ta stawka może się niedługo zmienić, tak to zwykle bywa, więc nie"
      }
     ],
     "reason": "keyword rule"
@@ -102,7 +107,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Zanim zaczniemy, informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi"
+      "quote": "Chciałem uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
      }
     ],
     "reason": "keyword rule"
@@ -115,28 +120,33 @@
    },
    {
     "id": 13,
-    "level": "na",
+    "level": "0",
     "evidence": [],
     "reason": "keyword rule"
    },
    {
     "id": 14,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "Ta stawka może się niedługo zmienić, tak to zwykle bywa, więc nie"
+     }
+    ],
     "reason": "keyword rule"
    }
   ],
   "objections": [
    {
     "type": "no_phone_sales",
-    "turn": 21,
-    "quote": "Przez telefon to się nie robi, to poważna sprawa."
+    "turn": 18,
+    "quote": "Wolę załatwić to w oddziale."
    }
   ],
   "crm": {
    "product": "home",
-   "outcome": "lost",
-   "premium_pln": 910,
+   "outcome": "sold",
+   "premium_pln": 740,
    "policy_start": null,
    "callback_at": null,
    "document_channel": null,

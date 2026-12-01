@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, TU Kalinowa, infolinia ubezpieczeń, mówi Agnieszka Sikora. W czym mogę"
+      "quote": "Dzień dobry, w TU Kalinowa mówi Agnieszka Sikora, dział sprzedaży ubezpieczeń. W"
      }
     ],
     "reason": "keyword rule"
@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
+      "quote": "Jedna ważna rzecz na początek: ta rozmowa jest nagrywana, dla jakości naszej"
      }
     ],
     "reason": "keyword rule"
@@ -31,11 +31,11 @@
    },
    {
     "id": 4,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
+      "turn": 7,
+      "quote": "Do czego głównie pani go używa?"
      }
     ],
     "reason": "keyword rule"
@@ -45,21 +45,16 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 12,
-      "quote": "Czego pani się obawia?"
+      "turn": 16,
+      "quote": "Wspomniała pani, co panią martwi: kradzież auta spod bloku. Dlatego pakiet OC"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 6,
-    "level": "2",
-    "evidence": [
-     {
-      "turn": 15,
-      "quote": "Zapamiętałam, że auto stoi w nocy na ulicy. Dlatego proponuję pakiet OC"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -67,8 +62,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 17,
-      "quote": "W pakiecie z AC chroni panią nie tylko OC, ale też pani"
+      "turn": 18,
+      "quote": "AC pokrywa naprawę samochodu po kolizji, a także szkody po zdarzeniach losowych"
      }
     ],
     "reason": "keyword rule"
@@ -78,8 +73,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 21,
-      "quote": "Cena to 3 550 zł za 12 miesięcy. Płatność jest jednorazowa, a"
+      "turn": 22,
+      "quote": "Składka za pakiet OC z AC na 12 miesięcy wynosi 3 790"
      }
     ],
     "reason": "keyword rule"
@@ -89,7 +84,7 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 19,
+      "turn": 20,
       "quote": "Nigdzie indziej nie dostanie pani takiej ochrony, inne firmy nie chcą takich"
      }
     ],
@@ -106,8 +101,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
+      "turn": 30,
+      "quote": "Przed podpisaniem umowy dostanie pani dokument z informacjami o produkcie, czyli kartę"
      }
     ],
     "reason": "keyword rule"
@@ -117,8 +112,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 27,
-      "quote": "Dzwonię w imieniu firmy, a co do zarobków, to nie mam dokładnych"
+      "turn": 28,
+      "quote": "Firma mi płaci, jak każdemu pracownikowi, ale nie wiem dokładnie, jak to"
      }
     ],
     "reason": "keyword rule"
@@ -134,8 +129,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 31,
-      "quote": "Zatem ustalmy: przemyśli pani ofertę, a ja zadzwonię w sobotę o 10:00."
+      "turn": 32,
+      "quote": "Krótko: pakiet OC z AC za 3 790 zł, decyzja po pani"
      }
     ],
     "reason": "keyword rule"
@@ -144,16 +139,16 @@
   "objections": [
    {
     "type": "price",
-    "turn": 23,
-    "quote": "Hmm, 3 550 zł? To sporo."
+    "turn": 24,
+    "quote": "To dla mnie za drogo."
    }
   ],
   "crm": {
    "product": "oc_ac",
    "outcome": "follow_up",
-   "premium_pln": 3550,
+   "premium_pln": 3790,
    "policy_start": null,
-   "callback_at": "2026-11-28T10:00",
+   "callback_at": "2026-11-27T15:30",
    "document_channel": "email",
    "next_step": ""
   },

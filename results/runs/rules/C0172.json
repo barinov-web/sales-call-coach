@@ -3,11 +3,11 @@
   "items": [
    {
     "id": 1,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, Agnieszka Sikora z TU Kalinowa, dzwonię w sprawie ubezpieczenia. Czy"
+      "quote": "Dzień dobry, mówi Agnieszka Sikora z TU Kalinowa. Dzwonię z ofertą ubezpieczenia."
      }
     ],
     "reason": "keyword rule"
@@ -29,18 +29,18 @@
     "evidence": [
      {
       "turn": 4,
-      "quote": "Mam pani kontakt, bo prosiła pani wczoraj na czacie na naszej stronie"
+      "quote": "Dzwonię, ponieważ zostawiła pani prośbę o kontakt w formularzu na naszej stronie."
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 4,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
-      "turn": 8,
-      "quote": "W jaki sposób pani z niego korzysta, jak często i na jakich"
+      "turn": 0,
+      "quote": "Dzień dobry, mówi Agnieszka Sikora z TU Kalinowa. Dzwonię z ofertą ubezpieczenia."
      }
     ],
     "reason": "keyword rule"
@@ -50,8 +50,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 12,
-      "quote": "Są jakieś konkretne ryzyka, które panią niepokoją?"
+      "turn": 18,
+      "quote": "Skoro najbardziej martwi panią stłuczka z własnej winy i płacenie z własnej"
      }
     ],
     "reason": "keyword rule"
@@ -61,8 +61,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 16,
-      "quote": "Skoro jeździ pani rzadko, to ubezpieczenie OC będzie dobrym wyborem, bo pokrywa"
+      "turn": 4,
+      "quote": "Dzwonię, ponieważ zostawiła pani prośbę o kontakt w formularzu na naszej stronie."
      }
     ],
     "reason": "keyword rule"
@@ -72,8 +72,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 14,
-      "quote": "Dziękuję. W tym zakresie OC pokrywa szkody, które wyrządzi pani innym kierowcom"
+      "turn": 16,
+      "quote": "Rozumiem. W tym zakresie OC pokrywa szkody, które wyrządzi pani innym kierowcom"
      }
     ],
     "reason": "keyword rule"
@@ -92,17 +92,17 @@
    },
    {
     "id": 10,
-    "level": "1",
+    "level": "na",
     "evidence": [],
     "reason": "keyword rule"
    },
    {
     "id": 11,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
-      "turn": 23,
-      "quote": "Przed złożeniem podpisu pani zapozna się z kartą produktu i z OWU,"
+      "turn": 26,
+      "quote": "Dokumenty trafią do pani jeszcze przed decyzją: karta produktu i ogólne warunki"
      }
     ],
     "reason": "keyword rule"
@@ -124,26 +124,20 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 25,
-      "quote": "Dobrze, czyli jesteśmy umówieni: w środę o 17:00 dzwonię z odpowiedzią na"
+      "turn": 28,
+      "quote": "Dobrze, czyli jesteśmy umówieni: przemyśli pani ofertę na ubezpieczenie OC, a ja"
      }
     ],
     "reason": "keyword rule"
    }
   ],
-  "objections": [
-   {
-    "type": "competitor_cheaper",
-    "turn": 11,
-    "quote": "Teraz mam OC w innej firmie, kończy się w grudniu."
-   }
-  ],
+  "objections": [],
   "crm": {
    "product": "oc",
    "outcome": "follow_up",
    "premium_pln": null,
    "policy_start": null,
-   "callback_at": "2026-12-02T17:00",
+   "callback_at": "2026-11-30T18:00",
    "document_channel": "email",
    "next_step": ""
   },

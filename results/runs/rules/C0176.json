@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, Damian Rutkowski z TU Kalinowa. Dzwonię z krótkim badaniem opinii,"
+      "quote": "Dzień dobry, TU Kalinowa. Dzwonię w sprawie ubezpieczenia, ma pani chwilę?"
      }
     ],
     "reason": "keyword rule"
@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Uprzedzam, że nagrywamy rozmowę, a teraz do rzeczy."
+      "quote": "Informuję, że nagrywamy tę rozmowę."
      }
     ],
     "reason": "keyword rule"
@@ -29,7 +29,7 @@
     "evidence": [
      {
       "turn": 4,
-      "quote": "Dostałem pani kontakt z naszego systemu, więc zadzwoniłem."
+      "quote": "Pani figuruje w naszym systemie, więc dzwonię z ofertą."
      }
     ],
     "reason": "keyword rule"
@@ -40,7 +40,7 @@
     "evidence": [
      {
       "turn": 6,
-      "quote": "Chciałem lepiej poznać pani sytuację. Co dokładnie będziemy ubezpieczać?"
+      "quote": "Najpierw sprawdźmy, jak jest teraz. Co pani ma obecnie ubezpieczone?"
      }
     ],
     "reason": "keyword rule"
@@ -51,7 +51,7 @@
     "evidence": [
      {
       "turn": 12,
-      "quote": "Co panią najbardziej niepokoi w związku z samochodem?"
+      "quote": "Jakie ryzyka są dla pani najważniejsze, jeśli chodzi o auto?"
      }
     ],
     "reason": "keyword rule"
@@ -62,7 +62,7 @@
     "evidence": [
      {
       "turn": 15,
-      "quote": "Skoro auto stoi w nocy na ulicy, to pakiet z AC ma"
+      "quote": "Biorąc pod uwagę, że jeździ pani często w trasy, także za granicę,"
      }
     ],
     "reason": "keyword rule"
@@ -73,7 +73,7 @@
     "evidence": [
      {
       "turn": 15,
-      "quote": "Skoro auto stoi w nocy na ulicy, to pakiet z AC ma"
+      "quote": "Biorąc pod uwagę, że jeździ pani często w trasy, także za granicę,"
      }
     ],
     "reason": "keyword rule"
@@ -83,8 +83,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 22,
-      "quote": "Składka za pakiet OC z AC wynosi 4 090 zł."
+      "turn": 24,
+      "quote": "Za pakiet OC z AC zapłaci pani 2 200 zł."
      }
     ],
     "reason": "keyword rule"
@@ -94,8 +94,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 27,
-      "quote": "Myślę, że po nowym roku stawki mogą być wyższe, więc rozsądnie byłoby"
+      "turn": 19,
+      "quote": "Wie pani, im później, tym zwykle drożej, dlatego nie ma co zbyt"
      }
     ],
     "reason": "keyword rule"
@@ -129,8 +129,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 28,
-      "quote": "Rozumiem, szkoda. W razie czego proszę do nas dzwonić. Dziękuję."
+      "turn": 29,
+      "quote": "Dobrze, to może się jeszcze odezwiemy. Miłego dnia."
      }
     ],
     "reason": "keyword rule"
@@ -138,20 +138,25 @@
   ],
   "objections": [
    {
+    "type": "competitor_cheaper",
+    "turn": 7,
+    "quote": "Obecnie nie mam AC, tylko OC w innej firmie."
+   },
+   {
     "type": "think_about_it",
-    "turn": 19,
+    "turn": 21,
     "quote": "Muszę to jeszcze przemyśleć."
    },
    {
     "type": "price",
-    "turn": 24,
-    "quote": "Hmm, 4 090 zł? To sporo."
+    "turn": 26,
+    "quote": "Hmm, 2 200 zł? To sporo."
    }
   ],
   "crm": {
    "product": "oc_ac",
    "outcome": "lost",
-   "premium_pln": 4090,
+   "premium_pln": 2200,
    "policy_start": null,
    "callback_at": null,
    "document_channel": null,

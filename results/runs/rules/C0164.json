@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
+      "quote": "Na początku ważna informacja: nagrywamy rozmowę, żeby potwierdzić ustalenia i poprawiać jakość"
      }
     ],
     "reason": "keyword rule"
@@ -34,16 +34,21 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
+      "turn": 4,
+      "quote": "Jakie ryzyka są dla pana najważniejsze na drodze?"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Jakie ryzyka są dla pana najważniejsze na drodze?"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -51,7 +56,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 8,
+      "turn": 7,
       "quote": "Polecam ubezpieczenie OC, bo to sprawdzone i popularne rozwiązanie."
      }
     ],
@@ -62,8 +67,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 10,
-      "quote": "Ta oferta, czyli ubezpieczenie OC, pokrywa szkody, które wyrządzi pan innym w"
+      "turn": 9,
+      "quote": "Ta ochrona obejmuje szkody na osobie i w mieniu wyrządzone innym osobom."
      }
     ],
     "reason": "keyword rule"
@@ -74,7 +79,7 @@
     "evidence": [
      {
       "turn": 12,
-      "quote": "Cena wychodzi 980 zł."
+      "quote": "To ubezpieczenie kosztuje 1 200 zł."
      }
     ],
     "reason": "keyword rule"
@@ -84,8 +89,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 14,
-      "quote": "Wie pan, im później, tym zwykle drożej, dlatego nie ma co zbyt"
+      "turn": 11,
+      "quote": "Takie stawki nie zawsze się utrzymują, radzę zdecydować się szybko."
      }
     ],
     "reason": "keyword rule"
@@ -98,13 +103,8 @@
    },
    {
     "id": 11,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 2,
-      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -121,8 +121,13 @@
    },
    {
     "id": 14,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "Super, polisa założona, jeszcze się odezwę w razie czego. Dziękuję."
+     }
+    ],
     "reason": "keyword rule"
    }
   ],
@@ -130,8 +135,8 @@
   "crm": {
    "product": "oc",
    "outcome": "sold",
-   "premium_pln": 980,
-   "policy_start": "2026-12-19",
+   "premium_pln": 1200,
+   "policy_start": "2026-12-05",
    "callback_at": null,
    "document_channel": null,
    "next_step": ""

@@ -53,11 +53,11 @@
    },
    {
     "id": 6,
-    "level": "2",
+    "level": "0",
     "evidence": [
      {
       "turn": 13,
-      "quote": "Zapamiętałam, że jeździ pani często w trasy, także za granicę. Dlatego proponuję"
+      "quote": "Mówiła pani, że jeździ pani często w trasy, także za granicę. Dlatego"
      }
     ],
     "reason": "keyword rule"
@@ -67,8 +67,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 15,
-      "quote": "Ta oferta, czyli pakiet OC z AC, obejmuje szkody wyrządzone innym oraz"
+      "turn": 13,
+      "quote": "Mówiła pani, że jeździ pani często w trasy, także za granicę. Dlatego"
      }
     ],
     "reason": "keyword rule"

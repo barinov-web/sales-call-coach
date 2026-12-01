@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, mówi Łukasz Szulc, słucham?"
+      "quote": "Dzień dobry, Łukasz Szulc przy telefonie. W czym mogę pomóc?"
      }
     ],
     "reason": "keyword rule"
@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Na początku ważna informacja: nagrywamy rozmowę, żeby potwierdzić ustalenia i poprawiać jakość"
+      "quote": "Chciałem uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
      }
     ],
     "reason": "keyword rule"
@@ -59,7 +59,7 @@
    },
    {
     "id": 7,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
       "turn": 10,
@@ -74,7 +74,7 @@
     "evidence": [
      {
       "turn": 12,
-      "quote": "Ta oferta, czyli pakiet OC z AC, obejmuje szkody komunikacyjne, kradzież oraz"
+      "quote": "Co dostaje pan w pakiecie? OC za cudze szkody i AC za"
      }
     ],
     "reason": "keyword rule"
@@ -85,7 +85,7 @@
     "evidence": [
      {
       "turn": 16,
-      "quote": "Ceny pewnie niedługo pójdą w górę, więc lepiej nie zwlekać z decyzją."
+      "quote": "Ta stawka może się niedługo zmienić, tak to zwykle bywa, więc nie"
      }
     ],
     "reason": "keyword rule"
@@ -101,8 +101,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 17,
-      "quote": "Przed podpisaniem umowy dostanie pan dokument z informacjami o produkcie, czyli kartę"
+      "turn": 2,
+      "quote": "Chciałem uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
      }
     ],
     "reason": "keyword rule"
@@ -124,8 +124,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 19,
-      "quote": "W takim razie jeszcze zadzwonię, jak coś będzie. Miłego dnia."
+      "turn": 20,
+      "quote": "Dobrze, to się odezwę. Dziękuję."
      }
     ],
     "reason": "keyword rule"
@@ -140,11 +140,11 @@
   ],
   "crm": {
    "product": "oc_ac",
-   "outcome": "follow_up",
-   "premium_pln": 59000,
+   "outcome": "lost",
+   "premium_pln": 34000,
    "policy_start": null,
    "callback_at": null,
-   "document_channel": "post",
+   "document_channel": "email",
    "next_step": ""
   },
   "summary": "Keyword baseline (no language model)."

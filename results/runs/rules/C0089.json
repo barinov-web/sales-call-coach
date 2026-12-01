@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, dzwoni Marta Zielińska z TU Kalinowa. Chodzi o ofertę ubezpieczenia:"
+      "quote": "TU Kalinowa, dzień dobry, mówi Marta Zielińska. Chciałam przedstawić panu propozycję: ubezpieczenie"
      }
     ],
     "reason": "keyword rule"
@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Na początku ważna informacja: nagrywamy rozmowę, żeby potwierdzić ustalenia i poprawiać jakość"
+      "quote": "Chciałam uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
      }
     ],
     "reason": "keyword rule"
@@ -29,18 +29,18 @@
     "evidence": [
      {
       "turn": 4,
-      "quote": "Powód mojego telefonu jest taki: zostawił pan prośbę o kontakt w formularzu"
+      "quote": "Dzwonię w związku z tym, że zostawił pan prośbę o kontakt w"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 4,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
-      "turn": 8,
-      "quote": "A do czego głównie pan go używa?"
+      "turn": 6,
+      "quote": "Chciałam lepiej poznać pana sytuację. Co dokładnie będziemy ubezpieczać?"
      }
     ],
     "reason": "keyword rule"
@@ -50,8 +50,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 14,
-      "quote": "Czego pan się obawia w związku z jazdą?"
+      "turn": 16,
+      "quote": "Jakie ryzyka są dla pana najważniejsze na drodze?"
      }
     ],
     "reason": "keyword rule"
@@ -61,8 +61,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 17,
-      "quote": "Skoro dojeżdża pan codziennie do pracy, to ubezpieczenie OC będzie dobrym wyborem,"
+      "turn": 19,
+      "quote": "Skoro najbardziej martwi pana stłuczka z własnej winy i płacenie z własnej"
      }
     ],
     "reason": "keyword rule"
@@ -72,8 +72,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 17,
-      "quote": "Skoro dojeżdża pan codziennie do pracy, to ubezpieczenie OC będzie dobrym wyborem,"
+      "turn": 19,
+      "quote": "Skoro najbardziej martwi pana stłuczka z własnej winy i płacenie z własnej"
      }
     ],
     "reason": "keyword rule"
@@ -83,8 +83,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 22,
-      "quote": "Rozumiem, że to wydatek, który trudno uzasadnić, dopóki nic się nie dzieje."
+      "turn": 23,
+      "quote": "Koszt to 840 zł na 12 miesięcy. Ma pan do wyboru dwie"
      }
     ],
     "reason": "keyword rule"
@@ -97,7 +97,7 @@
    },
    {
     "id": 10,
-    "level": "1",
+    "level": "2",
     "evidence": [],
     "reason": "keyword rule"
    },
@@ -106,8 +106,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 33,
-      "quote": "Przed złożeniem podpisu pan zapozna się z kartą produktu i z OWU,"
+      "turn": 2,
+      "quote": "Chciałam uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
      }
     ],
     "reason": "keyword rule"
@@ -117,8 +117,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 31,
-      "quote": "To uczciwe pytanie. Działam w imieniu TU Kalinowa jako jej agent. Moje"
+      "turn": 13,
+      "quote": "Oczywiście. Pracuję w TU Kalinowa, na etacie, i sprzedaję produkty tej firmy."
      }
     ],
     "reason": "keyword rule"
@@ -134,8 +134,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 35,
-      "quote": "Krótko: ubezpieczenie OC za 790 zł, decyzja po pana stronie, a ja"
+      "turn": 34,
+      "quote": "Podsumuję: omówiliśmy ubezpieczenie OC, składka 840 zł na 12 miesięcy. Oddzwonię w"
      }
     ],
     "reason": "keyword rule"
@@ -143,23 +143,23 @@
   ],
   "objections": [
    {
-    "type": "competitor_cheaper",
-    "turn": 11,
-    "quote": "Teraz mam OC w innej firmie, kończy się w grudniu."
+    "type": "dont_need_it",
+    "turn": 25,
+    "quote": "To dla mnie zbędny wydatek."
    },
    {
-    "type": "dont_need_it",
-    "turn": 21,
-    "quote": "Nie widzę potrzeby, żeby to kupować."
+    "type": "competitor_cheaper",
+    "turn": 28,
+    "quote": "Gdzie indziej mam taniej, wychodzi 720 zł."
    }
   ],
   "crm": {
    "product": "oc",
-   "outcome": "lost",
-   "premium_pln": 790,
+   "outcome": "follow_up",
+   "premium_pln": 840,
    "policy_start": null,
-   "callback_at": "2026-11-30T09:30",
-   "document_channel": "email",
+   "callback_at": "2026-11-28T17:00",
+   "document_channel": "post",
    "next_step": ""
   },
   "summary": "Keyword baseline (no language model)."

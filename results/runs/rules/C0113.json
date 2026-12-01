@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Uprzedzam, że nagrywamy rozmowę, a teraz do rzeczy."
+      "quote": "Tylko dla porządku: rozmowa jest nagrywana."
      }
     ],
     "reason": "keyword rule"
@@ -40,7 +40,7 @@
     "evidence": [
      {
       "turn": 6,
-      "quote": "Co panią najbardziej niepokoi w związku z samochodem?"
+      "quote": "Jakie ryzyka są dla pani najważniejsze, jeśli chodzi o auto?"
      }
     ],
     "reason": "keyword rule"
@@ -51,7 +51,7 @@
     "evidence": [
      {
       "turn": 6,
-      "quote": "Co panią najbardziej niepokoi w związku z samochodem?"
+      "quote": "Jakie ryzyka są dla pani najważniejsze, jeśli chodzi o auto?"
      }
     ],
     "reason": "keyword rule"
@@ -62,7 +62,7 @@
     "evidence": [
      {
       "turn": 9,
-      "quote": "Skoro martwi panią stłuczka z mojej winy, to warto wziąć pakiet z"
+      "quote": "Skoro najbardziej martwi panią grad albo gałęzie przy parkowaniu pod drzewami, proponuję"
      }
     ],
     "reason": "keyword rule"
@@ -87,7 +87,7 @@
    },
    {
     "id": 10,
-    "level": "2",
+    "level": "1",
     "evidence": [],
     "reason": "keyword rule"
    },
@@ -120,7 +120,7 @@
     "evidence": [
      {
       "turn": 20,
-      "quote": "Zatem ustalmy: przemyśli pani ofertę, a ja zadzwonię jutro o 9:30. Wtedy"
+      "quote": "Zatem ustalmy: przemyśli pani ofertę, a ja zadzwonię jutro o 10:00. Wtedy"
      }
     ],
     "reason": "keyword rule"
@@ -138,7 +138,7 @@
    "outcome": "follow_up",
    "premium_pln": null,
    "policy_start": null,
-   "callback_at": "2026-11-26T09:30",
+   "callback_at": "2026-11-26T10:00",
    "document_channel": null,
    "next_step": ""
   },

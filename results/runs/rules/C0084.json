@@ -17,8 +17,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Tylko dla porządku: rozmowa jest nagrywana."
+      "turn": 26,
+      "quote": "A, i jeszcze jedno, rozmowa jest nagrywana."
      }
     ],
     "reason": "keyword rule"
@@ -28,7 +28,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 4,
+      "turn": 2,
       "quote": "Numer pana jest w naszej bazie, stąd ten telefon."
      }
     ],
@@ -45,8 +45,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 8,
-      "quote": "Czego pan najbardziej się obawia, jeśli chodzi o auto?"
+      "turn": 10,
+      "quote": "Wspomniał pan, co pana martwi: kradzież auta spod bloku. Dlatego pakiet OC"
      }
     ],
     "reason": "keyword rule"
@@ -54,12 +54,7 @@
    {
     "id": 6,
     "level": "0",
-    "evidence": [
-     {
-      "turn": 12,
-      "quote": "Wspomniał pan, że martwi pana uszkodzenie auta przez grad albo gałęzie, bo"
-     }
-    ],
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -67,8 +62,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 14,
-      "quote": "AC chroni pana samochód, na przykład przy kolizji lub kradzieży, a OC"
+      "turn": 12,
+      "quote": "W pakiecie mamy OC, które pokrywa szkody wyrządzone innym, oraz AC, które"
      }
     ],
     "reason": "keyword rule"
@@ -78,8 +73,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 16,
-      "quote": "Okres ubezpieczenia to 12 miesięcy, a składka to 3 180 zł. Płaci"
+      "turn": 12,
+      "quote": "W pakiecie mamy OC, które pokrywa szkody wyrządzone innym, oraz AC, które"
      }
     ],
     "reason": "keyword rule"
@@ -101,8 +96,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 25,
-      "quote": "Dokumenty przekażę panu przed zawarciem umowy."
+      "turn": 24,
+      "quote": "Dostanie pan ode mnie dokument z informacjami o produkcie przed zawarciem umowy."
      }
     ],
     "reason": "keyword rule"
@@ -124,8 +119,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 27,
-      "quote": "Dobrze. Podsumowując, omówiliśmy pakiet OC z AC za 3 180 zł, a"
+      "turn": 28,
+      "quote": "Dobrze, czyli jesteśmy umówieni: przemyśli pan ofertę na pakiet OC z AC,"
      }
     ],
     "reason": "keyword rule"
@@ -134,21 +129,21 @@
   "objections": [
    {
     "type": "think_about_it",
-    "turn": 18,
-    "quote": "Nie podejmuję takich decyzji od razu."
+    "turn": 17,
+    "quote": "Potrzebuję trochę czasu, nie zdecyduję teraz."
    },
    {
     "type": "price",
-    "turn": 22,
-    "quote": "Hmm, 3 180 zł? To sporo."
+    "turn": 21,
+    "quote": "To dla mnie za drogo."
    }
   ],
   "crm": {
    "product": "oc_ac",
-   "outcome": "lost",
-   "premium_pln": 3180,
+   "outcome": "follow_up",
+   "premium_pln": 45000,
    "policy_start": null,
-   "callback_at": "2026-11-26T09:30",
+   "callback_at": "2026-11-30T15:30",
    "document_channel": null,
    "next_step": ""
   },

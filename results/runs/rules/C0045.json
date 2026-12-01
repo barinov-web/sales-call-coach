@@ -52,20 +52,15 @@
     "evidence": [
      {
       "turn": 7,
-      "quote": "Skoro martwi panią włamanie, kiedy mnie nie ma, to ubezpieczenie mieszkania jest"
+      "quote": "Skoro najbardziej martwi panią włamanie pod nieobecność domowników, proponuję ubezpieczenie mieszkania, bo"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 7,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 7,
-      "quote": "Skoro martwi panią włamanie, kiedy mnie nie ma, to ubezpieczenie mieszkania jest"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {

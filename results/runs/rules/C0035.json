@@ -3,11 +3,11 @@
   "items": [
    {
     "id": 1,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, mówi Natalia Górska z TU Kalinowa. Dzwonię z ofertą ubezpieczenia."
+      "quote": "Dzień dobry, Natalia Górska z TU Kalinowa, dzwonię w sprawie ubezpieczenia. Czy"
      }
     ],
     "reason": "keyword rule"
@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
+      "quote": "Chciałam uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
      }
     ],
     "reason": "keyword rule"
@@ -29,7 +29,7 @@
     "evidence": [
      {
       "turn": 4,
-      "quote": "Numer pana jest w naszej bazie, stąd ten telefon."
+      "quote": "Pan figuruje w naszym systemie, więc dzwonię z ofertą."
      }
     ],
     "reason": "keyword rule"
@@ -39,8 +39,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 0,
-      "quote": "Dzień dobry, mówi Natalia Górska z TU Kalinowa. Dzwonię z ofertą ubezpieczenia."
+      "turn": 6,
+      "quote": "Żeby dobrze dobrać ochronę, zadam kilka pytań. Co dokładnie pan chce ubezpieczyć?"
      }
     ],
     "reason": "keyword rule"
@@ -50,8 +50,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 16,
-      "quote": "Skoro martwi pana zalanie przez sąsiada z góry, to ubezpieczenie mieszkania jest"
+      "turn": 21,
+      "quote": "Skoro mieszkanie często stoi puste, gdy pan wyjeżdża, proponuję ubezpieczenie mieszkania, bo"
      }
     ],
     "reason": "keyword rule"
@@ -61,8 +61,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 16,
-      "quote": "Skoro martwi pana zalanie przez sąsiada z góry, to ubezpieczenie mieszkania jest"
+      "turn": 21,
+      "quote": "Skoro mieszkanie często stoi puste, gdy pan wyjeżdża, proponuję ubezpieczenie mieszkania, bo"
      }
     ],
     "reason": "keyword rule"
@@ -72,8 +72,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 16,
-      "quote": "Skoro martwi pana zalanie przez sąsiada z góry, to ubezpieczenie mieszkania jest"
+      "turn": 23,
+      "quote": "Ta oferta, czyli ubezpieczenie mieszkania, chroni mienie i lokal przed typowymi zdarzeniami"
      }
     ],
     "reason": "keyword rule"
@@ -83,7 +83,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 18,
+      "turn": 23,
       "quote": "Ta oferta, czyli ubezpieczenie mieszkania, chroni mienie i lokal przed typowymi zdarzeniami"
      }
     ],
@@ -107,18 +107,18 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
+      "quote": "Chciałam uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 12,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 23,
-      "quote": "To uczciwe pytanie. Działam w imieniu TU Kalinowa jako jej agent. Moje"
+      "turn": 15,
+      "quote": "Odpowiem wprost. Pracuję w TU Kalinowa, to ona mi płaci. Część mojego"
      }
     ],
     "reason": "keyword rule"
@@ -128,8 +128,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 31,
-      "quote": "Czy zdecydował się pan na zawarcie tej umowy?"
+      "turn": 35,
+      "quote": "Czy podejmuje pan decyzję o zakupie tego ubezpieczenia?"
      }
     ],
     "reason": "keyword rule"
@@ -139,8 +139,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 33,
-      "quote": "Krótko podsumuję: zawarliśmy umowę na mieszkanie, początek ochrony 29 listopada. Link do"
+      "turn": 37,
+      "quote": "Krótko podsumuję: zawarliśmy umowę na mieszkanie, początek ochrony 9 grudnia. Link do"
      }
     ],
     "reason": "keyword rule"
@@ -150,8 +150,8 @@
   "crm": {
    "product": "home",
    "outcome": "sold",
-   "premium_pln": 490000,
-   "policy_start": "2026-11-29",
+   "premium_pln": 220000,
+   "policy_start": "2026-12-09",
    "callback_at": null,
    "document_channel": "post",
    "next_step": ""

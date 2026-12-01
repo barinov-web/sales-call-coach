@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, w TU Kalinowa mówi Damian Rutkowski, dział sprzedaży ubezpieczeń. W"
+      "quote": "TU Kalinowa, dzień dobry, z tej strony Damian Rutkowski. W czym mogę"
      }
     ],
     "reason": "keyword rule"
@@ -34,7 +34,7 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 4,
+      "turn": 5,
       "quote": "Najpierw sprawdźmy, jak jest teraz. Jak wygląda pana obecna ochrona?"
      }
     ],
@@ -42,8 +42,13 @@
    },
    {
     "id": 5,
-    "level": "0",
-    "evidence": [],
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 11,
+      "quote": "Czego pan się obawia w związku z jazdą?"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -51,8 +56,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 13,
-      "quote": "Ta oferta, czyli ubezpieczenie OC, to w tej chwili nasza najlepsza propozycja."
+      "turn": 14,
+      "quote": "Polecam ubezpieczenie OC, bo to sprawdzone i popularne rozwiązanie."
      }
     ],
     "reason": "keyword rule"
@@ -62,8 +67,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 15,
-      "quote": "Ta ochrona obejmuje szkody na osobie i w mieniu wyrządzone innym osobom."
+      "turn": 16,
+      "quote": "To ubezpieczenie pokrywa koszty szkód, które pan spowoduje cudzemu pojazdowi lub zdrowiu"
      }
     ],
     "reason": "keyword rule"
@@ -74,7 +79,7 @@
     "evidence": [
      {
       "turn": 18,
-      "quote": "Koszt to 600 zł na 12 miesięcy. Ma pan do wyboru dwie"
+      "quote": "Składka za ubezpieczenie OC na 12 miesięcy wynosi 630 zł. Może pan"
      }
     ],
     "reason": "keyword rule"
@@ -85,7 +90,7 @@
     "evidence": [
      {
       "turn": 23,
-      "quote": "Ta stawka może się niedługo zmienić, tak to zwykle bywa, więc nie"
+      "quote": "Ceny pewnie niedługo pójdą w górę, więc lepiej nie zwlekać z decyzją."
      }
     ],
     "reason": "keyword rule"
@@ -101,8 +106,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 33,
-      "quote": "Po zawarciu umowy wyślę panu wszystkie dokumenty."
+      "turn": 24,
+      "quote": "Dostanie pan ode mnie dokument z informacjami o produkcie przed zawarciem umowy."
      }
     ],
     "reason": "keyword rule"
@@ -118,8 +123,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 31,
-      "quote": "To ja już zakładam, dobrze?"
+      "turn": 34,
+      "quote": "To zakładam polisę, dobrze?"
      }
     ],
     "reason": "keyword rule"
@@ -141,7 +146,7 @@
   "crm": {
    "product": "oc",
    "outcome": "sold",
-   "premium_pln": 600,
+   "premium_pln": 630,
    "policy_start": null,
    "callback_at": null,
    "document_channel": null,

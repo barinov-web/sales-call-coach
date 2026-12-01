@@ -3,11 +3,11 @@
   "items": [
    {
     "id": 1,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry. Nazywam się Marta Zielińska i dzwonię z TU Kalinowa. Mam"
+      "quote": "TU Kalinowa, dzień dobry, mówi Marta Zielińska. Chciałam przedstawić pani propozycję: ubezpieczenie"
      }
     ],
     "reason": "keyword rule"
@@ -29,7 +29,7 @@
     "evidence": [
      {
       "turn": 4,
-      "quote": "Dzwonię w związku z tym, że prosiła pani wczoraj na czacie na"
+      "quote": "Jeśli pani się zastanawia, skąd ten telefon: zostawiła pani prośbę o kontakt"
      }
     ],
     "reason": "keyword rule"
@@ -47,22 +47,17 @@
    },
    {
     "id": 5,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 15,
-      "quote": "Co panią najbardziej niepokoi, jeśli chodzi o lokal?"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
     "id": 6,
-    "level": "2",
+    "level": "0",
     "evidence": [
      {
-      "turn": 18,
-      "quote": "Biorąc pod uwagę, że mieszkanie często stoi puste, gdy pani wyjeżdża, polecam"
+      "turn": 15,
+      "quote": "Mówiła pani, że mieszkanie jest świeżo po remoncie i mieszka tam pani"
      }
     ],
     "reason": "keyword rule"
@@ -72,8 +67,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 20,
-      "quote": "Ochrona dotyczy lokalu i wyposażenia, na przykład gdy sąsiad zaleje mieszkanie albo"
+      "turn": 15,
+      "quote": "Mówiła pani, że mieszkanie jest świeżo po remoncie i mieszka tam pani"
      }
     ],
     "reason": "keyword rule"
@@ -83,16 +78,21 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 25,
-      "quote": "Składka za ubezpieczenie mieszkania na 12 miesięcy wynosi 820 zł. Może pani"
+      "turn": 19,
+      "quote": "Okres ubezpieczenia to 12 miesięcy, a składka to 290 zł. Płaci pani"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 9,
-    "level": "2",
-    "evidence": [],
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 26,
+      "quote": "Dobrze, szanuję pani decyzję. Do końca dnia wyślę pani krótkie zestawienie warunków"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -129,8 +129,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 29,
-      "quote": "Czyli dziękuje pani za ofertę, zostaje pani przy obecnym rozwiązaniu. Zostawiam pani"
+      "turn": 26,
+      "quote": "Dobrze, szanuję pani decyzję. Do końca dnia wyślę pani krótkie zestawienie warunków"
      }
     ],
     "reason": "keyword rule"
@@ -139,14 +139,14 @@
   "objections": [
    {
     "type": "no_phone_sales",
-    "turn": 22,
-    "quote": "Przez telefon nic nie podpiszę."
+    "turn": 21,
+    "quote": "Nie ufam takim rozmowom przez telefon."
    }
   ],
   "crm": {
    "product": "home",
    "outcome": "lost",
-   "premium_pln": 820,
+   "premium_pln": 290,
    "policy_start": null,
    "callback_at": null,
    "document_channel": "email",

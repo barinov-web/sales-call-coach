@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Informuję, że nagrywamy tę rozmowę."
+      "quote": "Tylko dla porządku: rozmowa jest nagrywana."
      }
     ],
     "reason": "keyword rule"
@@ -29,15 +29,20 @@
     "evidence": [
      {
       "turn": 4,
-      "quote": "Pozwolę sobie wyjaśnić, skąd mam pani kontakt: zostawiła pani prośbę o kontakt"
+      "quote": "Dzwonię, ponieważ zostawiła pani prośbę o kontakt w formularzu na naszej stronie."
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 4,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Jaki to samochód?"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -48,13 +53,18 @@
    },
    {
     "id": 6,
-    "level": "0",
-    "evidence": [],
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Dzwonię, ponieważ zostawiła pani prośbę o kontakt w formularzu na naszej stronie."
+     }
+    ],
     "reason": "keyword rule"
    },
    {
     "id": 7,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
       "turn": 10,
@@ -69,7 +79,7 @@
     "evidence": [
      {
       "turn": 12,
-      "quote": "Cena to 850 zł za 12 miesięcy. Płatność jest jednorazowa, a jeśli"
+      "quote": "Składka wynosi 1 200 zł, polisa obowiązuje 12 miesięcy. Zapłata jest możliwa"
      }
     ],
     "reason": "keyword rule"
@@ -91,8 +101,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 17,
-      "quote": "Zanim cokolwiek zawrzemy, prześlę pani kartę produktu, czyli IPID, i OWU, czyli"
+      "turn": 18,
+      "quote": "Muszę jeszcze o czymś powiedzieć. Przed zawarciem umowy dostanie pani OWU i"
      }
     ],
     "reason": "keyword rule"
@@ -120,16 +130,16 @@
    {
     "type": "competitor_cheaper",
     "turn": 14,
-    "quote": "Inna firma policzyła mi 730 zł, więc u was jest"
+    "quote": "Gdzie indziej mam taniej, wychodzi 970 zł."
    }
   ],
   "crm": {
    "product": "oc",
    "outcome": "lost",
-   "premium_pln": 850,
+   "premium_pln": 1200,
    "policy_start": null,
    "callback_at": null,
-   "document_channel": "email",
+   "document_channel": "post",
    "next_step": ""
   },
   "summary": "Keyword baseline (no language model)."

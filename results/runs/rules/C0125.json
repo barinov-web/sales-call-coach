@@ -17,8 +17,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 15,
-      "quote": "A, i jeszcze, rozmowa jest nagrywana, tak na marginesie."
+      "turn": 2,
+      "quote": "Na wstępie informuję, że ta rozmowa jest nagrywana."
      }
     ],
     "reason": "keyword rule"
@@ -37,8 +37,13 @@
    },
    {
     "id": 5,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Proszę się nie martwić, nawet jak zostawi pani kluczyki w aucie, to"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -46,7 +51,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 2,
+      "turn": 4,
       "quote": "To nasz najpopularniejszy pakiet."
      }
     ],
@@ -57,8 +62,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 4,
-      "quote": "Ta oferta, czyli pakiet OC z AC, obejmuje szkody wyrządzone innym oraz"
+      "turn": 6,
+      "quote": "W pakiecie z AC chroni panią nie tylko OC, ale też pani"
      }
     ],
     "reason": "keyword rule"
@@ -69,7 +74,7 @@
     "evidence": [
      {
       "turn": 8,
-      "quote": "Składka za pakiet OC z AC wynosi 3 990 zł."
+      "quote": "Cena wychodzi 3 890 zł."
      }
     ],
     "reason": "keyword rule"
@@ -79,15 +84,15 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 6,
-      "quote": "Ta cena jest ważna tylko dzisiaj, od jutra obowiązuje już wyższa."
+      "turn": 13,
+      "quote": "Proszę się nie martwić, nawet jak zostawi pani kluczyki w aucie, to"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 10,
-    "level": "1",
+    "level": "0",
     "evidence": [],
     "reason": "keyword rule"
    },
@@ -96,8 +101,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 13,
-      "quote": "Dostanie pani ode mnie dokument z informacjami o produkcie przed zawarciem umowy."
+      "turn": 15,
+      "quote": "Dokumenty przekażę pani przed zawarciem umowy."
      }
     ],
     "reason": "keyword rule"
@@ -110,7 +115,7 @@
    },
    {
     "id": 13,
-    "level": "na",
+    "level": "0",
     "evidence": [],
     "reason": "keyword rule"
    },
@@ -120,7 +125,7 @@
     "evidence": [
      {
       "turn": 17,
-      "quote": "Okej, to ja się jeszcze odezwę. Dziękuję i do widzenia."
+      "quote": "Dobrze, to się odezwę. Dziękuję."
      }
     ],
     "reason": "keyword rule"
@@ -130,13 +135,18 @@
    {
     "type": "price",
     "turn": 10,
-    "quote": "Dużo to kosztuje, może być taniej?"
+    "quote": "Cena mi nie odpowiada, szczerze mówiąc."
+   },
+   {
+    "type": "think_about_it",
+    "turn": 12,
+    "quote": "Hm, zastanowię się."
    }
   ],
   "crm": {
    "product": "oc_ac",
-   "outcome": "lost",
-   "premium_pln": 3990,
+   "outcome": "sold",
+   "premium_pln": 3890,
    "policy_start": null,
    "callback_at": null,
    "document_channel": null,

@@ -58,11 +58,11 @@
    },
    {
     "id": 6,
-    "level": "2",
+    "level": "0",
     "evidence": [
      {
       "turn": 20,
-      "quote": "Zapamiętałem, że mieszkanie często stoi puste, gdy pan wyjeżdża. Dlatego proponuję ubezpieczenie"
+      "quote": "Mówił pan, że mieszkanie często stoi puste, gdy pan wyjeżdża. Dlatego proponuję"
      }
     ],
     "reason": "keyword rule"

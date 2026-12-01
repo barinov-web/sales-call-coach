@@ -54,12 +54,7 @@
    {
     "id": 6,
     "level": "0",
-    "evidence": [
-     {
-      "turn": 10,
-      "quote": "Wspomniał pan, że martwi pana pożar od starej instalacji. Właśnie dlatego proponuję"
-     }
-    ],
+    "evidence": [],
     "reason": "keyword rule"
    },
    {

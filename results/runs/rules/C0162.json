@@ -3,11 +3,11 @@
   "items": [
    {
     "id": 1,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, dzwoni Karolina Mazur z TU Kalinowa. Chodzi o ofertę ubezpieczenia:"
+      "quote": "Dzień dobry. Nazywam się Karolina Mazur i dzwonię z TU Kalinowa. Mam"
      }
     ],
     "reason": "keyword rule"
@@ -17,7 +17,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 28,
+      "turn": 30,
       "quote": "Zapomniałam powiedzieć, że ta rozmowa jest nagrywana."
      }
     ],
@@ -29,7 +29,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Mamy pani dane w naszym systemie, dlatego dzwonię."
+      "quote": "Pani figuruje w naszym systemie, więc dzwonię z ofertą."
      }
     ],
     "reason": "keyword rule"
@@ -40,15 +40,20 @@
     "evidence": [
      {
       "turn": 6,
-      "quote": "Jak pani z niego korzysta, jak często i gdzie?"
+      "quote": "Do czego głównie pani go używa?"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "0",
-    "evidence": [],
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "Czego pani się obawia?"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -56,16 +61,21 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 13,
-      "quote": "Zapamiętałam, że jeździ pani często w trasy, także za granicę. Dlatego proponuję"
+      "turn": 18,
+      "quote": "Skoro najbardziej martwi panią kradzież auta spod bloku, proponuję pakiet OC z"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 7,
-    "level": "0",
-    "evidence": [],
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "AC chroni pani samochód, na przykład przy kolizji lub kradzieży, a OC"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -73,8 +83,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 15,
-      "quote": "Co dostaje pani w pakiecie? OC za cudze szkody i AC za"
+      "turn": 26,
+      "quote": "Składka wynosi 4 060 zł, polisa obowiązuje 12 miesięcy. Zapłata jest możliwa"
      }
     ],
     "reason": "keyword rule"
@@ -93,11 +103,11 @@
    },
    {
     "id": 11,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
-      "turn": 26,
-      "quote": "Zanim cokolwiek zawrzemy, prześlę pani kartę produktu, czyli IPID, i OWU, czyli"
+      "turn": 28,
+      "quote": "Muszę jeszcze przekazać pani dwa dokumenty: kartę produktu, czyli IPID, i OWU."
      }
     ],
     "reason": "keyword rule"
@@ -107,8 +117,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 24,
-      "quote": "Chętnie wyjaśnię. Występuję jako agent i działam w imieniu TU Kalinowa. Dostaję"
+      "turn": 13,
+      "quote": "Oczywiście. Pracuję w TU Kalinowa, na etacie, i sprzedaję produkty tej firmy."
      }
     ],
     "reason": "keyword rule"
@@ -121,11 +131,11 @@
    },
    {
     "id": 14,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
-      "turn": 30,
-      "quote": "Czyli dziękuje pani za ofertę, zostaje pani przy obecnym rozwiązaniu. Zostawiam pani"
+      "turn": 32,
+      "quote": "Rozumiem panią. Zatem: dziś bez umowy, a ja prześlę podsumowanie oferty mailem"
      }
     ],
     "reason": "keyword rule"
@@ -134,17 +144,17 @@
   "objections": [
    {
     "type": "dont_need_it",
-    "turn": 20,
+    "turn": 22,
     "quote": "To dla mnie zbędny wydatek."
    }
   ],
   "crm": {
    "product": "oc_ac",
    "outcome": "lost",
-   "premium_pln": 60000,
+   "premium_pln": 4060,
    "policy_start": null,
    "callback_at": null,
-   "document_channel": "email",
+   "document_channel": "post",
    "next_step": ""
   },
   "summary": "Keyword baseline (no language model)."

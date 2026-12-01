@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "TU Kalinowa, dzień dobry, nazywam się Natalia Górska. Słucham, w jakiej sprawie"
+      "quote": "Dzień dobry, tu Natalia Górska z TU Kalinowa, infolinia ubezpieczeniowa. Słucham pana."
      }
     ],
     "reason": "keyword rule"
@@ -42,19 +42,19 @@
    },
    {
     "id": 5,
-    "level": "0",
-    "evidence": [],
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Wspomniał pan, co pana martwi: grad albo gałęzie przy parkowaniu pod drzewami."
+     }
+    ],
     "reason": "keyword rule"
    },
    {
     "id": 6,
-    "level": "2",
-    "evidence": [
-     {
-      "turn": 16,
-      "quote": "Biorąc pod uwagę, że jeździ pan często w trasy, także za granicę,"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -62,8 +62,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 16,
-      "quote": "Biorąc pod uwagę, że jeździ pan często w trasy, także za granicę,"
+      "turn": 22,
+      "quote": "Ta oferta, czyli pakiet OC z AC, obejmuje szkody komunikacyjne, kradzież oraz"
      }
     ],
     "reason": "keyword rule"
@@ -73,7 +73,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 18,
+      "turn": 22,
       "quote": "Ta oferta, czyli pakiet OC z AC, obejmuje szkody komunikacyjne, kradzież oraz"
      }
     ],
@@ -84,7 +84,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 20,
+      "turn": 29,
       "quote": "Takie stawki nie zawsze się utrzymują, radzę zdecydować się szybko."
      }
     ],
@@ -92,7 +92,7 @@
    },
    {
     "id": 10,
-    "level": "2",
+    "level": "1",
     "evidence": [],
     "reason": "keyword rule"
    },
@@ -112,7 +112,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 27,
+      "turn": 14,
       "quote": "Reprezentuję TU Kalinowa. Jakaś prowizja jest, ale nic konkretnego nie powiem."
      }
     ],
@@ -129,8 +129,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 31,
-      "quote": "Dobrze. Podsumowując, omówiliśmy pakiet OC z AC za 2 270 zł, a"
+      "turn": 32,
+      "quote": "Krótko: pakiet OC z AC za 2 140 zł, decyzja po pana"
      }
     ],
     "reason": "keyword rule"
@@ -138,18 +138,23 @@
   ],
   "objections": [
    {
+    "type": "competitor_cheaper",
+    "turn": 9,
+    "quote": "Teraz nie mam AC, tylko OC w innej firmie."
+   },
+   {
     "type": "no_phone_sales",
-    "turn": 21,
-    "quote": "Przez telefon nic nie podpiszę."
+    "turn": 26,
+    "quote": "Wolę załatwić to w oddziale."
    }
   ],
   "crm": {
    "product": "oc_ac",
-   "outcome": "lost",
-   "premium_pln": 102000,
+   "outcome": "follow_up",
+   "premium_pln": 92000,
    "policy_start": null,
-   "callback_at": "2026-11-28T10:00",
-   "document_channel": "post",
+   "callback_at": "2026-11-28T17:00",
+   "document_channel": "email",
    "next_step": ""
   },
   "summary": "Keyword baseline (no language model)."

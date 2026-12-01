@@ -17,8 +17,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Informuję, że nagrywamy tę rozmowę."
+      "turn": 25,
+      "quote": "A, i jeszcze jedno, rozmowa jest nagrywana."
      }
     ],
     "reason": "keyword rule"
@@ -28,30 +28,25 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 4,
-      "quote": "Mamy pani dane w naszym systemie, dlatego dzwonię."
+      "turn": 2,
+      "quote": "Pani figuruje w naszym systemie, więc dzwonię z ofertą."
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 4,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 8,
-      "quote": "Jakie ryzyka są dla pani najważniejsze w mieszkaniu?"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 8,
-      "quote": "Jakie ryzyka są dla pani najważniejsze w mieszkaniu?"
+      "turn": 6,
+      "quote": "Czego pani się obawia?"
      }
     ],
     "reason": "keyword rule"
@@ -61,7 +56,7 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 11,
+      "turn": 10,
       "quote": "Zaproponuję pani ubezpieczenie mieszkania."
      }
     ],
@@ -72,8 +67,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 12,
-      "quote": "Ochrona dotyczy lokalu i wyposażenia, w razie pożaru, zalania czy włamania. Trzeba"
+      "turn": 11,
+      "quote": "Ta oferta, czyli ubezpieczenie mieszkania, obejmuje pożar, zalanie, kradzież z włamaniem oraz"
      }
     ],
     "reason": "keyword rule"
@@ -83,8 +78,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 16,
-      "quote": "Okres ubezpieczenia to 12 miesięcy, a składka to 580 zł. Płaci pani"
+      "turn": 11,
+      "quote": "Ta oferta, czyli ubezpieczenie mieszkania, obejmuje pożar, zalanie, kradzież z włamaniem oraz"
      }
     ],
     "reason": "keyword rule"
@@ -94,8 +89,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 14,
-      "quote": "Słyszałem, że od nowego roku składki mają rosnąć, więc lepiej nie odkładać"
+      "turn": 15,
+      "quote": "Ta stawka może się niedługo zmienić, tak to zwykle bywa, więc nie"
      }
     ],
     "reason": "keyword rule"
@@ -129,8 +124,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 24,
-      "quote": "Czyli mamy: ubezpieczenie mieszkania, składka 580 zł, start 7 grudnia. Link do"
+      "turn": 27,
+      "quote": "Zamykając: ubezpieczenie na mieszkanie, płatność 280 zł, ochrona od 4 grudnia. Jeszcze"
      }
     ],
     "reason": "keyword rule"
@@ -140,8 +135,8 @@
   "crm": {
    "product": "home",
    "outcome": "lost",
-   "premium_pln": 580,
-   "policy_start": "2026-12-07",
+   "premium_pln": 480000,
+   "policy_start": "2026-12-04",
    "callback_at": null,
    "document_channel": null,
    "next_step": ""

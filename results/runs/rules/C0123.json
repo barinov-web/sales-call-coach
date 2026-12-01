@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, w TU Kalinowa mówi Marta Zielińska, dział sprzedaży ubezpieczeń. W"
+      "quote": "Dzień dobry, TU Kalinowa, infolinia ubezpieczeń, mówi Marta Zielińska. W czym mogę"
      }
     ],
     "reason": "keyword rule"
@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Na wstępie informuję, że ta rozmowa jest nagrywana."
+      "quote": "Tylko dla porządku: rozmowa jest nagrywana."
      }
     ],
     "reason": "keyword rule"
@@ -31,11 +31,11 @@
    },
    {
     "id": 4,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 4,
-      "quote": "Chciałam lepiej poznać pana sytuację. Co dokładnie będziemy ubezpieczać?"
+      "turn": 6,
+      "quote": "W jaki sposób pan z niego korzysta, jak często i na jakich"
      }
     ],
     "reason": "keyword rule"
@@ -46,20 +46,15 @@
     "evidence": [
      {
       "turn": 10,
-      "quote": "Czego pan najbardziej się obawia w związku z jazdą?"
+      "quote": "Są jakieś konkretne ryzyka, które pana niepokoją?"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 6,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 14,
-      "quote": "Polecam ubezpieczenie OC, bo to sprawdzone i popularne rozwiązanie."
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -68,7 +63,7 @@
     "evidence": [
      {
       "turn": 12,
-      "quote": "Dobrze. Co do tego: szkody w cudzym aucie, także na parkingu, pokrywa"
+      "quote": "Dziękuję. W tym zakresie OC pokrywa szkody, które wyrządzi pan innym kierowcom"
      }
     ],
     "reason": "keyword rule"
@@ -78,21 +73,16 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 18,
-      "quote": "Cena wychodzi 1 200 zł."
+      "turn": 22,
+      "quote": "Składka za ubezpieczenie OC wynosi 1 390 zł."
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 9,
-    "level": "0",
-    "evidence": [
-     {
-      "turn": 26,
-      "quote": "Dobrze, szanuję pana decyzję. Do końca dnia wyślę panu krótkie zestawienie warunków"
-     }
-    ],
+    "level": "2",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -107,7 +97,7 @@
     "evidence": [
      {
       "turn": 24,
-      "quote": "Przed złożeniem podpisu pan zapozna się z kartą produktu i z OWU,"
+      "quote": "Przed podpisaniem umowy dostanie pan dokument z informacjami o produkcie, czyli kartę"
      }
     ],
     "reason": "keyword rule"
@@ -130,7 +120,7 @@
     "evidence": [
      {
       "turn": 26,
-      "quote": "Dobrze, szanuję pana decyzję. Do końca dnia wyślę panu krótkie zestawienie warunków"
+      "quote": "Czyli dziękuje pan za ofertę i dziś nie zawieramy umowy. Wyślę panu"
      }
     ],
     "reason": "keyword rule"
@@ -139,17 +129,17 @@
   "objections": [
    {
     "type": "already_insured",
-    "turn": 20,
+    "turn": 18,
     "quote": "Po co mi druga polisa, skoro już jest ubezpieczenie?"
    }
   ],
   "crm": {
    "product": "oc",
    "outcome": "lost",
-   "premium_pln": 1200,
+   "premium_pln": 1390,
    "policy_start": null,
    "callback_at": null,
-   "document_channel": "post",
+   "document_channel": "email",
    "next_step": ""
   },
   "summary": "Keyword baseline (no language model)."

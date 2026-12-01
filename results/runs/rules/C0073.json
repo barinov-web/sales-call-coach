@@ -47,19 +47,19 @@
    },
    {
     "id": 5,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "Wspomniała pani, co panią martwi: stłuczka z własnej winy i płacenie z"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
     "id": 6,
-    "level": "2",
-    "evidence": [
-     {
-      "turn": 15,
-      "quote": "Biorąc pod uwagę, że robi pani duże przebiegi służbowo, polecam ubezpieczenie OC."
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -68,7 +68,7 @@
     "evidence": [
      {
       "turn": 15,
-      "quote": "Biorąc pod uwagę, że robi pani duże przebiegi służbowo, polecam ubezpieczenie OC."
+      "quote": "Wspomniała pani, co panią martwi: stłuczka z własnej winy i płacenie z"
      }
     ],
     "reason": "keyword rule"

@@ -53,11 +53,11 @@
    },
    {
     "id": 6,
-    "level": "2",
+    "level": "0",
     "evidence": [
      {
       "turn": 14,
-      "quote": "Zapamiętałam, że wozi pani codziennie dzieci, a auto jest na kredyt. Dlatego"
+      "quote": "Mówiła pani, że wozi pani codziennie dzieci, a auto jest na kredyt."
      }
     ],
     "reason": "keyword rule"
@@ -130,7 +130,7 @@
     "evidence": [
      {
       "turn": 29,
-      "quote": "Dobrze, czyli jesteśmy umówieni: w środę o 12:00 dzwonię z odpowiedzią na"
+      "quote": "Dobrze, czyli jesteśmy umówieni: przemyśli pani ofertę na pakiet OC z AC,"
      }
     ],
     "reason": "keyword rule"

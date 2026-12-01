@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, tu Michał Kubiak. Mam dla pani propozycję ubezpieczenia. Można chwilę?"
+      "quote": "Dzień dobry, dzwonię z TU Kalinowa, to taki telefon grzecznościowy, chciałem się"
      }
     ],
     "reason": "keyword rule"
@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Chciałem uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
+      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
      }
     ],
     "reason": "keyword rule"
@@ -29,15 +29,20 @@
     "evidence": [
      {
       "turn": 4,
-      "quote": "Mamy pani dane w naszym systemie, dlatego dzwonię."
+      "quote": "Numer pani jest w naszej bazie, stąd ten telefon."
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 4,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -45,8 +50,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 11,
-      "quote": "Skoro martwi panią stłuczka z mojej winy, to warto wziąć pakiet z"
+      "turn": 8,
+      "quote": "Czego pani się obawia?"
      }
     ],
     "reason": "keyword rule"
@@ -57,7 +62,7 @@
     "evidence": [
      {
       "turn": 11,
-      "quote": "Skoro martwi panią stłuczka z mojej winy, to warto wziąć pakiet z"
+      "quote": "Skoro najbardziej martwi panią grad albo gałęzie przy parkowaniu pod drzewami, proponuję"
      }
     ],
     "reason": "keyword rule"
@@ -68,7 +73,7 @@
     "evidence": [
      {
       "turn": 13,
-      "quote": "Pakiet obejmuje odpowiedzialność wobec innych i szkody w pani samochodzie. Udział własny"
+      "quote": "Ta oferta, czyli pakiet OC z AC, obejmuje szkody komunikacyjne, kradzież oraz"
      }
     ],
     "reason": "keyword rule"
@@ -79,7 +84,7 @@
     "evidence": [
      {
       "turn": 13,
-      "quote": "Pakiet obejmuje odpowiedzialność wobec innych i szkody w pani samochodzie. Udział własny"
+      "quote": "Ta oferta, czyli pakiet OC z AC, obejmuje szkody komunikacyjne, kradzież oraz"
      }
     ],
     "reason": "keyword rule"
@@ -92,7 +97,7 @@
    },
    {
     "id": 10,
-    "level": "2",
+    "level": "1",
     "evidence": [],
     "reason": "keyword rule"
    },
@@ -102,7 +107,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Chciałem uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
+      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
      }
     ],
     "reason": "keyword rule"
@@ -125,7 +130,7 @@
     "evidence": [
      {
       "turn": 20,
-      "quote": "Czyli dziękuje pani za ofertę, zostaje pani przy obecnym rozwiązaniu. Zostawiam pani"
+      "quote": "Czyli dziękuje pani za ofertę i dziś nie zawieramy umowy. Wyślę pani"
      }
     ],
     "reason": "keyword rule"
@@ -134,14 +139,14 @@
   "objections": [
    {
     "type": "dont_need_it",
-    "turn": 17,
-    "quote": "Ubezpieczenia to pieniądze wyrzucone w błoto."
+    "turn": 15,
+    "quote": "To dla mnie zbędny wydatek."
    }
   ],
   "crm": {
    "product": "oc_ac",
    "outcome": "lost",
-   "premium_pln": 500,
+   "premium_pln": 62000,
    "policy_start": null,
    "callback_at": null,
    "document_channel": null,

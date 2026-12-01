@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, nazywam się Kamil Wieczorek, jestem konsultantem w TU Kalinowa. Dzwonię"
+      "quote": "TU Kalinowa, dzień dobry, mówi Kamil Wieczorek. Chciałem przedstawić pani propozycję: ubezpieczenie"
      }
     ],
     "reason": "keyword rule"
@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
+      "quote": "Na początku ważna informacja: nagrywamy rozmowę, żeby potwierdzić ustalenia i poprawiać jakość"
      }
     ],
     "reason": "keyword rule"
@@ -29,7 +29,7 @@
     "evidence": [
      {
       "turn": 4,
-      "quote": "Dzwonię w związku z tym, że wypełniła pani kalkulator na naszej stronie"
+      "quote": "Dzwonię, ponieważ prosiła pani wczoraj na czacie na naszej stronie o telefon"
      }
     ],
     "reason": "keyword rule"
@@ -39,8 +39,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
+      "turn": 6,
+      "quote": "Jaki to samochód?"
      }
     ],
     "reason": "keyword rule"
@@ -53,8 +53,13 @@
    },
    {
     "id": 6,
-    "level": "0",
-    "evidence": [],
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Dzwonię, ponieważ prosiła pani wczoraj na czacie na naszej stronie o telefon"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -68,8 +73,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 12,
-      "quote": "Koszt to 1 180 zł na 12 miesięcy. Ma pani do wyboru"
+      "turn": 13,
+      "quote": "Składka za ubezpieczenie OC na 12 miesięcy wynosi 1 010 zł. Może"
      }
     ],
     "reason": "keyword rule"
@@ -91,8 +96,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
+      "turn": 18,
+      "quote": "Dokumenty przekażę pani przed zawarciem umowy."
      }
     ],
     "reason": "keyword rule"
@@ -114,7 +119,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 19,
+      "turn": 20,
       "quote": "W takim razie jeszcze zadzwonię, jak coś będzie. Miłego dnia."
      }
     ],
@@ -124,14 +129,14 @@
   "objections": [
    {
     "type": "already_insured",
-    "turn": 14,
-    "quote": "Nie potrzebuję, bo jestem ubezpieczona."
+    "turn": 15,
+    "quote": "Mam to załatwione, mam OC w innym towarzystwie, polisa kończy"
    }
   ],
   "crm": {
    "product": "oc",
    "outcome": "follow_up",
-   "premium_pln": 1180,
+   "premium_pln": 1010,
    "policy_start": null,
    "callback_at": null,
    "document_channel": null,

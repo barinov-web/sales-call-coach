@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, dzwoni Łukasz Szulc z TU Kalinowa. Chodzi o ofertę ubezpieczenia:"
+      "quote": "Dzień dobry, mówi Łukasz Szulc z TU Kalinowa. Dzwonię z ofertą ubezpieczenia."
      }
     ],
     "reason": "keyword rule"
@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Jedna ważna rzecz na początek: ta rozmowa jest nagrywana, dla jakości naszej"
+      "quote": "Chciałem uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
      }
     ],
     "reason": "keyword rule"
@@ -29,18 +29,18 @@
     "evidence": [
      {
       "turn": 4,
-      "quote": "Mam pana kontakt, bo prosił pan wczoraj na czacie na naszej stronie"
+      "quote": "Dzwonię w związku z tym, że wypełnił pan kalkulator na naszej stronie"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 4,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
-      "turn": 10,
-      "quote": "Co pan ma teraz, jeśli chodzi o ubezpieczenie?"
+      "turn": 0,
+      "quote": "Dzień dobry, mówi Łukasz Szulc z TU Kalinowa. Dzwonię z ofertą ubezpieczenia."
      }
     ],
     "reason": "keyword rule"
@@ -58,13 +58,8 @@
    },
    {
     "id": 6,
-    "level": "2",
-    "evidence": [
-     {
-      "turn": 20,
-      "quote": "Z tego, co pan powiedział, wynika, że robi pan duże przebiegi służbowo."
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -73,7 +68,7 @@
     "evidence": [
      {
       "turn": 20,
-      "quote": "Z tego, co pan powiedział, wynika, że robi pan duże przebiegi służbowo."
+      "quote": "Wspomniał pan, co pana martwi: uszkodzenie cudzego auta na parkingu. Dlatego ubezpieczenie"
      }
     ],
     "reason": "keyword rule"
@@ -84,7 +79,7 @@
     "evidence": [
      {
       "turn": 24,
-      "quote": "Cena to 670 zł za 12 miesięcy. Płatność jest jednorazowa, a jeśli"
+      "quote": "Składka za ubezpieczenie OC na 12 miesięcy wynosi 1 270 zł. Może"
      }
     ],
     "reason": "keyword rule"
@@ -103,11 +98,11 @@
    },
    {
     "id": 11,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 30,
-      "quote": "Muszę jeszcze przekazać panu dwa dokumenty: kartę produktu, czyli IPID, i OWU."
+      "turn": 2,
+      "quote": "Chciałem uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
      }
     ],
     "reason": "keyword rule"
@@ -125,13 +120,8 @@
    },
    {
     "id": 13,
-    "level": "2",
-    "evidence": [
-     {
-      "turn": 40,
-      "quote": "Czy podejmuje pan decyzję o zakupie tego ubezpieczenia?"
-     }
-    ],
+    "level": "na",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -145,13 +135,13 @@
    {
     "type": "competitor_cheaper",
     "turn": 26,
-    "quote": "Inna firma policzyła mi 600 zł, więc u was jest"
+    "quote": "W porównywarce wyszło mi 1 120 zł, to taniej."
    }
   ],
   "crm": {
    "product": "oc",
-   "outcome": "sold",
-   "premium_pln": 670,
+   "outcome": "lost",
+   "premium_pln": 1270,
    "policy_start": null,
    "callback_at": null,
    "document_channel": "email",

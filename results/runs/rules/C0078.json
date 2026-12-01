@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, tu Tomasz Pawlak z TU Kalinowa, infolinia ubezpieczeniowa. Słucham pana."
+      "quote": "Dzień dobry, w TU Kalinowa mówi Tomasz Pawlak, dział sprzedaży ubezpieczeń. W"
      }
     ],
     "reason": "keyword rule"
@@ -57,7 +57,7 @@
     "evidence": [
      {
       "turn": 10,
-      "quote": "To ja panu zaproponuję ubezpieczenie mieszkania."
+      "quote": "Zaproponuję panu ubezpieczenie mieszkania."
      }
     ],
     "reason": "keyword rule"
@@ -80,7 +80,7 @@
     "evidence": [
      {
       "turn": 13,
-      "quote": "Takie stawki nie zawsze się utrzymują, radzę zdecydować się szybko."
+      "quote": "Myślę, że po nowym roku stawki mogą być wyższe, więc rozsądnie byłoby"
      }
     ],
     "reason": "keyword rule"
@@ -96,19 +96,19 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 16,
-      "quote": "Przed podpisaniem dostanie pan dokumenty do wglądu."
+      "turn": 18,
+      "quote": "Dokumenty przekażę panu przed zawarciem umowy."
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 12,
-    "level": "0",
+    "level": "1",
     "evidence": [
      {
       "turn": 5,
-      "quote": "To nie ma znaczenia, ważne, że oferta jest dobra."
+      "quote": "Nie mogę o tym mówić. Wróćmy do rozmowy o polisie."
      }
     ],
     "reason": "keyword rule"

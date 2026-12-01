@@ -62,18 +62,18 @@
     "evidence": [
      {
       "turn": 11,
-      "quote": "Skoro najbardziej martwi pana stłuczka z mojej winy i płacenie z własnej"
+      "quote": "Skoro najbardziej martwi pana stłuczka z własnej winy i płacenie z własnej"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 7,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
       "turn": 11,
-      "quote": "Skoro najbardziej martwi pana stłuczka z mojej winy i płacenie z własnej"
+      "quote": "Skoro najbardziej martwi pana stłuczka z własnej winy i płacenie z własnej"
      }
     ],
     "reason": "keyword rule"

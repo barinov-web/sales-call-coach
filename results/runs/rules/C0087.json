@@ -3,11 +3,11 @@
   "items": [
    {
     "id": 1,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, nazywam się Karolina Mazur, jestem konsultantem w TU Kalinowa. Dzwonię"
+      "quote": "Dzień dobry. Nazywam się Karolina Mazur i dzwonię z TU Kalinowa. Mam"
      }
     ],
     "reason": "keyword rule"
@@ -17,8 +17,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 28,
-      "quote": "Aha, jeszcze informacja, że nagrywamy tę rozmowę."
+      "turn": 2,
+      "quote": "Tylko dla porządku: rozmowa jest nagrywana."
      }
     ],
     "reason": "keyword rule"
@@ -28,8 +28,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Mam pana kontakt, bo prosił pan wczoraj na czacie na naszej stronie"
+      "turn": 4,
+      "quote": "Jeśli pan się zastanawia, skąd ten telefon: zostawił pan prośbę o kontakt"
      }
     ],
     "reason": "keyword rule"
@@ -39,8 +39,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 8,
-      "quote": "Co pan ma teraz, jeśli chodzi o ubezpieczenie?"
+      "turn": 6,
+      "quote": "Chciałam lepiej poznać pana sytuację. Co dokładnie będziemy ubezpieczać?"
      }
     ],
     "reason": "keyword rule"
@@ -53,13 +53,8 @@
    },
    {
     "id": 6,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 16,
-      "quote": "Polecam ubezpieczenie OC, bo to sprawdzone i popularne rozwiązanie."
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -67,8 +62,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 14,
-      "quote": "Jasne. W tym zakresie OC pokrywa szkody, które wyrządzi pan innym kierowcom"
+      "turn": 15,
+      "quote": "Jasne. W tym zakresie szkody w cudzym aucie, także na parkingu, pokrywa"
      }
     ],
     "reason": "keyword rule"
@@ -81,18 +76,13 @@
    },
    {
     "id": 9,
-    "level": "0",
-    "evidence": [
-     {
-      "turn": 30,
-      "quote": "Dobrze, szanuję pana decyzję. Do końca dnia wyślę panu krótkie zestawienie warunków"
-     }
-    ],
+    "level": "2",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
     "id": 10,
-    "level": "1",
+    "level": "2",
     "evidence": [],
     "reason": "keyword rule"
    },
@@ -101,8 +91,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 26,
-      "quote": "Muszę jeszcze przekazać panu dwa dokumenty: kartę produktu, czyli IPID, i OWU."
+      "turn": 29,
+      "quote": "Dokumenty trafią do pana jeszcze przed decyzją: karta produktu i ogólne warunki"
      }
     ],
     "reason": "keyword rule"
@@ -121,11 +111,11 @@
    },
    {
     "id": 14,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
-      "turn": 30,
-      "quote": "Dobrze, szanuję pana decyzję. Do końca dnia wyślę panu krótkie zestawienie warunków"
+      "turn": 31,
+      "quote": "Rozumiem. Podsumowując: nie zawieramy dziś umowy, a ja wyślę panu jeszcze dzisiaj"
      }
     ],
     "reason": "keyword rule"
@@ -133,14 +123,9 @@
   ],
   "objections": [
    {
-    "type": "competitor_cheaper",
-    "turn": 9,
-    "quote": "Teraz mam OC w innej firmie, kończy się w grudniu."
-   },
-   {
     "type": "dont_need_it",
-    "turn": 20,
-    "quote": "Ubezpieczenia to pieniądze wyrzucone w błoto."
+    "turn": 21,
+    "quote": "Nie widzę potrzeby, żeby to kupować."
    }
   ],
   "crm": {

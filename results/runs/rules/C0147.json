@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, mówi Damian Rutkowski. Dzwonię z krótką ankietą, zajmie dwie minuty."
+      "quote": "Dzień dobry, Damian Rutkowski z TU Kalinowa. Dzwonię z krótkim badaniem opinii,"
      }
     ],
     "reason": "keyword rule"
@@ -17,8 +17,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Proszę pamiętać, że rozmowa jest nagrywana. Przejdźmy do tematu."
+      "turn": 23,
+      "quote": "Dla porządku dodam, że całość jest nagrywana."
      }
     ],
     "reason": "keyword rule"
@@ -34,8 +34,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 9,
-      "quote": "Jakie ryzyka są dla pani najważniejsze w mieszkaniu?"
+      "turn": 6,
+      "quote": "Jaki to metraż?"
      }
     ],
     "reason": "keyword rule"
@@ -45,19 +45,19 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 9,
-      "quote": "Jakie ryzyka są dla pani najważniejsze w mieszkaniu?"
+      "turn": 8,
+      "quote": "Czego pani się obawia?"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 6,
-    "level": "0",
+    "level": "2",
     "evidence": [
      {
-      "turn": 12,
-      "quote": "Wspomniała pani, że martwi panią pożar od starej instalacji. Właśnie dlatego proponuję"
+      "turn": 11,
+      "quote": "Skoro najbardziej martwi panią włamanie pod nieobecność domowników, proponuję ubezpieczenie mieszkania, bo"
      }
     ],
     "reason": "keyword rule"
@@ -67,8 +67,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 14,
-      "quote": "Ta oferta, czyli ubezpieczenie mieszkania, obejmuje pożar, zalanie, kradzież z włamaniem i"
+      "turn": 13,
+      "quote": "Ta oferta, czyli ubezpieczenie mieszkania, pokrywa szkody po zdarzeniach losowych, takich jak"
      }
     ],
     "reason": "keyword rule"
@@ -78,8 +78,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 16,
-      "quote": "To ubezpieczenie kosztuje 410 zł."
+      "turn": 15,
+      "quote": "Cena wychodzi 690 zł."
      }
     ],
     "reason": "keyword rule"
@@ -92,7 +92,7 @@
    },
    {
     "id": 10,
-    "level": "0",
+    "level": "1",
     "evidence": [],
     "reason": "keyword rule"
    },
@@ -107,15 +107,15 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 7,
-      "quote": "To nie ma znaczenia, ważne, że oferta jest dobra."
+      "turn": 21,
+      "quote": "Proszę się tym nie przejmować, wróćmy do oferty."
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 13,
-    "level": "0",
+    "level": "na",
     "evidence": [],
     "reason": "keyword rule"
    },
@@ -129,14 +129,14 @@
   "objections": [
    {
     "type": "think_about_it",
-    "turn": 18,
-    "quote": "Muszę to omówić z rodziną."
+    "turn": 17,
+    "quote": "Nie podejmuję takich decyzji od razu."
    }
   ],
   "crm": {
    "product": "home",
-   "outcome": "sold",
-   "premium_pln": 410,
+   "outcome": "lost",
+   "premium_pln": 690,
    "policy_start": null,
    "callback_at": null,
    "document_channel": null,

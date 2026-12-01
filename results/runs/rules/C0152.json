@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, nazywam się Paweł Wróbel, jestem konsultantem w TU Kalinowa. Dzwonię"
+      "quote": "TU Kalinowa, dzień dobry, mówi Paweł Wróbel. Chciałem przedstawić pani propozycję: ubezpieczenie"
      }
     ],
     "reason": "keyword rule"
@@ -17,8 +17,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Informuję, że nagrywamy tę rozmowę."
+      "turn": 16,
+      "quote": "Zapomniałem powiedzieć, że ta rozmowa jest nagrywana."
      }
     ],
     "reason": "keyword rule"
@@ -28,32 +28,22 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 4,
-      "quote": "Dzwonię w związku z tym, że wypełniła pani kalkulator na naszej stronie"
+      "turn": 2,
+      "quote": "Jeśli pani się zastanawia, skąd ten telefon: prosiła pani wczoraj na czacie"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 4,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 8,
-      "quote": "Jakie ryzyka są dla pani najważniejsze na drodze?"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "2",
-    "evidence": [
-     {
-      "turn": 8,
-      "quote": "Jakie ryzyka są dla pani najważniejsze na drodze?"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -61,8 +51,8 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 11,
-      "quote": "Proponuję ubezpieczenie OC."
+      "turn": 9,
+      "quote": "To ja pani zaproponuję ubezpieczenie OC."
      }
     ],
     "reason": "keyword rule"
@@ -72,8 +62,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 12,
-      "quote": "To ubezpieczenie pokrywa koszty szkód, które pani spowoduje cudzemu pojazdowi lub zdrowiu"
+      "turn": 10,
+      "quote": "Ta ochrona obejmuje szkody na osobie i w mieniu wyrządzone innym osobom."
      }
     ],
     "reason": "keyword rule"
@@ -83,8 +73,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 14,
-      "quote": "Przechodzę do ceny. ubezpieczenie OC na okres 12 miesięcy kosztuje 1 070"
+      "turn": 12,
+      "quote": "Składka za ubezpieczenie OC na 12 miesięcy wynosi 1 360 zł. Może"
      }
     ],
     "reason": "keyword rule"
@@ -106,8 +96,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 17,
-      "quote": "Jeszcze przed decyzją dostanie pani kartę produktu i OWU."
+      "turn": 14,
+      "quote": "Dostanie pani ode mnie dokument z informacjami o produkcie przed zawarciem umowy."
      }
     ],
     "reason": "keyword rule"
@@ -129,7 +119,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 19,
+      "turn": 18,
       "quote": "Dobrze, to może się jeszcze odezwiemy. Miłego dnia."
      }
     ],
@@ -140,7 +130,7 @@
   "crm": {
    "product": "oc",
    "outcome": "lost",
-   "premium_pln": 1070,
+   "premium_pln": 1360,
    "policy_start": null,
    "callback_at": null,
    "document_channel": null,

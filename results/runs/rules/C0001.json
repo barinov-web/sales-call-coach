@@ -44,12 +44,7 @@
    {
     "id": 6,
     "level": "0",
-    "evidence": [
-     {
-      "turn": 8,
-      "quote": "Wspomniała pani, że martwi panią uszkodzenie auta przez grad albo gałęzie, bo"
-     }
-    ],
+    "evidence": [],
     "reason": "keyword rule"
    },
    {

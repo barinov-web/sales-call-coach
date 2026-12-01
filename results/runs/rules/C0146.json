@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, nazywam się Karolina Mazur, jestem konsultantem w TU Kalinowa. Dzwonię"
+      "quote": "Dzień dobry, dzwoni Karolina Mazur z TU Kalinowa. Chodzi o ofertę ubezpieczenia:"
      }
     ],
     "reason": "keyword rule"
@@ -17,8 +17,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Na wstępie informuję, że ta rozmowa jest nagrywana."
+      "turn": 22,
+      "quote": "Zapomniałam powiedzieć, że ta rozmowa jest nagrywana."
      }
     ],
     "reason": "keyword rule"
@@ -28,8 +28,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 4,
-      "quote": "Dzwonię, ponieważ wypełnił pan kalkulator na naszej stronie i zaznaczył zgodę na"
+      "turn": 2,
+      "quote": "Dzwonię, ponieważ zostawił pan prośbę o kontakt w formularzu na naszej stronie."
      }
     ],
     "reason": "keyword rule"
@@ -45,8 +45,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 8,
-      "quote": "Są jakieś konkretne ryzyka, które pana niepokoją?"
+      "turn": 10,
+      "quote": "Wspomniał pan, co pana martwi: uszkodzenie cudzego auta na parkingu. Dlatego ubezpieczenie"
      }
     ],
     "reason": "keyword rule"
@@ -56,8 +56,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 4,
-      "quote": "Dzwonię, ponieważ wypełnił pan kalkulator na naszej stronie i zaznaczył zgodę na"
+      "turn": 2,
+      "quote": "Dzwonię, ponieważ zostawił pan prośbę o kontakt w formularzu na naszej stronie."
      }
     ],
     "reason": "keyword rule"
@@ -67,8 +67,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 10,
-      "quote": "Dziękuję. W tym zakresie OC pokrywa szkody, które wyrządzi pan innym kierowcom"
+      "turn": 8,
+      "quote": "Rozumiem. W tym zakresie szkody w cudzym aucie, także na parkingu, pokrywa"
      }
     ],
     "reason": "keyword rule"
@@ -78,8 +78,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 16,
-      "quote": "Okres ubezpieczenia to 12 miesięcy, a składka to 1 130 zł. Płaci"
+      "turn": 14,
+      "quote": "Składka za ubezpieczenie OC na 12 miesięcy wynosi 600 zł. Może pan"
      }
     ],
     "reason": "keyword rule"
@@ -89,7 +89,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 21,
+      "turn": 19,
       "quote": "Myślę, że po nowym roku stawki mogą być wyższe, więc rozsądnie byłoby"
      }
     ],
@@ -106,8 +106,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 22,
-      "quote": "Jeszcze przed decyzją dostanie pan kartę produktu i OWU."
+      "turn": 20,
+      "quote": "Przed zawarciem umowy pan dostanie ogólne warunki ubezpieczenia, żeby je przejrzeć."
      }
     ],
     "reason": "keyword rule"
@@ -126,11 +126,11 @@
    },
    {
     "id": 14,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
       "turn": 24,
-      "quote": "Czyli dziękuje pan za ofertę, zostaje pan przy obecnym rozwiązaniu. Zostawiam panu"
+      "quote": "Podsumuję: nie decyduje się pan dzisiaj na ubezpieczenie OC. Wyślę panu jeszcze"
      }
     ],
     "reason": "keyword rule"
@@ -139,14 +139,14 @@
   "objections": [
    {
     "type": "competitor_cheaper",
-    "turn": 18,
-    "quote": "W innej firmie dostałem ofertę za 910 zł."
+    "turn": 16,
+    "quote": "W poprzednim towarzystwie płaciłem mniej, 470 zł."
    }
   ],
   "crm": {
    "product": "oc",
    "outcome": "lost",
-   "premium_pln": 1130,
+   "premium_pln": 600,
    "policy_start": null,
    "callback_at": null,
    "document_channel": null,

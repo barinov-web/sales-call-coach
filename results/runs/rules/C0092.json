@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, dzwonię z TU Kalinowa, to taki telefon grzecznościowy, chciałem się"
+      "quote": "Dzień dobry, Kamil [NAME] z TU Kalinowa. Dzwonię z krótkim badaniem opinii,"
      }
     ],
     "reason": "keyword rule"
@@ -24,7 +24,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Dostałem pana kontakt z naszego systemu, więc zadzwoniłem."
+      "quote": "Numer pana jest w naszej bazie, stąd ten telefon."
      }
     ],
     "reason": "keyword rule"
@@ -37,13 +37,8 @@
    },
    {
     "id": 5,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 5,
-      "quote": "Pracuję w TU Kalinowa, ale to szczegóły. Nie musi pan się tym"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -52,7 +47,7 @@
     "evidence": [
      {
       "turn": 7,
-      "quote": "To nasza najlepsza propozycja w tej kategorii."
+      "quote": "To nasz najpopularniejszy produkt dla właścicieli mieszkań."
      }
     ],
     "reason": "keyword rule"
@@ -69,7 +64,7 @@
     "evidence": [
      {
       "turn": 11,
-      "quote": "Cena wychodzi 860 zł."
+      "quote": "Składka za ubezpieczenie mieszkania wynosi 670 zł."
      }
     ],
     "reason": "keyword rule"
@@ -79,7 +74,7 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 13,
+      "turn": 16,
       "quote": "Jeśli nie wykupi pan tego do końca dnia, to według przepisów grozi"
      }
     ],
@@ -93,11 +88,11 @@
    },
    {
     "id": 11,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 15,
-      "quote": "Muszę jeszcze przekazać panu dwa dokumenty: kartę produktu, czyli IPID, i OWU."
+      "turn": 18,
+      "quote": "Muszę jeszcze o czymś powiedzieć. Przed zawarciem umowy dostanie pan OWU i"
      }
     ],
     "reason": "keyword rule"
@@ -107,8 +102,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 5,
-      "quote": "Pracuję w TU Kalinowa, ale to szczegóły. Nie musi pan się tym"
+      "turn": 14,
+      "quote": "Dzwonię w imieniu firmy, a co do zarobków, to nie mam dokładnych"
      }
     ],
     "reason": "keyword rule"
@@ -124,8 +119,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 13,
-      "quote": "Jeśli nie wykupi pan tego do końca dnia, to według przepisów grozi"
+      "turn": 20,
+      "quote": "To będziemy w kontakcie, dziękuję."
      }
     ],
     "reason": "keyword rule"
@@ -133,12 +128,12 @@
   ],
   "objections": [],
   "crm": {
-   "product": "oc",
+   "product": "home",
    "outcome": "lost",
-   "premium_pln": 860,
+   "premium_pln": 670,
    "policy_start": null,
    "callback_at": null,
-   "document_channel": "email",
+   "document_channel": "post",
    "next_step": ""
   },
   "summary": "Keyword baseline (no language model)."

@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Halo, dzień dobry, dodzwoniłem się do właściwej osoby?"
+      "quote": "Dzień dobry, dzwonię w sprawie pana ubezpieczenia, ma pan moment?"
      }
     ],
     "reason": "keyword rule"
@@ -24,7 +24,7 @@
     "evidence": [
      {
       "turn": 3,
-      "quote": "Numer pana jest w naszej bazie, stąd ten telefon."
+      "quote": "Dostałem pana kontakt z naszego systemu, więc zadzwoniłem."
      }
     ],
     "reason": "keyword rule"
@@ -34,8 +34,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 8,
-      "quote": "Najpierw sprawdźmy, jak jest teraz. Jak wygląda pana obecna ochrona?"
+      "turn": 10,
+      "quote": "W jaki sposób pan z niego korzysta, jak często i na jakich"
      }
     ],
     "reason": "keyword rule"
@@ -46,7 +46,7 @@
     "evidence": [
      {
       "turn": 14,
-      "quote": "Co pana najbardziej niepokoi?"
+      "quote": "Jakie ryzyka są dla pana najważniejsze na drodze?"
      }
     ],
     "reason": "keyword rule"
@@ -54,7 +54,12 @@
    {
     "id": 6,
     "level": "0",
-    "evidence": [],
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Chciałem panu zaproponować nową ofertę."
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -68,8 +73,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 26,
-      "quote": "To ubezpieczenie kosztuje 1 290 zł."
+      "turn": 23,
+      "quote": "Cena wychodzi 1 090 zł."
      }
     ],
     "reason": "keyword rule"
@@ -80,7 +85,7 @@
     "evidence": [
      {
       "turn": 21,
-      "quote": "Jeśli nie wykupi pan tego do końca dnia, to według przepisów grozi"
+      "quote": "Ta oferta wygasa dziś o północy, potem nie da się jej już"
      }
     ],
     "reason": "keyword rule"
@@ -103,7 +108,7 @@
     "evidence": [
      {
       "turn": 29,
-      "quote": "Oczywiście. Pracuję w TU Kalinowa, na etacie, i sprzedaję produkty tej firmy."
+      "quote": "Chętnie wyjaśnię. Występuję jako agent i działam w imieniu TU Kalinowa. Dostaję"
      }
     ],
     "reason": "keyword rule"
@@ -120,7 +125,7 @@
     "evidence": [
      {
       "turn": 31,
-      "quote": "W takim razie jeszcze zadzwonię, jak coś będzie. Miłego dnia."
+      "quote": "To będziemy w kontakcie, dziękuję."
      }
     ],
     "reason": "keyword rule"
@@ -129,14 +134,14 @@
   "objections": [
    {
     "type": "already_insured",
-    "turn": 23,
-    "quote": "Mam już ubezpieczenie, nie szukam nowego."
+    "turn": 25,
+    "quote": "Mam już swoją polisę i jestem z niej zadowolony."
    }
   ],
   "crm": {
    "product": "oc",
-   "outcome": "follow_up",
-   "premium_pln": 1290,
+   "outcome": "lost",
+   "premium_pln": 1090,
    "policy_start": null,
    "callback_at": null,
    "document_channel": null,

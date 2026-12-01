@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Chciałam uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
+      "quote": "Zanim zaczniemy, informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi"
      }
     ],
     "reason": "keyword rule"
@@ -36,11 +36,11 @@
    },
    {
     "id": 4,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 6,
-      "quote": "Najpierw sprawdźmy, jak jest teraz. Co pan ma obecnie ubezpieczone?"
+      "turn": 8,
+      "quote": "Jak pan z niego korzysta, jak często i gdzie?"
      }
     ],
     "reason": "keyword rule"
@@ -50,7 +50,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 16,
+      "turn": 12,
       "quote": "Czego pan się obawia?"
      }
     ],
@@ -61,21 +61,16 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 19,
-      "quote": "Biorąc pod uwagę, że dojeżdża pan codziennie i parkuje pod blokiem, polecam"
+      "turn": 15,
+      "quote": "Skoro najbardziej martwi pana grad albo gałęzie przy parkowaniu pod drzewami, proponuję"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 7,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 19,
-      "quote": "Biorąc pod uwagę, że dojeżdża pan codziennie i parkuje pod blokiem, polecam"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -83,8 +78,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 23,
-      "quote": "Policzyłam panu ofertę. Kwota to 3 040 zł."
+      "turn": 19,
+      "quote": "Za pakiet OC z AC zapłaci pan 4 050 zł."
      }
     ],
     "reason": "keyword rule"
@@ -97,7 +92,7 @@
    },
    {
     "id": 10,
-    "level": "1",
+    "level": "na",
     "evidence": [],
     "reason": "keyword rule"
    },
@@ -107,18 +102,18 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Chciałam uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
+      "quote": "Zanim zaczniemy, informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 12,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 14,
-      "quote": "Dobre pytanie. Jestem pracownikiem TU Kalinowa i działam w jej imieniu. Mam"
+      "turn": 22,
+      "quote": "Odpowiem wprost. Pracuję w TU Kalinowa, to ona mi płaci. Część mojego"
      }
     ],
     "reason": "keyword rule"
@@ -134,27 +129,21 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 27,
-      "quote": "Zatem ustalmy: przemyśli pan ofertę, a ja zadzwonię w poniedziałek o 9:30."
+      "turn": 26,
+      "quote": "Krótko: pakiet OC z AC za 4 050 zł, decyzja po pana"
      }
     ],
     "reason": "keyword rule"
    }
   ],
-  "objections": [
-   {
-    "type": "competitor_cheaper",
-    "turn": 7,
-    "quote": "Obecnie nie mam AC, tylko OC w innej firmie."
-   }
-  ],
+  "objections": [],
   "crm": {
    "product": "oc_ac",
-   "outcome": "follow_up",
-   "premium_pln": 3040,
+   "outcome": "lost",
+   "premium_pln": 4050,
    "policy_start": null,
-   "callback_at": "2026-11-30T09:30",
-   "document_channel": "post",
+   "callback_at": "2026-11-29T12:00",
+   "document_channel": "email",
    "next_step": ""
   },
   "summary": "Keyword baseline (no language model)."

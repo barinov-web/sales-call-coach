@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Halo, dzień dobry, dodzwoniłem się do właściwej osoby?"
+      "quote": "Dzień dobry, mam ofertę ubezpieczenia dla pani, ma pani chwilę?"
      }
     ],
     "reason": "keyword rule"
@@ -17,8 +17,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 21,
-      "quote": "Zapomniałem powiedzieć, że ta rozmowa jest nagrywana."
+      "turn": 2,
+      "quote": "Tylko dla porządku: rozmowa jest nagrywana."
      }
     ],
     "reason": "keyword rule"
@@ -28,21 +28,16 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 3,
-      "quote": "Dzwonię, ponieważ zostawiła pani prośbę o kontakt w formularzu na naszej stronie."
+      "turn": 4,
+      "quote": "Powód mojego telefonu jest taki: prosiła pani wczoraj na czacie na naszej"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 4,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 5,
-      "quote": "Jaki to samochód?"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -53,24 +48,19 @@
    },
    {
     "id": 6,
-    "level": "2",
+    "level": "0",
     "evidence": [
      {
-      "turn": 3,
-      "quote": "Dzwonię, ponieważ zostawiła pani prośbę o kontakt w formularzu na naszej stronie."
+      "turn": 8,
+      "quote": "Zaproponuję pani ubezpieczenie OC."
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 7,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 23,
-      "quote": "Podsumuję: nie decyduje się pani dzisiaj na ubezpieczenie OC, zostaje pani przy"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -78,8 +68,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 10,
-      "quote": "Koszt to 1 180 zł na 12 miesięcy. Ma pani do wyboru"
+      "turn": 13,
+      "quote": "Koszt to 870 zł na 12 miesięcy. Ma pani do wyboru dwie"
      }
     ],
     "reason": "keyword rule"
@@ -89,8 +79,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 18,
-      "quote": "Ceny pewnie niedługo pójdą w górę, więc lepiej nie zwlekać z decyzją."
+      "turn": 11,
+      "quote": "Słyszałem, że od nowego roku składki mają rosnąć, więc lepiej nie odkładać"
      }
     ],
     "reason": "keyword rule"
@@ -103,11 +93,11 @@
    },
    {
     "id": 11,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
-      "turn": 19,
-      "quote": "Muszę jeszcze o czymś powiedzieć. Przed zawarciem umowy dostanie pani OWU i"
+      "turn": 21,
+      "quote": "Dokumenty trafią do pani jeszcze przed decyzją: karta produktu i ogólne warunki"
      }
     ],
     "reason": "keyword rule"
@@ -130,7 +120,7 @@
     "evidence": [
      {
       "turn": 23,
-      "quote": "Podsumuję: nie decyduje się pani dzisiaj na ubezpieczenie OC, zostaje pani przy"
+      "quote": "Podsumuję: nie decyduje się pani dzisiaj na ubezpieczenie OC. Wyślę pani jeszcze"
      }
     ],
     "reason": "keyword rule"
@@ -139,19 +129,19 @@
   "objections": [
    {
     "type": "price",
-    "turn": 12,
-    "quote": "Cena mi nie odpowiada, szczerze mówiąc."
+    "turn": 15,
+    "quote": "Hmm, 870 zł? To sporo."
    },
    {
     "type": "competitor_cheaper",
-    "turn": 15,
-    "quote": "Inna firma policzyła mi 1 040 zł, więc u was"
+    "turn": 18,
+    "quote": "W porównywarce wyszło mi 750 zł, to taniej."
    }
   ],
   "crm": {
    "product": "oc",
    "outcome": "lost",
-   "premium_pln": 1180,
+   "premium_pln": 870,
    "policy_start": null,
    "callback_at": null,
    "document_channel": "email",

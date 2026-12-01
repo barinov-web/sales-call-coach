@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, mówi Damian Rutkowski. Dzwonię z krótką ankietą, zajmie dwie minuty."
+      "quote": "Dzień dobry, Damian Rutkowski z TU Kalinowa. Dzwonię z krótkim badaniem opinii,"
      }
     ],
     "reason": "keyword rule"
@@ -17,8 +17,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 19,
-      "quote": "A, i jeszcze jedno, rozmowa jest nagrywana."
+      "turn": 2,
+      "quote": "Proszę pamiętać, że rozmowa jest nagrywana. Przejdźmy do tematu."
      }
     ],
     "reason": "keyword rule"
@@ -28,22 +28,32 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Jeśli pan się zastanawia, skąd ten telefon: zostawił pan prośbę o kontakt"
+      "turn": 4,
+      "quote": "Powód mojego telefonu jest taki: wypełnił pan kalkulator na naszej stronie i"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 4,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "Jakie ryzyka są dla pana najważniejsze w mieszkaniu?"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "Jakie ryzyka są dla pana najważniejsze w mieszkaniu?"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -51,7 +61,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 7,
+      "turn": 12,
       "quote": "Polecam ubezpieczenie mieszkania, bo to sprawdzone rozwiązanie, które wybiera wielu klientów."
      }
     ],
@@ -59,13 +69,8 @@
    },
    {
     "id": 7,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 9,
-      "quote": "Ta oferta, czyli ubezpieczenie mieszkania, obejmuje pożar, zalanie, kradzież z włamaniem i"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -79,7 +84,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 11,
+      "turn": 18,
       "quote": "Ceny pewnie niedługo pójdą w górę, więc lepiej nie zwlekać z decyzją."
      }
     ],
@@ -102,8 +107,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 17,
-      "quote": "Dzwonię w imieniu firmy, a co do zarobków, to nie mam dokładnych"
+      "turn": 7,
+      "quote": "Firma mi płaci, jak każdemu pracownikowi, ale nie wiem dokładnie, jak to"
      }
     ],
     "reason": "keyword rule"
@@ -119,8 +124,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 21,
-      "quote": "Zatem ustalmy: przemyśli pan ofertę, a ja zadzwonię w sobotę o 18:00."
+      "turn": 19,
+      "quote": "Dobrze, czyli jesteśmy umówieni: przemyśli pan ofertę na ubezpieczenie mieszkania, a ja"
      }
     ],
     "reason": "keyword rule"
@@ -132,7 +137,7 @@
    "outcome": "follow_up",
    "premium_pln": null,
    "policy_start": null,
-   "callback_at": "2026-11-28T18:00",
+   "callback_at": "2026-11-27T17:00",
    "document_channel": null,
    "next_step": ""
   },

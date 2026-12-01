@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, mówi Karolina Mazur. Dzwonię z krótką ankietą, zajmie dwie minuty."
+      "quote": "Dzień dobry, tu Karolina Mazur. Mam dla pana propozycję ubezpieczenia. Można chwilę?"
      }
     ],
     "reason": "keyword rule"
@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Na początku ważna informacja: nagrywamy rozmowę, żeby potwierdzić ustalenia i poprawiać jakość"
+      "quote": "Zanim zaczniemy, informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi"
      }
     ],
     "reason": "keyword rule"
@@ -29,17 +29,17 @@
     "evidence": [
      {
       "turn": 4,
-      "quote": "Powód mojego telefonu jest taki: prosił pan wczoraj na czacie na naszej"
+      "quote": "Dzwonię, ponieważ wypełnił pan kalkulator na naszej stronie i zaznaczył zgodę na"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 4,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
-      "turn": 8,
+      "turn": 9,
       "quote": "W jaki sposób pan z niego korzysta, jak często i na jakich"
      }
     ],
@@ -47,17 +47,22 @@
    },
    {
     "id": 5,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Jakie ryzyka są dla pana najważniejsze na drodze?"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
     "id": 6,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
-      "turn": 15,
-      "quote": "Ta oferta, czyli ubezpieczenie OC, to w tej chwili nasza najlepsza propozycja."
+      "turn": 4,
+      "quote": "Dzwonię, ponieważ wypełnił pan kalkulator na naszej stronie i zaznaczył zgodę na"
      }
     ],
     "reason": "keyword rule"
@@ -73,8 +78,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 19,
-      "quote": "Składka za ubezpieczenie OC na 12 miesięcy wynosi 1 360 zł. Może"
+      "turn": 20,
+      "quote": "Podam panu konkrety. Za 12 miesięcy ochrony zapłaci pan 1 270 zł."
      }
     ],
     "reason": "keyword rule"
@@ -87,17 +92,17 @@
    },
    {
     "id": 10,
-    "level": "1",
+    "level": "na",
     "evidence": [],
     "reason": "keyword rule"
    },
    {
     "id": 11,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 21,
-      "quote": "Dokumenty trafią do pana jeszcze przed decyzją: karta produktu i ogólne warunki"
+      "turn": 2,
+      "quote": "Zanim zaczniemy, informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi"
      }
     ],
     "reason": "keyword rule"
@@ -119,26 +124,20 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 23,
-      "quote": "Podsumuję: omówiliśmy ubezpieczenie OC, składka 1 360 zł na 12 miesięcy. Oddzwonię"
+      "turn": 25,
+      "quote": "Krótko: ubezpieczenie OC za 1 270 zł, decyzja po pana stronie, a"
      }
     ],
     "reason": "keyword rule"
    }
   ],
-  "objections": [
-   {
-    "type": "competitor_cheaper",
-    "turn": 11,
-    "quote": "Teraz mam OC w innej firmie, kończy się w grudniu."
-   }
-  ],
+  "objections": [],
   "crm": {
    "product": "oc",
    "outcome": "follow_up",
-   "premium_pln": 1360,
+   "premium_pln": 1270,
    "policy_start": null,
-   "callback_at": "2026-11-30T17:00",
+   "callback_at": "2026-11-27T12:00",
    "document_channel": "post",
    "next_step": ""
   },

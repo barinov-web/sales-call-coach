@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Zanim zaczniemy, informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi"
+      "quote": "Chciałam uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
      }
     ],
     "reason": "keyword rule"
@@ -29,7 +29,7 @@
     "evidence": [
      {
       "turn": 4,
-      "quote": "Jeśli pan się zastanawia, skąd ten telefon: prosił pan wczoraj na czacie"
+      "quote": "Powód mojego telefonu jest taki: prosił pan wczoraj na czacie na naszej"
      }
     ],
     "reason": "keyword rule"
@@ -51,20 +51,15 @@
     "evidence": [
      {
       "turn": 12,
-      "quote": "Czego pan najbardziej się obawia, jeśli chodzi o auto?"
+      "quote": "Przed czym chciałby pan szczególnie ochronić samochód?"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 6,
-    "level": "2",
-    "evidence": [
-     {
-      "turn": 16,
-      "quote": "Biorąc pod uwagę, że dojeżdża pan codziennie i parkuje pod blokiem, polecam"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -72,8 +67,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 14,
-      "quote": "Dobrze. Co do tego: stłuczki z pana winy pokrywa AC. Natomiast ochrona"
+      "turn": 12,
+      "quote": "Przed czym chciałby pan szczególnie ochronić samochód?"
      }
     ],
     "reason": "keyword rule"
@@ -84,7 +79,7 @@
     "evidence": [
      {
       "turn": 18,
-      "quote": "Ta oferta, czyli pakiet OC z AC, obejmuje szkody komunikacyjne, kradzież oraz"
+      "quote": "W pakiecie mamy OC, które pokrywa szkody wyrządzone innym, oraz AC, które"
      }
     ],
     "reason": "keyword rule"
@@ -107,7 +102,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Zanim zaczniemy, informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi"
+      "quote": "Chciałam uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
      }
     ],
     "reason": "keyword rule"
@@ -120,14 +115,24 @@
    },
    {
     "id": 13,
-    "level": "na",
-    "evidence": [],
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 36,
+      "quote": "Czy zdecydował się pan na zawarcie tej umowy?"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
     "id": 14,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 38,
+      "quote": "Super, polisa założona, jeszcze się odezwę w razie czego. Dziękuję."
+     }
+    ],
     "reason": "keyword rule"
    }
   ],
@@ -135,18 +140,18 @@
    {
     "type": "think_about_it",
     "turn": 20,
-    "quote": "Zastanowię się i oddzwonię."
+    "quote": "Muszę to jeszcze przemyśleć."
    },
    {
     "type": "no_phone_sales",
-    "turn": 26,
-    "quote": "Przez telefon nic nie podpiszę."
+    "turn": 27,
+    "quote": "Wolę załatwić to w oddziale."
    }
   ],
   "crm": {
    "product": "oc_ac",
-   "outcome": "lost",
-   "premium_pln": 76000,
+   "outcome": "sold",
+   "premium_pln": 55000,
    "policy_start": null,
    "callback_at": null,
    "document_channel": null,

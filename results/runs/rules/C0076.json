@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, TU Kalinowa, infolinia ubezpieczeń, mówi Joanna Baran. W czym mogę"
+      "quote": "Dzień dobry, w TU Kalinowa mówi Joanna Baran, dział sprzedaży ubezpieczeń. W"
      }
     ],
     "reason": "keyword rule"
@@ -17,8 +17,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 32,
-      "quote": "Aha, jeszcze informacja, że nagrywamy tę rozmowę."
+      "turn": 33,
+      "quote": "A, i jeszcze, rozmowa jest nagrywana, tak na marginesie."
      }
     ],
     "reason": "keyword rule"
@@ -31,13 +31,8 @@
    },
    {
     "id": 4,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 4,
-      "quote": "Jakie sytuacje w domu budzą w pani największy niepokój?"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -45,21 +40,16 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 8,
-      "quote": "Skoro martwi panią zalanie przez sąsiada z góry, to ubezpieczenie mieszkania jest"
+      "turn": 7,
+      "quote": "Jakiego ryzyka pani chciałaby się koniecznie zabezpieczyć?"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 6,
-    "level": "2",
-    "evidence": [
-     {
-      "turn": 8,
-      "quote": "Skoro martwi panią zalanie przez sąsiada z góry, to ubezpieczenie mieszkania jest"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -67,8 +57,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 8,
-      "quote": "Skoro martwi panią zalanie przez sąsiada z góry, to ubezpieczenie mieszkania jest"
+      "turn": 13,
+      "quote": "Ta oferta, czyli ubezpieczenie mieszkania, obejmuje pożar, zalanie, kradzież z włamaniem oraz"
      }
     ],
     "reason": "keyword rule"
@@ -78,8 +68,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 12,
-      "quote": "Podam pani konkrety. Za 12 miesięcy ochrony zapłaci pani 630 zł."
+      "turn": 13,
+      "quote": "Ta oferta, czyli ubezpieczenie mieszkania, obejmuje pożar, zalanie, kradzież z włamaniem oraz"
      }
     ],
     "reason": "keyword rule"
@@ -101,7 +91,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 24,
+      "turn": 23,
       "quote": "Przed złożeniem podpisu pani zapozna się z kartą produktu i z OWU,"
      }
     ],
@@ -112,41 +102,51 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 22,
-      "quote": "Dzwonię w imieniu firmy, a co do zarobków, to nie mam dokładnych"
+      "turn": 5,
+      "quote": "Firma mi płaci, jak każdemu pracownikowi, ale nie wiem dokładnie, jak to"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 13,
-    "level": "na",
-    "evidence": [],
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 31,
+      "quote": "Czy podejmuje pani decyzję o zakupie tego ubezpieczenia?"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
     "id": 14,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 35,
+      "quote": "Super, polisa założona, jeszcze się odezwę w razie czego. Dziękuję."
+     }
+    ],
     "reason": "keyword rule"
    }
   ],
   "objections": [
    {
     "type": "competitor_cheaper",
-    "turn": 15,
-    "quote": "W innej firmie dostałam ofertę za 510 zł."
+    "turn": 17,
+    "quote": "Gdzie indziej mam taniej, wychodzi 470 zł."
    },
    {
     "type": "dont_need_it",
-    "turn": 18,
-    "quote": "Nigdy nic mi się nie stało, po co mi to?"
+    "turn": 20,
+    "quote": "Ubezpieczenia to pieniądze wyrzucone w błoto."
    }
   ],
   "crm": {
    "product": "home",
-   "outcome": "lost",
-   "premium_pln": 630,
+   "outcome": "sold",
+   "premium_pln": 320000,
    "policy_start": null,
    "callback_at": null,
    "document_channel": "email",

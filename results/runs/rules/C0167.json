@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
+      "quote": "Jedna ważna rzecz na początek: ta rozmowa jest nagrywana, dla jakości naszej"
      }
     ],
     "reason": "keyword rule"
@@ -29,18 +29,18 @@
     "evidence": [
      {
       "turn": 4,
-      "quote": "Mam pana kontakt, bo zostawił pan prośbę o kontakt w formularzu na"
+      "quote": "Dzwonię, ponieważ zostawił pan prośbę o kontakt w formularzu na naszej stronie."
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 4,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
+      "turn": 8,
+      "quote": "Jak wygląda korzystanie z tego miejsca na co dzień?"
      }
     ],
     "reason": "keyword rule"
@@ -50,8 +50,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 14,
-      "quote": "Jakiego ryzyka pan chciałby się koniecznie zabezpieczyć?"
+      "turn": 12,
+      "quote": "Czego pan najbardziej się obawia, jeśli chodzi o lokal?"
      }
     ],
     "reason": "keyword rule"
@@ -61,8 +61,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 18,
-      "quote": "Z tego, co pan powiedział, wynika, że mieszkanie jest świeżo po remoncie"
+      "turn": 4,
+      "quote": "Dzwonię, ponieważ zostawił pan prośbę o kontakt w formularzu na naszej stronie."
      }
     ],
     "reason": "keyword rule"
@@ -72,7 +72,7 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 20,
+      "turn": 18,
       "quote": "Ta oferta, czyli ubezpieczenie mieszkania, obejmuje pożar, zalanie, kradzież z włamaniem oraz"
      }
     ],
@@ -83,7 +83,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 20,
+      "turn": 18,
       "quote": "Ta oferta, czyli ubezpieczenie mieszkania, obejmuje pożar, zalanie, kradzież z włamaniem oraz"
      }
     ],
@@ -103,11 +103,11 @@
    },
    {
     "id": 11,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
+      "turn": 26,
+      "quote": "Muszę jeszcze przekazać panu dwa dokumenty: kartę produktu, czyli IPID, i OWU."
      }
     ],
     "reason": "keyword rule"
@@ -129,8 +129,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 29,
-      "quote": "Rozumiem pana. Zatem: dziś bez umowy, a ja prześlę podsumowanie oferty mailem"
+      "turn": 28,
+      "quote": "Rozumiem. Podsumowując: nie zawieramy dziś umowy, a ja wyślę panu jeszcze dzisiaj"
      }
     ],
     "reason": "keyword rule"
@@ -139,14 +139,14 @@
   "objections": [
    {
     "type": "no_phone_sales",
-    "turn": 22,
-    "quote": "Ja nie kupuję ubezpieczeń przez telefon."
+    "turn": 20,
+    "quote": "Przez telefon to się nie robi, to poważna sprawa."
    }
   ],
   "crm": {
    "product": "home",
    "outcome": "lost",
-   "premium_pln": 290000,
+   "premium_pln": 480000,
    "policy_start": null,
    "callback_at": null,
    "document_channel": "email",

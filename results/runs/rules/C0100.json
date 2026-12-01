@@ -3,11 +3,11 @@
   "items": [
    {
     "id": 1,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry. Nazywam się Marta Zielińska i dzwonię z TU Kalinowa. Mam"
+      "quote": "TU Kalinowa, dzień dobry, mówi Marta Zielińska. Chciałam przedstawić panu propozycję: ubezpieczenie"
      }
     ],
     "reason": "keyword rule"
@@ -24,7 +24,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Dzwonię w związku z tym, że prosił pan wczoraj na czacie na"
+      "quote": "Pozwolę sobie wyjaśnić, skąd mam pana kontakt: prosił pan wczoraj na czacie"
      }
     ],
     "reason": "keyword rule"
@@ -34,8 +34,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 4,
-      "quote": "Zadam kilka pytań, żeby dopasować ofertę. Co pan chce ubezpieczyć?"
+      "turn": 5,
+      "quote": "A to nieistotne, nagrywanie czy nie. Ważne, co pan ma z tej"
      }
     ],
     "reason": "keyword rule"
@@ -45,21 +45,16 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 15,
-      "quote": "Jakie ryzyka są dla pana najważniejsze w mieszkaniu?"
+      "turn": 17,
+      "quote": "Czego pan się obawia?"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 6,
-    "level": "2",
-    "evidence": [
-     {
-      "turn": 18,
-      "quote": "Skoro mieszkanie jest świeżo po remoncie i mieszka tam pan na stałe,"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -74,7 +69,7 @@
     "evidence": [
      {
       "turn": 24,
-      "quote": "Składka wynosi 610 zł, polisa obowiązuje 12 miesięcy. Zapłata jest możliwa w"
+      "quote": "Okres ubezpieczenia to 12 miesięcy, a składka to 430 zł. Płaci pan"
      }
     ],
     "reason": "keyword rule"
@@ -84,36 +79,36 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 22,
-      "quote": "Muszę pana uprzedzić, że od stycznia i tak każdy musi mieć AC,"
+      "turn": 33,
+      "quote": "Do tego każda szkoda od wilgoci i grzyba też jest pokryta."
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 10,
-    "level": "2",
+    "level": "1",
     "evidence": [],
     "reason": "keyword rule"
    },
    {
     "id": 11,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 34,
-      "quote": "Dokumenty trafią do pana jeszcze przed decyzją: karta produktu i ogólne warunki"
+      "turn": 35,
+      "quote": "Przed złożeniem podpisu pan zapozna się z kartą produktu i z OWU,"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 12,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
-      "turn": 13,
-      "quote": "Odpowiem wprost. Pracuję w TU Kalinowa, to ona mi płaci. Część mojego"
+      "turn": 14,
+      "quote": "Oczywiście. Pracuję w TU Kalinowa, na etacie, i sprzedaję produkty tej firmy."
      }
     ],
     "reason": "keyword rule"
@@ -126,11 +121,11 @@
    },
    {
     "id": 14,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
-      "turn": 36,
-      "quote": "Dobrze, szanuję pana decyzję. Do końca dnia wyślę panu krótkie zestawienie warunków"
+      "turn": 37,
+      "quote": "Rozumiem. Podsumowując: nie zawieramy dziś umowy, a ja wyślę panu jeszcze dzisiaj"
      }
     ],
     "reason": "keyword rule"
@@ -140,18 +135,18 @@
    {
     "type": "dont_need_it",
     "turn": 26,
-    "quote": "Nigdy nic mi się nie stało, po co mi to?"
+    "quote": "Nie potrzebuję tego."
    },
    {
     "type": "think_about_it",
-    "turn": 30,
-    "quote": "Muszę to omówić z rodziną."
+    "turn": 29,
+    "quote": "Zastanowię się i oddzwonię."
    }
   ],
   "crm": {
    "product": "home",
    "outcome": "lost",
-   "premium_pln": 610,
+   "premium_pln": 430,
    "policy_start": null,
    "callback_at": null,
    "document_channel": "email",

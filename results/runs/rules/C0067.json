@@ -49,12 +49,7 @@
    {
     "id": 6,
     "level": "0",
-    "evidence": [
-     {
-      "turn": 7,
-      "quote": "Wspomniał pan, że martwi pana kradzież auta spod bloku. Samo OC tego"
-     }
-    ],
+    "evidence": [],
     "reason": "keyword rule"
    },
    {

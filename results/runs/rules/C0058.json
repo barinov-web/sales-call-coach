@@ -47,13 +47,8 @@
    },
    {
     "id": 5,
-    "level": "2",
-    "evidence": [
-     {
-      "turn": 13,
-      "quote": "Skoro martwi pana kradzież auta spod bloku, to warto wziąć pakiet z"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -62,7 +57,7 @@
     "evidence": [
      {
       "turn": 13,
-      "quote": "Skoro martwi pana kradzież auta spod bloku, to warto wziąć pakiet z"
+      "quote": "Biorąc pod uwagę, że jeździ pan często w trasy, także za granicę,"
      }
     ],
     "reason": "keyword rule"
@@ -72,8 +67,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 15,
-      "quote": "Pakiet obejmuje odpowiedzialność wobec innych i szkody w pana samochodzie. Udział własny"
+      "turn": 13,
+      "quote": "Biorąc pod uwagę, że jeździ pan często w trasy, także za granicę,"
      }
     ],
     "reason": "keyword rule"

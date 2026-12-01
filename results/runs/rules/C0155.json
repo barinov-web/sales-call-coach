@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "TU Kalinowa, dzień dobry, mówi Ewelina Kaczmarek. Chciałam przedstawić pani propozycję: pakiet"
+      "quote": "Dzień dobry, nazywam się Ewelina Kaczmarek, jestem konsultantem w TU Kalinowa. Dzwonię"
      }
     ],
     "reason": "keyword rule"
@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 22,
-      "quote": "A, i jeszcze, rozmowa jest nagrywana, tak na marginesie."
+      "quote": "Zapomniałam powiedzieć, że ta rozmowa jest nagrywana."
      }
     ],
     "reason": "keyword rule"
@@ -29,40 +29,30 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Dzwonię, ponieważ wypełniła pani kalkulator na naszej stronie i zaznaczyła zgodę na"
+      "quote": "Pozwolę sobie wyjaśnić, skąd mam pani kontakt: prosiła pani wczoraj na czacie"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 4,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 6,
-      "quote": "Co panią najbardziej niepokoi w związku z samochodem?"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 6,
-      "quote": "Co panią najbardziej niepokoi w związku z samochodem?"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
     "id": 6,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Dzwonię, ponieważ wypełniła pani kalkulator na naszej stronie i zaznaczyła zgodę na"
+      "turn": 9,
+      "quote": "To nasz najpopularniejszy pakiet."
      }
     ],
     "reason": "keyword rule"
@@ -79,7 +69,7 @@
     "evidence": [
      {
       "turn": 15,
-      "quote": "Cena wychodzi 3 320 zł."
+      "quote": "Za pakiet OC z AC zapłaci pani 2 690 zł."
      }
     ],
     "reason": "keyword rule"
@@ -90,7 +80,7 @@
     "evidence": [
      {
       "turn": 13,
-      "quote": "Ta cena jest ważna tylko dzisiaj, od jutra obowiązuje już wyższa."
+      "quote": "Ta oferta wygasa dziś o północy, potem nie da się jej już"
      }
     ],
     "reason": "keyword rule"
@@ -107,7 +97,7 @@
     "evidence": [
      {
       "turn": 20,
-      "quote": "Zanim cokolwiek zawrzemy, prześlę pani kartę produktu, czyli IPID, i OWU, czyli"
+      "quote": "Przed złożeniem podpisu pani zapozna się z kartą produktu i z OWU,"
      }
     ],
     "reason": "keyword rule"
@@ -130,7 +120,7 @@
     "evidence": [
      {
       "turn": 24,
-      "quote": "Dobrze, to może się jeszcze odezwiemy. Miłego dnia."
+      "quote": "Rozumiem, szkoda. W razie czego proszę do nas dzwonić. Dziękuję."
      }
     ],
     "reason": "keyword rule"
@@ -140,13 +130,13 @@
    {
     "type": "no_phone_sales",
     "turn": 17,
-    "quote": "Takie rzeczy załatwiam tylko osobiście."
+    "quote": "Przez telefon nic nie podpiszę."
    }
   ],
   "crm": {
    "product": "oc_ac",
    "outcome": "lost",
-   "premium_pln": 3320,
+   "premium_pln": 2690,
    "policy_start": null,
    "callback_at": null,
    "document_channel": "email",

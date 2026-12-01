@@ -17,8 +17,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 28,
-      "quote": "Zapomniałem powiedzieć, że ta rozmowa jest nagrywana."
+      "turn": 2,
+      "quote": "Na wstępie informuję, że ta rozmowa jest nagrywana."
      }
     ],
     "reason": "keyword rule"
@@ -34,8 +34,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 4,
-      "quote": "Co panią najbardziej niepokoi?"
+      "turn": 6,
+      "quote": "Jakie ryzyka są dla pani najważniejsze na drodze?"
      }
     ],
     "reason": "keyword rule"
@@ -45,8 +45,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 4,
-      "quote": "Co panią najbardziej niepokoi?"
+      "turn": 6,
+      "quote": "Jakie ryzyka są dla pani najważniejsze na drodze?"
      }
     ],
     "reason": "keyword rule"
@@ -56,8 +56,8 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 7,
-      "quote": "Proponuję ubezpieczenie OC."
+      "turn": 9,
+      "quote": "Zaproponuję pani ubezpieczenie OC."
      }
     ],
     "reason": "keyword rule"
@@ -73,8 +73,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 10,
-      "quote": "Cena wychodzi 980 zł."
+      "turn": 15,
+      "quote": "Cena wychodzi 930 zł."
      }
     ],
     "reason": "keyword rule"
@@ -96,8 +96,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 18,
-      "quote": "Przed podpisaniem umowy dostanie pani dokument z informacjami o produkcie, czyli kartę"
+      "turn": 20,
+      "quote": "Muszę jeszcze o czymś powiedzieć. Przed zawarciem umowy dostanie pani OWU i"
      }
     ],
     "reason": "keyword rule"
@@ -107,7 +107,7 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 16,
+      "turn": 18,
       "quote": "Proszę się tym nie przejmować, wróćmy do oferty."
      }
     ],
@@ -118,7 +118,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 26,
+      "turn": 28,
       "quote": "To zakładam polisę, dobrze?"
      }
     ],
@@ -135,16 +135,16 @@
    {
     "type": "no_phone_sales",
     "turn": 12,
-    "quote": "Przez telefon to się nie robi, to poważna sprawa."
+    "quote": "Przez telefon nic nie podpiszę."
    }
   ],
   "crm": {
    "product": "oc",
    "outcome": "sold",
-   "premium_pln": 980,
+   "premium_pln": 930,
    "policy_start": null,
    "callback_at": null,
-   "document_channel": "post",
+   "document_channel": "email",
    "next_step": ""
   },
   "summary": "Keyword baseline (no language model)."

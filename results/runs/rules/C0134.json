@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "TU Kalinowa, dzień dobry, słucham."
+      "quote": "Dzień dobry, TU Kalinowa. W czym mogę pomóc?"
      }
     ],
     "reason": "keyword rule"
@@ -17,8 +17,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Uprzedzam, że nagrywamy rozmowę, a teraz do rzeczy."
+      "turn": 32,
+      "quote": "Dla porządku dodam, że całość jest nagrywana."
      }
     ],
     "reason": "keyword rule"
@@ -31,19 +31,24 @@
    },
    {
     "id": 4,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
       "turn": 4,
-      "quote": "Chciałem lepiej poznać pana sytuację. Co dokładnie będziemy ubezpieczać?"
+      "quote": "Do czego głównie pan go używa?"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Pracuję w TU Kalinowa, ale to szczegóły. Nie musi pan się tym"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -52,15 +57,20 @@
     "evidence": [
      {
       "turn": 10,
-      "quote": "Polecam pakiet OC z AC, bo to sprawdzone rozwiązanie, które wybiera wielu"
+      "quote": "To nasz najpopularniejszy pakiet."
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 7,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "W pakiecie z AC chroni pana nie tylko OC, ale też pana"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -68,8 +78,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 16,
-      "quote": "Za pakiet OC z AC zapłaci pan 3 220 zł."
+      "turn": 14,
+      "quote": "To ubezpieczenie kosztuje 3 910 zł."
      }
     ],
     "reason": "keyword rule"
@@ -79,8 +89,8 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 14,
-      "quote": "Do tego nawet jak zostawi pan kluczyki w aucie, to kradzież i"
+      "turn": 22,
+      "quote": "Jeśli nie wykupi pan tego do końca dnia, to według przepisów grozi"
      }
     ],
     "reason": "keyword rule"
@@ -97,7 +107,7 @@
     "evidence": [
      {
       "turn": 24,
-      "quote": "Zanim cokolwiek zawrzemy, prześlę panu kartę produktu, czyli IPID, i OWU, czyli"
+      "quote": "Muszę jeszcze o czymś powiedzieć. Przed zawarciem umowy dostanie pan OWU i"
      }
     ],
     "reason": "keyword rule"
@@ -107,8 +117,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 22,
-      "quote": "Jestem od TU Kalinowa. Zarobki są normalne, jak wszędzie."
+      "turn": 20,
+      "quote": "Pracuję w TU Kalinowa, ale to szczegóły. Nie musi pan się tym"
      }
     ],
     "reason": "keyword rule"
@@ -121,30 +131,30 @@
    },
    {
     "id": 14,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 34,
+      "quote": "Super, polisa założona, jeszcze się odezwę w razie czego. Dziękuję."
+     }
+    ],
     "reason": "keyword rule"
    }
   ],
   "objections": [
    {
-    "type": "competitor_cheaper",
-    "turn": 9,
-    "quote": "Teraz nie mam AC, tylko OC w innej firmie."
-   },
-   {
     "type": "think_about_it",
-    "turn": 18,
-    "quote": "Muszę to jeszcze przemyśleć."
+    "turn": 16,
+    "quote": "Zastanowię się i oddzwonię."
    }
   ],
   "crm": {
    "product": "oc_ac",
    "outcome": "sold",
-   "premium_pln": 3220,
-   "policy_start": "2026-12-19",
+   "premium_pln": 3910,
+   "policy_start": "2026-12-02",
    "callback_at": null,
-   "document_channel": "email",
+   "document_channel": "post",
    "next_step": ""
   },
   "summary": "Keyword baseline (no language model)."

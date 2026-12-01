@@ -3,11 +3,11 @@
   "items": [
    {
     "id": 1,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, nazywam się Karolina Mazur, jestem konsultantem w TU Kalinowa. Dzwonię"
+      "quote": "Dzień dobry, Karolina Mazur z TU Kalinowa, dzwonię w sprawie ubezpieczenia. Czy"
      }
     ],
     "reason": "keyword rule"
@@ -17,8 +17,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 29,
-      "quote": "A, i jeszcze jedno, rozmowa jest nagrywana."
+      "turn": 30,
+      "quote": "Dla porządku dodam, że całość jest nagrywana."
      }
     ],
     "reason": "keyword rule"
@@ -29,18 +29,18 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Mam pana kontakt, bo wypełnił pan kalkulator na naszej stronie i zaznaczył"
+      "quote": "Jeśli pan się zastanawia, skąd ten telefon: wypełnił pan kalkulator na naszej"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 4,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 4,
-      "quote": "Najpierw sprawdźmy, jak jest teraz. Jak wygląda pana obecna ochrona?"
+      "turn": 6,
+      "quote": "A do czego głównie pan go używa?"
      }
     ],
     "reason": "keyword rule"
@@ -50,21 +50,16 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 13,
-      "quote": "Skoro najbardziej martwi pana uszkodzenie cudzego auta na parkingu, to ubezpieczenie OC"
+      "turn": 15,
+      "quote": "Wspomniał pan, co pana martwi: uszkodzenie cudzego auta na parkingu. Dlatego ubezpieczenie"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 6,
-    "level": "2",
-    "evidence": [
-     {
-      "turn": 13,
-      "quote": "Skoro najbardziej martwi pana uszkodzenie cudzego auta na parkingu, to ubezpieczenie OC"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -72,8 +67,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 13,
-      "quote": "Skoro najbardziej martwi pana uszkodzenie cudzego auta na parkingu, to ubezpieczenie OC"
+      "turn": 15,
+      "quote": "Wspomniał pan, co pana martwi: uszkodzenie cudzego auta na parkingu. Dlatego ubezpieczenie"
      }
     ],
     "reason": "keyword rule"
@@ -83,8 +78,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 21,
-      "quote": "Cena to 1 340 zł za 12 miesięcy. Płatność jest jednorazowa, a"
+      "turn": 19,
+      "quote": "Podam panu konkrety. Za 12 miesięcy ochrony zapłaci pan 1 050 zł."
      }
     ],
     "reason": "keyword rule"
@@ -106,7 +101,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 27,
+      "turn": 28,
       "quote": "Dostanie pan ode mnie dokument z informacjami o produkcie przed zawarciem umowy."
      }
     ],
@@ -129,8 +124,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 31,
-      "quote": "Dobrze, czyli jesteśmy umówieni: w niedzielę o 15:30 dzwonię z odpowiedzią na"
+      "turn": 32,
+      "quote": "Zatem ustalmy: przemyśli pan ofertę, a ja zadzwonię jutro o 15:30. Wtedy"
      }
     ],
     "reason": "keyword rule"
@@ -139,21 +134,21 @@
   "objections": [
    {
     "type": "no_phone_sales",
-    "turn": 17,
-    "quote": "Ja nie kupuję ubezpieczeń przez telefon."
+    "turn": 22,
+    "quote": "Przez telefon to się nie robi, to poważna sprawa."
    },
    {
     "type": "price",
-    "turn": 23,
-    "quote": "Nie mam teraz tyle pieniędzy na takie ubezpieczenie."
+    "turn": 25,
+    "quote": "Hmm, 1 050 zł? To sporo."
    }
   ],
   "crm": {
    "product": "oc",
    "outcome": "follow_up",
-   "premium_pln": 1340,
+   "premium_pln": 1050,
    "policy_start": null,
-   "callback_at": "2026-11-29T15:30",
+   "callback_at": "2026-11-27T15:30",
    "document_channel": null,
    "next_step": ""
   },

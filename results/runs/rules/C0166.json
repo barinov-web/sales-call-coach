@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "TU Kalinowa, dzień dobry, słucham."
+      "quote": "Dzień dobry, mówi Joanna Baran, słucham?"
      }
     ],
     "reason": "keyword rule"
@@ -17,8 +17,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 24,
-      "quote": "A, i jeszcze, rozmowa jest nagrywana, tak na marginesie."
+      "turn": 2,
+      "quote": "Proszę pamiętać, że rozmowa jest nagrywana. Przejdźmy do tematu."
      }
     ],
     "reason": "keyword rule"
@@ -34,8 +34,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Żeby dobrze dobrać ochronę, zadam kilka pytań. Co dokładnie pani chce ubezpieczyć?"
+      "turn": 4,
+      "quote": "Zadam kilka pytań, żeby dopasować ofertę. Co pani chce ubezpieczyć?"
      }
     ],
     "reason": "keyword rule"
@@ -45,8 +45,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 10,
-      "quote": "Jakie ryzyka są dla pani najważniejsze w mieszkaniu?"
+      "turn": 15,
+      "quote": "Skoro najbardziej martwi panią zalanie przez sąsiada z góry, proponuję ubezpieczenie mieszkania,"
      }
     ],
     "reason": "keyword rule"
@@ -56,8 +56,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 13,
-      "quote": "Skoro martwi panią włamanie, kiedy mnie nie ma, to ubezpieczenie mieszkania jest"
+      "turn": 15,
+      "quote": "Skoro najbardziej martwi panią zalanie przez sąsiada z góry, proponuję ubezpieczenie mieszkania,"
      }
     ],
     "reason": "keyword rule"
@@ -67,8 +67,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 13,
-      "quote": "Skoro martwi panią włamanie, kiedy mnie nie ma, to ubezpieczenie mieszkania jest"
+      "turn": 17,
+      "quote": "Ta oferta, czyli ubezpieczenie mieszkania, obejmuje pożar, zalanie, kradzież z włamaniem i"
      }
     ],
     "reason": "keyword rule"
@@ -78,8 +78,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 17,
-      "quote": "Składka za ubezpieczenie mieszkania na 12 miesięcy wynosi 410 zł. Może pani"
+      "turn": 19,
+      "quote": "Przechodzę do ceny. ubezpieczenie mieszkania na okres 12 miesięcy kosztuje 840 zł."
      }
     ],
     "reason": "keyword rule"
@@ -101,8 +101,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 22,
-      "quote": "Dostanie pani ode mnie dokument z informacjami o produkcie przed zawarciem umowy."
+      "turn": 25,
+      "quote": "Przed podpisaniem dostanie pani dokumenty do wglądu."
      }
     ],
     "reason": "keyword rule"
@@ -124,8 +124,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 26,
-      "quote": "Rozumiem panią. Kiedyś jeszcze się odezwę. Do widzenia."
+      "turn": 27,
+      "quote": "Rozumiem, szkoda. W razie czego proszę do nas dzwonić. Dziękuję."
      }
     ],
     "reason": "keyword rule"
@@ -134,14 +134,14 @@
   "objections": [
    {
     "type": "price",
-    "turn": 19,
-    "quote": "Nie mam teraz tyle pieniędzy na takie ubezpieczenie."
+    "turn": 22,
+    "quote": "Dużo to kosztuje, może być taniej?"
    }
   ],
   "crm": {
    "product": "home",
    "outcome": "lost",
-   "premium_pln": 410,
+   "premium_pln": 840,
    "policy_start": null,
    "callback_at": null,
    "document_channel": null,

@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, TU Kalinowa. W czym mogę pomóc?"
+      "quote": "TU Kalinowa, dzień dobry, słucham."
      }
     ],
     "reason": "keyword rule"
@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Chciałem uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
+      "quote": "Jedna ważna rzecz na początek: ta rozmowa jest nagrywana, dla jakości naszej"
      }
     ],
     "reason": "keyword rule"
@@ -34,8 +34,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 4,
-      "quote": "Najpierw sprawdźmy, jak jest teraz. Jak wygląda pani obecna ochrona?"
+      "turn": 7,
+      "quote": "A do czego głównie pani go używa?"
      }
     ],
     "reason": "keyword rule"
@@ -51,16 +51,21 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 10,
-      "quote": "Proponuję ubezpieczenie OC."
+      "turn": 13,
+      "quote": "To ja pani zaproponuję ubezpieczenie OC."
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 7,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Ta oferta, czyli ubezpieczenie OC, obejmuje szkody wyrządzone innym osobom, zarówno w"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -71,18 +76,13 @@
    },
    {
     "id": 9,
-    "level": "0",
-    "evidence": [
-     {
-      "turn": 23,
-      "quote": "Dobrze, szanuję pani decyzję. Do końca dnia wyślę pani krótkie zestawienie warunków"
-     }
-    ],
+    "level": "2",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
     "id": 10,
-    "level": "2",
+    "level": "1",
     "evidence": [],
     "reason": "keyword rule"
    },
@@ -91,8 +91,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Chciałem uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
+      "turn": 22,
+      "quote": "Przed złożeniem podpisu pani zapozna się z kartą produktu i z OWU,"
      }
     ],
     "reason": "keyword rule"
@@ -114,8 +114,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 23,
-      "quote": "Dobrze, szanuję pani decyzję. Do końca dnia wyślę pani krótkie zestawienie warunków"
+      "turn": 24,
+      "quote": "Czyli dziękuje pani za ofertę i dziś nie zawieramy umowy. Wyślę pani"
      }
     ],
     "reason": "keyword rule"
@@ -123,9 +123,14 @@
   ],
   "objections": [
    {
+    "type": "competitor_cheaper",
+    "turn": 10,
+    "quote": "Teraz mam OC w innej firmie, kończy się w grudniu."
+   },
+   {
     "type": "already_insured",
-    "turn": 13,
-    "quote": "Mam już swoją polisę i jestem z niej zadowolona."
+    "turn": 18,
+    "quote": "Już coś mam: mam OC w innej firmie, kończy się"
    }
   ],
   "crm": {

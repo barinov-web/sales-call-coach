@@ -7,18 +7,18 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, tu Marta Zielińska. Mam dla pani propozycję ubezpieczenia. Można chwilę?"
+      "quote": "Dzień dobry, dzwonię z TU Kalinowa, to taki telefon grzecznościowy, chciałam się"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 2,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
       "turn": 2,
-      "quote": "Informuję, że rozmowa jest nagrywana, po to, żebyśmy mieli dokładny zapis tego,"
+      "quote": "Na początku ważna informacja: nagrywamy rozmowę, żeby potwierdzić ustalenia i poprawiać jakość"
      }
     ],
     "reason": "keyword rule"
@@ -29,18 +29,18 @@
     "evidence": [
      {
       "turn": 4,
-      "quote": "Mam pani kontakt, bo zostawiła pani prośbę o kontakt w formularzu na"
+      "quote": "Pozwolę sobie wyjaśnić, skąd mam pani kontakt: wypełniła pani kalkulator na naszej"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 4,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Informuję, że rozmowa jest nagrywana, po to, żebyśmy mieli dokładny zapis tego,"
+      "turn": 8,
+      "quote": "Do czego głównie pani go używa?"
      }
     ],
     "reason": "keyword rule"
@@ -51,7 +51,7 @@
     "evidence": [
      {
       "turn": 25,
-      "quote": "Rozumiem, nikt nie planuje szkody. Dlatego ubezpieczenie jest po to, żeby jedna"
+      "quote": "To uczciwa uwaga. Sprawdźmy razem, jakie ryzyko panią faktycznie dotyczy, i jeśli"
      }
     ],
     "reason": "keyword rule"
@@ -61,8 +61,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 16,
-      "quote": "Zapamiętałam, że dojeżdża pani codziennie i parkuje pod blokiem. Dlatego proponuję pakiet"
+      "turn": 18,
+      "quote": "Biorąc pod uwagę, że auto stoi w nocy na ulicy, polecam pakiet"
      }
     ],
     "reason": "keyword rule"
@@ -73,7 +73,7 @@
     "evidence": [
      {
       "turn": 18,
-      "quote": "AC chroni pani samochód, na przykład przy kolizji lub kradzieży, a OC"
+      "quote": "Biorąc pod uwagę, że auto stoi w nocy na ulicy, polecam pakiet"
      }
     ],
     "reason": "keyword rule"
@@ -83,8 +83,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 22,
-      "quote": "Cena to 3 750 zł za 12 miesięcy. Płatność jest jednorazowa, a"
+      "turn": 20,
+      "quote": "Ta oferta, czyli pakiet OC z AC, obejmuje szkody komunikacyjne, kradzież oraz"
      }
     ],
     "reason": "keyword rule"
@@ -94,15 +94,15 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 20,
-      "quote": "Jeśli nie wykupi pani tego do końca dnia, to według przepisów grozi"
+      "turn": 30,
+      "quote": "Muszę panią uprzedzić, że od stycznia i tak każdy musi mieć AC,"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 10,
-    "level": "1",
+    "level": "2",
     "evidence": [],
     "reason": "keyword rule"
    },
@@ -111,8 +111,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 30,
-      "quote": "Zanim cokolwiek zawrzemy, prześlę pani kartę produktu, czyli IPID, i OWU, czyli"
+      "turn": 32,
+      "quote": "Przed złożeniem podpisu pani zapozna się z kartą produktu i z OWU,"
      }
     ],
     "reason": "keyword rule"
@@ -134,7 +134,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 32,
+      "turn": 34,
       "quote": "Rozumiem, szkoda. W razie czego proszę do nas dzwonić. Dziękuję."
      }
     ],
@@ -143,20 +143,20 @@
   ],
   "objections": [
    {
-    "type": "competitor_cheaper",
-    "turn": 11,
-    "quote": "Teraz nie mam AC, tylko OC w innej firmie."
-   },
-   {
     "type": "dont_need_it",
     "turn": 24,
     "quote": "Ubezpieczenia to pieniądze wyrzucone w błoto."
+   },
+   {
+    "type": "competitor_cheaper",
+    "turn": 27,
+    "quote": "W porównywarce wyszło mi 3 050 zł, to taniej."
    }
   ],
   "crm": {
    "product": "oc_ac",
    "outcome": "lost",
-   "premium_pln": 3750,
+   "premium_pln": 78000,
    "policy_start": null,
    "callback_at": null,
    "document_channel": "post",

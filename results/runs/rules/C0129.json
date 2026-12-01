@@ -3,11 +3,11 @@
   "items": [
    {
     "id": 1,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, dzwoni Natalia Górska z TU Kalinowa. Chodzi o ofertę ubezpieczenia:"
+      "quote": "Dzień dobry. Nazywam się Natalia Górska i dzwonię z TU Kalinowa. Mam"
      }
     ],
     "reason": "keyword rule"
@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Jedna ważna rzecz na początek: ta rozmowa jest nagrywana, dla jakości naszej"
+      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
      }
     ],
     "reason": "keyword rule"
@@ -29,31 +29,26 @@
     "evidence": [
      {
       "turn": 4,
-      "quote": "Powód mojego telefonu jest taki: zostawił pan prośbę o kontakt w formularzu"
+      "quote": "Dzwonię, ponieważ prosił pan wczoraj na czacie na naszej stronie o telefon"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 4,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
-      "turn": 10,
-      "quote": "Co pan ma teraz, jeśli chodzi o ubezpieczenie?"
+      "turn": 2,
+      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "2",
-    "evidence": [
-     {
-      "turn": 17,
-      "quote": "Jakiego ryzyka pan chciałby się koniecznie zabezpieczyć?"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -61,8 +56,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 21,
-      "quote": "Skoro najbardziej martwi pana stłuczka z mojej winy i płacenie z własnej"
+      "turn": 4,
+      "quote": "Dzwonię, ponieważ prosił pan wczoraj na czacie na naszej stronie o telefon"
      }
     ],
     "reason": "keyword rule"
@@ -72,8 +67,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 19,
-      "quote": "Rozumiem. Z tym jest tak: OC pokrywa szkody, które wyrządzi pan innym"
+      "turn": 14,
+      "quote": "Jasne. W tym zakresie OC pokrywa szkody, które wyrządzi pan innym kierowcom"
      }
     ],
     "reason": "keyword rule"
@@ -83,8 +78,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 25,
-      "quote": "Składka wynosi 710 zł, polisa obowiązuje 12 miesięcy. Zapłata jest możliwa w"
+      "turn": 20,
+      "quote": "Koszt to 710 zł na 12 miesięcy. Ma pan do wyboru dwie"
      }
     ],
     "reason": "keyword rule"
@@ -97,7 +92,7 @@
    },
    {
     "id": 10,
-    "level": "1",
+    "level": "na",
     "evidence": [],
     "reason": "keyword rule"
    },
@@ -106,32 +101,27 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 27,
-      "quote": "Przed podpisaniem umowy dostanie pan dokument z informacjami o produkcie, czyli kartę"
+      "turn": 2,
+      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 12,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
-      "turn": 15,
-      "quote": "Odpowiem wprost. Pracuję w TU Kalinowa, to ona mi płaci. Część mojego"
+      "turn": 23,
+      "quote": "To uczciwe pytanie. Działam w imieniu TU Kalinowa jako jej agent. Moje"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 13,
-    "level": "2",
-    "evidence": [
-     {
-      "turn": 35,
-      "quote": "Czy decyduje się pan na zawarcie tej umowy?"
-     }
-    ],
+    "level": "na",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -140,26 +130,20 @@
     "evidence": [
      {
       "turn": 37,
-      "quote": "Krótko podsumuję: zawarliśmy umowę na samochód, początek ochrony 16 grudnia. Link do"
+      "quote": "Czyli mamy: ubezpieczenie OC, składka 710 zł, start 1 grudnia. Link do"
      }
     ],
     "reason": "keyword rule"
    }
   ],
-  "objections": [
-   {
-    "type": "competitor_cheaper",
-    "turn": 11,
-    "quote": "Teraz mam OC w innej firmie, kończy się w grudniu."
-   }
-  ],
+  "objections": [],
   "crm": {
    "product": "oc",
-   "outcome": "sold",
+   "outcome": "lost",
    "premium_pln": 710,
-   "policy_start": "2026-12-16",
+   "policy_start": "2026-12-01",
    "callback_at": null,
-   "document_channel": "email",
+   "document_channel": "post",
    "next_step": ""
   },
   "summary": "Keyword baseline (no language model)."

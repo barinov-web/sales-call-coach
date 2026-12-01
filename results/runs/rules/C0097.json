@@ -7,18 +7,18 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Tak, słucham?"
+      "quote": "Słucham, w czym mogę pomóc?"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 2,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
       "turn": 2,
-      "quote": "Informuję, że rozmowa jest nagrywana, po to, żebyśmy mieli dokładny zapis tego,"
+      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
      }
     ],
     "reason": "keyword rule"
@@ -35,20 +35,15 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Informuję, że rozmowa jest nagrywana, po to, żebyśmy mieli dokładny zapis tego,"
+      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 12,
-      "quote": "Jakie ryzyka są dla pani najważniejsze, jeśli chodzi o auto?"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -56,8 +51,8 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 15,
-      "quote": "Proponuję pakiet OC z AC."
+      "turn": 13,
+      "quote": "To ja pani zaproponuję pakiet OC z AC."
      }
     ],
     "reason": "keyword rule"
@@ -67,7 +62,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 16,
+      "turn": 14,
       "quote": "AC pokrywa naprawę samochodu po kolizji, a także szkody po zdarzeniach losowych"
      }
     ],
@@ -78,8 +73,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 18,
-      "quote": "To ubezpieczenie kosztuje 2 390 zł."
+      "turn": 16,
+      "quote": "Składka za pakiet OC z AC wynosi 2 310 zł."
      }
     ],
     "reason": "keyword rule"
@@ -92,14 +87,19 @@
    },
    {
     "id": 10,
-    "level": "1",
+    "level": "na",
     "evidence": [],
     "reason": "keyword rule"
    },
    {
     "id": 11,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -121,17 +121,11 @@
     "reason": "keyword rule"
    }
   ],
-  "objections": [
-   {
-    "type": "competitor_cheaper",
-    "turn": 9,
-    "quote": "Teraz nie mam AC, tylko OC w innej firmie."
-   }
-  ],
+  "objections": [],
   "crm": {
    "product": "oc_ac",
    "outcome": "lost",
-   "premium_pln": 2390,
+   "premium_pln": 2310,
    "policy_start": null,
    "callback_at": null,
    "document_channel": null,

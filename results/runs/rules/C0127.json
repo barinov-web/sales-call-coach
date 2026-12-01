@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "TU Kalinowa, dzień dobry, nazywam się Michał Kubiak. Słucham, w jakiej sprawie"
+      "quote": "TU Kalinowa, dzień dobry, z tej strony Michał Kubiak. W czym mogę"
      }
     ],
     "reason": "keyword rule"
@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Jedna ważna rzecz na początek: ta rozmowa jest nagrywana, dla jakości naszej"
+      "quote": "Na początku ważna informacja: nagrywamy rozmowę, żeby potwierdzić ustalenia i poprawiać jakość"
      }
     ],
     "reason": "keyword rule"
@@ -35,7 +35,7 @@
     "evidence": [
      {
       "turn": 5,
-      "quote": "Najpierw sprawdźmy, jak jest teraz. Co pani ma obecnie ubezpieczone?"
+      "quote": "Chciałem lepiej poznać pani sytuację. Co dokładnie będziemy ubezpieczać?"
      }
     ],
     "reason": "keyword rule"
@@ -48,19 +48,19 @@
    },
    {
     "id": 6,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Polecam pakiet OC z AC, bo to sprawdzone rozwiązanie, które wybiera wielu"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
     "id": 7,
-    "level": "2",
-    "evidence": [
-     {
-      "turn": 16,
-      "quote": "W pakiecie mamy OC, które pokrywa szkody wyrządzone innym, oraz AC, które"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -69,7 +69,7 @@
     "evidence": [
      {
       "turn": 16,
-      "quote": "W pakiecie mamy OC, które pokrywa szkody wyrządzone innym, oraz AC, które"
+      "quote": "Co dostaje pani w pakiecie? OC za cudze szkody i AC za"
      }
     ],
     "reason": "keyword rule"
@@ -82,7 +82,7 @@
    },
    {
     "id": 10,
-    "level": "1",
+    "level": "2",
     "evidence": [],
     "reason": "keyword rule"
    },
@@ -91,8 +91,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 24,
-      "quote": "Przed złożeniem podpisu pani zapozna się z kartą produktu i z OWU,"
+      "turn": 23,
+      "quote": "Przed podpisaniem umowy dostanie pani dokument z informacjami o produkcie, czyli kartę"
      }
     ],
     "reason": "keyword rule"
@@ -103,7 +103,7 @@
     "evidence": [
      {
       "turn": 12,
-      "quote": "Firma mi płaci, jak każdemu pracownikowi, ale nie wiem dokładnie, jak to"
+      "quote": "Dzwonię w imieniu firmy, a co do zarobków, to nie mam dokładnych"
      }
     ],
     "reason": "keyword rule"
@@ -123,11 +123,6 @@
   ],
   "objections": [
    {
-    "type": "competitor_cheaper",
-    "turn": 6,
-    "quote": "Obecnie nie mam AC, tylko OC w innej firmie."
-   },
-   {
     "type": "no_phone_sales",
     "turn": 20,
     "quote": "Takie rzeczy załatwiam tylko osobiście."
@@ -136,7 +131,7 @@
   "crm": {
    "product": "oc_ac",
    "outcome": "lost",
-   "premium_pln": 96000,
+   "premium_pln": 72000,
    "policy_start": null,
    "callback_at": null,
    "document_channel": "email",

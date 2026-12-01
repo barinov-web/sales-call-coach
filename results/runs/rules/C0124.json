@@ -7,18 +7,18 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, TU Kalinowa. Dzwonię w sprawie ubezpieczenia, ma pan chwilę?"
+      "quote": "Dzień dobry, dzwonię z TU Kalinowa, to taki telefon grzecznościowy, chciałam się"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 2,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
       "turn": 2,
-      "quote": "Zanim zaczniemy, informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi"
+      "quote": "Informuję, że rozmowa jest nagrywana, po to, żebyśmy mieli dokładny zapis tego,"
      }
     ],
     "reason": "keyword rule"
@@ -29,7 +29,7 @@
     "evidence": [
      {
       "turn": 4,
-      "quote": "Dzwonię, ponieważ wypełnił pan kalkulator na naszej stronie i zaznaczył zgodę na"
+      "quote": "Dzwonię, ponieważ zostawił pan prośbę o kontakt w formularzu na naszej stronie."
      }
     ],
     "reason": "keyword rule"
@@ -39,8 +39,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 8,
-      "quote": "Jak pan z niego korzysta, jak często i gdzie?"
+      "turn": 2,
+      "quote": "Informuję, że rozmowa jest nagrywana, po to, żebyśmy mieli dokładny zapis tego,"
      }
     ],
     "reason": "keyword rule"
@@ -57,7 +57,7 @@
     "evidence": [
      {
       "turn": 4,
-      "quote": "Dzwonię, ponieważ wypełnił pan kalkulator na naszej stronie i zaznaczył zgodę na"
+      "quote": "Dzwonię, ponieważ zostawił pan prośbę o kontakt w formularzu na naszej stronie."
      }
     ],
     "reason": "keyword rule"
@@ -87,7 +87,7 @@
    },
    {
     "id": 10,
-    "level": "na",
+    "level": "1",
     "evidence": [],
     "reason": "keyword rule"
    },
@@ -96,8 +96,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Zanim zaczniemy, informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi"
+      "turn": 21,
+      "quote": "Przed podpisaniem umowy dostanie pan dokument z informacjami o produkcie, czyli kartę"
      }
     ],
     "reason": "keyword rule"
@@ -126,7 +126,13 @@
     "reason": "keyword rule"
    }
   ],
-  "objections": [],
+  "objections": [
+   {
+    "type": "competitor_cheaper",
+    "turn": 7,
+    "quote": "Obecnie nie mam AC, tylko OC w innej firmie."
+   }
+  ],
   "crm": {
    "product": "oc_ac",
    "outcome": "lost",

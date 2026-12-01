@@ -1,10 +1,10 @@
 {
  "n_calls": 140,
  "summary": {
-  "item_accuracy": 81.3,
-  "kappa_mean_all": 0.787,
-  "kappa_mean_mandatory": 0.773,
-  "kappa_min_mandatory": 0.593
+  "item_accuracy": 82.0,
+  "kappa_mean_all": 0.786,
+  "kappa_mean_mandatory": 0.801,
+  "kappa_min_mandatory": 0.604
  },
  "items": [
   {
@@ -23,38 +23,36 @@
    "id": 2,
    "name": "Recording notice",
    "mandatory": true,
-   "accuracy": 95.7,
-   "kappa": 0.959,
+   "accuracy": 96.4,
+   "kappa": 0.966,
    "n_scored": 140,
    "na_agreement": 100.0,
    "confusion": {
-    "2->1": 6
+    "2->1": 5
    }
   },
   {
    "id": 3,
    "name": "Reason we may call",
    "mandatory": false,
-   "accuracy": 99.3,
-   "kappa": 0.987,
+   "accuracy": 100.0,
+   "kappa": 1.0,
    "n_scored": 91,
    "na_agreement": 100.0,
-   "confusion": {
-    "0->1": 1
-   }
+   "confusion": {}
   },
   {
    "id": 4,
    "name": "Needs analysis (APK)",
    "mandatory": true,
-   "accuracy": 67.1,
+   "accuracy": 66.4,
    "kappa": 0.711,
    "n_scored": 140,
    "na_agreement": 100.0,
    "confusion": {
-    "2->1": 19,
-    "1->0": 15,
-    "0->1": 10,
+    "2->1": 20,
+    "1->0": 16,
+    "0->1": 9,
     "1->2": 2
    }
   },
@@ -62,44 +60,43 @@
    "id": 5,
    "name": "Risks and exclusions check",
    "mandatory": false,
-   "accuracy": 68.6,
-   "kappa": 0.504,
+   "accuracy": 70.0,
+   "kappa": 0.511,
    "n_scored": 140,
    "na_agreement": 100.0,
    "confusion": {
-    "1->0": 17,
-    "1->2": 16,
-    "2->0": 10,
-    "0->1": 1
+    "1->0": 15,
+    "1->2": 14,
+    "2->0": 9,
+    "0->1": 4
    }
   },
   {
    "id": 6,
    "name": "Offer matches the needs",
    "mandatory": false,
-   "accuracy": 77.9,
-   "kappa": 0.658,
+   "accuracy": 64.3,
+   "kappa": 0.305,
    "n_scored": 140,
    "na_agreement": 100.0,
    "confusion": {
-    "1->0": 17,
-    "2->0": 9,
-    "1->2": 4,
-    "0->2": 1
+    "2->0": 30,
+    "1->0": 14,
+    "1->2": 6
    }
   },
   {
    "id": 7,
    "name": "Objective product information",
    "mandatory": true,
-   "accuracy": 80.0,
-   "kappa": 0.709,
+   "accuracy": 84.3,
+   "kappa": 0.792,
    "n_scored": 140,
    "na_agreement": 100.0,
    "confusion": {
-    "1->0": 11,
-    "2->0": 8,
-    "0->1": 8,
+    "1->0": 10,
+    "2->0": 5,
+    "0->1": 5,
     "1->2": 1
    }
   },
@@ -107,102 +104,103 @@
    "id": 8,
    "name": "Price, period and payment",
    "mandatory": false,
-   "accuracy": 96.4,
-   "kappa": 0.967,
+   "accuracy": 97.1,
+   "kappa": 0.974,
    "n_scored": 140,
    "na_agreement": 100.0,
    "confusion": {
-    "0->1": 5
+    "0->1": 4
    }
   },
   {
    "id": 9,
    "name": "No misleading statements",
    "mandatory": true,
-   "accuracy": 96.4,
-   "kappa": 0.892,
+   "accuracy": 97.1,
+   "kappa": 0.93,
    "n_scored": 140,
    "na_agreement": 100.0,
    "confusion": {
-    "2->0": 5
+    "2->0": 3,
+    "1->0": 1
    }
   },
   {
    "id": 10,
    "name": "Objection handling",
    "mandatory": false,
-   "accuracy": 70.0,
-   "kappa": 0.643,
+   "accuracy": 74.3,
+   "kappa": 0.684,
    "n_scored": 103,
-   "na_agreement": 94.3,
+   "na_agreement": 95.7,
    "confusion": {
-    "0->1": 19,
-    "2->1": 11,
-    "na->1": 8,
-    "1->2": 4
+    "0->1": 18,
+    "2->1": 12,
+    "na->1": 6
    }
   },
   {
    "id": 11,
    "name": "Documents (IPID / OWU) and how they are sent",
    "mandatory": true,
-   "accuracy": 56.4,
-   "kappa": 0.593,
+   "accuracy": 57.9,
+   "kappa": 0.604,
    "n_scored": 140,
    "na_agreement": 100.0,
    "confusion": {
-    "2->1": 53,
-    "0->1": 8
+    "2->1": 49,
+    "0->1": 10
    }
   },
   {
    "id": 12,
    "name": "Seller status and pay",
    "mandatory": false,
-   "accuracy": 92.9,
-   "kappa": 0.765,
+   "accuracy": 96.4,
+   "kappa": 0.884,
    "n_scored": 44,
    "na_agreement": 100.0,
    "confusion": {
-    "2->1": 9,
-    "0->1": 1
+    "0->1": 3,
+    "2->1": 2
    }
   },
   {
    "id": 13,
    "name": "Clear customer decision",
    "mandatory": false,
-   "accuracy": 74.3,
-   "kappa": 0.954,
-   "n_scored": 23,
-   "na_agreement": 75.0,
+   "accuracy": 75.7,
+   "kappa": 0.937,
+   "n_scored": 28,
+   "na_agreement": 77.1,
    "confusion": {
-    "2->na": 26,
-    "na->0": 8,
-    "1->na": 1,
-    "0->1": 1
+    "2->na": 21,
+    "na->0": 10,
+    "0->1": 2,
+    "1->na": 1
    }
   },
   {
    "id": 14,
    "name": "Next step and summary",
    "mandatory": false,
-   "accuracy": 77.9,
-   "kappa": 0.815,
+   "accuracy": 82.1,
+   "kappa": 0.845,
    "n_scored": 140,
    "na_agreement": 100.0,
    "confusion": {
-    "1->0": 18,
-    "2->1": 13
+    "1->0": 15,
+    "2->1": 9,
+    "0->1": 1
    }
   }
  ],
  "red_flags": {
-  "precision": 73.1,
-  "recall": 80.3,
-  "tp": 106,
-  "fp": 39,
-  "fn": 26
+  "precision": 75.5,
+  "recall": 81.8,
+  "tp": 108,
+  "fp": 35,
+  "fn": 24
  },
  "objections": {
   "precision": 87.2,
@@ -213,23 +211,23 @@
   "fn": 0
  },
  "crm": {
-  "field_accuracy": 73.6,
+  "field_accuracy": 88.9,
   "per_field": {
-   "product": 97.1,
-   "outcome": 60.0,
-   "premium_pln": 27.9,
-   "policy_start": 86.4,
-   "callback_at": 86.4,
-   "document_channel": 83.6
+   "product": 97.9,
+   "outcome": 63.6,
+   "premium_pln": 72.1,
+   "policy_start": 100.0,
+   "callback_at": 100.0,
+   "document_channel": 100.0
   },
-  "calls_all_fields_right": 11.4
+  "calls_all_fields_right": 43.6
  },
  "ranking": {
   "pairs": 6780,
-  "concordance": 94.5
+  "concordance": 95.0
  },
  "evidence": {
-  "quotes": 1242,
+  "quotes": 1239,
   "verified": 100.0
  },
  "pii": {
@@ -237,7 +235,7 @@
   "masked": 100.0
  },
  "review": {
-  "routed_to_human": 94.3
+  "routed_to_human": 75.0
  },
  "usage": {
   "cost_per_call_usd": 0.0,

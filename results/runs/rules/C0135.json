@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, nazywam się Kamil Wieczorek, jestem konsultantem w TU Kalinowa. Dzwonię"
+      "quote": "Dzień dobry, mówi Kamil Wieczorek z TU Kalinowa. Dzwonię z ofertą ubezpieczenia."
      }
     ],
     "reason": "keyword rule"
@@ -24,15 +24,20 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Dostałem pana kontakt z naszego systemu, więc zadzwoniłem."
+      "quote": "Mamy pana dane w naszym systemie, dlatego dzwonię."
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 4,
-    "level": "0",
-    "evidence": [],
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Dzień dobry, mówi Kamil Wieczorek z TU Kalinowa. Dzwonię z ofertą ubezpieczenia."
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -40,8 +45,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 9,
-      "quote": "Czego pan się obawia?"
+      "turn": 6,
+      "quote": "Co pana najbardziej niepokoi, jeśli chodzi o lokal?"
      }
     ],
     "reason": "keyword rule"
@@ -49,12 +54,7 @@
    {
     "id": 6,
     "level": "0",
-    "evidence": [
-     {
-      "turn": 12,
-      "quote": "Wspomniał pan, że martwi pana zalanie przez sąsiada z góry. Właśnie dlatego"
-     }
-    ],
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -62,7 +62,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 14,
+      "turn": 11,
       "quote": "Ochrona dotyczy lokalu i wyposażenia, na przykład gdy sąsiad zaleje mieszkanie albo"
      }
     ],
@@ -79,8 +79,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 16,
-      "quote": "Wie pan, im później, tym zwykle drożej, dlatego nie ma co zbyt"
+      "turn": 13,
+      "quote": "Takie stawki nie zawsze się utrzymują, radzę zdecydować się szybko."
      }
     ],
     "reason": "keyword rule"
@@ -102,8 +102,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 25,
-      "quote": "Firma mi płaci, jak każdemu pracownikowi, ale nie wiem dokładnie, jak to"
+      "turn": 22,
+      "quote": "Dzwonię w imieniu firmy, a co do zarobków, to nie mam dokładnych"
      }
     ],
     "reason": "keyword rule"
@@ -119,7 +119,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 27,
+      "turn": 24,
       "quote": "Dobrze, to się odezwę. Dziękuję."
      }
     ],
@@ -129,8 +129,8 @@
   "objections": [
    {
     "type": "dont_need_it",
-    "turn": 20,
-    "quote": "Nigdy nic mi się nie stało, po co mi to?"
+    "turn": 18,
+    "quote": "Nie widzę potrzeby, żeby to kupować."
    }
   ],
   "crm": {

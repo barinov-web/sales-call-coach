@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, Paweł Wróbel z TU Kalinowa. Dzwonię z krótkim badaniem opinii,"
+      "quote": "Dzień dobry, tu Paweł Wróbel. Mam dla pana propozycję ubezpieczenia. Można chwilę?"
      }
     ],
     "reason": "keyword rule"
@@ -18,20 +18,15 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Zanim zaczniemy, informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi"
+      "quote": "Jedna ważna rzecz na początek: ta rozmowa jest nagrywana, dla jakości naszej"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 3,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 16,
-      "quote": "To zależy od kilku rzeczy, najpierw założymy wniosek i wtedy system policzy."
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -42,8 +37,13 @@
    },
    {
     "id": 5,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 11,
+      "quote": "Pracuję w TU Kalinowa, ale to szczegóły. Nie musi pan się tym"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -57,7 +57,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 12,
+      "turn": 6,
       "quote": "Ta oferta, czyli ubezpieczenie OC, pokrywa koszty szkód wyrządzonych innym uczestnikom ruchu"
      }
     ],
@@ -74,7 +74,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 14,
+      "turn": 13,
       "quote": "Ceny pewnie niedługo pójdą w górę, więc lepiej nie zwlekać z decyzją."
      }
     ],
@@ -91,8 +91,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Zanim zaczniemy, informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi"
+      "turn": 14,
+      "quote": "Muszę jeszcze o czymś powiedzieć. Przed zawarciem umowy dostanie pan OWU i"
      }
     ],
     "reason": "keyword rule"
@@ -102,8 +102,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 8,
-      "quote": "Firma mi płaci, jak każdemu pracownikowi, ale nie wiem dokładnie, jak to"
+      "turn": 11,
+      "quote": "Pracuję w TU Kalinowa, ale to szczegóły. Nie musi pan się tym"
      }
     ],
     "reason": "keyword rule"
@@ -113,8 +113,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 25,
-      "quote": "Pytam wprost: czy zgadza się pan na zawarcie ubezpieczenia na tych warunkach?"
+      "turn": 20,
+      "quote": "Czy podejmuje pan decyzję o zakupie tego ubezpieczenia?"
      }
     ],
     "reason": "keyword rule"
@@ -124,8 +124,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 27,
-      "quote": "Krótko podsumuję: zawarliśmy umowę na samochód, początek ochrony 14 grudnia. Link do"
+      "turn": 22,
+      "quote": "Krótko podsumuję: zawarliśmy umowę na samochód, początek ochrony 12 grudnia. Link do"
      }
     ],
     "reason": "keyword rule"
@@ -136,7 +136,7 @@
    "product": "oc",
    "outcome": "sold",
    "premium_pln": null,
-   "policy_start": "2026-12-14",
+   "policy_start": "2026-12-12",
    "callback_at": null,
    "document_channel": "post",
    "next_step": ""

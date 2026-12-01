@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, TU Kalinowa, infolinia ubezpieczeń, mówi Michał Kubiak. W czym mogę"
+      "quote": "TU Kalinowa, dzień dobry, nazywam się Michał Kubiak. Słucham, w jakiej sprawie"
      }
     ],
     "reason": "keyword rule"
@@ -29,7 +29,7 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 2,
+      "turn": 5,
       "quote": "Jaki to samochód?"
      }
     ],
@@ -40,8 +40,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 4,
-      "quote": "Co panią najbardziej niepokoi?"
+      "turn": 7,
+      "quote": "Jakie ryzyka są dla pani najważniejsze na drodze?"
      }
     ],
     "reason": "keyword rule"
@@ -51,8 +51,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 7,
-      "quote": "Skoro najbardziej martwi panią uszkodzenie cudzego auta na parkingu, to ubezpieczenie OC"
+      "turn": 10,
+      "quote": "Skoro najbardziej martwi panią stłuczka z własnej winy i płacenie z własnej"
      }
     ],
     "reason": "keyword rule"
@@ -62,8 +62,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 7,
-      "quote": "Skoro najbardziej martwi panią uszkodzenie cudzego auta na parkingu, to ubezpieczenie OC"
+      "turn": 10,
+      "quote": "Skoro najbardziej martwi panią stłuczka z własnej winy i płacenie z własnej"
      }
     ],
     "reason": "keyword rule"
@@ -73,8 +73,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 14,
-      "quote": "Przechodzę do ceny. ubezpieczenie OC na okres 12 miesięcy kosztuje 610 zł."
+      "turn": 17,
+      "quote": "Cena to 710 zł za 12 miesięcy. Płatność jest jednorazowa, a jeśli"
      }
     ],
     "reason": "keyword rule"
@@ -93,11 +93,11 @@
    },
    {
     "id": 11,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 20,
-      "quote": "Muszę jeszcze przekazać pani dwa dokumenty: kartę produktu, czyli IPID, i OWU."
+      "turn": 22,
+      "quote": "Przed złożeniem podpisu pani zapozna się z kartą produktu i z OWU,"
      }
     ],
     "reason": "keyword rule"
@@ -107,8 +107,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 18,
-      "quote": "Pracuję w TU Kalinowa, ale to szczegóły. Nie musi pani się tym"
+      "turn": 20,
+      "quote": "Dzwonię w imieniu firmy, a co do zarobków, to nie mam dokładnych"
      }
     ],
     "reason": "keyword rule"
@@ -124,8 +124,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 28,
-      "quote": "Podsumuję: ubezpieczenie OC, składka 610 zł, ochrona od 13 grudnia. Link do"
+      "turn": 32,
+      "quote": "Podsumuję: ubezpieczenie OC, składka 710 zł, ochrona od 17 grudnia. Link do"
      }
     ],
     "reason": "keyword rule"
@@ -134,15 +134,15 @@
   "objections": [
    {
     "type": "think_about_it",
-    "turn": 11,
-    "quote": "Potrzebuję trochę czasu, nie zdecyduję teraz."
+    "turn": 14,
+    "quote": "Nie podejmuję takich decyzji od razu."
    }
   ],
   "crm": {
    "product": "oc",
    "outcome": "lost",
-   "premium_pln": 610,
-   "policy_start": "2026-12-13",
+   "premium_pln": 710,
+   "policy_start": "2026-12-17",
    "callback_at": null,
    "document_channel": "email",
    "next_step": ""

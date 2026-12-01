@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, nazywam się Karolina Mazur, jestem konsultantem w TU Kalinowa. Dzwonię"
+      "quote": "Dzień dobry, mówi Karolina Mazur z TU Kalinowa. Dzwonię z ofertą ubezpieczenia."
      }
     ],
     "reason": "keyword rule"
@@ -29,7 +29,7 @@
     "evidence": [
      {
       "turn": 4,
-      "quote": "Mamy pani numer w systemie."
+      "quote": "Dostałam pani kontakt z naszego systemu, więc zadzwoniłam."
      }
     ],
     "reason": "keyword rule"
@@ -39,8 +39,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 6,
-      "quote": "Chciałam lepiej poznać pani sytuację. Co dokładnie będziemy ubezpieczać?"
+      "turn": 0,
+      "quote": "Dzień dobry, mówi Karolina Mazur z TU Kalinowa. Dzwonię z ofertą ubezpieczenia."
      }
     ],
     "reason": "keyword rule"
@@ -53,11 +53,11 @@
    },
    {
     "id": 6,
-    "level": "2",
+    "level": "0",
     "evidence": [
      {
-      "turn": 19,
-      "quote": "Biorąc pod uwagę, że robi pani duże przebiegi służbowo, polecam ubezpieczenie OC."
+      "turn": 21,
+      "quote": "Mówiła pani, że dojeżdża pani codziennie do pracy. Dlatego proponuję ubezpieczenie OC:"
      }
     ],
     "reason": "keyword rule"
@@ -67,7 +67,7 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 17,
+      "turn": 19,
       "quote": "Jasne. W tym zakresie szkody w cudzym aucie, także na parkingu, pokrywa"
      }
     ],
@@ -78,8 +78,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 23,
-      "quote": "Podam pani konkrety. Za 12 miesięcy ochrony zapłaci pani 1 180 zł."
+      "turn": 29,
+      "quote": "Podam pani konkrety. Za 12 miesięcy ochrony zapłaci pani 780 zł."
      }
     ],
     "reason": "keyword rule"
@@ -92,7 +92,7 @@
    },
    {
     "id": 10,
-    "level": "1",
+    "level": "2",
     "evidence": [],
     "reason": "keyword rule"
    },
@@ -112,7 +112,7 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 13,
+      "turn": 15,
       "quote": "Jasne. Reprezentuję TU Kalinowa, jestem jej pracownikiem. Wynagrodzenie dostaję od firmy, a"
      }
     ],
@@ -129,8 +129,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 27,
-      "quote": "Rozumiem, dobrze, że ma pani już ochronę. Nie chcę nic zmieniać na"
+      "turn": 32,
+      "quote": "No trudno, jakby pani zmieniła zdanie, to jesteśmy. Dziękuję."
      }
     ],
     "reason": "keyword rule"
@@ -138,20 +138,15 @@
   ],
   "objections": [
    {
-    "type": "competitor_cheaper",
-    "turn": 11,
-    "quote": "Teraz mam OC w innej firmie, kończy się w grudniu."
-   },
-   {
     "type": "already_insured",
-    "turn": 26,
-    "quote": "Mam już swoją polisę i jestem z niej zadowolona."
+    "turn": 25,
+    "quote": "Mam już ubezpieczenie, nie szukam nowego."
    }
   ],
   "crm": {
    "product": "oc",
    "outcome": "lost",
-   "premium_pln": 1180,
+   "premium_pln": 780,
    "policy_start": null,
    "callback_at": null,
    "document_channel": null,

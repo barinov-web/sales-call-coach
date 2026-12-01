@@ -28,7 +28,7 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 4,
+      "turn": 5,
       "quote": "Jeśli pan się zastanawia, skąd ten telefon: prosił pan wczoraj na czacie"
      }
     ],
@@ -45,7 +45,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 6,
+      "turn": 7,
       "quote": "Czego pan się obawia?"
      }
     ],
@@ -53,13 +53,8 @@
    },
    {
     "id": 6,
-    "level": "2",
-    "evidence": [
-     {
-      "turn": 9,
-      "quote": "Skoro martwi pana stłuczka z mojej winy, to warto wziąć pakiet z"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -67,8 +62,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 12,
-      "quote": "Ta oferta, czyli pakiet OC z AC, obejmuje szkody wyrządzone innym oraz"
+      "turn": 10,
+      "quote": "Wspomniał pan, co pana martwi: stłuczka z własnej winy. Dlatego pakiet OC"
      }
     ],
     "reason": "keyword rule"
@@ -78,8 +73,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 15,
-      "quote": "Rozumiem, że to wydatek, który trudno uzasadnić, dopóki nic się nie dzieje."
+      "turn": 14,
+      "quote": "Składka za pakiet OC z AC wynosi 2 900 zł."
      }
     ],
     "reason": "keyword rule"
@@ -98,11 +93,11 @@
    },
    {
     "id": 11,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
       "turn": 19,
-      "quote": "Dokumenty trafią do pana jeszcze przed decyzją: karta produktu i ogólne warunki"
+      "quote": "Przed podpisaniem umowy dostanie pan dokument z informacjami o produkcie, czyli kartę"
      }
     ],
     "reason": "keyword rule"
@@ -129,14 +124,14 @@
   "objections": [
    {
     "type": "dont_need_it",
-    "turn": 14,
-    "quote": "Ubezpieczenia to pieniądze wyrzucone w błoto."
+    "turn": 16,
+    "quote": "Nie widzę potrzeby, żeby to kupować."
    }
   ],
   "crm": {
    "product": "oc_ac",
    "outcome": "lost",
-   "premium_pln": 2240,
+   "premium_pln": 2900,
    "policy_start": null,
    "callback_at": null,
    "document_channel": "post",

@@ -14,11 +14,11 @@
    },
    {
     "id": 2,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
       "turn": 2,
-      "quote": "Informuję, że rozmowa jest nagrywana, po to, żebyśmy mieli dokładny zapis tego,"
+      "quote": "Jedna ważna rzecz na początek: ta rozmowa jest nagrywana, dla jakości naszej"
      }
     ],
     "reason": "keyword rule"
@@ -28,19 +28,19 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 4,
-      "quote": "Dzwonię, ponieważ wypełnił pan kalkulator na naszej stronie i zaznaczył zgodę na"
+      "turn": 5,
+      "quote": "Powód mojego telefonu jest taki: wypełnił pan kalkulator na naszej stronie i"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 4,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Informuję, że rozmowa jest nagrywana, po to, żebyśmy mieli dokładny zapis tego,"
+      "turn": 9,
+      "quote": "Jak pan z niego korzysta, jak często i gdzie?"
      }
     ],
     "reason": "keyword rule"
@@ -53,11 +53,11 @@
    },
    {
     "id": 6,
-    "level": "2",
+    "level": "0",
     "evidence": [
      {
-      "turn": 4,
-      "quote": "Dzwonię, ponieważ wypełnił pan kalkulator na naszej stronie i zaznaczył zgodę na"
+      "turn": 13,
+      "quote": "Mówił pan, że auto stoi w nocy na ulicy. Dlatego proponuję pakiet"
      }
     ],
     "reason": "keyword rule"
@@ -67,8 +67,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 14,
-      "quote": "Skoro dojeżdża pan codziennie i parkuje pod blokiem, to pakiet z AC"
+      "turn": 13,
+      "quote": "Mówił pan, że auto stoi w nocy na ulicy. Dlatego proponuję pakiet"
      }
     ],
     "reason": "keyword rule"
@@ -78,8 +78,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 16,
-      "quote": "W pakiecie mamy OC, które pokrywa szkody wyrządzone innym, oraz AC, które"
+      "turn": 21,
+      "quote": "Koszt to 3 640 zł na 12 miesięcy. Ma pan do wyboru"
      }
     ],
     "reason": "keyword rule"
@@ -92,7 +92,7 @@
    },
    {
     "id": 10,
-    "level": "1",
+    "level": "2",
     "evidence": [],
     "reason": "keyword rule"
    },
@@ -101,8 +101,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 25,
-      "quote": "Przed złożeniem podpisu pan zapozna się z kartą produktu i z OWU,"
+      "turn": 23,
+      "quote": "Muszę jeszcze o czymś powiedzieć. Przed zawarciem umowy dostanie pan OWU i"
      }
     ],
     "reason": "keyword rule"
@@ -124,8 +124,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 37,
-      "quote": "Czyli mamy: pakiet OC z AC, składka 2 630 zł, start 8"
+      "turn": 31,
+      "quote": "Czyli mamy: pakiet OC z AC, składka 3 640 zł, start 5"
      }
     ],
     "reason": "keyword rule"
@@ -133,21 +133,16 @@
   ],
   "objections": [
    {
-    "type": "competitor_cheaper",
-    "turn": 11,
-    "quote": "Teraz nie mam AC, tylko OC w innej firmie."
-   },
-   {
     "type": "no_phone_sales",
-    "turn": 21,
-    "quote": "Takie rzeczy załatwiam tylko osobiście."
+    "turn": 17,
+    "quote": "Wolę załatwić to w oddziale."
    }
   ],
   "crm": {
    "product": "oc_ac",
    "outcome": "lost",
-   "premium_pln": 30000,
-   "policy_start": "2026-12-08",
+   "premium_pln": 3640,
+   "policy_start": "2026-12-05",
    "callback_at": null,
    "document_channel": "post",
    "next_step": ""

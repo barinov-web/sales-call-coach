@@ -26,8 +26,13 @@
    },
    {
     "id": 4,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 5,
+      "quote": "Jaki to metraż?"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -42,7 +47,7 @@
     "evidence": [
      {
       "turn": 10,
-      "quote": "To nasz najpopularniejszy produkt dla właścicieli mieszkań."
+      "quote": "Polecam ubezpieczenie mieszkania, bo to sprawdzone rozwiązanie, które wybiera wielu klientów."
      }
     ],
     "reason": "keyword rule"
@@ -53,7 +58,7 @@
     "evidence": [
      {
       "turn": 12,
-      "quote": "Ta oferta, czyli ubezpieczenie mieszkania, chroni mienie i lokal przed typowymi zdarzeniami"
+      "quote": "Ochrona dotyczy lokalu i wyposażenia, w razie pożaru, zalania czy włamania. Trzeba"
      }
     ],
     "reason": "keyword rule"
@@ -63,8 +68,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 12,
-      "quote": "Ta oferta, czyli ubezpieczenie mieszkania, chroni mienie i lokal przed typowymi zdarzeniami"
+      "turn": 14,
+      "quote": "Podam panu konkrety. Za 12 miesięcy ochrony zapłaci pan 930 zł."
      }
     ],
     "reason": "keyword rule"
@@ -74,7 +79,7 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 19,
+      "turn": 20,
       "quote": "Ta oferta wygasa dziś o północy, potem nie da się jej już"
      }
     ],
@@ -91,8 +96,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 21,
-      "quote": "Przed podpisaniem dostanie pan dokumenty do wglądu."
+      "turn": 26,
+      "quote": "Po zawarciu umowy wyślę panu wszystkie dokumenty."
      }
     ],
     "reason": "keyword rule"
@@ -102,7 +107,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 17,
+      "turn": 18,
       "quote": "Nie mogę o tym mówić. Wróćmy do rozmowy o polisie."
      }
     ],
@@ -113,21 +118,16 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 27,
-      "quote": "Czy zdecydował się pan na zawarcie tej umowy?"
+      "turn": 24,
+      "quote": "Czy decyduje się pan na zawarcie tej umowy?"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 14,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 29,
-      "quote": "Super, polisa założona, jeszcze się odezwę w razie czego. Dziękuję."
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    }
   ],
@@ -135,7 +135,7 @@
   "crm": {
    "product": "home",
    "outcome": "sold",
-   "premium_pln": 190000,
+   "premium_pln": 930,
    "policy_start": null,
    "callback_at": null,
    "document_channel": null,

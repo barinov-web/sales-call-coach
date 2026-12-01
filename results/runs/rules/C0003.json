@@ -52,20 +52,15 @@
     "evidence": [
      {
       "turn": 11,
-      "quote": "Skoro martwi panią pożar od starej instalacji, to ubezpieczenie mieszkania jest dobrym"
+      "quote": "Skoro najbardziej martwi panią pożar od starej instalacji, proponuję ubezpieczenie mieszkania, bo"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 7,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 11,
-      "quote": "Skoro martwi panią pożar od starej instalacji, to ubezpieczenie mieszkania jest dobrym"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {

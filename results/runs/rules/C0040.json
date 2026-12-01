@@ -46,7 +46,7 @@
     "evidence": [
      {
       "turn": 11,
-      "quote": "Wspomniała pani, że martwi panią zalanie przez sąsiada z góry. Właśnie dlatego"
+      "quote": "Wspomniała pani, co panią martwi: zalanie przez sąsiada z góry. Dlatego ubezpieczenie"
      }
     ],
     "reason": "keyword rule"
@@ -54,12 +54,7 @@
    {
     "id": 6,
     "level": "0",
-    "evidence": [
-     {
-      "turn": 11,
-      "quote": "Wspomniała pani, że martwi panią zalanie przez sąsiada z góry. Właśnie dlatego"
-     }
-    ],
+    "evidence": [],
     "reason": "keyword rule"
    },
    {

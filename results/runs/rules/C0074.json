@@ -64,13 +64,8 @@
    },
    {
     "id": 7,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 21,
-      "quote": "Podsumuję: nie decyduje się pan dzisiaj na ubezpieczenie OC, zostaje pan przy"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -125,7 +120,7 @@
     "evidence": [
      {
       "turn": 21,
-      "quote": "Podsumuję: nie decyduje się pan dzisiaj na ubezpieczenie OC, zostaje pan przy"
+      "quote": "Podsumuję: nie decyduje się pan dzisiaj na ubezpieczenie OC. Wyślę panu jeszcze"
      }
     ],
     "reason": "keyword rule"

@@ -52,7 +52,7 @@
     "evidence": [
      {
       "turn": 5,
-      "quote": "Skoro martwi pana zalanie przez sąsiada z góry, to ubezpieczenie mieszkania jest"
+      "quote": "Skoro najbardziej martwi pana zalanie przez sąsiada z góry, proponuję ubezpieczenie mieszkania,"
      }
     ],
     "reason": "keyword rule"
@@ -62,8 +62,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 5,
-      "quote": "Skoro martwi pana zalanie przez sąsiada z góry, to ubezpieczenie mieszkania jest"
+      "turn": 7,
+      "quote": "Pokrywamy szkody takie jak zalanie, pożar czy wandalizm, do sumy 190 000"
      }
     ],
     "reason": "keyword rule"

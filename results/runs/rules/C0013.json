@@ -41,20 +41,15 @@
     "evidence": [
      {
       "turn": 13,
-      "quote": "Skoro najbardziej martwi pana stłuczka z mojej winy i płacenie z własnej"
+      "quote": "Wspomniał pan, co pana martwi: stłuczka z własnej winy i płacenie z"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 6,
-    "level": "2",
-    "evidence": [
-     {
-      "turn": 13,
-      "quote": "Skoro najbardziej martwi pana stłuczka z mojej winy i płacenie z własnej"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -116,8 +111,13 @@
    },
    {
     "id": 14,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 24,
+      "quote": "Umowę można też zawrzeć online albo w oddziale, a dziś tylko przedstawię"
+     }
+    ],
     "reason": "keyword rule"
    }
   ],

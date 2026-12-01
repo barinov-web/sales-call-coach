@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Jedna ważna rzecz na początek: ta rozmowa jest nagrywana, dla jakości naszej"
+      "quote": "Na początku ważna informacja: nagrywamy rozmowę, żeby potwierdzić ustalenia i poprawiać jakość"
      }
     ],
     "reason": "keyword rule"
@@ -28,8 +28,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 5,
-      "quote": "Mam pani kontakt, bo zostawiła pani prośbę o kontakt w formularzu na"
+      "turn": 4,
+      "quote": "Mam pani kontakt, bo wypełniła pani kalkulator na naszej stronie i zaznaczyła"
      }
     ],
     "reason": "keyword rule"
@@ -39,8 +39,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 7,
-      "quote": "Żeby dobrze dobrać ochronę, zadam kilka pytań. Co dokładnie pani chce ubezpieczyć?"
+      "turn": 8,
+      "quote": "W jaki sposób pani z niego korzysta, jak często tam pani bywa?"
      }
     ],
     "reason": "keyword rule"
@@ -50,19 +50,19 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 15,
-      "quote": "Czego pani się obawia?"
+      "turn": 13,
+      "quote": "Co panią najbardziej niepokoi, jeśli chodzi o lokal?"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 6,
-    "level": "2",
+    "level": "0",
     "evidence": [
      {
-      "turn": 18,
-      "quote": "Z tego, co pani powiedziała, wynika, że mieszka pani na parterze w"
+      "turn": 16,
+      "quote": "Mówiła pani, że pracuje pani z domu i ma tam sporo sprzętu."
      }
     ],
     "reason": "keyword rule"
@@ -72,7 +72,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 20,
+      "turn": 18,
       "quote": "Ta oferta, czyli ubezpieczenie mieszkania, obejmuje pożar, zalanie, kradzież z włamaniem i"
      }
     ],
@@ -84,7 +84,7 @@
     "evidence": [
      {
       "turn": 22,
-      "quote": "Składka za ubezpieczenie mieszkania na 12 miesięcy wynosi 480 zł. Może pani"
+      "quote": "Koszt to 640 zł na 12 miesięcy. Ma pani do wyboru dwie"
      }
     ],
     "reason": "keyword rule"
@@ -94,8 +94,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 30,
-      "quote": "Takie stawki nie zawsze się utrzymują, radzę zdecydować się szybko."
+      "turn": 20,
+      "quote": "Ta stawka może się niedługo zmienić, tak to zwykle bywa, więc nie"
      }
     ],
     "reason": "keyword rule"
@@ -111,8 +111,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 18,
-      "quote": "Z tego, co pani powiedziała, wynika, że mieszka pani na parterze w"
+      "turn": 38,
+      "quote": "Po zawarciu umowy wyślę pani wszystkie dokumenty."
      }
     ],
     "reason": "keyword rule"
@@ -125,14 +125,24 @@
    },
    {
     "id": 13,
-    "level": "na",
-    "evidence": [],
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 36,
+      "quote": "Czy podejmuje pani decyzję o zakupie tego ubezpieczenia?"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
     "id": 14,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 40,
+      "quote": "Super, polisa założona, jeszcze się odezwę w razie czego. Dziękuję."
+     }
+    ],
     "reason": "keyword rule"
    }
   ],
@@ -140,18 +150,18 @@
    {
     "type": "competitor_cheaper",
     "turn": 24,
-    "quote": "Znajomy ma ubezpieczenie za 370 zł, nie rozumiem, czemu wy"
+    "quote": "W innej firmie dostałam ofertę za 500 zł."
    },
    {
     "type": "price",
-    "turn": 27,
-    "quote": "Dużo to kosztuje, może być taniej?"
+    "turn": 28,
+    "quote": "Cena mi nie odpowiada, szczerze mówiąc."
    }
   ],
   "crm": {
    "product": "home",
-   "outcome": "lost",
-   "premium_pln": 480,
+   "outcome": "sold",
+   "premium_pln": 640,
    "policy_start": null,
    "callback_at": null,
    "document_channel": null,

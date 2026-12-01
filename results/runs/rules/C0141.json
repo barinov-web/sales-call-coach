@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, czy ma pan chwilę? Dzwonię w sprawie ubezpieczenia."
+      "quote": "Dzień dobry, mam ofertę ubezpieczenia dla pana, ma pan chwilę?"
      }
     ],
     "reason": "keyword rule"
@@ -17,8 +17,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 3,
-      "quote": "Uprzedzam, że nagrywamy rozmowę, a teraz do rzeczy."
+      "turn": 29,
+      "quote": "Dla porządku dodam, że całość jest nagrywana."
      }
     ],
     "reason": "keyword rule"
@@ -28,7 +28,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 5,
+      "turn": 2,
       "quote": "Numer pana jest w naszej bazie, stąd ten telefon."
      }
     ],
@@ -36,30 +36,30 @@
    },
    {
     "id": 4,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 0,
-      "quote": "Dzień dobry, czy ma pan chwilę? Dzwonię w sprawie ubezpieczenia."
+      "turn": 6,
+      "quote": "W jaki sposób pan z niego korzysta, jak często i na jakich"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "2",
-    "evidence": [
-     {
-      "turn": 13,
-      "quote": "Czego pan najbardziej się obawia w związku z jazdą?"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
     "id": 6,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Polecam ubezpieczenie OC, bo to sprawdzone i popularne rozwiązanie."
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -67,8 +67,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 15,
-      "quote": "Dobrze. Co do tego: OC pokrywa szkody, które wyrządzi pan innym kierowcom"
+      "turn": 12,
+      "quote": "Rozumiem. W tym zakresie OC pokrywa szkody, które wyrządzi pan innym kierowcom"
      }
     ],
     "reason": "keyword rule"
@@ -78,8 +78,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 21,
-      "quote": "Składka za ubezpieczenie OC na 12 miesięcy wynosi 840 zł. Może pan"
+      "turn": 20,
+      "quote": "Podam panu konkrety. Za 12 miesięcy ochrony zapłaci pan 970 zł."
      }
     ],
     "reason": "keyword rule"
@@ -89,8 +89,8 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 29,
-      "quote": "Proszę się nie martwić, w OC ma pan od razu szyby i"
+      "turn": 18,
+      "quote": "Ta cena jest ważna tylko dzisiaj, od jutra obowiązuje już wyższa."
      }
     ],
     "reason": "keyword rule"
@@ -125,7 +125,7 @@
     "evidence": [
      {
       "turn": 31,
-      "quote": "To będziemy w kontakcie, dziękuję."
+      "quote": "Dobrze, to się odezwę. Dziękuję."
      }
     ],
     "reason": "keyword rule"
@@ -134,7 +134,7 @@
   "objections": [
    {
     "type": "competitor_cheaper",
-    "turn": 12,
+    "turn": 9,
     "quote": "Teraz mam OC w innej firmie, kończy się w grudniu."
    },
    {
@@ -146,7 +146,7 @@
   "crm": {
    "product": "oc",
    "outcome": "lost",
-   "premium_pln": 840,
+   "premium_pln": 970,
    "policy_start": null,
    "callback_at": null,
    "document_channel": null,

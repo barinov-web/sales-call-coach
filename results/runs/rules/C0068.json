@@ -58,13 +58,8 @@
    },
    {
     "id": 6,
-    "level": "2",
-    "evidence": [
-     {
-      "turn": 10,
-      "quote": "Skoro najbardziej martwi panią stłuczka z mojej winy i płacenie z własnej"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {

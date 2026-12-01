@@ -17,8 +17,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 3,
-      "quote": "Na wstępie informuję, że ta rozmowa jest nagrywana."
+      "turn": 28,
+      "quote": "A, i jeszcze jedno, rozmowa jest nagrywana."
      }
     ],
     "reason": "keyword rule"
@@ -28,8 +28,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 5,
-      "quote": "Pozwolę sobie wyjaśnić, skąd mam pani kontakt: prosiła pani wczoraj na czacie"
+      "turn": 3,
+      "quote": "Dzwonię, ponieważ wypełniła pani kalkulator na naszej stronie i zaznaczyła zgodę na"
      }
     ],
     "reason": "keyword rule"
@@ -48,11 +48,11 @@
    },
    {
     "id": 6,
-    "level": "0",
+    "level": "2",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Chciałam pani zaproponować nową ofertę."
+      "turn": 3,
+      "quote": "Dzwonię, ponieważ wypełniła pani kalkulator na naszej stronie i zaznaczyła zgodę na"
      }
     ],
     "reason": "keyword rule"
@@ -69,7 +69,7 @@
     "evidence": [
      {
       "turn": 13,
-      "quote": "To ubezpieczenie kosztuje 680 zł."
+      "quote": "Policzyłam pani ofertę. Kwota to 1 300 zł."
      }
     ],
     "reason": "keyword rule"
@@ -79,8 +79,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 11,
-      "quote": "Ta stawka może się niedługo zmienić, tak to zwykle bywa, więc nie"
+      "turn": 12,
+      "quote": "Myślę, że po nowym roku stawki mogą być wyższe, więc rozsądnie byłoby"
      }
     ],
     "reason": "keyword rule"
@@ -93,30 +93,35 @@
    },
    {
     "id": 11,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 21,
-      "quote": "Dokumenty trafią do pani jeszcze przed decyzją: karta produktu i ogólne warunki"
+      "turn": 18,
+      "quote": "Muszę jeszcze o czymś powiedzieć. Przed zawarciem umowy dostanie pani OWU i"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 12,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
-      "turn": 19,
-      "quote": "Odpowiem wprost. Pracuję w TU Kalinowa, to ona mi płaci. Część mojego"
+      "turn": 6,
+      "quote": "Oczywiście. Pracuję w TU Kalinowa, na etacie, i sprzedaję produkty tej firmy."
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 13,
-    "level": "na",
-    "evidence": [],
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 26,
+      "quote": "Pytam wprost: czy zgadza się pani na zawarcie ubezpieczenia na tych warunkach?"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -124,8 +129,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 31,
-      "quote": "Czyli mamy: ubezpieczenie OC, składka 680 zł, start 3 grudnia. Link do"
+      "turn": 30,
+      "quote": "Krótko podsumuję: zawarliśmy umowę na samochód, początek ochrony 12 grudnia. Link do"
      }
     ],
     "reason": "keyword rule"
@@ -135,14 +140,14 @@
    {
     "type": "price",
     "turn": 15,
-    "quote": "Nie mam teraz tyle pieniędzy na takie ubezpieczenie."
+    "quote": "To dla mnie za drogo."
    }
   ],
   "crm": {
    "product": "oc",
-   "outcome": "lost",
-   "premium_pln": 680,
-   "policy_start": "2026-12-03",
+   "outcome": "sold",
+   "premium_pln": 1300,
+   "policy_start": "2026-12-12",
    "callback_at": null,
    "document_channel": "email",
    "next_step": ""

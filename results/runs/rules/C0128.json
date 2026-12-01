@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, Michał Kubiak z TU Kalinowa, dzwonię w sprawie ubezpieczenia. Czy"
+      "quote": "Dzień dobry. Nazywam się Michał Kubiak i dzwonię z TU Kalinowa. Mam"
      }
     ],
     "reason": "keyword rule"
@@ -17,8 +17,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 30,
-      "quote": "Zapomniałem powiedzieć, że ta rozmowa jest nagrywana."
+      "turn": 35,
+      "quote": "Dla porządku dodam, że całość jest nagrywana."
      }
     ],
     "reason": "keyword rule"
@@ -51,7 +51,7 @@
     "evidence": [
      {
       "turn": 10,
-      "quote": "Czego pani się obawia?"
+      "quote": "Jakie ryzyka są dla pani najważniejsze, jeśli chodzi o auto?"
      }
     ],
     "reason": "keyword rule"
@@ -62,7 +62,7 @@
     "evidence": [
      {
       "turn": 13,
-      "quote": "To nasz najpopularniejszy pakiet."
+      "quote": "To nasza najlepsza propozycja dla kierowców."
      }
     ],
     "reason": "keyword rule"
@@ -87,7 +87,7 @@
    },
    {
     "id": 10,
-    "level": "2",
+    "level": "1",
     "evidence": [],
     "reason": "keyword rule"
    },
@@ -96,8 +96,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 28,
-      "quote": "Dokumenty, w tym OWU, wyślę po zawarciu umowy."
+      "turn": 25,
+      "quote": "Przed zawarciem umowy pani dostanie ogólne warunki ubezpieczenia, żeby je przejrzeć."
      }
     ],
     "reason": "keyword rule"
@@ -123,13 +123,18 @@
   ],
   "objections": [
    {
+    "type": "competitor_cheaper",
+    "turn": 9,
+    "quote": "Teraz nie mam AC, tylko OC w innej firmie."
+   },
+   {
     "type": "think_about_it",
-    "turn": 19,
-    "quote": "Muszę to jeszcze przemyśleć."
+    "turn": 21,
+    "quote": "Nie podejmuję takich decyzji od razu."
    }
   ],
   "crm": {
-   "product": "oc",
+   "product": "oc_ac",
    "outcome": "lost",
    "premium_pln": null,
    "policy_start": null,

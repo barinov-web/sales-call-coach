@@ -47,8 +47,13 @@
    },
    {
     "id": 5,
-    "level": "0",
-    "evidence": [],
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "Skoro najbardziej martwi panią stłuczka z własnej winy i płacenie z własnej"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -57,7 +62,7 @@
     "evidence": [
      {
       "turn": 18,
-      "quote": "Z tego, co pani powiedziała, wynika, że robi pani duże przebiegi służbowo."
+      "quote": "Skoro najbardziej martwi panią stłuczka z własnej winy i płacenie z własnej"
      }
     ],
     "reason": "keyword rule"

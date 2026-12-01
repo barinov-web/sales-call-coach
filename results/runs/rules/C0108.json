@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, w TU Kalinowa mówi Natalia Górska, dział sprzedaży ubezpieczeń. W"
+      "quote": "TU Kalinowa, dzień dobry, nazywam się Natalia Górska. Słucham, w jakiej sprawie"
      }
     ],
     "reason": "keyword rule"
@@ -34,8 +34,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 6,
-      "quote": "Do czego głównie pani go używa?"
+      "turn": 8,
+      "quote": "Co pani ma teraz, jeśli chodzi o ubezpieczenie?"
      }
     ],
     "reason": "keyword rule"
@@ -53,13 +53,8 @@
    },
    {
     "id": 6,
-    "level": "2",
-    "evidence": [
-     {
-      "turn": 15,
-      "quote": "Biorąc pod uwagę, że dojeżdża pani codziennie i parkuje pod blokiem, polecam"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -67,8 +62,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 15,
-      "quote": "Biorąc pod uwagę, że dojeżdża pani codziennie i parkuje pod blokiem, polecam"
+      "turn": 17,
+      "quote": "Pakiet obejmuje odpowiedzialność wobec innych i szkody w pani samochodzie. Udział własny"
      }
     ],
     "reason": "keyword rule"
@@ -89,8 +84,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 22,
-      "quote": "Ta stawka może się niedługo zmienić, tak to zwykle bywa, więc nie"
+      "turn": 21,
+      "quote": "Ceny pewnie niedługo pójdą w górę, więc lepiej nie zwlekać z decyzją."
      }
     ],
     "reason": "keyword rule"
@@ -103,11 +98,11 @@
    },
    {
     "id": 11,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 24,
-      "quote": "Dokumenty trafią do pani jeszcze przed decyzją: karta produktu i ogólne warunki"
+      "turn": 22,
+      "quote": "Przed złożeniem podpisu pani zapozna się z kartą produktu i z OWU,"
      }
     ],
     "reason": "keyword rule"
@@ -129,8 +124,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 26,
-      "quote": "Zatem ustalmy: przemyśli pani ofertę, a ja zadzwonię w piątek o 18:00."
+      "turn": 24,
+      "quote": "Dobrze. Podsumowując, omówiliśmy pakiet OC z AC za 1 800 zł, a"
      }
     ],
     "reason": "keyword rule"
@@ -139,10 +134,10 @@
   "objections": [],
   "crm": {
    "product": "oc_ac",
-   "outcome": "follow_up",
+   "outcome": "lost",
    "premium_pln": 500,
    "policy_start": null,
-   "callback_at": "2026-11-27T18:00",
+   "callback_at": "2026-11-30T10:00",
    "document_channel": "post",
    "next_step": ""
   },

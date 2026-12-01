@@ -59,12 +59,7 @@
    {
     "id": 6,
     "level": "0",
-    "evidence": [
-     {
-      "turn": 13,
-      "quote": "Wspomniał pan, że martwi pana zalanie przez sąsiada z góry. Właśnie dlatego"
-     }
-    ],
+    "evidence": [],
     "reason": "keyword rule"
    },
    {

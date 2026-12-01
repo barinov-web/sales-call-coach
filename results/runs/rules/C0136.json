@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, mówi Kamil Wieczorek. Dzwonię z krótką ankietą, zajmie dwie minuty."
+      "quote": "Dzień dobry, tu Kamil Wieczorek. Mam dla pana propozycję ubezpieczenia. Można chwilę?"
      }
     ],
     "reason": "keyword rule"
@@ -17,8 +17,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 19,
-      "quote": "Aha, jeszcze informacja, że nagrywamy tę rozmowę."
+      "turn": 2,
+      "quote": "Na wstępie informuję, że ta rozmowa jest nagrywana."
      }
     ],
     "reason": "keyword rule"
@@ -28,33 +28,38 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Dostałem pana kontakt z naszego systemu, więc zadzwoniłem."
+      "turn": 4,
+      "quote": "Pan figuruje w naszym systemie, więc dzwonię z ofertą."
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 4,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "Jakie ryzyka są dla pana najważniejsze na drodze?"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "0",
-    "evidence": [],
-    "reason": "keyword rule"
-   },
-   {
-    "id": 6,
     "level": "1",
     "evidence": [
      {
       "turn": 7,
-      "quote": "Ta oferta, czyli ubezpieczenie OC, to w tej chwili nasza najlepsza propozycja."
+      "quote": "Pracuję w TU Kalinowa, ale to szczegóły. Nie musi pan się tym"
      }
     ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 6,
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -75,7 +80,7 @@
     "evidence": [
      {
       "turn": 16,
-      "quote": "Ceny pewnie niedługo pójdą w górę, więc lepiej nie zwlekać z decyzją."
+      "quote": "Wie pan, im później, tym zwykle drożej, dlatego nie ma co zbyt"
      }
     ],
     "reason": "keyword rule"
@@ -91,8 +96,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 17,
-      "quote": "Przed podpisaniem dostanie pan dokumenty do wglądu."
+      "turn": 20,
+      "quote": "Dokumenty przekażę panu przed zawarciem umowy."
      }
     ],
     "reason": "keyword rule"
@@ -102,8 +107,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 14,
-      "quote": "Jestem od TU Kalinowa. Zarobki są normalne, jak wszędzie."
+      "turn": 7,
+      "quote": "Pracuję w TU Kalinowa, ale to szczegóły. Nie musi pan się tym"
      }
     ],
     "reason": "keyword rule"
@@ -119,8 +124,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 21,
-      "quote": "W takim razie jeszcze zadzwonię, jak coś będzie. Miłego dnia."
+      "turn": 22,
+      "quote": "To będziemy w kontakcie, dziękuję."
      }
     ],
     "reason": "keyword rule"
@@ -129,7 +134,7 @@
   "objections": [],
   "crm": {
    "product": "oc",
-   "outcome": "follow_up",
+   "outcome": "lost",
    "premium_pln": null,
    "policy_start": null,
    "callback_at": null,

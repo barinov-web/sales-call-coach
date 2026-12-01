@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, dzwoni Joanna Baran z TU Kalinowa. Chodzi o ofertę ubezpieczenia:"
+      "quote": "TU Kalinowa, dzień dobry, mówi Joanna Baran. Chciałam przedstawić pani propozycję: ubezpieczenie"
      }
     ],
     "reason": "keyword rule"
@@ -24,7 +24,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Pozwolę sobie wyjaśnić, skąd mam pani kontakt: wypełniła pani kalkulator na naszej"
+      "quote": "Dzwonię w związku z tym, że wypełniła pani kalkulator na naszej stronie"
      }
     ],
     "reason": "keyword rule"
@@ -41,7 +41,7 @@
     "evidence": [
      {
       "turn": 11,
-      "quote": "Skoro najbardziej martwi panią stłuczka z mojej winy i płacenie z własnej"
+      "quote": "Skoro najbardziej martwi panią uszkodzenie cudzego auta na parkingu, proponuję ubezpieczenie OC,"
      }
     ],
     "reason": "keyword rule"
@@ -52,7 +52,7 @@
     "evidence": [
      {
       "turn": 11,
-      "quote": "Skoro najbardziej martwi panią stłuczka z mojej winy i płacenie z własnej"
+      "quote": "Skoro najbardziej martwi panią uszkodzenie cudzego auta na parkingu, proponuję ubezpieczenie OC,"
      }
     ],
     "reason": "keyword rule"
@@ -63,7 +63,7 @@
     "evidence": [
      {
       "turn": 9,
-      "quote": "Rozumiem. W tym zakresie OC pokrywa szkody, które wyrządzi pani innym kierowcom"
+      "quote": "Rozumiem. W tym zakresie szkody w cudzym aucie, także na parkingu, pokrywa"
      }
     ],
     "reason": "keyword rule"
@@ -73,8 +73,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 20,
-      "quote": "Składka za ubezpieczenie OC wynosi 1 410 zł."
+      "turn": 17,
+      "quote": "Cena wychodzi 1 110 zł."
      }
     ],
     "reason": "keyword rule"
@@ -102,7 +102,7 @@
     "evidence": [
      {
       "turn": 25,
-      "quote": "Dostanie pani ode mnie dokument z informacjami o produkcie przed zawarciem umowy."
+      "quote": "Przed zawarciem umowy pani dostanie ogólne warunki ubezpieczenia, żeby je przejrzeć."
      }
     ],
     "reason": "keyword rule"
@@ -134,19 +134,19 @@
   "objections": [
    {
     "type": "dont_need_it",
-    "turn": 17,
-    "quote": "Dawałam sobie radę bez tego do tej pory."
+    "turn": 19,
+    "quote": "Nie potrzebuję tego."
    },
    {
     "type": "competitor_cheaper",
     "turn": 22,
-    "quote": "W poprzednim towarzystwie płaciłam mniej, 1 150 zł."
+    "quote": "W poprzednim towarzystwie płaciłam mniej, 990 zł."
    }
   ],
   "crm": {
    "product": "oc",
    "outcome": "lost",
-   "premium_pln": 1410,
+   "premium_pln": 1110,
    "policy_start": null,
    "callback_at": null,
    "document_channel": null,

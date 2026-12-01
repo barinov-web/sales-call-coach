@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "TU Kalinowa, dzień dobry, nazywam się Michał Kubiak. Słucham, w jakiej sprawie"
+      "quote": "Dzień dobry, TU Kalinowa, infolinia ubezpieczeń, mówi Michał Kubiak. W czym mogę"
      }
     ],
     "reason": "keyword rule"
@@ -17,8 +17,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 16,
-      "quote": "Dla porządku dodam, że całość jest nagrywana."
+      "turn": 14,
+      "quote": "Aha, jeszcze informacja, że nagrywamy tę rozmowę."
      }
     ],
     "reason": "keyword rule"
@@ -31,11 +31,11 @@
    },
    {
     "id": 4,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Zadam kilka pytań, żeby dopasować ofertę. Co pan chce ubezpieczyć?"
+      "turn": 4,
+      "quote": "Jak wygląda korzystanie z tego miejsca na co dzień?"
      }
     ],
     "reason": "keyword rule"
@@ -48,13 +48,8 @@
    },
    {
     "id": 6,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 10,
-      "quote": "Polecam ubezpieczenie mieszkania, bo to sprawdzone rozwiązanie, które wybiera wielu klientów."
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -62,8 +57,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 12,
-      "quote": "Ta oferta, czyli ubezpieczenie mieszkania, chroni mienie i lokal przed typowymi zdarzeniami"
+      "turn": 10,
+      "quote": "Ta oferta, czyli ubezpieczenie mieszkania, obejmuje pożar, zalanie, kradzież z włamaniem oraz"
      }
     ],
     "reason": "keyword rule"
@@ -73,21 +68,16 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 12,
-      "quote": "Ta oferta, czyli ubezpieczenie mieszkania, chroni mienie i lokal przed typowymi zdarzeniami"
+      "turn": 10,
+      "quote": "Ta oferta, czyli ubezpieczenie mieszkania, obejmuje pożar, zalanie, kradzież z włamaniem oraz"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 9,
-    "level": "0",
-    "evidence": [
-     {
-      "turn": 18,
-      "quote": "Dobrze, szanuję pana decyzję. Do końca dnia wyślę panu krótkie zestawienie warunków"
-     }
-    ],
+    "level": "2",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -116,11 +106,11 @@
    },
    {
     "id": 14,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
-      "turn": 18,
-      "quote": "Dobrze, szanuję pana decyzję. Do końca dnia wyślę panu krótkie zestawienie warunków"
+      "turn": 16,
+      "quote": "Rozumiem pana. Zatem: dziś bez umowy, a ja prześlę podsumowanie oferty mailem"
      }
     ],
     "reason": "keyword rule"
@@ -130,7 +120,7 @@
   "crm": {
    "product": "home",
    "outcome": "lost",
-   "premium_pln": 300000,
+   "premium_pln": 290000,
    "policy_start": null,
    "callback_at": null,
    "document_channel": null,

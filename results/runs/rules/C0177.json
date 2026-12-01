@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, dzwoni Tomasz Pawlak z TU Kalinowa. Chodzi o ofertę ubezpieczenia:"
+      "quote": "TU Kalinowa, dzień dobry, mówi Tomasz Pawlak. Chciałem przedstawić pani propozycję: ubezpieczenie"
      }
     ],
     "reason": "keyword rule"
@@ -24,48 +24,43 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Jeśli pani się zastanawia, skąd ten telefon: wypełniła pani kalkulator na naszej"
+      "quote": "Dzwonię, ponieważ zostawiła pani prośbę o kontakt w formularzu na naszej stronie."
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 4,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 7,
-      "quote": "Jakie ryzyka są dla pani najważniejsze na drodze?"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 7,
-      "quote": "Jakie ryzyka są dla pani najważniejsze na drodze?"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
     "id": 6,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
-      "turn": 10,
-      "quote": "Ta oferta, czyli ubezpieczenie OC, to w tej chwili nasza najlepsza propozycja."
+      "turn": 2,
+      "quote": "Dzwonię, ponieważ zostawiła pani prośbę o kontakt w formularzu na naszej stronie."
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 7,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Słusznie, że pani szuka lepszej ceny. Jeśli tamta oferta obejmuje to samo,"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -73,8 +68,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 14,
-      "quote": "Składka wynosi 1 070 zł, polisa obowiązuje 12 miesięcy. Zapłata jest możliwa"
+      "turn": 11,
+      "quote": "Składka za ubezpieczenie OC na 12 miesięcy wynosi 1 420 zł. Może"
      }
     ],
     "reason": "keyword rule"
@@ -114,8 +109,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 19,
-      "quote": "Dobrze, czyli jesteśmy umówieni: w środę o 12:00 dzwonię z odpowiedzią na"
+      "turn": 16,
+      "quote": "Zatem ustalmy: przemyśli pani ofertę, a ja zadzwonię w poniedziałek o 12:00."
      }
     ],
     "reason": "keyword rule"
@@ -124,16 +119,16 @@
   "objections": [
    {
     "type": "competitor_cheaper",
-    "turn": 16,
-    "quote": "W poprzednim towarzystwie płaciłam mniej, 850 zł."
+    "turn": 13,
+    "quote": "W porównywarce wyszło mi 1 170 zł, to taniej."
    }
   ],
   "crm": {
    "product": "oc",
    "outcome": "follow_up",
-   "premium_pln": 1070,
+   "premium_pln": 1420,
    "policy_start": null,
-   "callback_at": "2026-12-02T12:00",
+   "callback_at": "2026-11-30T12:00",
    "document_channel": null,
    "next_step": ""
   },

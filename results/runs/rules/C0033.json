@@ -29,7 +29,7 @@
     "evidence": [
      {
       "turn": 4,
-      "quote": "Powód mojego telefonu jest taki: prosiła pani wczoraj na czacie na naszej"
+      "quote": "Mam pani kontakt, bo zostawiła pani prośbę o kontakt w formularzu na"
      }
     ],
     "reason": "keyword rule"
@@ -40,7 +40,7 @@
     "evidence": [
      {
       "turn": 6,
-      "quote": "Najpierw sprawdźmy, jak jest teraz. Czy ma pani już jakieś ubezpieczenie?"
+      "quote": "Żeby dobrze dobrać ochronę, zadam kilka pytań. Co dokładnie pani chce ubezpieczyć?"
      }
     ],
     "reason": "keyword rule"
@@ -57,7 +57,7 @@
     "evidence": [
      {
       "turn": 15,
-      "quote": "To nasza najlepsza propozycja w tej kategorii."
+      "quote": "To nasz najpopularniejszy produkt dla właścicieli mieszkań."
      }
     ],
     "reason": "keyword rule"
@@ -74,7 +74,7 @@
     "evidence": [
      {
       "turn": 19,
-      "quote": "Składka za ubezpieczenie mieszkania wynosi 870 zł."
+      "quote": "To ubezpieczenie kosztuje 590 zł."
      }
     ],
     "reason": "keyword rule"
@@ -107,8 +107,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 13,
-      "quote": "To uczciwe pytanie. Działam w imieniu TU Kalinowa jako jej agent. Moje"
+      "turn": 22,
+      "quote": "Dobre pytanie. Jestem pracownikiem TU Kalinowa i działam w jej imieniu. Mam"
      }
     ],
     "reason": "keyword rule"
@@ -124,7 +124,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 23,
+      "turn": 26,
       "quote": "W takim razie jeszcze zadzwonię, jak coś będzie. Miłego dnia."
      }
     ],
@@ -133,12 +133,12 @@
   ],
   "objections": [],
   "crm": {
-   "product": "home",
+   "product": "oc",
    "outcome": "follow_up",
-   "premium_pln": 870,
+   "premium_pln": 590,
    "policy_start": null,
    "callback_at": null,
-   "document_channel": "email",
+   "document_channel": "post",
    "next_step": ""
   },
   "summary": "Keyword baseline (no language model)."
