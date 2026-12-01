@@ -1,0 +1,43 @@
+# Changelog
+
+All notable changes to this project. Dates are when the change was made.
+
+## [1.0.0] - 2026-12-01
+
+First public version.
+
+### Added
+- 14-item scorecard (5 legal must-says, 9 sales skills) with levels met / partly / not met / n/a.
+- Synthetic data generator: 180 Polish calls from 12 sellers, plan first, then text, with an answer key
+  (`scc generate`, seed 2026).
+- Scoring pipeline with a pluggable AI model: Anthropic API, Claude Code CLI, replay of saved outputs,
+  keyword baseline. Quotes are checked against the transcript in code.
+- Evals: weighted kappa per item, red-flag precision/recall, objection F1, CRM field accuracy, pairwise
+  ranking, quote verification, personal-data masking; `scc eval --min-kappa` as a quality gate.
+- Personal-data masking (PESEL, phone, email, IBAN, plates, postcodes, customer name) and retention
+  settings with `scc purge`.
+- HubSpot-shaped CRM sync that is idempotent and keeps values a person edited by hand.
+- Disputes and manager overrides with an append-only audit log.
+- Seller coaching cards and a weekly manager report with a manual-check queue and processing cost.
+- Practice mode: an AI customer in the terminal (`scc practice`) and three scripted scenarios with all
+  96 paths pre-scored for the demo.
+- 10 voiced calls (two stereo channels), on-device speech-to-text and word error rate measurement;
+  the same calls scored from the speech-to-text output.
+- Static demo for GitHub Pages (`scc build-site`), CI with a quality gate, five ADRs.
+
+### Calibration and test (in order)
+- Calibration round 1 (calls 1-40): the AI reviewer's disagreements exposed three generator bugs
+  (labels that contradicted the text). Generator fixed; rubric clarified for items 4, 6, 10 and 14
+  (scorecard 1.1, prompt score-v2).
+- Round 2: remaining disagreements were mostly weak reference phrases (offer fit, objection answers,
+  one closing without a recap). "Choose the lower level when unsure" limited to must-say items.
+- Round 3 on the regenerated data (v3): prompt `score-v3` and scorecard 1.2 frozen.
+- Held-out test (calls 41-180) scored once with Claude Sonnet 5.5 and Claude Haiku 5.5.
+
+### Fixed
+- Item 9 (no misleading statements) is met when nothing misleading was said, so it needs no quote.
+  The rule that sent "met without a quote" to a person had flagged most calls for no reason.
+  Fixed in code; scores did not change, only the routing.
+- Practice scenario "careful pensioner": the label of one option for item 13 said "not met", but the
+  rubric defines "assumed yes + weak agreement" as "partly". The label was corrected; the AI scores
+  were not re-run.

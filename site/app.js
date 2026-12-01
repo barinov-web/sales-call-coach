@@ -416,7 +416,7 @@ async function qualityPage() {
       </div>
       <div class="card"><h2>Calibration: how the prompt got here</h2><p class="hint">Three rounds on the 40 calibration calls. Each round, disagreements were read one by one.</p>
         <table><thead><tr><th>Round</th><th class="num">Kappa all</th><th class="num">Kappa must</th><th>What changed</th></tr></thead><tbody>
-        ${q.calibration.map((c, i) => `<tr><td>${i + 1}</td><td class="num">${c.summary.kappa_mean_all.toFixed(2)}</td><td class="num">${c.summary.kappa_mean_mandatory.toFixed(2)}</td><td class="muted">${["First prompt. The model found 3 bugs in the test data generator (labels that contradicted the transcript).", "Generator fixed, rubric clarified for 4 items.", "Stronger reference phrases; 'pick the lower level when unsure' kept for mandatory items only. Frozen."][i] || ""}</td></tr>`).join("")}
+        ${q.calibration.map((c, i) => `<tr><td>${i + 1}</td><td class="num">${c.summary.kappa_mean_all.toFixed(2)}</td><td class="num">${c.summary.kappa_mean_mandatory.toFixed(2)}</td><td class="muted">${["First prompt. The AI's disagreements exposed 3 bugs in the test data generator (labels that contradicted the transcript). Generator fixed, rubric clarified for 4 items.", "Remaining disagreements were mostly weak reference phrases in the data. 'Pick the lower level when unsure' limited to must-say items.", "Data regenerated with stronger phrases. Prompt and scorecard frozen before the test."][i] || ""}</td></tr>`).join("")}
         </tbody></table>
       </div>
     </div>
