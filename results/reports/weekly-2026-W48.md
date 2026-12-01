@@ -1,45 +1,74 @@
 # Weekly call review - 2026-W48
 
-140 calls, 322.2 minutes. Average score 63.9%. Calls with a red flag: 86.
+180 calls, 419.1 minutes. Average score 64.7%. Calls with a red flag: 115.
 
 ## Scorecard items (share of points)
 
 | # | Item | Met | Not met (calls) |
 |---|---|---|---|
-| 1 | Introduction and purpose | 70% | 20 |
-| 2 | Recording notice (mandatory) | 66% | 22 |
-| 3 | Reason we may call | 75% | 9 |
-| 4 | Needs analysis (APK) (mandatory) | 65% | 34 |
-| 5 | Risks and exclusions check | 56% | 20 |
-| 6 | Offer matches the needs | 64% | 19 |
-| 7 | Objective product information (mandatory) | 67% | 24 |
-| 8 | Price, period and payment | 70% | 23 |
-| 9 | No misleading statements (mandatory) | 63% | 31 |
-| 10 | Objection handling | 51% | 26 |
-| 11 | Documents (IPID / OWU) and how they are sent (mandatory) | 61% | 36 |
-| 12 | Seller status and pay | 50% | 19 |
-| 13 | Clear customer decision | 71% | 8 |
-| 14 | Next step and summary | 61% | 34 |
+| 1 | Introduction and purpose | 71% | 26 |
+| 2 | Recording notice (mandatory) | 67% | 31 |
+| 3 | Reason we may call | 73% | 12 |
+| 4 | Needs analysis (APK) (mandatory) | 65% | 44 |
+| 5 | Risks and exclusions check | 58% | 25 |
+| 6 | Offer matches the needs | 67% | 21 |
+| 7 | Objective product information (mandatory) | 68% | 31 |
+| 8 | Price, period and payment | 70% | 29 |
+| 9 | No misleading statements (mandatory) | 64% | 41 |
+| 10 | Objection handling | 52% | 32 |
+| 11 | Documents (IPID / OWU) and how they are sent (mandatory) | 60% | 49 |
+| 12 | Seller status and pay | 57% | 23 |
+| 13 | Clear customer decision | 72% | 9 |
+| 14 | Next step and summary | 61% | 44 |
 
 ## Sellers
 
 | Seller | Team | Calls | Avg | Practise next |
 |---|---|---|---|---|
-| Marta Zielińska | Team North | 11 | 84.5% | #5 Risks and exclusions check (68%), #10 Objection handling (72%) |
-| Paweł Wróbel | Team North | 9 | 61.7% | #11 Documents (IPID / OWU) and how they are sent (39%), #5 Risks and exclusions check (39%) |
-| Karolina Mazur | Team North | 14 | 77.4% | #12 Seller status and pay (50%), #13 Clear customer decision (50%) |
-| Tomasz Pawlak | Team North | 12 | 46.0% | #7 Objective product information (25%), #9 No misleading statements (25%) |
-| Agnieszka Sikora | Team North | 12 | 76.7% | #10 Objection handling (36%), #12 Seller status and pay (62%) |
-| Michał Kubiak | Team North | 10 | 58.4% | #5 Risks and exclusions check (40%), #10 Objection handling (44%) |
-| Natalia Górska | Team South | 11 | 88.4% | #10 Objection handling (62%) |
-| Kamil Wieczorek | Team South | 13 | 48.7% | #12 Seller status and pay (20%), #5 Risks and exclusions check (31%) |
-| Joanna Baran | Team South | 10 | 71.0% | #10 Objection handling (50%), #2 Recording notice (55%) |
-| Łukasz Szulc | Team South | 7 | 73.0% | #14 Next step and summary (21%), #4 Needs analysis (APK) (57%) |
-| Ewelina Kaczmarek | Team South | 11 | 50.7% | #4 Needs analysis (APK) (36%), #6 Offer matches the needs (36%) |
-| Damian Rutkowski | Team South | 20 | 47.1% | #11 Documents (IPID / OWU) and how they are sent (32%), #10 Objection handling (34%) |
+| Marta Zielińska | Team North | 15 | 85.2% | #5 Risks and exclusions check (70%) |
+| Paweł Wróbel | Team North | 14 | 60.3% | #11 Documents (IPID / OWU) and how they are sent (32%), #5 Risks and exclusions check (54%) |
+| Karolina Mazur | Team North | 16 | 77.5% | #12 Seller status and pay (50%), #13 Clear customer decision (60%) |
+| Tomasz Pawlak | Team North | 14 | 48.8% | #9 No misleading statements (25%), #7 Objective product information (36%) |
+| Agnieszka Sikora | Team North | 13 | 77.8% | #10 Objection handling (38%), #12 Seller status and pay (62%) |
+| Michał Kubiak | Team North | 13 | 59.7% | #4 Needs analysis (APK) (42%), #5 Risks and exclusions check (46%) |
+| Natalia Górska | Team South | 15 | 89.8% | #10 Objection handling (67%) |
+| Kamil Wieczorek | Team South | 15 | 48.9% | #12 Seller status and pay (20%), #5 Risks and exclusions check (33%) |
+| Joanna Baran | Team South | 16 | 66.6% | #2 Recording notice (44%), #10 Objection handling (46%) |
+| Łukasz Szulc | Team South | 12 | 72.6% | #12 Seller status and pay (33%), #14 Next step and summary (33%) |
+| Ewelina Kaczmarek | Team South | 12 | 51.3% | #4 Needs analysis (APK) (38%), #6 Offer matches the needs (38%) |
+| Damian Rutkowski | Team South | 25 | 46.9% | #11 Documents (IPID / OWU) and how they are sent (30%), #12 Seller status and pay (35%) |
 
-## Calls to check by a person (91)
+## Calls to check by a person (120)
 
+- C0001: red flag on #2, #9, #11
+- C0002: red flag on #4, #7, #9, #11
+- C0003: red flag on #2
+- C0004: red flag on #9
+- C0005: red flag on #4, #7, #9
+- C0007: red flag on #11
+- C0008: red flag on #4, #9
+- C0009: red flag on #2, #4, #11
+- C0011: red flag on #11
+- C0013: red flag on #2
+- C0014: red flag on #11
+- C0015: red flag on #4, #9
+- C0016: red flag on #2
+- C0017: red flag on #7, #11
+- C0019: red flag on #4, #11
+- C0020: red flag on #11
+- C0021: red flag on #4, #11
+- C0022: red flag on #4, #9
+- C0024: red flag on #2, #7
+- C0027: red flag on #4, #7, #11
+- C0030: red flag on #9
+- C0031: red flag on #2
+- C0032: red flag on #7
+- C0033: red flag on #7
+- C0034: red flag on #9
+- C0036: red flag on #2, #11
+- C0037: red flag on #9
+- C0039: red flag on #11
+- C0040: red flag on #2, #4
 - C0041: red flag on #9, #11
 - C0044: red flag on #11
 - C0045: red flag on #2, #4, #9
@@ -128,10 +157,10 @@
 - C0178: red flag on #2, #7, #9
 - C0179: red flag on #9
 - C0180: red flag on #11
-- C0101: random quality sample
 - C0076: random quality sample
-- C0115: random quality sample
+- C0173: random quality sample
+- C0035: random quality sample
 
 ## Processing cost
 
-Model $4.42 + speech-to-text $1.93 = $6.35 ($0.0454 per call).
+Model $5.74 + speech-to-text $2.51 = $8.25 ($0.0458 per call).

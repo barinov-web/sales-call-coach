@@ -303,7 +303,11 @@ def cmd_report(a):
     from .settings import settings
     from .synth import read_jsonl
     calls = _load_calls()
-    reviews = read_jsonl(RESULTS_DIR / "runs" / a.run / "reviews.jsonl")
+    by_id = {}
+    for run in a.run.split(","):  # later runs win; default = the frozen setup on all 180 calls
+        for r in read_jsonl(RESULTS_DIR / "runs" / run / "reviews.jsonl"):
+            by_id[r["call_id"]] = r
+    reviews = [by_id[k] for k in sorted(by_id)]
     rep = weekly_report(calls, reviews, settings()["cost"]["asr_usd_per_minute"], week=a.week,
                         asr_channels=settings()["cost"]["asr_channels"], sample_share=settings()["review"]["random_sample_share"])
     out = RESULTS_DIR / "reports"
@@ -400,7 +404,7 @@ def main(argv=None):
     pr.add_argument("--model", default="claude-sonnet-5-5")
     pr.set_defaults(fn=cmd_practice)
     rp = sub.add_parser("report", help="weekly manager report from a run")
-    rp.add_argument("--run", default="test-sonnet-5-5")
+    rp.add_argument("--run", default="calib-r3-sonnet,test-sonnet-5-5", help="one run or a comma-separated list")
     rp.add_argument("--week", default="2026-W48")
     rp.set_defaults(fn=cmd_report)
     cs = sub.add_parser("crm-sync", help="push call results into the local HubSpot-shaped CRM")

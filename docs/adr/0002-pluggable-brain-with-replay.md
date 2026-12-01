@@ -28,6 +28,7 @@ is plain Python and identical for every brain.
 ## Consequences
 
 - `scc score --brain replay` reproduces the published numbers byte for byte without a key; CI does this.
-- Cost is computed from token usage and list prices, so it is comparable across brains even when the
-  run itself used a subscription.
+- Every run records token usage and cost: the `cli` brain stores what Claude Code reports (list prices
+  with prompt caching), the `api` brain computes list prices without caching. Both are comparable across
+  models even when the run itself used a subscription.
 - Swapping the model (Sonnet → Haiku) is one flag; the comparison is in `results/evals/test-*.json`.

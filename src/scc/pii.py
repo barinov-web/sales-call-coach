@@ -26,8 +26,9 @@ PATTERNS: list[tuple[str, re.Pattern]] = [
 # rules catches the spoken forms: digit groups ("81 775 882 252"), very large numbers in words
 # ("55 miliardów 242 miliony ..."), e-mails where the "@" was lost ("a.jablonska80.com").
 SPOKEN_NUMBER = re.compile(r"\b\d{1,3} miliard\w*(?: \d{1,3} milion\w*)?(?: \d{1,3} tysi\w*)?(?: \d{1,3})?\b")
-DIGIT_RUN = re.compile(r"(?<![\d,.])\d{1,4}(?:[ -]\d{1,4}){1,5}(?![\d,.])")
-EMAIL_NO_AT = re.compile(r"\b[A-Za-z][\w]*\.? ?[A-Za-zÀ-ž]+\d*\.(?:com|pl|net|eu|org)\b")
+DIGIT_RUN = re.compile(r"(?<![\d,.])\d{1,4}(?:[ -]\d{1,4}){1,6}(?![\d,.])")
+# initial + surname ("a.jablonska80.com", "B. Wieczorek45.com") or name with digits; plain sites ("kalinowa.pl") stay
+EMAIL_NO_AT = re.compile(r"\b(?!www\b)(?:[A-Za-z]{1,2}\. ?[A-Za-zÀ-ž]+\d*|[A-Za-zÀ-ž]+\d+)\.(?:com|pl|net|eu|org)\b")
 
 
 def _digit_run(m: re.Match) -> str | None:

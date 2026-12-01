@@ -23,6 +23,11 @@ PRODUCTION_RUNS = ("calib-r3-sonnet", "test-sonnet-5-5")  # same frozen setup, a
 MODEL_RUNS = {"test-sonnet-5-5": "Claude Sonnet 5.5", "test-haiku-5-5": "Claude Haiku 5.5", "rules": "Keyword rules (no AI)"}
 
 
+def _audio_duration(cid: str) -> float | None:
+    p = DATA_DIR / "audio" / f"{cid}.timeline.json"
+    return json.loads(p.read_text("utf-8"))["duration_s"] if p.exists() else None
+
+
 def _write(path: Path, data) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
@@ -88,7 +93,7 @@ def build(site: Path = SITE_DIR) -> dict:
         c, r = calls[cid], effective[cid]
         crm_out = r["crm"]
         index.append({"id": cid, "at": c["started_at"][:16], "seller": c["seller"]["id"], "team": c["seller"]["team"],
-                      "dir": c["direction"], "dur": round(c["duration_s"]), "product": crm_out.get("product"),
+                      "dir": c["direction"], "dur": round(_audio_duration(cid) or c["duration_s"]), "product": crm_out.get("product"),
                       "outcome": crm_out.get("outcome"), "total": r["total"], "flags": r["red_flags"],
                       "review": r["needs_review"], "voiced": cid in voiced, "en": cid in translations})
         masked, _ = mask_call(c)

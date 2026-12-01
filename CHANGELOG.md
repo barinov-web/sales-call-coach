@@ -48,3 +48,6 @@ First public version.
 - The keyword baseline was re-run on the final data (its stored run was from an earlier data version).
 - Speech-to-text cost counts both stereo channels; `random_sample_share`, `mask_before_model` and the
   default model name in `config/settings.toml` are now read by the code.
+- Spoken IBANs (seven digit groups) are masked; website addresses such as "kalinowa.pl" are no longer
+  mistaken for emails. Masking of the stored calls and the voiced calls did not change.
+- `scc report` covers the same 180 calls as the demo (calibration and test runs of the frozen setup).

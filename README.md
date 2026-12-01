@@ -27,7 +27,7 @@ Scenario: a phone sales team of 35 people at an insurer makes about 1,200 calls 
 - **Deals get lost.** Nobody sees why.
 - **New sellers learn slowly.** Feedback comes from a handful of their calls.
 
-The demo shows one week of one part of that team: 12 sellers, 180 calls.
+The demo shows a sample from one week: 180 calls from 12 sellers.
 
 ## What it does
 
@@ -71,7 +71,7 @@ Full levels and notes: [`config/scorecard.json`](config/scorecard.json).
 The numbers are measured, not claimed. Every call is **synthetic**, generated so that the correct level of every item is known (see [ADR 0001](docs/adr/0001-synthetic-calls-with-known-answers.md)). There are 180 calls in Polish from 12 sellers, 2.3 minutes on average.
 
 - Calls 1-40 were used to tune the prompt in three rounds.
-- In those rounds the model's disagreements also exposed bugs and weak phrases in the data generator. They were fixed for all 180 calls, so the test calls come from the same corrected phrase bank (29% of the seller lines in test calls also appear word for word in calibration calls).
+- In those rounds the model's disagreements also exposed bugs and weak phrases in the data generator. They were fixed for all 180 calls, so the test calls come from the same corrected phrase bank (51% of the seller lines spoken in test calls, 29% of the distinct lines, also appear word for word in calibration calls).
 - The prompt, the scorecard and the data were then **frozen**.
 - The 140 held-out calls (41-180) were scored once.
 

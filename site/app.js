@@ -182,7 +182,7 @@ async function callPage(id, tab) {
           <p class="faint" style="font-size:12px;margin-top:4px">Synthetic voices (macOS Polish voice). Click a time to jump.</p></div>` : ""}
         <div class="filters" style="margin:4px 0 8px"><h2 style="margin-right:auto">Transcript</h2>
           ${showEn ? '<label class="check"><input type="checkbox" id="en-toggle" checked> English translation</label>' : '<span class="faint" style="font-size:12.5px">Polish. English translation on calls with audio.</span>'}</div>
-        <p class="faint" style="font-size:12.5px;margin-bottom:8px">Personal data is masked before the call is stored or sent to the model.</p>
+        <p class="faint" style="font-size:12.5px;margin-bottom:8px">Personal data is masked before the transcript is sent to the model.</p>
         <div class="transcript" id="tr">${c.turns.map((t) => `
           <div class="turn ${t.speaker}" id="t${t.i}">
             <button class="ts" data-t="${t.start}">${ts(t.start)}</button>
@@ -407,7 +407,7 @@ async function qualityPage() {
           ${row("Model cost per call", (r) => (r.label.startsWith("Keyword") ? null : r.usage.cost_per_call_usd), "low", (v) => usd(v, 4))}
           ${row("Time per call (median)", (r) => (r.label.startsWith("Keyword") ? null : r.usage.latency_p50_s), "low", (v) => v + " s")}
         </tbody></table></div>
-      <p class="method" style="margin-top:10px">Cost is the API list price for the tokens used (the run itself used a Claude subscription through the Claude Code CLI). Keyword rules were written while looking at the phrase bank, so they are an optimistic baseline: real calls are far less regular.</p>
+      <p class="method" style="margin-top:10px">Cost is what the Claude Code CLI reports for the tokens used: list prices with prompt caching (the runs used a Claude subscription). Without caching, Sonnet would cost about $0.036 per call. Keyword rules were written while looking at the phrase bank, so they are an optimistic baseline: real calls are far less regular.</p>
     </div>
     <div class="grid two section">
       <div class="card"><h2>Per item (Claude Sonnet 5.5, test set)</h2><p class="hint">Weighted kappa per scorecard item.</p>
@@ -447,7 +447,7 @@ function about() {
     <div class="card" style="max-width:820px"><div class="method" style="color:var(--ink);font-size:15px;line-height:1.65">
       <p>A team lead in a phone sales team can listen to only a few of every 100 calls. Legal must-says (needs analysis, recording notice, product documents, no misleading claims) and lost deals stay unseen, and new sellers learn slowly.</p>
       <p style="margin-top:12px">This project scores every call against one 14-point scorecard, with a quote from the call for each item, updates the deal in the CRM without overwriting people, gives each seller a coaching card, gives the manager a weekly report with the calls a person should check, and lets sellers practise on an AI customer scored the same way (scripted in this demo, live in the terminal).</p>
-      <p style="margin-top:12px"><b>Principles.</b> The AI scores what was said, never tone or emotion (the EU AI Act bans emotion recognition at work). People decide disputed scores. Sellers see the quotes behind every score. Personal data is masked before anything is stored or sent to a model.</p>
+      <p style="margin-top:12px"><b>Principles.</b> The AI scores what was said, never tone or emotion (the EU AI Act bans emotion recognition at work). People decide disputed scores. Sellers see the quotes behind every score. Personal data is masked before the transcript is sent to a model.</p>
       <p style="margin-top:12px"><b>The company is fictional</b> (TU Kalinowa) and all calls are synthetic. The scorecard follows Polish insurance distribution rules, but this is a learning project, not legal advice.</p>
       <p style="margin-top:12px">Built by Dmytro Barinov with AI coding agents (Claude Code): the agents wrote part of the code from his specs; he designed the logic and the scorecard, reviewed and corrected the code, and tested it. <a href="https://github.com/barinov-web/sales-call-coach">Source, method and tests on GitHub</a>.</p>
     </div></div>`;

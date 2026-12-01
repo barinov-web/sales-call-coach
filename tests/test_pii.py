@@ -41,3 +41,9 @@ def test_spoken_forms_from_speech_to_text():
 def test_spoken_rules_leave_prices_and_dates():
     text = "Składka to 2 140 zł za 12 miesięcy, w 4 ratach po 547 zł, ochrona od 14 grudnia 2026, auto z 2016 roku."
     assert mask(text)[0] == text
+
+
+def test_spoken_iban_and_websites():
+    assert mask("Konto 12 3456 7890 1234 5678 9012 3456")[0] == "Konto [IBAN]"
+    for site in ("Szczegóły są na stronie kalinowa.pl.", "na www.kalinowa.pl"):
+        assert mask(site)[0] == site
