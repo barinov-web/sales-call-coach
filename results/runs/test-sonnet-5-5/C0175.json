@@ -1,0 +1,178 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Łukasz Szulc przy telefonie. W czym mogę pomóc?"
+     }
+    ],
+    "reason": "Seller gives only his name, no company name and no mention of an insurance offer."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "ta rozmowa jest nagrywana dla jakości obsługi i jako dokumentacja oferty"
+     }
+    ],
+    "reason": "Recording notice early, with purpose and a chance to object."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Co dokładnie będziemy ubezpieczać?"
+     },
+     {
+      "turn": 6,
+      "quote": "Jak wygląda użytkowanie tego samochodu na co dzień?"
+     },
+     {
+      "turn": 8,
+      "quote": "Jak wygląda obecne ubezpieczenie tego pojazdu?"
+     }
+    ],
+    "reason": "Three open questions on object, usage and current cover before the offer; customer answered each."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "auto na ulicy jest narażone na kradzież i wandalizm"
+     }
+    ],
+    "reason": "Seller raised theft and vandalism himself and named an exclusion later, but never asked which risks matter to the customer."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "auto na ulicy jest narażone na kradzież i wandalizm, a AC obejmuje oba te zdarzenia"
+     }
+    ],
+    "reason": "Links the customer's street parking at night to AC cover for theft and vandalism."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "AC za szkody we własnym aucie, do wartości 34 000 zł"
+     },
+     {
+      "turn": 12,
+      "quote": "kradzież, gdy kluczyki albo dowód rejestracyjny zostały w aucie"
+     }
+    ],
+    "reason": "Describes the cover, the sum insured and a named exclusion."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Składka wynosi 3 810 zł, polisa obowiązuje 12 miesięcy."
+     }
+    ],
+    "reason": "States premium, period and payment options (one-off or 2 instalments)."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Ta stawka może się niedługo zmienić, tak to zwykle bywa, więc nie warto czekać."
+     }
+    ],
+    "reason": "Vague time pressure about a possible price change, not clearly false."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer raised no objection."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "Przed złożeniem podpisu pan zapozna się z kartą produktu i z OWU"
+     },
+     {
+      "turn": 18,
+      "quote": "Chce pan dostać je e-mailem, czy listownie?"
+     }
+    ],
+    "reason": "Product information sheet and OWU promised before signing, and the medium was asked. 'Karta produktu' is taken as the IPID."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy was sold in this call; documents are sent first."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Dobrze, to się odezwę. Dziękuję."
+     }
+    ],
+    "reason": "Vague 'I'll get in touch' with no timing and no recap."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "follow_up",
+   "premium_pln": 3810,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": "email",
+   "next_step": "Seller emails the product sheet and OWU and will contact the customer later; no date set."
+  },
+  "summary": "Inbound OC+AC call for a Kia Ceed. Good recording notice, needs analysis and offer. Seller gave no company name, used vague time pressure and ended with a vague next step."
+ },
+ "usage": {
+  "input_tokens": 5933,
+  "output_tokens": 2586,
+  "cost_usd": 0.0335005,
+  "latency_s": 17.553588290989865,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

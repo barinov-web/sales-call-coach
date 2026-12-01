@@ -1,0 +1,186 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Dzwonię z krótkim badaniem opinii, kilka pytań o pana sytuację."
+     }
+    ],
+    "reason": "Gave name and company, but framed the outbound call as an opinion survey, blurring the sales purpose."
+   },
+   {
+    "id": 2,
+    "level": "0",
+    "evidence": [],
+    "reason": "The seller never said the call is recorded."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "zostawił pan prośbę o kontakt w formularzu na naszej stronie"
+     }
+    ],
+    "reason": "Stated source and basis: the customer's own contact request form on the website."
+   },
+   {
+    "id": 4,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Jaki to metraż?"
+     }
+    ],
+    "reason": "Only one narrow question (size) before the offer; the worry question belongs to item 5."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "Co pana najbardziej niepokoi, jeśli chodzi o lokal?"
+     }
+    ],
+    "reason": "Asked about risks, but never checked burglary against exclusions or conditions."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Dlatego ubezpieczenie mieszkania pasuje, bo kradzież z włamaniem jest objęta ochroną."
+     }
+    ],
+    "reason": "Linked the customer's stated burglary worry to the burglary cover."
+   },
+   {
+    "id": 7,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Zakres jest taki jak zwykle, nie ma co wchodzić w szczegóły."
+     }
+    ],
+    "reason": "Refused details; no exclusions or limits named. Unsure between 0 and 1, mandatory item, so lower."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "Za 12 miesięcy ochrony zapłaci pan 770 zł."
+     },
+     {
+      "turn": 23,
+      "quote": "Jest też opcja rat, 4 raty po 200 zł, albo jedna płatność, jeśli pan woli."
+     }
+    ],
+    "reason": "Stated premium, 12-month period and payment options (instalments or one-off)."
+   },
+   {
+    "id": 9,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Nigdzie indziej nie dostanie pan takiej ochrony, inne firmy nie chcą takich klientów"
+     },
+     {
+      "turn": 16,
+      "quote": "rower z piwnicy i rzeczy z balkonu są objęte bez żadnych limitów"
+     }
+    ],
+    "reason": "False claims about other insurers and cover with no limits."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "Umowę można też zawrzeć online albo w oddziale, a dziś tylko przedstawię warunki."
+     }
+    ],
+    "reason": "Answered the phone-sales objection with substance, but no acknowledgement and no check that it helped."
+   },
+   {
+    "id": 11,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 24,
+      "quote": "Jeszcze przed decyzją dostanie pan kartę produktu i OWU."
+     }
+    ],
+    "reason": "Documents promised before the decision, but the seller did not ask for the medium (e-mail or post)."
+   },
+   {
+    "id": 12,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 7,
+      "quote": "jestem jej pracownikiem. Wynagrodzenie dostaję od firmy, a prowizja jest już zawarta w składce"
+     }
+    ],
+    "reason": "Clear answer: employee of the insurer, paid by the company, commission included in the premium."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy was sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 26,
+      "quote": "Okej, to ja się jeszcze odezwę."
+     }
+    ],
+    "reason": "Vague next step with no time given and no recap."
+   }
+  ],
+  "objections": [
+   {
+    "type": "no_phone_sales",
+    "turn": 18,
+    "quote": "Ja nie kupuję ubezpieczeń przez telefon."
+   }
+  ],
+  "crm": {
+   "product": "home",
+   "outcome": "follow_up",
+   "premium_pln": 770,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Seller will contact the customer again at an unspecified time; no date agreed."
+  },
+  "summary": "Outbound home-insurance call with a flat owner. The seller made false claims (no limits, no competitor offers the cover), skipped the recording notice and gave no exclusions. The call ended with a vague follow-up."
+ },
+ "usage": {
+  "input_tokens": 6054,
+  "output_tokens": 3073,
+  "cost_usd": 0.0388545,
+  "latency_s": 19.729592207993846,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

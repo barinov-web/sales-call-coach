@@ -1,0 +1,186 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Dzwonię z krótką ankietą, zajmie dwie minuty."
+     }
+    ],
+    "reason": "Gives name but no company, and blurs the sales purpose as a short survey."
+   },
+   {
+    "id": 2,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 26,
+      "quote": "A, i jeszcze jedno, rozmowa jest nagrywana."
+     }
+    ],
+    "reason": "Recording mentioned only at the end, with no purpose and no chance to object."
+   },
+   {
+    "id": 3,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Numer pana jest w naszej bazie, stąd ten telefon."
+     }
+    ],
+    "reason": "Vague source ('in our database') with no basis or consent given."
+   },
+   {
+    "id": 4,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Rozumiem, że chce pan i OC, i AC razem, zgadza się?"
+     }
+    ],
+    "reason": "Only confirms the wish for OC and AC; no open questions about the car, use or budget."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Są jakieś konkretne zdarzenia, które pana niepokoją?"
+     },
+     {
+      "turn": 8,
+      "quote": "Warto też wiedzieć o wyłączeniu: kradzież, gdy kluczyki albo dowód rejestracyjny zostały w aucie."
+     }
+    ],
+    "reason": "Asked about risks, then checked theft against cover and a named exclusion."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "Dlatego pakiet OC z AC pasuje, bo kradzież auta jest w AC objęta ochroną."
+     }
+    ],
+    "reason": "Links the customer's named theft worry to AC cover."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Suma ubezpieczenia to 45 000 zł, a w szkodzie obowiązuje udział własny: 500 zł."
+     }
+    ],
+    "reason": "Describes cover and states sum insured, deductible and a theft exclusion."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Za 12 miesięcy ochrony zapłaci pan 3 040 zł."
+     },
+     {
+      "turn": 16,
+      "quote": "4 raty po 791 zł, albo jedna płatność, jeśli pan woli."
+     }
+    ],
+    "reason": "States premium, 12-month period and payment options."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency, fake deadlines or unsupported cover claims found."
+   },
+   {
+    "id": 10,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Proszę zwrócić uwagę, jaka to jest ochrona, bardzo dobra. Wystawić polisę?"
+     }
+    ],
+    "reason": "Price objection ignored; seller only repeated the pitch and pushed to issue the policy. Worst objection sets the level."
+   },
+   {
+    "id": 11,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 24,
+      "quote": "Dostanie pan ode mnie dokument z informacjami o produkcie przed zawarciem umowy."
+     }
+    ],
+    "reason": "Mentions only the product information document, not OWU, and does not ask for the medium."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy was sold."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 28,
+      "quote": "przemyśli pan ofertę na pakiet OC z AC, a ja w poniedziałek o 15:30 dzwonię z odpowiedzią na pytania"
+     }
+    ],
+    "reason": "Recaps the outcome and sets a concrete call-back day and time."
+   }
+  ],
+  "objections": [
+   {
+    "type": "think_about_it",
+    "turn": 17,
+    "quote": "Potrzebuję trochę czasu, nie zdecyduję teraz."
+   },
+   {
+    "type": "price",
+    "turn": 21,
+    "quote": "To dla mnie za drogo."
+   }
+  ],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "follow_up",
+   "premium_pln": 3040,
+   "policy_start": null,
+   "callback_at": "2026-11-30T15:30",
+   "document_channel": null,
+   "next_step": "Seller calls the customer back on Monday 30 November at 15:30 to answer questions on the OC+AC offer."
+  },
+  "summary": "Outbound OC+AC call framed as a survey. Good risk check and offer link, but the price objection was ignored. Customer undecided; call-back set for Monday 15:30."
+ },
+ "usage": {
+  "input_tokens": 6280,
+  "output_tokens": 2697,
+  "cost_usd": 0.0359985,
+  "latency_s": 16.549894291034434,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

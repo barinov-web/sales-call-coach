@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import sys
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -13,6 +14,24 @@ from . import DATA_DIR, RESULTS_DIR
 
 CALLS = DATA_DIR / "calls" / "calls.jsonl"
 TRUTH = DATA_DIR / "calls" / "truth.jsonl"
+CALIBRATION_CALLS = 40  # C0001-C0040 tune the prompt; C0041+ are the held-out test set
+
+
+def in_split(call_id: str, split: str) -> bool:
+    n = int(call_id[1:])
+    return split == "all" or (split == "calib") == (n <= CALIBRATION_CALLS)
+
+
+def load_dotenv(path: Path = Path(".env")) -> None:
+    """Read KEY=value lines from .env into the environment (no extra dependency)."""
+    if not path.exists():
+        return
+    for line in path.read_text("utf-8").splitlines():
+        line = line.strip()
+        if line and not line.startswith("#") and "=" in line:
+            k, v = line.split("=", 1)
+            if v.strip():
+                os.environ.setdefault(k.strip(), v.strip().strip('"'))
 
 
 def _load_calls():
@@ -37,6 +56,7 @@ def cmd_score(a):
     if a.only:
         wanted = set(a.only.split(","))
         calls = [c for c in calls if c["call_id"] in wanted]
+    calls = [c for c in calls if in_split(c["call_id"], a.split)]
     run = a.run or (a.brain if a.brain in ("rules",) else f"{a.brain}-{a.model or 'default'}")
     brain = make_brain(a.brain, a.model, run=a.replay_from or run)
     out_dir = run_dir(run)
@@ -85,11 +105,13 @@ def cmd_eval(a):
     from .synth import read_jsonl
     calls = _load_calls()
     truths = read_jsonl(TRUTH)
-    reviews = read_jsonl(RESULTS_DIR / "runs" / a.run / "reviews.jsonl")
+    reviews = [r for r in read_jsonl(RESULTS_DIR / "runs" / a.run / "reviews.jsonl") if in_split(r["call_id"], a.split)]
     ids = {r["call_id"] for r in reviews}
     res = evaluate([c for c in calls if c["call_id"] in ids], truths, reviews)
     res["run"] = a.run
-    out = RESULTS_DIR / "evals" / f"{a.run}.json"
+    res["split"] = a.split
+    name = a.run if a.split == "all" else f"{a.run}-{a.split}"
+    out = RESULTS_DIR / "evals" / f"{name}.json"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(res, indent=1, ensure_ascii=False), encoding="utf-8")
     s = res["summary"]
@@ -128,6 +150,17 @@ def cmd_voice(a):
     return 0
 
 
+def _machine_name() -> str:
+    import platform
+    import subprocess
+    try:
+        cpu = subprocess.run(["sysctl", "-n", "machdep.cpu.brand_string"], capture_output=True, text=True).stdout.strip()
+        mem = int(subprocess.run(["sysctl", "-n", "hw.memsize"], capture_output=True, text=True).stdout) // 2**30
+        return f"{cpu}, {mem} GB"
+    except (OSError, ValueError):
+        return platform.machine()
+
+
 def cmd_asr(a):
     import platform
     import shutil
@@ -161,11 +194,144 @@ def cmd_asr(a):
             "rtf": round(sum(r["asr_s"] for r in vr) / sum(r["audio_s"] for r in vr), 3),
             "audio_minutes": round(sum(r["audio_s"] for r in vr) / 60, 1),
         }
-    out = {"model": a.model, "machine": f"{platform.machine()} {platform.mac_ver()[0] or platform.system()}",
+    out = {"model": a.model, "machine": _machine_name(),
            "calls": ids, "rows": rows, "summary": summary}
     (RESULTS_DIR / "evals").mkdir(parents=True, exist_ok=True)
     (RESULTS_DIR / "evals" / "asr.json").write_text(json.dumps(out, indent=1), encoding="utf-8")
     print(json.dumps(summary))
+    return 0
+
+
+def cmd_practice_precompute(a):
+    from .brain import make_brain
+    from .scoring import score_call
+    from .training import all_paths, build_call, expected_levels, load_scenario, precomputed_path, scenario_ids
+    brain = make_brain(a.brain, a.model)
+    for sid in (a.scenario.split(",") if a.scenario else scenario_ids()):
+        sc = load_scenario(sid)
+        out_path = precomputed_path(sid)
+        raw_dir = out_path.parent / sid
+        done = json.loads(out_path.read_text("utf-8"))["paths"] if out_path.exists() else {}
+        todo = [p for p in all_paths(sc) if p not in done]
+        print(f"{sid}: {len(todo)} paths to score", flush=True)
+
+        def work(path):
+            try:
+                return path, score_call(build_call(sc, path), brain, save_dir=raw_dir)
+            except Exception as e:  # keep the other paths; rerun to fill the gap
+                print(f"  ERROR {sid} {path}: {str(e)[:160]}", file=sys.stderr, flush=True)
+                return path, None
+
+        with ThreadPoolExecutor(max_workers=a.workers) as ex:
+            for path, r in ex.map(work, todo):
+                if r is None:
+                    continue
+                done[path] = {"levels": r["levels"], "total": r["total"], "red_flags": r["red_flags"],
+                              "items": [{"id": it["id"], "level": it["level"], "reason": it["reason"],
+                                         "evidence": [e for e in it["evidence"] if e["verified"]][:1]}
+                                        for it in r["items"]],
+                              "expected": expected_levels(sc, path), "usage": r["usage"]}
+        out_path.parent.mkdir(parents=True, exist_ok=True)
+        out_path.write_text(json.dumps({"scenario": sid, "model": brain.model, "paths": done},
+                                       ensure_ascii=False, indent=1), encoding="utf-8")
+        agree = total = 0
+        for path, d in done.items():
+            from .training import steps
+            for step, choice in zip(steps(sc), path):
+                for item in step["items"]:
+                    total += 1
+                    agree += d["levels"][str(item)] == d["expected"][str(item)]
+        print(f"  decision items scored as designed: {agree}/{total}")
+    return 0
+
+
+def cmd_practice(a):
+    from .brain import make_brain
+    from .scoring import score_call
+    from .training import customer_reply, load_scenario, scenario_ids
+    if not a.scenario:
+        print("scenarios:", ", ".join(scenario_ids()))
+        return 0
+    sc = load_scenario(a.scenario)
+    brain = make_brain(a.brain, a.model)
+    print(f"{sc['title_en']} - {sc['persona']['summary_en']}")
+    print("You are the seller. Type your line and press Enter. Type /end to finish and get your score.\n")
+    history, t = [], 0.0
+    if sc["direction"] == "inbound":
+        line, _ = customer_reply(brain, sc, [{"speaker": "agent", "text": "(telefon dzwoni, sprzedawca odbiera)"}])
+    else:
+        line = None
+    while True:
+        if line:
+            print(f"CUSTOMER: {line}")
+            history.append({"speaker": "customer", "text": line})
+        said = input("YOU: ").strip()
+        if said == "/end":
+            break
+        history.append({"speaker": "agent", "text": said})
+        line, end = customer_reply(brain, sc, history)
+        if end:
+            print(f"CUSTOMER: {line}")
+            history.append({"speaker": "customer", "text": line})
+            break
+    turns = []
+    for i, h in enumerate(history):
+        d = len(h["text"].split()) / 2.4 + 0.3
+        turns.append({"i": i, "speaker": h["speaker"], "start": round(t, 1), "end": round(t + d, 1), "text": h["text"]})
+        t += d + 0.5
+    call = {"call_id": f"P-{a.scenario}", "started_at": "2026-11-27T10:00:00+01:00", "direction": sc["direction"],
+            "seller": {"id": "TRAINEE", "name": "You", "team": "Practice"},
+            "customer": {"name": sc["persona"]["name"], "deal_id": None}, "duration_s": t, "turns": turns}
+    r = score_call(call, brain)
+    print(f"\nScore {r['total']}%  red flags: {r['red_flags'] or 'none'}")
+    for it in r["items"]:
+        print(f"  {it['id']:>2}. level {it['level']}: {it['reason']}")
+    return 0
+
+
+def cmd_report(a):
+    from .report import report_markdown, weekly_report
+    from .settings import settings
+    from .synth import read_jsonl
+    calls = _load_calls()
+    reviews = read_jsonl(RESULTS_DIR / "runs" / a.run / "reviews.jsonl")
+    rep = weekly_report(calls, reviews, settings()["cost"]["asr_usd_per_minute"], week=a.week)
+    out = RESULTS_DIR / "reports"
+    out.mkdir(parents=True, exist_ok=True)
+    (out / f"weekly-{a.week}.json").write_text(json.dumps(rep, ensure_ascii=False, indent=1), encoding="utf-8")
+    (out / f"weekly-{a.week}.md").write_text(report_markdown(rep), encoding="utf-8")
+    print(report_markdown(rep)[:1500])
+    return 0
+
+
+def cmd_crm_sync(a):
+    from .crm import HubSpotCRM, LocalCRM, sync_call
+    from .synth import read_jsonl
+    calls = {c["call_id"]: c for c in _load_calls()}
+    reviews = read_jsonl(RESULTS_DIR / "runs" / a.run / "reviews.jsonl")
+    if a.target == "hubspot":
+        token = os.environ.get("HUBSPOT_TOKEN")
+        if not token:
+            print("HUBSPOT_TOKEN is not set (see .env.example)")
+            return 2
+        crm = HubSpotCRM(token)
+    else:
+        crm = LocalCRM(Path(a.store))
+    written = kept = noop = 0
+    for r in reviews:
+        res = sync_call(crm, r, calls[r["call_id"]])
+        written += len(res.written)
+        kept += len(res.kept_human)
+        noop += res.noop
+    if hasattr(crm, "save"):
+        crm.save()
+    print(f"{len(reviews)} calls -> {written} fields written, {kept} human values kept, {noop} already in sync")
+    return 0
+
+
+def cmd_build_site(a):
+    from .site_build import build
+    print(build())
     return 0
 
 
@@ -185,12 +351,15 @@ def main(argv=None):
     s.add_argument("--only", default="")
     s.add_argument("--workers", type=int, default=4)
     s.add_argument("--fresh", action="store_true")
+    s.add_argument("--split", default="all", choices=["all", "calib", "test"])
     s.set_defaults(fn=cmd_score)
     e = sub.add_parser("eval", help="compare a run with the correct answers")
     e.add_argument("--run", required=True)
     e.add_argument("--min-kappa", type=float, default=None)
+    e.add_argument("--split", default="all", choices=["all", "calib", "test"],
+                   help="calib = calls 1-40 used for tuning, test = held-out calls 41+")
     e.set_defaults(fn=cmd_eval)
-    v = sub.add_parser("voice", help="voice selected calls with ElevenLabs TTS (needs ELEVENLABS_API_KEY)")
+    v = sub.add_parser("voice", help="voice selected calls (macOS Polish voice, or ElevenLabs with a key)")
     v.add_argument("--k", type=int, default=10)
     v.add_argument("--only", default="")
     v.add_argument("--backend", default="say", choices=["say", "elevenlabs"])
@@ -198,7 +367,31 @@ def main(argv=None):
     r = sub.add_parser("asr", help="transcribe voiced calls with Whisper and measure WER")
     r.add_argument("--model", default="mlx-community/whisper-large-v3-turbo")
     r.set_defaults(fn=cmd_asr)
+    pp = sub.add_parser("practice-precompute", help="score every path of the demo practice scenarios")
+    pp.add_argument("--scenario", default="")
+    pp.add_argument("--brain", default="cli")
+    pp.add_argument("--model", default="claude-sonnet-5-5")
+    pp.add_argument("--workers", type=int, default=4)
+    pp.set_defaults(fn=cmd_practice_precompute)
+    pr = sub.add_parser("practice", help="talk to an AI customer in the terminal, then get scored")
+    pr.add_argument("--scenario", default="")
+    pr.add_argument("--brain", default="cli")
+    pr.add_argument("--model", default="claude-sonnet-5-5")
+    pr.set_defaults(fn=cmd_practice)
+    rp = sub.add_parser("report", help="weekly manager report from a run")
+    rp.add_argument("--run", default="test-sonnet-5-5")
+    rp.add_argument("--week", default="2026-W48")
+    rp.set_defaults(fn=cmd_report)
+    cs = sub.add_parser("crm-sync", help="push call results into the local HubSpot-shaped CRM")
+    cs.add_argument("--run", default="test-sonnet-5-5")
+    cs.add_argument("--store", default="work/crm.json")
+    cs.add_argument("--target", default="local", choices=["local", "hubspot"],
+                    help="hubspot = real portal via HUBSPOT_TOKEN; deal ids must exist there")
+    cs.set_defaults(fn=cmd_crm_sync)
+    bs = sub.add_parser("build-site", help="build the static demo in site/ from saved results (no keys)")
+    bs.set_defaults(fn=cmd_build_site)
     a = ap.parse_args(argv)
+    load_dotenv()
     return a.fn(a) or 0
 
 

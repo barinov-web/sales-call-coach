@@ -1,0 +1,188 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "TU Kalinowa, infolinia ubezpieczeń, mówi Marta Zielińska. W czym mogę pomóc?"
+     }
+    ],
+    "reason": "Gives name and company on an insurance hotline; inbound call, so purpose is clear."
+   },
+   {
+    "id": 2,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Tylko dla porządku: rozmowa jest nagrywana."
+     }
+    ],
+    "reason": "Recording mentioned early, but no purpose given and no chance to object."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "W jaki sposób pan z niego korzysta, jak często i na jakich trasach?"
+     },
+     {
+      "turn": 8,
+      "quote": "Co pan ma teraz, jeśli chodzi o OC?"
+     }
+    ],
+    "reason": "Open questions on car, usage and current cover before the offer; customer answered each."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "Są jakieś konkretne ryzyka, które pana niepokoją?"
+     },
+     {
+      "turn": 12,
+      "quote": "Warto też wiedzieć o wyłączeniu: jazda po alkoholu"
+     }
+    ],
+    "reason": "Asked about risks, but never said own-fault collision damage is not covered by OC."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "To najczęściej wybierane przez kierowców ubezpieczenie."
+     }
+    ],
+    "reason": "Generic reason only; no explicit link to the customer's stated worry about paying out of pocket."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Sumy gwarancyjne są zgodne z ustawą."
+     },
+     {
+      "turn": 16,
+      "quote": "jazda po alkoholu, bo wtedy towarzystwo może żądać od kierowcy zwrotu wypłaconej kwoty"
+     }
+    ],
+    "reason": "Describes cover and names an exclusion (recourse after drunk driving)."
+   },
+   {
+    "id": 8,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Składka za ubezpieczenie OC wynosi 1 390 zł."
+     }
+    ],
+    "reason": "Premium only; no period or payment method stated."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency, false promises or false legal claims found."
+   },
+   {
+    "id": 10,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "Słusznie, nie ma sensu dublować ochrony."
+     },
+     {
+      "turn": 19,
+      "quote": "Czy to odpowiada na pana wątpliwość?"
+     }
+    ],
+    "reason": "Acknowledged the already-insured objection, explained the purpose, checked that it helped; customer accepted."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 24,
+      "quote": "Przed podpisaniem umowy dostanie pan dokument z informacjami o produkcie"
+     },
+     {
+      "turn": 24,
+      "quote": "Wysłać panu je e-mailem czy pocztą?"
+     }
+    ],
+    "reason": "IPID and OWU promised before signing; medium asked."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 26,
+      "quote": "dziś nie zawieramy umowy. Wyślę panu ofertę mailem jeszcze dzisiaj"
+     }
+    ],
+    "reason": "Recaps outcome and sets a concrete next step: offer by email today."
+   }
+  ],
+  "objections": [
+   {
+    "type": "already_insured",
+    "turn": 18,
+    "quote": "Po co mi druga polisa, skoro już jest ubezpieczenie?"
+   }
+  ],
+  "crm": {
+   "product": "oc",
+   "outcome": "follow_up",
+   "premium_pln": 1390,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": "email",
+   "next_step": "Seller emails the OC offer to the customer today; no contract concluded and no further calls."
+  },
+  "summary": "Inbound OC enquiry. Good needs analysis, objection handling and documents. Recording notice lacks purpose and chance to object. Price lacks period and payment. Offer sent by email today."
+ },
+ "usage": {
+  "input_tokens": 6305,
+  "output_tokens": 2521,
+  "cost_usd": 0.034338499999999994,
+  "latency_s": 16.12537066702498,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

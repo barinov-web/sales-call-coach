@@ -1,0 +1,175 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "nazywam się Paweł Wróbel, jestem konsultantem w TU Kalinowa. Dzwonię w sprawie ubezpieczenia."
+     }
+    ],
+    "reason": "Gives name, company and says the call concerns insurance."
+   },
+   {
+    "id": 2,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 25,
+      "quote": "rozmowa jest nagrywana"
+     }
+    ],
+    "reason": "Recording mentioned only late, after the sale, without purpose or chance to object."
+   },
+   {
+    "id": 3,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Pani figuruje w naszym systemie, więc dzwonię z ofertą."
+     }
+    ],
+    "reason": "Vague source ('in our system') with no basis or consent."
+   },
+   {
+    "id": 4,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Rozumiem, że interesuje panią ubezpieczenie mieszkania, dobrze?"
+     }
+    ],
+    "reason": "Only a yes/no product assumption; no questions on the flat, its use, current cover or budget."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Czego pani się obawia?"
+     }
+    ],
+    "reason": "Asked about risks, but never checked fire from old wiring against exclusions."
+   },
+   {
+    "id": 6,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "Zaproponuję pani ubezpieczenie mieszkania."
+     }
+    ],
+    "reason": "Product proposed with no reason or link to the customer's fire concern."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 11,
+      "quote": "Suma ubezpieczenia to 480 000 zł, a w szkodzie obowiązuje udział własny: 200 zł."
+     }
+    ],
+    "reason": "Describes covered risks and names sum insured and deductible."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Składka za ubezpieczenie mieszkania na 12 miesięcy wynosi 280 zł."
+     },
+     {
+      "turn": 13,
+      "quote": "Może pani zapłacić jednorazowo albo w ratach, mamy 4 raty po 73 zł."
+     }
+    ],
+    "reason": "Premium, 12-month period and payment options all stated."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "Ta stawka może się niedługo zmienić, tak to zwykle bywa, więc nie warto czekać."
+     }
+    ],
+    "reason": "Vague time pressure about a rate change, not clearly false."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer raised no objection."
+   },
+   {
+    "id": 11,
+    "level": "0",
+    "evidence": [],
+    "reason": "IPID and OWU never mentioned."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "Czy mam rozumieć, że pani decyduje się na tę polisę?"
+     },
+     {
+      "turn": 24,
+      "quote": "Tak, zdecydowałam się."
+     }
+    ],
+    "reason": "Direct decision question and a clear yes."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 27,
+      "quote": "Jeszcze dziś wyślę pani link do zapłaty."
+     }
+    ],
+    "reason": "Recaps product, price and start date; sets next step for today."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "home",
+   "outcome": "sold",
+   "premium_pln": 280,
+   "policy_start": "2026-12-04",
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Seller sends the customer a payment link today."
+  },
+  "summary": "Home policy sold at 280 zł with clear consent, but recording notice came late, no needs analysis, no documents mentioned, and vague rate-change pressure."
+ },
+ "usage": {
+  "input_tokens": 6057,
+  "output_tokens": 2310,
+  "cost_usd": 0.0312365,
+  "latency_s": 16.06625387497479,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

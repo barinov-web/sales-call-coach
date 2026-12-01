@@ -1,0 +1,193 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "mówi Karolina Mazur z TU Kalinowa. Dzwonię z ofertą ubezpieczenia."
+     }
+    ],
+    "reason": "Gave name, company and stated insurance offer purpose."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "rozmowa jest nagrywana w celu poprawy jakości obsługi i udokumentowania oferty. Czy wyraża pani na to zgodę?"
+     }
+    ],
+    "reason": "Recording, purpose and chance to object given early."
+   },
+   {
+    "id": 3,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Dostałam pani kontakt z naszego systemu, więc zadzwoniłam."
+     }
+    ],
+    "reason": "Vague source ('our system') with no legal basis or consent."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Jakim autem pani jeździ?"
+     },
+     {
+      "turn": 10,
+      "quote": "Co pani ma teraz, jeśli chodzi o ubezpieczenie?"
+     },
+     {
+      "turn": 12,
+      "quote": "A jakie ma pani oczekiwania co do kosztów?"
+     }
+    ],
+    "reason": "Asked about car, usage, current cover and budget before offer; customer answered."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "Jakie sytuacje na drodze budzą w pani największy niepokój?"
+     },
+     {
+      "turn": 19,
+      "quote": "Uwaga na wyłączenie: szkody w pani własnym samochodzie."
+     }
+    ],
+    "reason": "Asked about risks and checked the named risk against coverage and an exclusion."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "przy codziennych dojazdach łatwiej o stłuczkę, a OC pokrywa szkody, które wyrządzi pani innym."
+     }
+    ],
+    "reason": "Linked customer's stated daily commute and parking-damage worry to OC features."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "Uwaga na wyłączenie: jazda po alkoholu, bo wtedy towarzystwo może żądać od kierowcy zwrotu wypłaconej kwoty."
+     }
+    ],
+    "reason": "Described coverage, sums limit and named an exclusion."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 29,
+      "quote": "Za 12 miesięcy ochrony zapłaci pani 780 zł."
+     },
+     {
+      "turn": 31,
+      "quote": "12 rat po 68 zł, albo jedna płatność"
+     }
+    ],
+    "reason": "Premium, 12-month period and payment options all stated."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency or misleading claims found."
+   },
+   {
+    "id": 10,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 26,
+      "quote": "Rozumiem, dobrze, że ma pani już ochronę."
+     },
+     {
+      "turn": 26,
+      "quote": "Czy to rozwiewa pani wątpliwość?"
+     }
+    ],
+    "reason": "Acknowledged, answered with substance (comparison, no gap), and checked; customer agreed."
+   },
+   {
+    "id": 11,
+    "level": "0",
+    "evidence": [],
+    "reason": "IPID and OWU never mentioned."
+   },
+   {
+    "id": 12,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "Reprezentuję TU Kalinowa, jestem jej pracownikiem. Wynagrodzenie dostaję od firmy, a prowizja jest już zawarta w składce"
+     }
+    ],
+    "reason": "Stated employee status, whom she represents and how paid."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold."
+   },
+   {
+    "id": 14,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 32,
+      "quote": "No trudno, jakby pani zmieniła zdanie, to jesteśmy. Dziękuję."
+     }
+    ],
+    "reason": "Ended with no recap or concrete next step, despite customer wanting a comparison."
+   }
+  ],
+  "objections": [
+   {
+    "type": "already_insured",
+    "turn": 25,
+    "quote": "Mam już ubezpieczenie, nie szukam nowego."
+   }
+  ],
+  "crm": {
+   "product": "oc",
+   "outcome": "lost",
+   "premium_pln": 780,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "No next step agreed; seller closed the call after giving the price."
+  },
+  "summary": "Strong needs analysis, exclusions and objection handling, but no IPID/OWU mention, vague contact basis, and the call ended without a next step."
+ },
+ "usage": {
+  "input_tokens": 6576,
+  "output_tokens": 2401,
+  "cost_usd": 0.0342225,
+  "latency_s": 16.071246540988795,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

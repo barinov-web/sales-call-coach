@@ -1,0 +1,178 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "nazywam się Ewelina Kaczmarek, jestem konsultantem w TU Kalinowa. Dzwonię w sprawie ubezpieczenia."
+     }
+    ],
+    "reason": "Gave name, company and said the call is about insurance."
+   },
+   {
+    "id": 2,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Zapomniałam powiedzieć, że ta rozmowa jest nagrywana."
+     }
+    ],
+    "reason": "Recording mentioned only at the end, with no purpose and no chance to object."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "prosiła pani wczoraj na czacie na naszej stronie o telefon z ofertą."
+     }
+    ],
+    "reason": "States source and basis: customer's own chat request yesterday."
+   },
+   {
+    "id": 4,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "czyli ubezpieczamy samochód w pakiecie z AC, tak?"
+     }
+    ],
+    "reason": "Only confirmed the product; no questions on vehicle, use, current cover or budget before the price."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Jakiego zdarzenia pani się boi najbardziej?"
+     }
+    ],
+    "reason": "Asked about risk but never checked it against exclusions."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "To nasz najpopularniejszy pakiet."
+     }
+    ],
+    "reason": "Only a generic reason; not linked to the customer's named risk (own-fault collision)."
+   },
+   {
+    "id": 7,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 11,
+      "quote": "Zakres jest standardowy, nie będę panią zanudzać szczegółami."
+     }
+    ],
+    "reason": "No real product information, no coverage or exclusions described."
+   },
+   {
+    "id": 8,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "Za pakiet OC z AC zapłaci pani 2 690 zł."
+     }
+    ],
+    "reason": "Only premium stated; no period or payment method."
+   },
+   {
+    "id": 9,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Ta oferta wygasa dziś o północy, potem nie da się jej już przedłużyć."
+     }
+    ],
+    "reason": "Fake deadline creating false urgency."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "Telefon przyspiesza sprawę, ale nie zamyka drogi do oddziału, jeśli pani woli podpisać tam. Czy to wyjaśnia sprawę?"
+     }
+    ],
+    "reason": "Acknowledged, answered and checked, but the answer was thin; the customer's reply 'To zmienia sprawę' was ambiguous and not clarified."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Przed złożeniem podpisu pani zapozna się z kartą produktu i z OWU"
+     }
+    ],
+    "reason": "Both documents named before signing and medium asked; customer chose e-mail."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 24,
+      "quote": "W razie czego proszę do nas dzwonić. Dziękuję."
+     }
+    ],
+    "reason": "No recap and no concrete next step or timing."
+   }
+  ],
+  "objections": [
+   {
+    "type": "no_phone_sales",
+    "turn": 17,
+    "quote": "Przez telefon nic nie podpiszę."
+   }
+  ],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "lost",
+   "premium_pln": 2690,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": "email",
+   "next_step": "No agreed next step; customer was told to call back if needed and chose e-mail for documents."
+  },
+  "summary": "Outbound OC+AC call with weak needs analysis, no product details, fake midnight deadline and late recording notice. Customer refused to sign by phone; no next step set."
+ },
+ "usage": {
+  "input_tokens": 5881,
+  "output_tokens": 1472,
+  "cost_usd": 0.0221525,
+  "latency_s": 9.451948041969445,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

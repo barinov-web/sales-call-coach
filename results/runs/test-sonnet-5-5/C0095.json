@@ -1,0 +1,179 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "TU Kalinowa, dzień dobry, słucham."
+     }
+    ],
+    "reason": "Gives only the company name, no seller name. Inbound call, so purpose came from the customer."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "ta rozmowa jest nagrywana, dla jakości naszej obsługi i żeby mieć zapis ustaleń"
+     }
+    ],
+    "reason": "Recording notice near the start, with purpose and a chance to object."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 7,
+      "quote": "A do czego głównie pani go używa?"
+     },
+     {
+      "turn": 9,
+      "quote": "Jak wygląda pani obecne ubezpieczenie?"
+     },
+     {
+      "turn": 11,
+      "quote": "Czy jest jakiś budżet, którego chciałaby pani się trzymać?"
+     }
+    ],
+    "reason": "Asked about car, usage, current cover and budget before the offer. Customer answered all."
+   },
+   {
+    "id": 5,
+    "level": "0",
+    "evidence": [],
+    "reason": "No questions about the customer's risks and no exclusions check."
+   },
+   {
+    "id": 6,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "To ja pani zaproponuję ubezpieczenie OC."
+     }
+    ],
+    "reason": "OC proposed with no reason linked to the customer's needs."
+   },
+   {
+    "id": 7,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "obejmuje szkody wyrządzone innym osobom, zarówno w mieniu, jak i na zdrowiu"
+     }
+    ],
+    "reason": "Describes the cover but names no exclusion, limit or sum insured."
+   },
+   {
+    "id": 8,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "Ceny są różne, wszystko zależy od indywidualnej kalkulacji."
+     }
+    ],
+    "reason": "Customer asked for the price and got no number, period or payment terms."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency, false promises or false claims found."
+   },
+   {
+    "id": 10,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "Rozumiem, dobrze, że ma pani już ochronę."
+     },
+     {
+      "turn": 19,
+      "quote": "Czy to rozwiewa pani wątpliwość?"
+     }
+    ],
+    "reason": "Acknowledged, answered with a comparison and no cover gap, then checked. Customer agreed."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Przed złożeniem podpisu pani zapozna się z kartą produktu i z OWU"
+     },
+     {
+      "turn": 22,
+      "quote": "Chce pani dostać je e-mailem, czy listownie?"
+     }
+    ],
+    "reason": "Product card and OWU promised before signing, and the medium was asked. The IPID is called 'karta produktu'."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 24,
+      "quote": "dziś nie zawieramy umowy. Wyślę pani ofertę mailem jeszcze dzisiaj, bez dalszych telefonów."
+     }
+    ],
+    "reason": "Recaps that no contract is made today and sets a concrete step: offer sent today."
+   }
+  ],
+  "objections": [
+   {
+    "type": "already_insured",
+    "turn": 18,
+    "quote": "Już coś mam: mam OC w innej firmie, kończy się w grudniu."
+   }
+  ],
+  "crm": {
+   "product": "oc",
+   "outcome": "follow_up",
+   "premium_pln": null,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": "post",
+   "next_step": "Seller sends the OC comparison offer by e-mail today, with no further calls; documents go by post."
+  },
+  "summary": "Inbound OC enquiry. Recording notice and needs analysis were good, but no price, risks or exclusions were covered. Customer already insured, so a comparison offer will be sent today."
+ },
+ "usage": {
+  "input_tokens": 6089,
+  "output_tokens": 2246,
+  "cost_usd": 0.030724500000000002,
+  "latency_s": 14.71996512496844,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

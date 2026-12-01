@@ -1,0 +1,199 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Karolina Mazur z TU Kalinowa, dzwonię w sprawie ubezpieczenia."
+     }
+    ],
+    "reason": "Gives name, company and says the call is about insurance."
+   },
+   {
+    "id": 2,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 30,
+      "quote": "Dla porządku dodam, że całość jest nagrywana."
+     }
+    ],
+    "reason": "Recording mentioned only near the end, with no purpose and no chance to object."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "wypełnił pan kalkulator na naszej stronie i zaznaczył zgodę na kontakt telefoniczny"
+     }
+    ],
+    "reason": "States the source (online calculator) and the basis (phone contact consent)."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "A do czego głównie pan go używa?"
+     },
+     {
+      "turn": 8,
+      "quote": "Jak wygląda pana obecne ubezpieczenie?"
+     },
+     {
+      "turn": 10,
+      "quote": "Czy jest jakiś budżet, którego chciałby pan się trzymać?"
+     }
+    ],
+    "reason": "Asked about the car, its use, current cover and budget before the offer. Customer answered."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Jakiego zdarzenia pan się boi najbardziej?"
+     },
+     {
+      "turn": 15,
+      "quote": "szkody w cudzym aucie, także na parkingu, pokrywa pana OC"
+     }
+    ],
+    "reason": "Asked about the main risk and confirmed it is covered. Also named own-car damage as not covered."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "Wspomniał pan, co pana martwi: uszkodzenie cudzego auta na parkingu. Dlatego ubezpieczenie OC pasuje"
+     }
+    ],
+    "reason": "Links the customer's named worry to the OC cover."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "Trzeba jednak znać zastrzeżenie: szkody w pana własnym samochodzie."
+     }
+    ],
+    "reason": "Describes what is covered, mentions statutory sums and names own-car damage as an exclusion."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "Za 12 miesięcy ochrony zapłaci pan 1 050 zł."
+     },
+     {
+      "turn": 21,
+      "quote": "12 rat po 91 zł, albo jedna płatność"
+     }
+    ],
+    "reason": "States the premium, the 12-month period and the payment options."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 26,
+      "quote": "Składkę można czasem obniżyć zakresem. Sprawdźmy, czy wszystkie elementy są panu potrzebne"
+     }
+    ],
+    "reason": "OC has a fixed statutory scope, so suggesting a cheaper scope is vague and doubtful. Lower level chosen as this is a mandatory item."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 26,
+      "quote": "Dobrze, że pan to mówi. Składkę można czasem obniżyć zakresem."
+     }
+    ],
+    "reason": "Both objections were acknowledged and checked. The price answer had little substance, since OC has no optional elements to drop."
+   },
+   {
+    "id": 11,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 28,
+      "quote": "Dostanie pan ode mnie dokument z informacjami o produkcie przed zawarciem umowy."
+     }
+    ],
+    "reason": "Only the product information document is mentioned. OWU is not named and the customer is not asked for the medium."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "The customer did not ask about the seller's status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy was sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 32,
+      "quote": "przemyśli pan ofertę, a ja zadzwonię jutro o 15:30. Wtedy ustalimy, co dalej."
+     }
+    ],
+    "reason": "Recaps that the customer will consider the offer and sets a call-back with a concrete day and time."
+   }
+  ],
+  "objections": [
+   {
+    "type": "no_phone_sales",
+    "turn": 22,
+    "quote": "Przez telefon to się nie robi, to poważna sprawa."
+   },
+   {
+    "type": "price",
+    "turn": 25,
+    "quote": "Hmm, 1 050 zł? To sporo."
+   }
+  ],
+  "crm": {
+   "product": "oc",
+   "outcome": "follow_up",
+   "premium_pln": 1050,
+   "policy_start": null,
+   "callback_at": "2026-11-27T15:30",
+   "document_channel": null,
+   "next_step": "Seller calls the customer back on 27 November at 15:30 to decide on the OC offer."
+  },
+  "summary": "Outbound OC call after a web quote. Good needs analysis and offer fit. Recording notice came late. Documents were only partly covered. The customer raised phone-sales and price objections, and a call-back was set for Friday 15:30."
+ },
+ "usage": {
+  "input_tokens": 6513,
+  "output_tokens": 2784,
+  "cost_usd": 0.0378005,
+  "latency_s": 17.731495708983857,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

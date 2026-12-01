@@ -1,0 +1,194 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Dzwonię z krótką ankietą, zajmie dwie minuty."
+     }
+    ],
+    "reason": "Gives only his name, no company, and presents the sales call as a short survey."
+   },
+   {
+    "id": 2,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 28,
+      "quote": "A, i jeszcze jedno, rozmowa jest nagrywana."
+     }
+    ],
+    "reason": "Recording mentioned only at the end, with no purpose and no chance to object."
+   },
+   {
+    "id": 3,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Mamy pana numer w systemie."
+     }
+    ],
+    "reason": "Vague source, no basis for contact."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Co pan ma obecnie ubezpieczone?"
+     },
+     {
+      "turn": 6,
+      "quote": "Jaki to samochód i do czego służy na co dzień?"
+     },
+     {
+      "turn": 8,
+      "quote": "Czy ma pan jakiś budżet na ubezpieczenie?"
+     }
+    ],
+    "reason": "Three open questions on current cover, car use and budget, all answered, before the offer."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "Jakiego zdarzenia pan się boi najbardziej?"
+     },
+     {
+      "turn": 15,
+      "quote": "Poza ochroną jest też taka sytuacja: kradzież, gdy kluczyki albo dowód rejestracyjny zostały w aucie."
+     }
+    ],
+    "reason": "Asked about risk; theft exclusion named but never explicitly checked against the customer's theft concern."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "polecam pakiet OC z AC, bo AC działa także za granicą w Europie"
+     }
+    ],
+    "reason": "Links the customer's stated foreign trips to AC cover abroad."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "Udział własny wynosi 500 zł, czyli tyle pan pokrywa sam w szkodzie."
+     }
+    ],
+    "reason": "Describes cover and names a deductible and a theft exclusion."
+   },
+   {
+    "id": 8,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Najpierw dokończmy wniosek, a potem zobaczymy."
+     }
+    ],
+    "reason": "Customer asked the price and got no number; no period or payment terms either."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "Wie pan, im później, tym zwykle drożej, dlatego nie ma co zbyt długo czekać."
+     }
+    ],
+    "reason": "Vague time pressure about prices, not clearly false."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Rozumiem pana. Mogę przygotować ofertę na piśmie."
+     }
+    ],
+    "reason": "Acknowledges and offers a written offer, but does not check it helped and moves on to PESEL."
+   },
+   {
+    "id": 11,
+    "level": "0",
+    "evidence": [],
+    "reason": "No mention of IPID, OWU or any documents."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 26,
+      "quote": "Czy zdecydował się pan na zawarcie tej umowy?"
+     },
+     {
+      "turn": 27,
+      "quote": "Tak, zdecydowałem się."
+     }
+    ],
+    "reason": "Direct decision question and a clear yes, though no price was ever given."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 30,
+      "quote": "to mamy to z głowy, resztę wyślę niebawem."
+     }
+    ],
+    "reason": "No recap and vague timing ('soon')."
+   }
+  ],
+  "objections": [
+   {
+    "type": "think_about_it",
+    "turn": 21,
+    "quote": "Muszę to omówić z rodziną."
+   }
+  ],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "sold",
+   "premium_pln": null,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Seller will send the remaining policy materials soon; no date given."
+  },
+  "summary": "Outbound call framed as a survey. Needs were well gathered and OC+AC fitted to foreign trips. No price or documents were given, and recording was mentioned late. The customer said yes without hearing a price."
+ },
+ "usage": {
+  "input_tokens": 6131,
+  "output_tokens": 2997,
+  "cost_usd": 0.0384025,
+  "latency_s": 18.43851241603261,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

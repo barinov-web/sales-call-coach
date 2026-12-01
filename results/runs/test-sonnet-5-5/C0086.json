@@ -1,0 +1,172 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "dzwonię z TU Kalinowa, to taki telefon grzecznościowy"
+     }
+    ],
+    "reason": "Gives company but no own name, and blurs the sales purpose as a courtesy call."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty. Czy ma pani coś przeciwko?"
+     }
+    ],
+    "reason": "Recording, purpose and chance to object, all near the start."
+   },
+   {
+    "id": 3,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Numer pani jest w naszej bazie, stąd ten telefon."
+     }
+    ],
+    "reason": "Vague source (in our database), no basis or consent given."
+   },
+   {
+    "id": 4,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Czyli chodzi o pakiet OC z AC, tak?"
+     }
+    ],
+    "reason": "Only confirms the product; no questions on vehicle, use, current cover or budget."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "Czego pani się obawia?"
+     },
+     {
+      "turn": 11,
+      "quote": "szkody od gradu i spadających gałęzi są w AC objęte"
+     }
+    ],
+    "reason": "Asked about risks and confirmed cover, but did not check them against exclusions."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 11,
+      "quote": "Skoro najbardziej martwi panią grad albo gałęzie przy parkowaniu pod drzewami, proponuję pakiet OC z AC"
+     }
+    ],
+    "reason": "Links the named hail and branch worry to AC cover."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Uwaga na wyłączenie: kradzież, gdy kluczyki albo dowód rejestracyjny zostały w aucie."
+     }
+    ],
+    "reason": "Describes cover, sum insured and names an exclusion."
+   },
+   {
+    "id": 8,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "To się liczy indywidualnie. Proszę o jeszcze kilka danych i zobaczymy, co wyjdzie."
+     }
+    ],
+    "reason": "Customer asked for the premium and got no number, period or payment terms."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency, false promises or false legal claims found."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Polisa nie jest na codzienność, tylko na jedną dużą szkodę, której nikt nie planuje."
+     }
+    ],
+    "reason": "Gives an answer but no acknowledgement and does not check it helped."
+   },
+   {
+    "id": 11,
+    "level": "0",
+    "evidence": [],
+    "reason": "IPID and OWU never mentioned."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "dziś nie zawieramy umowy. Wyślę pani ofertę mailem jeszcze dzisiaj, bez dalszych telefonów."
+     }
+    ],
+    "reason": "Recaps outcome and sets a concrete next step: offer by email today."
+   }
+  ],
+  "objections": [
+   {
+    "type": "dont_need_it",
+    "turn": 15,
+    "quote": "To dla mnie zbędny wydatek."
+   }
+  ],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "follow_up",
+   "premium_pln": null,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Seller emails the offer to the customer today, with no further phone calls."
+  },
+  "summary": "Outbound OC+AC call. Recording notice fine and hail risk linked to AC, but no price given, no documents mentioned, and weak needs analysis. Offer to be emailed today."
+ },
+ "usage": {
+  "input_tokens": 5849,
+  "output_tokens": 2399,
+  "cost_usd": 0.0312945,
+  "latency_s": 16.434301000030246,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

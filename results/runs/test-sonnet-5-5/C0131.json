@@ -1,0 +1,178 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "dzwonię z TU Kalinowa, to taki telefon grzecznościowy"
+     }
+    ],
+    "reason": "Gives company but no name, and blurs the sales purpose as a courtesy call."
+   },
+   {
+    "id": 2,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Uprzedzam, że nagrywamy rozmowę, a teraz do rzeczy."
+     }
+    ],
+    "reason": "Mentions recording, but gives no purpose and no chance to object."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "zostawiła pani prośbę o kontakt w formularzu na naszej stronie"
+     }
+    ],
+    "reason": "States the source and basis: customer's contact request form on the website."
+   },
+   {
+    "id": 4,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "czyli ubezpieczamy samochód, tak?"
+     }
+    ],
+    "reason": "Only confirms the object; no open questions on usage, current cover or budget."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "Co panią najbardziej niepokoi?"
+     }
+    ],
+    "reason": "Asks about risks but never checks them against exclusions."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 11,
+      "quote": "Skoro najbardziej martwi panią uszkodzenie cudzego auta na parkingu, proponuję ubezpieczenie OC"
+     }
+    ],
+    "reason": "Links the customer's named worry to OC cover."
+   },
+   {
+    "id": 7,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "ubezpieczyciel wypłaca odszkodowanie osobie, której pani wyrządzi szkodę na drodze"
+     }
+    ],
+    "reason": "Describes cover but names no exclusion, limit or sum insured."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "Koszt to 690 zł na 12 miesięcy. Ma pani do wyboru dwie formy płatności"
+     }
+    ],
+    "reason": "States premium, 12-month period and payment options."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency or false claims; the claim about one claim costing more is vague but not false."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "Jedna szkoda potrafi kosztować kilka razy więcej niż roczna składka, dlatego to ma sens."
+     }
+    ],
+    "reason": "Answers with some substance but no acknowledgement and no check that it helped."
+   },
+   {
+    "id": 11,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "Przed zawarciem umowy pani dostanie ogólne warunki ubezpieczenia, żeby je przejrzeć."
+     }
+    ],
+    "reason": "Mentions only OWU, no IPID, and does not ask for the medium."
+   },
+   {
+    "id": 12,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "jestem jej pracownikiem. Wynagrodzenie dostaję od firmy, a prowizja jest już zawarta w składce"
+     }
+    ],
+    "reason": "Clearly states employee status, the company represented and how pay works."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy was sold; the customer never clearly agreed to buy."
+   },
+   {
+    "id": 14,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 25,
+      "quote": "Dobrze, dziękuję, do widzenia."
+     }
+    ],
+    "reason": "Call ends with no recap and no next step."
+   }
+  ],
+  "objections": [
+   {
+    "type": "dont_need_it",
+    "turn": 17,
+    "quote": "Nie potrzebuję tego."
+   }
+  ],
+  "crm": {
+   "product": "oc",
+   "outcome": "follow_up",
+   "premium_pln": 690,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "No concrete next step agreed; customer is to receive the OWU before any contract."
+  },
+  "summary": "Outbound OC call after web form. Seller quoted 690 PLN, answered a commission question well, but weak needs analysis, no exclusions, no IPID, and no next step."
+ },
+ "usage": {
+  "input_tokens": 5942,
+  "output_tokens": 2274,
+  "cost_usd": 0.0304165,
+  "latency_s": 16.045926208025776,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

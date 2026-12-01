@@ -1,0 +1,190 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "dzwoni Marta Zielińska z TU Kalinowa. Chodzi o ofertę ubezpieczenia: pakiet OC z AC."
+     }
+    ],
+    "reason": "Gives name, company and states the insurance offer as the purpose."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "ta rozmowa jest nagrywana, dla jakości naszej obsługi i żeby mieć zapis ustaleń. Jeśli pan nie chce"
+     }
+    ],
+    "reason": "Recording notice at start, with purpose and a chance to object."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 5,
+      "quote": "wypełnił pan kalkulator na naszej stronie i zaznaczył zgodę na kontakt telefoniczny."
+     }
+    ],
+    "reason": "Names the source (online calculator) and the basis (phone contact consent)."
+   },
+   {
+    "id": 4,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "Jak pan z niego korzysta, jak często i gdzie?"
+     }
+    ],
+    "reason": "Only about two real needs questions (car, usage); no current cover or budget. Turn 11 belongs to item 5. Lower level for mandatory."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 11,
+      "quote": "Co pana najbardziej interesuje, jeśli chodzi o ochronę własnego auta?"
+     }
+    ],
+    "reason": "Asked about concerns, but the exclusion was general (wear) and not checked against the customer's named risks."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "auto na ulicy jest narażone na kradzież i wandalizm, a AC obejmuje oba te zdarzenia."
+     }
+    ],
+    "reason": "Links the customer's street parking to AC cover for theft and vandalism."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "zwykłe zużycie części, na przykład opon i klocków hamulcowych."
+     }
+    ],
+    "reason": "Describes what AC and OC cover and names an exclusion (wear of parts)."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "Koszt to 3 640 zł na 12 miesięcy. Ma pan do wyboru dwie formy płatności"
+     }
+    ],
+    "reason": "Gives premium, 12-month period and payment options (one-off or 12 instalments)."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency or false cover claims. Minor oddity: 'today we only go through terms', then sold. Instalments (12×316) exceed the premium, unexplained."
+   },
+   {
+    "id": 10,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "Rozumiem pana. Jeśli pan woli, mogę przygotować ofertę, a umowę zawrze pan sam online albo w oddziale."
+     },
+     {
+      "turn": 18,
+      "quote": "Czy teraz jest to dla pana jaśniejsze?"
+     }
+    ],
+    "reason": "Acknowledged the preference for a branch, offered substantive options and checked that the answer helped."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "Przed zawarciem umowy dostanie pan OWU i dokument informacyjny o produkcie"
+     },
+     {
+      "turn": 23,
+      "quote": "Czy pan woli e-mail, czy papier?"
+     }
+    ],
+    "reason": "Both documents promised before signing and the medium was asked."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "The customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 29,
+      "quote": "Czy podejmuje pan decyzję o zakupie tego ubezpieczenia?"
+     },
+     {
+      "turn": 30,
+      "quote": "Tak, biorę."
+     }
+    ],
+    "reason": "Direct decision question and a clear yes."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 31,
+      "quote": "Link do płatności będzie u pana dzisiaj."
+     }
+    ],
+    "reason": "Recaps product, premium and start date, and sets a concrete next step for today."
+   }
+  ],
+  "objections": [
+   {
+    "type": "no_phone_sales",
+    "turn": 17,
+    "quote": "Wolę załatwić to w oddziale."
+   }
+  ],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "sold",
+   "premium_pln": 3640,
+   "policy_start": "2026-12-05",
+   "callback_at": null,
+   "document_channel": "post",
+   "next_step": "Payment link is sent to the customer today; documents go by post."
+  },
+  "summary": "Outbound call from an online quote lead. OC+AC sold for 3,640 PLN with a clear yes. Needs analysis was thin. Documents promised by post."
+ },
+ "usage": {
+  "input_tokens": 6482,
+  "output_tokens": 2948,
+  "cost_usd": 0.0393165,
+  "latency_s": 19.763034417002928,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

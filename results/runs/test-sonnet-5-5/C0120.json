@@ -1,0 +1,186 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "mam ofertę ubezpieczenia dla pani"
+     }
+    ],
+    "reason": "Seller never gives own name or company name."
+   },
+   {
+    "id": 2,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 26,
+      "quote": "rozmowa jest nagrywana, tak na marginesie"
+     }
+    ],
+    "reason": "Recording mentioned only at the end, with no purpose and no chance to object."
+   },
+   {
+    "id": 3,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 3,
+      "quote": "Mamy pani numer w systemie."
+     }
+    ],
+    "reason": "Vague source with no basis for contact."
+   },
+   {
+    "id": 4,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 5,
+      "quote": "Jaki to samochód?"
+     }
+    ],
+    "reason": "Only one narrow question about the car before the offer."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 7,
+      "quote": "Co panią najbardziej niepokoi w związku z samochodem?"
+     },
+     {
+      "turn": 9,
+      "quote": "Rozumiem. Przejdźmy dalej."
+     }
+    ],
+    "reason": "Asked about risks (hail, branches) but never checked them against exclusions."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 11,
+      "quote": "szkody po zdarzeniach losowych czy wandalizmie"
+     }
+    ],
+    "reason": "Generic AC description; never explicitly linked to the hail and branches the customer named."
+   },
+   {
+    "id": 7,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 11,
+      "quote": "AC pokrywa naprawę samochodu po kolizji"
+     }
+    ],
+    "reason": "Describes coverage but names no exclusion, limit, deductible or sum insured."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Składka wynosi 1 800 zł, polisa obowiązuje 12 miesięcy."
+     }
+    ],
+    "reason": "States premium, period and payment options (lump sum or instalments)."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency, fake deadline or false claims about cover or law."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Rozumiem, że niższa kwota przyciąga."
+     }
+    ],
+    "reason": "Acknowledged and checked, but never actually went through the scope or answered the price comparison with substance."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "Przed złożeniem podpisu pani zapozna się z kartą produktu i z OWU"
+     }
+    ],
+    "reason": "Product card and OWU before signing, and asked for e-mail or post."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 24,
+      "quote": "To zakładam polisę, dobrze?"
+     },
+     {
+      "turn": 25,
+      "quote": "Mhm."
+     }
+    ],
+    "reason": "Assumed yes; customer gave only a weak 'mhm'."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 28,
+      "quote": "wszystko załatwione, wkrótce coś pani dostanie"
+     }
+    ],
+    "reason": "Vague ending with no recap and no concrete timing."
+   }
+  ],
+  "objections": [
+   {
+    "type": "competitor_cheaper",
+    "turn": 15,
+    "quote": "W poprzednim towarzystwie płaciłam mniej, 1 440 zł."
+   }
+  ],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "sold",
+   "premium_pln": 1800,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": "post",
+   "next_step": "Policy set up; customer will receive product card and OWU by post."
+  },
+  "summary": "Seller skipped introduction, mentioned recording late, did minimal needs analysis and no exclusions. Customer's cheaper-offer objection was poorly handled. Policy set up on a weak 'mhm'; documents by post."
+ },
+ "usage": {
+  "input_tokens": 6024,
+  "output_tokens": 2128,
+  "cost_usd": 0.0292845,
+  "latency_s": 14.01180229097372,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

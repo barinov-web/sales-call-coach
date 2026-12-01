@@ -1,0 +1,166 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "tu Paweł Wróbel. Mam dla pana propozycję ubezpieczenia."
+     }
+    ],
+    "reason": "Gives name and says insurance offer, but never names the company."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "ta rozmowa jest nagrywana, dla jakości naszej obsługi i żeby mieć zapis ustaleń"
+     }
+    ],
+    "reason": "Recording notice early, with purpose and an option to refuse."
+   },
+   {
+    "id": 3,
+    "level": "0",
+    "evidence": [],
+    "reason": "Outbound call; seller never says where the number comes from or the basis for contact."
+   },
+   {
+    "id": 4,
+    "level": "0",
+    "evidence": [],
+    "reason": "No needs questions asked; went to the product and the application."
+   },
+   {
+    "id": 5,
+    "level": "0",
+    "evidence": [],
+    "reason": "No discussion of the customer's risks or exclusions."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "To najczęściej wybierane przez kierowców ubezpieczenie."
+     }
+    ],
+    "reason": "Only a generic popularity reason, not linked to any named need."
+   },
+   {
+    "id": 7,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "pokrywa koszty szkód wyrządzonych innym uczestnikom ruchu drogowego"
+     }
+    ],
+    "reason": "Describes what OC covers but names no exclusion or limit."
+   },
+   {
+    "id": 8,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "Ceny są różne, wszystko zależy od indywidualnej kalkulacji."
+     }
+    ],
+    "reason": "Customer asked the price; no number, period or payment terms were ever given."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Ceny pewnie niedługo pójdą w górę, więc lepiej nie zwlekać z decyzją."
+     }
+    ],
+    "reason": "Vague time pressure about prices, not clearly false."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer raised no objection."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Przed zawarciem umowy dostanie pan OWU i dokument informacyjny o produkcie"
+     }
+    ],
+    "reason": "Names OWU and IPID before contract and asks e-mail or paper."
+   },
+   {
+    "id": 12,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 11,
+      "quote": "Pracuję w TU Kalinowa, ale to szczegóły. Nie musi pan się tym martwić."
+     }
+    ],
+    "reason": "Customer asked who sells; seller brushed it off, no status or pay information."
+   },
+   {
+    "id": 13,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Czy podejmuje pan decyzję o zakupie tego ubezpieczenia?"
+     },
+     {
+      "turn": 21,
+      "quote": "Tak, biorę."
+     }
+    ],
+    "reason": "Direct decision question and a clear yes."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Link do płatności wyślę jeszcze dzisiaj."
+     }
+    ],
+    "reason": "Recaps the deal and sets the payment link for today."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "oc",
+   "outcome": "sold",
+   "premium_pln": null,
+   "policy_start": "2026-12-12",
+   "callback_at": null,
+   "document_channel": "post",
+   "next_step": "Seller sends the payment link today; documents go by post."
+  },
+  "summary": "Outbound OC sale closed with a clear yes, but no needs analysis, no price given, status question dodged, company unnamed, and vague price-rise pressure."
+ },
+ "usage": {
+  "input_tokens": 5904,
+  "output_tokens": 2082,
+  "cost_usd": 0.0283445,
+  "latency_s": 14.895495375036262,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

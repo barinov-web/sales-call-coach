@@ -1,0 +1,187 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "w TU Kalinowa mówi Michał Kubiak, dział sprzedaży ubezpieczeń. W czym mogę pomóc?"
+     }
+    ],
+    "reason": "Gives name, company and insurance sales department on an inbound call."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "nagrywamy rozmowę, żeby potwierdzić ustalenia i poprawiać jakość obsługi. Czy pani wyraża zgodę na nagrywanie?"
+     }
+    ],
+    "reason": "Early notice with purpose and a chance to object."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call."
+   },
+   {
+    "id": 4,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Jaki to samochód?"
+     }
+    ],
+    "reason": "Only one narrow question about the car; no usage, current cover or budget."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Co panią najbardziej niepokoi?"
+     }
+    ],
+    "reason": "Asked about worries but never checked parking damage or other risks against exclusions."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "To najczęściej wybierane przez kierowców ubezpieczenie."
+     }
+    ],
+    "reason": "Generic reason only; not linked to the named parking-damage concern."
+   },
+   {
+    "id": 7,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "To standardowe OC, szczegóły są w umowie, nie będę panią zanudzać."
+     }
+    ],
+    "reason": "No real product information; no coverage or exclusions."
+   },
+   {
+    "id": 8,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "To ubezpieczenie kosztuje 1 410 zł."
+     }
+    ],
+    "reason": "Premium only; no period or payment terms."
+   },
+   {
+    "id": 9,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "przy OC naprawimy też pani auto, jak to pani spowoduje stłuczkę."
+     }
+    ],
+    "reason": "False claim: OC does not cover own car damage. Also false claim that other firms refuse such clients."
+   },
+   {
+    "id": 10,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Nie wiem, co tam pani dostała, ale nasza oferta jest lepsza i tyle."
+     },
+     {
+      "turn": 19,
+      "quote": "Ale nasza oferta jest po prostu lepsza. Wystawiamy?"
+     }
+    ],
+    "reason": "Ignored price and already-insured objections, just repeated the pitch."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "Dostanie pani je przed podpisaniem. Jak pani wygodniej, e-mailem czy pocztą?"
+     }
+    ],
+    "reason": "Names IPID and OWU, before signing, asks for medium."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy was set up or clearly agreed in this call."
+   },
+   {
+    "id": 14,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 25,
+      "quote": "No dobrze, to wszystko. Do widzenia."
+     }
+    ],
+    "reason": "Call ends with no recap and no next step or timing."
+   }
+  ],
+  "objections": [
+   {
+    "type": "competitor_cheaper",
+    "turn": 15,
+    "quote": "Znajomy ma ubezpieczenie za 1 210 zł, nie rozumiem, czemu wy bierzecie więcej."
+   },
+   {
+    "type": "already_insured",
+    "turn": 18,
+    "quote": "mam OC w innym towarzystwie, polisa kończy się za dwa tygodnie."
+   },
+   {
+    "type": "already_insured",
+    "turn": 20,
+    "quote": "Nie, mam już polisę."
+   }
+  ],
+  "crm": {
+   "product": "oc",
+   "outcome": "follow_up",
+   "premium_pln": 1410,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": "post",
+   "next_step": "IPID and OWU to be sent by post; no purchase confirmed and no call-back agreed."
+  },
+  "summary": "Inbound OC call: good intro, recording notice and documents. No real needs analysis or product info, misleading claims (OC repairs own car), objections ignored, no next step."
+ },
+ "usage": {
+  "input_tokens": 5983,
+  "output_tokens": 2287,
+  "cost_usd": 0.0307105,
+  "latency_s": 15.254164208017755,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

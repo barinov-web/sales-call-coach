@@ -1,0 +1,173 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Tomasz Pawlak z TU Kalinowa, dzwonię w sprawie ubezpieczenia"
+     }
+    ],
+    "reason": "Gave name, company and said the call concerns insurance."
+   },
+   {
+    "id": 2,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "jeszcze informacja, że nagrywamy tę rozmowę"
+     }
+    ],
+    "reason": "Recording mentioned only late, with no purpose and no chance to object."
+   },
+   {
+    "id": 3,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Mamy pana dane w naszym systemie, dlatego dzwonię."
+     }
+    ],
+    "reason": "Vague source, no legal basis or consent given."
+   },
+   {
+    "id": 4,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Czy samochód jest zarejestrowany na pana?"
+     }
+    ],
+    "reason": "Only one narrow question about the car before the offer; no usage, current cover or budget."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Czego pan się obawia w związku z jazdą?"
+     }
+    ],
+    "reason": "Asked about risks but never checked them against exclusions; own-damage need not addressed."
+   },
+   {
+    "id": 6,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "To ja panu zaproponuję ubezpieczenie OC."
+     }
+    ],
+    "reason": "OC proposed with no reason. It does not cover the customer's own at-fault damage."
+   },
+   {
+    "id": 7,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 11,
+      "quote": "To standardowe OC, szczegóły są w umowie, nie będę pana zanudzać."
+     }
+    ],
+    "reason": "No real product information; customer's question about coverage brushed off."
+   },
+   {
+    "id": 8,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Kwota to 940 zł."
+     }
+    ],
+    "reason": "Only premium stated; no period or payment method."
+   },
+   {
+    "id": 9,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "od stycznia i tak każdy musi mieć AC, więc lepiej zrobić to teraz"
+     }
+    ],
+    "reason": "False claim about the law (AC is not mandatory) used to create urgency."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "Różnica w cenie zwykle wynika z udziału własnego i sumy ubezpieczenia, warto je porównać."
+     }
+    ],
+    "reason": "Gave a partial substantive answer but no acknowledgement and no check that it helped."
+   },
+   {
+    "id": 11,
+    "level": "0",
+    "evidence": [],
+    "reason": "IPID and OWU never mentioned."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "Wyślę panu jeszcze dziś ofertę z ceną 940 zł na e-mail i nie będę dzwonić."
+     }
+    ],
+    "reason": "Recapped the outcome and set a concrete next step: offer sent today by e-mail."
+   }
+  ],
+  "objections": [
+   {
+    "type": "competitor_cheaper",
+    "turn": 16,
+    "quote": "W porównywarce wyszło mi 790 zł, to taniej."
+   }
+  ],
+  "crm": {
+   "product": "oc",
+   "outcome": "follow_up",
+   "premium_pln": 940,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Seller will e-mail the OC offer at 940 PLN today; no further call planned."
+  },
+  "summary": "Outbound OC call: weak needs analysis, no product info, false claim that AC is mandatory from January, late recording notice, no documents. Offer to be e-mailed today."
+ },
+ "usage": {
+  "input_tokens": 5778,
+  "output_tokens": 1992,
+  "cost_usd": 0.0269405,
+  "latency_s": 13.637100166990422,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

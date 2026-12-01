@@ -1,0 +1,189 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "TU Kalinowa, dzień dobry, z tej strony Agnieszka Sikora. W czym mogę pomóc w sprawie ubezpieczenia?"
+     }
+    ],
+    "reason": "Gave name and company; inbound call about insurance, purpose clear."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty. Czy ma pani coś przeciwko?"
+     }
+    ],
+    "reason": "Recording, purpose and chance to object given early."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Jakim samochodem pani jeździ?"
+     },
+     {
+      "turn": 6,
+      "quote": "A do czego głównie pani go używa?"
+     },
+     {
+      "turn": 8,
+      "quote": "Jak wygląda pani obecne ubezpieczenie?"
+     }
+    ],
+    "reason": "Asked about car, use, current cover and budget before offer; customer answered."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Czego pani najbardziej się obawia w związku z jazdą?"
+     },
+     {
+      "turn": 14,
+      "quote": "szkody w cudzym aucie, także na parkingu, pokrywa pani OC"
+     }
+    ],
+    "reason": "Asked about risk, confirmed it is covered and named an exclusion."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "dojeżdża pani codziennie do pracy, polecam ubezpieczenie OC, bo przy codziennych dojazdach łatwiej o stłuczkę"
+     }
+    ],
+    "reason": "Links the customer's stated daily commute to the recommendation."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "Nie obejmuje szkód we własnym samochodzie, to ważne ograniczenie."
+     }
+    ],
+    "reason": "Describes coverage and names limits/exclusions."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "ubezpieczenie OC na okres 12 miesięcy kosztuje 1 220 zł."
+     },
+     {
+      "turn": 24,
+      "quote": "Albo całość od razu, albo 2 raty po 610 zł."
+     }
+    ],
+    "reason": "Premium, period and payment options stated."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "im później, tym zwykle drożej, dlatego nie ma co zbyt długo czekać."
+     }
+    ],
+    "reason": "Vague time pressure, not clearly false; lower level chosen for mandatory item."
+   },
+   {
+    "id": 10,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 26,
+      "quote": "Nasza oferta ma szeroki zakres, proszę porównać nie tylko cenę."
+     }
+    ],
+    "reason": "Competitor-cheaper objection brushed off, no substance, no check."
+   },
+   {
+    "id": 11,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 28,
+      "quote": "Dokumenty przekażę pani przed zawarciem umowy."
+     }
+    ],
+    "reason": "Documents before contract, but IPID/OWU not named and no medium asked."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 30,
+      "quote": "Kiedyś jeszcze się odezwę."
+     }
+    ],
+    "reason": "Vague next step, no recap, no timing."
+   }
+  ],
+  "objections": [
+   {
+    "type": "competitor_cheaper",
+    "turn": 25,
+    "quote": "Gdzie indziej mam taniej, wychodzi 960 zł."
+   }
+  ],
+  "crm": {
+   "product": "oc",
+   "outcome": "follow_up",
+   "premium_pln": 1220,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Seller vaguely said she would contact the customer again; no date agreed."
+  },
+  "summary": "Inbound OC call: good intro, recording notice and needs analysis. Customer found a cheaper offer, objection brushed off; vague time pressure, vague documents and no concrete next step."
+ },
+ "usage": {
+  "input_tokens": 6342,
+  "output_tokens": 1546,
+  "cost_usd": 0.0247365,
+  "latency_s": 9.654235917027108,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

@@ -1,0 +1,194 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Dzień dobry, mam ofertę ubezpieczenia dla pana, ma pan chwilę?"
+     }
+    ],
+    "reason": "Seller states an insurance offer but gives neither own name nor company name."
+   },
+   {
+    "id": 2,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Uprzedzam, że nagrywamy rozmowę, a teraz do rzeczy."
+     }
+    ],
+    "reason": "Recording mentioned early, but no purpose and no chance to object."
+   },
+   {
+    "id": 3,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 5,
+      "quote": "trudno powiedzieć, to się dzieje automatycznie"
+     }
+    ],
+    "reason": "Customer asked where number came from; seller dodged and gave no source or basis."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 7,
+      "quote": "Jakim samochodem pan jeździ?"
+     },
+     {
+      "turn": 9,
+      "quote": "Do czego głównie pan go używa?"
+     },
+     {
+      "turn": 11,
+      "quote": "Jak wygląda pana obecna ochrona tego auta?"
+     }
+    ],
+    "reason": "Asked about car, usage, current cover and budget before offer; customer answered all."
+   },
+   {
+    "id": 5,
+    "level": "0",
+    "evidence": [],
+    "reason": "Seller never asked which risks matter to the customer."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "bo to sprawdzone rozwiązanie, które wybiera wielu klientów"
+     }
+    ],
+    "reason": "Only a generic reason; no link to customer's named needs such as foreign trips."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "AC za szkody we własnym aucie, do wartości 66 000 zł."
+     },
+     {
+      "turn": 17,
+      "quote": "kradzież, gdy kluczyki albo dowód rejestracyjny zostały w aucie"
+     }
+    ],
+    "reason": "Describes coverage, sum insured and a named exclusion."
+   },
+   {
+    "id": 8,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 24,
+      "quote": "Za pakiet OC z AC zapłaci pan 3 200 zł."
+     }
+    ],
+    "reason": "Premium only; no policy period or payment method stated."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "im później, tym zwykle drożej, dlatego nie ma co zbyt długo czekać"
+     }
+    ],
+    "reason": "Vague time pressure about prices, not clearly false."
+   },
+   {
+    "id": 10,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 27,
+      "quote": "To uczciwa uwaga, cena jest ważna."
+     },
+     {
+      "turn": 22,
+      "quote": "Czy to odpowiada na pana wątpliwość?"
+     }
+    ],
+    "reason": "Both price and already-insured objections acknowledged, answered with substance, and checked."
+   },
+   {
+    "id": 11,
+    "level": "0",
+    "evidence": [],
+    "reason": "No mention of IPID or OWU documents."
+   },
+   {
+    "id": 12,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 31,
+      "quote": "To nie ma znaczenia, ważne, że oferta jest dobra."
+     }
+    ],
+    "reason": "Customer asked about commission; seller said it does not matter."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 33,
+      "quote": "ja prześlę podsumowanie oferty mailem jeszcze dziś"
+     }
+    ],
+    "reason": "Recaps no contract today and sets concrete step: summary emailed today; customer decides."
+   }
+  ],
+  "objections": [
+   {
+    "type": "already_insured",
+    "turn": 21,
+    "quote": "Mam to załatwione, mam tylko OC, auto niedawno wyszło z leasingu."
+   },
+   {
+    "type": "price",
+    "turn": 26,
+    "quote": "Hmm, 3 200 zł? To sporo."
+   }
+  ],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "follow_up",
+   "premium_pln": 3200,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Seller emails the offer summary today; customer decides alone and seller will not call back."
+  },
+  "summary": "Outbound OC+AC offer at 3,200 PLN. Good needs analysis and objection handling, but no name or company, source dodged, no documents, commission question brushed off. Summary emailed today."
+ },
+ "usage": {
+  "input_tokens": 6422,
+  "output_tokens": 2580,
+  "cost_usd": 0.0353965,
+  "latency_s": 15.439323249971494,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

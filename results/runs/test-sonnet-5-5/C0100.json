@@ -1,0 +1,200 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "TU Kalinowa, dzień dobry, mówi Marta Zielińska. Chciałam przedstawić panu propozycję: ubezpieczenie mieszkania."
+     }
+    ],
+    "reason": "Gave name, company and clearly stated the call is about a home insurance offer."
+   },
+   {
+    "id": 2,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 5,
+      "quote": "A to nieistotne, nagrywanie czy nie."
+     }
+    ],
+    "reason": "Customer asked about recording; seller brushed it off and never gave a recording notice."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "prosił pan wczoraj na czacie na naszej stronie o telefon z ofertą"
+     }
+    ],
+    "reason": "Stated the source and basis: the customer's own chat request for a call."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "W jaki sposób pan z niego korzysta, jak często tam pan bywa?"
+     },
+     {
+      "turn": 11,
+      "quote": "Co pan ma teraz, jeśli chodzi o ubezpieczenie?"
+     }
+    ],
+    "reason": "Asked about the flat, its use and current cover before the offer; customer answered each."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "Czego pan się obawia?"
+     }
+    ],
+    "reason": "Asked about risks, but never checked them against exclusions or stated what is not covered."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Dlatego ubezpieczenie mieszkania pasuje, bo zalanie przez sąsiada jest objęte ochroną."
+     }
+    ],
+    "reason": "Linked the customer's named worry (flooding from neighbour) to a coverage feature."
+   },
+   {
+    "id": 7,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Zakres jest taki jak zwykle, nie ma co wchodzić w szczegóły."
+     }
+    ],
+    "reason": "No real product information; no exclusions or limits named."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 24,
+      "quote": "Okres ubezpieczenia to 12 miesięcy, a składka to 430 zł. Płaci pan jednorazowo lub w ratach, 4 raty po 112 zł."
+     }
+    ],
+    "reason": "Premium, period and payment options all stated."
+   },
+   {
+    "id": 9,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 33,
+      "quote": "Do tego każda szkoda od wilgoci i grzyba też jest pokryta."
+     }
+    ],
+    "reason": "Blanket claim that every moisture and mould damage is covered is an unsupported cover promise."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 27,
+      "quote": "To uczciwa uwaga. Sprawdźmy razem, jakie ryzyko pana faktycznie dotyczy"
+     }
+    ],
+    "reason": "Acknowledged and checked, but the 'don't need it' answer lacked substance; later pitch ignored the think-about-it reply."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 35,
+      "quote": "Przed złożeniem podpisu pan zapozna się z kartą produktu i z OWU"
+     },
+     {
+      "turn": 35,
+      "quote": "Chce pan dostać je e-mailem, czy listownie?"
+     }
+    ],
+    "reason": "Product card and OWU promised before signing and the medium was asked."
+   },
+   {
+    "id": 12,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Pracuję w TU Kalinowa, na etacie, i sprzedaję produkty tej firmy."
+     },
+     {
+      "turn": 14,
+      "quote": "ta premia jest wliczona w cenę polisy"
+     }
+    ],
+    "reason": "Stated employee status, company, and pay including commission in premium."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy was sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 37,
+      "quote": "nie zawieramy dziś umowy, a ja wyślę panu jeszcze dzisiaj ofertę"
+     }
+    ],
+    "reason": "Recapped the outcome and set a concrete next step with timing: offer sent today."
+   }
+  ],
+  "objections": [
+   {
+    "type": "dont_need_it",
+    "turn": 26,
+    "quote": "Nie potrzebuję tego."
+   },
+   {
+    "type": "think_about_it",
+    "turn": 29,
+    "quote": "Zastanowię się i oddzwonię."
+   }
+  ],
+  "crm": {
+   "product": "home",
+   "outcome": "follow_up",
+   "premium_pln": 430,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": "email",
+   "next_step": "Seller emails the offer and documents to the customer today; no call-back time was agreed."
+  },
+  "summary": "Outbound home insurance call. Good intro, needs analysis, price and documents, but the seller brushed off the recording question, gave no exclusions and falsely claimed all moisture damage is covered. Offer to be emailed."
+ },
+ "usage": {
+  "input_tokens": 6725,
+  "output_tokens": 2665,
+  "cost_usd": 0.0374585,
+  "latency_s": 16.93027454195544,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

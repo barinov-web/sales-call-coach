@@ -1,0 +1,182 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Super, mam ofertę ubezpieczenia dla pana."
+     }
+    ],
+    "reason": "Seller never gives her name or the company name; only the offer purpose is stated."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 3,
+      "quote": "Informuję, że rozmowa jest nagrywana, po to, żebyśmy mieli dokładny zapis tego, co pan usłyszy w ofercie"
+     },
+     {
+      "turn": 3,
+      "quote": "Czy pan się zgadza?"
+     }
+    ],
+    "reason": "Recording stated early, with purpose and a chance to object."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 5,
+      "quote": "wypełnił pan kalkulator na naszej stronie i zaznaczył zgodę na kontakt telefoniczny"
+     }
+    ],
+    "reason": "Names the source (online calculator) and the basis (phone contact consent)."
+   },
+   {
+    "id": 4,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 7,
+      "quote": "Mieszka pan tam na stałe?"
+     }
+    ],
+    "reason": "Only one narrow needs question about use; no questions on current cover or budget."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "Przed czym chciałby pan szczególnie zabezpieczyć mieszkanie?"
+     },
+     {
+      "turn": 11,
+      "quote": "zalanie przez sąsiada jest objęte ochroną. Pamiętajmy jednak o wyłączeniu"
+     }
+    ],
+    "reason": "Asked about risks and checked flooding against covered cases and an exclusion."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Dlatego ubezpieczenie mieszkania pasuje, bo zalanie przez sąsiada jest objęte ochroną."
+     }
+    ],
+    "reason": "Links the customer's named worry (flooding by neighbour) to a policy feature."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "Ochrona dotyczy lokalu i wyposażenia, w razie pożaru, zalania czy włamania."
+     },
+     {
+      "turn": 15,
+      "quote": "szkody od nieszczelnych okien, które były znaną usterką"
+     }
+    ],
+    "reason": "Describes cover and names an exclusion."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "Składka za ubezpieczenie mieszkania na 12 miesięcy wynosi 310 zł."
+     },
+     {
+      "turn": 17,
+      "quote": "Może pan zapłacić jednorazowo albo w ratach, mamy 2 raty po 155 zł."
+     }
+    ],
+    "reason": "States premium, 12-month period and payment options."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency, false cover claims or false legal claims found."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer raised no objection."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "Przed podpisaniem umowy dostanie pan dokument z informacjami o produkcie, czyli kartę produktu, oraz ogólne warunki ubezpieczenia, OWU."
+     },
+     {
+      "turn": 19,
+      "quote": "Wysłać panu je e-mailem czy pocztą?"
+     }
+    ],
+    "reason": "Both documents promised before signing and medium asked."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy was sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "Do końca dnia wyślę panu krótkie zestawienie warunków i ceny"
+     }
+    ],
+    "reason": "Concrete timing ('by end of day') but no real recap of the outcome; documents medium (post) not reconfirmed."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "home",
+   "outcome": "follow_up",
+   "premium_pln": 310,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": "post",
+   "next_step": "Seller sends a short summary of terms and price by e-mail by end of the call day."
+  },
+  "summary": "Outbound home insurance call. Good recording notice, contact basis, risk and exclusion check and documents. Seller never introduced herself or the company. Needs analysis thin. Offer summary to be sent same day."
+ },
+ "usage": {
+  "input_tokens": 6024,
+  "output_tokens": 2391,
+  "cost_usd": 0.0319145,
+  "latency_s": 16.19421779201366,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

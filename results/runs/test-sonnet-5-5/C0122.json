@@ -1,0 +1,175 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "TU Kalinowa, dzień dobry, mówi Natalia Górska. Chciałam przedstawić panu propozycję: pakiet OC z AC."
+     }
+    ],
+    "reason": "Gives name, company and states the insurance offer as the purpose."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "rozmowa jest nagrywana w celu poprawy jakości obsługi i udokumentowania oferty. Czy wyraża pan na to zgodę?"
+     }
+    ],
+    "reason": "Recording notice early, with purpose and a chance to object."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "zostawił pan prośbę o kontakt w formularzu na naszej stronie. Na tej podstawie dzwonię."
+     }
+    ],
+    "reason": "States the source (web form request) and the basis for calling."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Zacznijmy od samochodu. Proszę o nim opowiedzieć."
+     },
+     {
+      "turn": 8,
+      "quote": "Jak pan z niego korzysta, jak często i gdzie?"
+     },
+     {
+      "turn": 10,
+      "quote": "Co pana najbardziej interesuje, jeśli chodzi o ochronę własnego auta?"
+     }
+    ],
+    "reason": "Three open questions on car, usage and desired protection before the offer; customer answered."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Czego pan się obawia?"
+     }
+    ],
+    "reason": "Asked about worries, but never checked them against exclusions or said what is not covered."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "proponuję pakiet OC z AC, bo szkody od gradu i spadających gałęzi są w AC objęte."
+     }
+    ],
+    "reason": "Links the customer's named hail and branch fear to AC cover."
+   },
+   {
+    "id": 7,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "To nasz standardowy pakiet, wszystko jest opisane w umowie."
+     }
+    ],
+    "reason": "Customer asked what is covered; seller gave no real information or exclusions."
+   },
+   {
+    "id": 8,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "Za pakiet OC z AC zapłaci pan 4 050 zł."
+     }
+    ],
+    "reason": "Only the premium stated; no policy period or payment method."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency or false claims; hail cover under AC is a normal statement."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer raised no objection."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 24,
+      "quote": "Przed zawarciem umowy dostanie pan OWU i dokument informacyjny o produkcie, czyli kartę produktu. Czy pan woli e-mail, czy papier?"
+     }
+    ],
+    "reason": "Both documents promised before signing and medium asked."
+   },
+   {
+    "id": 12,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Pracuję w TU Kalinowa, to ona mi płaci. Część mojego wynagrodzenia zależy od sprzedaży, ale jest już wliczona w składkę"
+     }
+    ],
+    "reason": "Clear answer: works for the insurer, who pays, commission included in premium."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 26,
+      "quote": "pakiet OC z AC za 4 050 zł, decyzja po pana stronie, a ja odezwę się w niedzielę o 12:00."
+     }
+    ],
+    "reason": "Recaps the offer and sets a concrete call-back day and time."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "follow_up",
+   "premium_pln": 4050,
+   "policy_start": null,
+   "callback_at": "2026-11-29T12:00",
+   "document_channel": "email",
+   "next_step": "Seller sends OWU and IPID by e-mail and calls the customer on Sunday 29 Nov at 12:00 for a decision."
+  },
+  "summary": "Outbound OC+AC offer after web form request. Good intro, recording notice, needs analysis and documents; weak on product details, exclusions and payment terms. Callback Sunday 12:00."
+ },
+ "usage": {
+  "input_tokens": 6179,
+  "output_tokens": 2272,
+  "cost_usd": 0.0313445,
+  "latency_s": 14.917625207977835,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

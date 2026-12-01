@@ -14,6 +14,7 @@ dependencies = []
 
 [project.optional-dependencies]
 dev = ["pytest>=8"]
+api = ["anthropic>=0.70"]
 asr = ["mlx-whisper>=0.4"]
 
 [project.scripts]

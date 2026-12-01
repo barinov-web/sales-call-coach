@@ -1,0 +1,182 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "TU Kalinowa, dzień dobry, nazywam się Michał Kubiak. Słucham, w jakiej sprawie ubezpieczenia?"
+     }
+    ],
+    "reason": "Gave name and company; inbound call, insurance purpose is clear from the question."
+   },
+   {
+    "id": 2,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 3,
+      "quote": "Nie wiem, może system coś nagrywa, ale to nie ma znaczenia dla pani."
+     }
+    ],
+    "reason": "Customer asked about recording; seller brushed it off, gave no notice, purpose or chance to object."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call."
+   },
+   {
+    "id": 4,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 5,
+      "quote": "Jaki to samochód?"
+     }
+    ],
+    "reason": "Only one narrow question about the car; no usage, current cover or budget questions."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 7,
+      "quote": "Jakie ryzyka są dla pani najważniejsze na drodze?"
+     }
+    ],
+    "reason": "Asked about risks but never checked own-fault damage against OC exclusions."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "proponuję ubezpieczenie OC, bo OC pokrywa szkody, które wyrządzi pani innym kierowcom i pieszym."
+     }
+    ],
+    "reason": "Cites her worry, but OC does not answer own-fault damage; the link is not a real match."
+   },
+   {
+    "id": 7,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Zakres jest typowy, nie ma co wchodzić w szczegóły, przejdźmy dalej."
+     }
+    ],
+    "reason": "Said what OC covers (damage to others) but named no exclusions or limits and refused details."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "Cena to 710 zł za 12 miesięcy. Płatność jest jednorazowa, a jeśli woli pani rozłożyć, to są 12 rat po 62 zł."
+     }
+    ],
+    "reason": "Premium, period and payment options all stated."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false claim or fake deadline; seller said OC covers damage to others. Omission of exclusions is judged elsewhere."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "Rozumiem, nie chcę panią poganiać."
+     }
+    ],
+    "reason": "Acknowledged and checked, but the answer had little substance and only repeated that terms are set."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Przed złożeniem podpisu pani zapozna się z kartą produktu i z OWU"
+     }
+    ],
+    "reason": "Product card and OWU promised before signing; asked e-mail or post."
+   },
+   {
+    "id": 12,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Dzwonię w imieniu firmy, a co do zarobków, to nie mam dokładnych danych."
+     }
+    ],
+    "reason": "Said it acts for the company, but gave no status (employee or agent) and no pay information."
+   },
+   {
+    "id": 13,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 30,
+      "quote": "czy zgadza się pani na zawarcie ubezpieczenia na tych warunkach?"
+     },
+     {
+      "turn": 31,
+      "quote": "Tak, zgadzam się."
+     }
+    ],
+    "reason": "Direct decision question and a clear yes."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 32,
+      "quote": "Link do płatności wyślę dziś SMS-em."
+     }
+    ],
+    "reason": "Recapped product, premium and start date; set a concrete next step for today."
+   }
+  ],
+  "objections": [
+   {
+    "type": "think_about_it",
+    "turn": 14,
+    "quote": "Nie podejmuję takich decyzji od razu."
+   }
+  ],
+  "crm": {
+   "product": "oc",
+   "outcome": "sold",
+   "premium_pln": 710,
+   "policy_start": "2026-12-17",
+   "callback_at": null,
+   "document_channel": "email",
+   "next_step": "Seller sends the payment link by SMS today; documents go by e-mail."
+  },
+  "summary": "Inbound OC sale for a Hyundai i30 at 710 PLN. Seller denied recording, skipped exclusions and gave a vague answer on pay. Customer agreed clearly."
+ },
+ "usage": {
+  "input_tokens": 6331,
+  "output_tokens": 2723,
+  "cost_usd": 0.0364625,
+  "latency_s": 18.438961958978325,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

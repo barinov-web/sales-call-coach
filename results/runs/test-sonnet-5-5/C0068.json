@@ -1,0 +1,166 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "mówi Agnieszka Sikora z TU Kalinowa. Dzwonię z ofertą ubezpieczenia."
+     }
+    ],
+    "reason": "Gave name, company and stated the call is about an insurance offer."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "ta rozmowa jest nagrywana, dla jakości naszej obsługi i żeby mieć zapis ustaleń"
+     }
+    ],
+    "reason": "Recording notice early, with purpose and an option to object."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "prosiła pani wczoraj na czacie na naszej stronie o telefon z ofertą"
+     }
+    ],
+    "reason": "Named the source and basis: the customer's own chat request yesterday."
+   },
+   {
+    "id": 4,
+    "level": "0",
+    "evidence": [],
+    "reason": "Only one risk question, which belongs to item 5. No questions about vehicle, usage, current cover or budget before the price."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Jakiego ryzyka pani chciałaby się koniecznie zabezpieczyć?"
+     },
+     {
+      "turn": 8,
+      "quote": "Pamiętajmy o jednym wyłączeniu: szkody w pani własnym samochodzie."
+     }
+    ],
+    "reason": "Asked about risks and checked the named risk against the exclusion: own-car damage is not covered."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "Dlatego ubezpieczenie OC pasuje, bo OC pokrywa szkody, które wyrządzi pani innym kierowcom i pieszym."
+     }
+    ],
+    "reason": "Customer's named need was own-car damage, which OC excludes. The stated link does not answer it, and AC was not offered."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Czego nie obejmuje? Własnego auta. Poza ochroną jest też takie zdarzenie: jazda po alkoholu"
+     }
+    ],
+    "reason": "Described covered damage and named exclusions."
+   },
+   {
+    "id": 8,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Za ubezpieczenie OC zapłaci pani 920 zł."
+     }
+    ],
+    "reason": "Only the premium was stated, with no policy period or payment method."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency or false cover claims. Recommending OC for own-damage worry is a weak fit, but the exclusion was stated."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "The customer raised no objection."
+   },
+   {
+    "id": 11,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Jeszcze przed decyzją dostanie pani kartę produktu i OWU."
+     }
+    ],
+    "reason": "Documents promised before the decision, but the seller did not ask how the customer wants them. The term IPID was not used."
+   },
+   {
+    "id": 12,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "Pracuję w TU Kalinowa, na etacie, i sprzedaję produkty tej firmy."
+     }
+    ],
+    "reason": "Said she is an employee selling the company's products, paid salary plus a bonus included in the premium."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy was sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Dobrze, to może się jeszcze odezwiemy. Miłego dnia."
+     }
+    ],
+    "reason": "Vague closing with no recap, no concrete date or time for the next contact."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "oc",
+   "outcome": "follow_up",
+   "premium_pln": 920,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Seller may contact the customer again later; no date agreed and documents are to be sent before any decision."
+  },
+  "summary": "Outbound call after a chat request. OC offered at 920 zł although the customer's worry was own-car damage. The call ended with no decision and a vague next step."
+ },
+ "usage": {
+  "input_tokens": 6084,
+  "output_tokens": 2920,
+  "cost_usd": 0.0374445,
+  "latency_s": 19.075645375007298,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

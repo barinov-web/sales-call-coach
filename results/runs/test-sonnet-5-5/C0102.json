@@ -1,0 +1,190 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Dzień dobry, mówi Paweł Wróbel, słucham?"
+     }
+    ],
+    "reason": "Gives only his name; no company name stated."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Informuję, że rozmowa jest nagrywana, po to, żebyśmy mieli dokładny zapis tego, co pan usłyszy w ofercie"
+     },
+     {
+      "turn": 2,
+      "quote": "Czy pan się zgadza?"
+     }
+    ],
+    "reason": "Recording notice early, with purpose and a chance to object."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call."
+   },
+   {
+    "id": 4,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Czyli chce pan ubezpieczyć mieszkanie, zgadza się?"
+     }
+    ],
+    "reason": "Only confirms the customer's stated wish; no open questions about the flat, use, current cover or budget."
+   },
+   {
+    "id": 5,
+    "level": "0",
+    "evidence": [],
+    "reason": "No discussion of the customer's risks or concerns."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "To nasz najpopularniejszy produkt dla właścicieli mieszkań."
+     }
+    ],
+    "reason": "Generic reason only; no link to a customer-stated need."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "Uwaga na wyłączenie: szkody powstające stopniowo, na przykład od wilgoci albo grzyba."
+     }
+    ],
+    "reason": "Describes cover, sum insured 330,000 zł and names an exclusion."
+   },
+   {
+    "id": 8,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "Policzyłem panu ofertę. Kwota to 310 zł."
+     }
+    ],
+    "reason": "Only premium stated; no policy period or payment method."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "im później, tym zwykle drożej, dlatego nie ma co zbyt długo czekać"
+     }
+    ],
+    "reason": "Vague time pressure about prices, not clearly false."
+   },
+   {
+    "id": 10,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Rozumiem pana. Jeśli pan woli, mogę przygotować ofertę, a umowę zawrze pan sam online albo w oddziale."
+     },
+     {
+      "turn": 13,
+      "quote": "Czy teraz jest to dla pana jaśniejsze?"
+     }
+    ],
+    "reason": "Acknowledged, offered a substantive alternative, and checked that it helped."
+   },
+   {
+    "id": 11,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 24,
+      "quote": "Dokumenty dostanie pan już po podpisaniu, razem z polisą."
+     }
+    ],
+    "reason": "Documents mentioned only after signing, no IPID/OWU named, no medium asked."
+   },
+   {
+    "id": 12,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "Reprezentuję TU Kalinowa, jestem jej pracownikiem. Wynagrodzenie dostaję od firmy, a prowizja jest już zawarta w składce"
+     }
+    ],
+    "reason": "States employee status, whose behalf, and commission included in premium."
+   },
+   {
+    "id": 13,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Czy zdecydował się pan na zawarcie tej umowy?"
+     },
+     {
+      "turn": 23,
+      "quote": "Tak, zdecydowałem się."
+     }
+    ],
+    "reason": "Direct decision question with a clear yes."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 26,
+      "quote": "to mamy to z głowy, resztę wyślę niebawem"
+     }
+    ],
+    "reason": "No recap and the next step is vague, with no concrete timing."
+   }
+  ],
+  "objections": [
+   {
+    "type": "no_phone_sales",
+    "turn": 12,
+    "quote": "Ja nie kupuję ubezpieczeń przez telefon."
+   }
+  ],
+  "crm": {
+   "product": "home",
+   "outcome": "sold",
+   "premium_pln": 310,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Seller will send the remaining documents soon; the policy was concluded in this call."
+  },
+  "summary": "Inbound home insurance call. Recording notice was good and the seller was open about pay. But there was no needs analysis, documents were promised only after signing, and the sale closed with a vague next step."
+ },
+ "usage": {
+  "input_tokens": 6068,
+  "output_tokens": 2713,
+  "cost_usd": 0.0353105,
+  "latency_s": 17.168365374964196,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

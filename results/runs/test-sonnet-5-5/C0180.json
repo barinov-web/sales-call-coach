@@ -1,0 +1,176 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Słucham, w czym mogę pomóc?"
+     }
+    ],
+    "reason": "Seller gave neither own name nor company name, and did not state the purpose."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "rozmowa jest nagrywana w celu poprawy jakości obsługi i udokumentowania oferty"
+     }
+    ],
+    "reason": "Recording notice early, with purpose, and asks for consent."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call."
+   },
+   {
+    "id": 4,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Jaki to samochód?"
+     }
+    ],
+    "reason": "Only one narrow question about the car; no questions on use, current cover or budget."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Czego pan najbardziej się obawia w związku z jazdą?"
+     },
+     {
+      "turn": 8,
+      "quote": "Natomiast ochrona nie zadziała w takiej sytuacji: szkody w pana własnym samochodzie."
+     }
+    ],
+    "reason": "Asked about the customer's risk and said what is and is not covered."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "To nasz podstawowy produkt, klienci są z niego zadowoleni."
+     }
+    ],
+    "reason": "Recommendation justified only generically; the parking link came earlier as a risk check."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Czego nie obejmuje? Własnego auta."
+     }
+    ],
+    "reason": "Described coverage (property and health damage) and named an exclusion (own car)."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Cena to 1 250 zł za 12 miesięcy. Płatność jest jednorazowa, a jeśli woli pan rozłożyć, to są 2 raty po 625 zł."
+     }
+    ],
+    "reason": "Premium, period and payment options all stated."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "Only vague praise of own product; no false urgency or false claims."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "Rozumiem, że niższa kwota przyciąga."
+     }
+    ],
+    "reason": "Acknowledged and checked, but never actually compared coverage or answered on substance; moved on to data."
+   },
+   {
+    "id": 11,
+    "level": "0",
+    "evidence": [],
+    "reason": "No mention of IPID, OWU or any documents."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 27,
+      "quote": "Czy podejmuje pan decyzję o zakupie tego ubezpieczenia?"
+     },
+     {
+      "turn": 28,
+      "quote": "Tak, biorę."
+     }
+    ],
+    "reason": "Direct decision question and clear yes."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 29,
+      "quote": "jeszcze się odezwę w razie czego"
+     }
+    ],
+    "reason": "No recap of terms and only a vague contact promise without timing."
+   }
+  ],
+  "objections": [
+   {
+    "type": "competitor_cheaper",
+    "turn": 16,
+    "quote": "Inna firma policzyła mi 1 050 zł, więc u was jest drożej."
+   }
+  ],
+  "crm": {
+   "product": "oc",
+   "outcome": "sold",
+   "premium_pln": 1250,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Policy set up; seller vaguely said they may contact the customer later."
+  },
+  "summary": "Inbound OC call: recording notice good, risks and exclusions covered, price clear, policy sold. Seller gave no name or company, no documents, weak objection handling and vague ending."
+ },
+ "usage": {
+  "input_tokens": 6135,
+  "output_tokens": 2708,
+  "cost_usd": 0.0355285,
+  "latency_s": 17.910823083948344,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

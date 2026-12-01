@@ -1,0 +1,178 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Nazywam się Łukasz Szulc i dzwonię z TU Kalinowa. Mam ofertę ubezpieczeniową"
+     }
+    ],
+    "reason": "Gives name, company and says it is an insurance offer."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "ta rozmowa jest nagrywana, dla jakości naszej obsługi i żeby mieć zapis ustaleń"
+     }
+    ],
+    "reason": "Recording, purpose and chance to object given near the start."
+   },
+   {
+    "id": 3,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Numer pani jest w naszej bazie, stąd ten telefon."
+     }
+    ],
+    "reason": "Vague source, no basis or consent given."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Jakim samochodem pani jeździ?"
+     },
+     {
+      "turn": 8,
+      "quote": "Do czego głównie pani go używa?"
+     },
+     {
+      "turn": 10,
+      "quote": "Jak wygląda pani obecna ochrona tego auta?"
+     }
+    ],
+    "reason": "Several open questions on car, use, current cover and budget; customer answered."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Są jakieś konkretne zdarzenia, które panią niepokoją?"
+     },
+     {
+      "turn": 16,
+      "quote": "Warto też wiedzieć o wyłączeniu: kradzież, gdy kluczyki albo dowód rejestracyjny zostały w aucie."
+     }
+    ],
+    "reason": "Asked about risks and checked hail and branches against cover, plus an exclusion."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "bo to sprawdzone rozwiązanie, które wybiera wielu klientów"
+     }
+    ],
+    "reason": "Recommendation given with a generic reason, not linked to the named hail risk."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Uwaga na wyłączenie: zwykłe zużycie części, na przykład opon i klocków hamulcowych."
+     }
+    ],
+    "reason": "Describes cover, sum insured and an exclusion."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Za 12 miesięcy ochrony zapłaci pani 2 070 zł."
+     },
+     {
+      "turn": 24,
+      "quote": "12 rat po 180 zł, albo jedna płatność"
+     }
+    ],
+    "reason": "Premium, 12-month period and payment options stated."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency or misleading claims found."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer raised no objection."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 25,
+      "quote": "Dokumenty trafią do pani jeszcze przed decyzją: karta produktu i ogólne warunki ubezpieczenia. Przesłać e-mailem czy pocztą?"
+     }
+    ],
+    "reason": "IPID and OWU before decision, medium asked."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 27,
+      "quote": "To będziemy w kontakcie, dziękuję."
+     }
+    ],
+    "reason": "No recap and no concrete next step or timing."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "follow_up",
+   "premium_pln": 2070,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": "post",
+   "next_step": "Seller sends product card and terms by post; no concrete follow-up date agreed."
+  },
+  "summary": "Outbound OC+AC offer for a Kia Ceed. Good needs analysis, price and documents. Weak contact basis, generic recommendation, no concrete next step."
+ },
+ "usage": {
+  "input_tokens": 6271,
+  "output_tokens": 1453,
+  "cost_usd": 0.023522500000000002,
+  "latency_s": 8.764137790945824,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

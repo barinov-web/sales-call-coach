@@ -1,0 +1,186 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "TU Kalinowa, dzień dobry, mówi Joanna Baran. Chciałam przedstawić pani propozycję: ubezpieczenie OC."
+     }
+    ],
+    "reason": "Gave name, company and stated the call is about an OC insurance offer."
+   },
+   {
+    "id": 2,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 5,
+      "quote": "Ee, to tylko formalność, nieważne. Wróćmy do oferty."
+     }
+    ],
+    "reason": "Customer asked about recording; seller brushed it off and never gave a notice."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "wypełniła pani kalkulator na naszej stronie i zaznaczyła zgodę na kontakt telefoniczny"
+     }
+    ],
+    "reason": "States source (online calculator) and basis (phone contact consent)."
+   },
+   {
+    "id": 4,
+    "level": "0",
+    "evidence": [],
+    "reason": "Only a risk question was asked; no questions about vehicle, use, current cover or budget before the offer."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 7,
+      "quote": "Na jakich zdarzeniach zależy pani najbardziej?"
+     },
+     {
+      "turn": 9,
+      "quote": "Pamiętajmy jednak o wyłączeniu: jazda po alkoholu"
+     }
+    ],
+    "reason": "Asked about key risk, confirmed parking damage is covered and named the alcohol exclusion."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 11,
+      "quote": "Skoro najbardziej martwi panią uszkodzenie cudzego auta na parkingu, proponuję ubezpieczenie OC"
+     }
+    ],
+    "reason": "Links the customer's named worry to OC coverage."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "chroni panią przed roszczeniami innych kierowców i poszkodowanych"
+     },
+     {
+      "turn": 13,
+      "quote": "jazda po alkoholu, bo wtedy towarzystwo może żądać od kierowcy zwrotu wypłaconej kwoty"
+     }
+    ],
+    "reason": "Describes cover and names an exclusion (recourse for drunk driving)."
+   },
+   {
+    "id": 8,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "Cena wychodzi 1 110 zł."
+     }
+    ],
+    "reason": "Premium only; no period or payment method."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "Ta stawka może się niedługo zmienić, tak to zwykle bywa, więc nie warto czekać."
+     }
+    ],
+    "reason": "Vague time pressure not clearly false."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Polisa nie jest na codzienność, tylko na jedną dużą szkodę, której nikt nie planuje."
+     }
+    ],
+    "reason": "Need objection answered without acknowledgement or check; price objection handled well with check."
+   },
+   {
+    "id": 11,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 25,
+      "quote": "Przed zawarciem umowy pani dostanie ogólne warunki ubezpieczenia, żeby je przejrzeć."
+     }
+    ],
+    "reason": "Only OWU named, no IPID, and no question about medium."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 27,
+      "quote": "nie zawieramy dziś umowy, a ja wyślę pani jeszcze dzisiaj ofertę, którą pani spokojnie przeanalizuje"
+     }
+    ],
+    "reason": "Recaps outcome and sets concrete next step: offer sent today."
+   }
+  ],
+  "objections": [
+   {
+    "type": "dont_need_it",
+    "turn": 19,
+    "quote": "Nie potrzebuję tego."
+   },
+   {
+    "type": "competitor_cheaper",
+    "turn": 22,
+    "quote": "W poprzednim towarzystwie płaciłam mniej, 990 zł."
+   }
+  ],
+  "crm": {
+   "product": "oc",
+   "outcome": "follow_up",
+   "premium_pln": 1110,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Seller sends the OC offer to the customer today for her to review."
+  },
+  "summary": "Outbound OC call after online quote. Seller skipped the recording notice and gave no needs analysis. Customer objected on need and price. No sale; offer to be sent today."
+ },
+ "usage": {
+  "input_tokens": 6307,
+  "output_tokens": 2639,
+  "cost_usd": 0.035526499999999996,
+  "latency_s": 16.39410900004441,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

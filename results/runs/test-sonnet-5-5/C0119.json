@@ -1,0 +1,198 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "w TU Kalinowa mówi Agnieszka Sikora, dział sprzedaży ubezpieczeń"
+     }
+    ],
+    "reason": "Gives name, company and insurance sales department on an inbound call."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "ta rozmowa jest nagrywana, dla jakości naszej obsługi i żeby mieć zapis ustaleń"
+     }
+    ],
+    "reason": "Recording notice at start, with purpose and chance to object."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 5,
+      "quote": "Jakim samochodem pani jeździ?"
+     },
+     {
+      "turn": 7,
+      "quote": "Do czego głównie pani go używa?"
+     },
+     {
+      "turn": 9,
+      "quote": "Jak wygląda pani obecna ochrona tego auta?"
+     }
+    ],
+    "reason": "Asked car, usage, current cover and budget before the offer; customer answered all."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Jakiego zdarzenia pani się boi najbardziej?"
+     }
+    ],
+    "reason": "Asked about risk (theft) but never checked it against exclusions."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "pakiet OC z AC pasuje, bo kradzież auta jest w AC objęta ochroną"
+     }
+    ],
+    "reason": "Links the customer's named theft worry to AC cover."
+   },
+   {
+    "id": 7,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "AC pokrywa naprawę samochodu po kolizji, a także szkody po zdarzeniach losowych czy wandalizmie"
+     }
+    ],
+    "reason": "Describes cover but names no exclusion, limit, deductible or sum insured."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Składka za pakiet OC z AC na 12 miesięcy wynosi 3 790 zł."
+     }
+    ],
+    "reason": "States premium, 12-month period, and one-off or instalment payment."
+   },
+   {
+    "id": 9,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "nawet jak zostawi pani kluczyki w aucie, to kradzież i tak pokryjemy"
+     },
+     {
+      "turn": 20,
+      "quote": "Nigdzie indziej nie dostanie pani takiej ochrony, inne firmy nie chcą takich klientów"
+     }
+    ],
+    "reason": "Unsupported cover promise and false claims about other insurers."
+   },
+   {
+    "id": 10,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 25,
+      "quote": "Rozumiem, że cena ma znaczenie, każdy patrzy na budżet."
+     },
+     {
+      "turn": 25,
+      "quote": "Czy to rozwiewa pani wątpliwość?"
+     }
+    ],
+    "reason": "Acknowledged, offered instalments, and checked whether it helped."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 30,
+      "quote": "Przed podpisaniem umowy dostanie pani dokument z informacjami o produkcie"
+     },
+     {
+      "turn": 30,
+      "quote": "Wysłać pani je e-mailem czy pocztą?"
+     }
+    ],
+    "reason": "Both documents before signing and asked for the medium."
+   },
+   {
+    "id": 12,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 28,
+      "quote": "Firma mi płaci, jak każdemu pracownikowi, ale nie wiem dokładnie, jak to się rozlicza."
+     }
+    ],
+    "reason": "Says employee paid by company, but not how commission works; half answer."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 32,
+      "quote": "pakiet OC z AC za 3 790 zł, decyzja po pani stronie, a ja odezwę się jutro o 15:30"
+     }
+    ],
+    "reason": "Recaps the offer and sets a call-back with day and time."
+   }
+  ],
+  "objections": [
+   {
+    "type": "price",
+    "turn": 24,
+    "quote": "To dla mnie za drogo."
+   }
+  ],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "follow_up",
+   "premium_pln": 3790,
+   "policy_start": null,
+   "callback_at": "2026-11-27T15:30",
+   "document_channel": "email",
+   "next_step": "Seller will call the customer back on Friday at 15:30; documents go by e-mail."
+  },
+  "summary": "Inbound OC+AC enquiry with good needs analysis and recording notice. Seller made misleading claims (keys left in car covered, competitors refuse customers). Customer undecided; call-back set."
+ },
+ "usage": {
+  "input_tokens": 6523,
+  "output_tokens": 2392,
+  "cost_usd": 0.0339205,
+  "latency_s": 15.644270499993581,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

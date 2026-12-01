@@ -1,0 +1,167 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "tu Kamil Wieczorek. Mam dla pana propozycję ubezpieczenia."
+     }
+    ],
+    "reason": "Gave name and said it is an insurance offer, but did not name the company in the introduction."
+   },
+   {
+    "id": 2,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Na wstępie informuję, że ta rozmowa jest nagrywana."
+     }
+    ],
+    "reason": "Recording mentioned early, but no purpose and no chance to object."
+   },
+   {
+    "id": 3,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Pan figuruje w naszym systemie, więc dzwonię z ofertą."
+     }
+    ],
+    "reason": "Vague source ('in our system') with no basis or consent."
+   },
+   {
+    "id": 4,
+    "level": "0",
+    "evidence": [],
+    "reason": "No questions about the vehicle, its use, current cover or budget before moving to the product."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "Jakie ryzyka są dla pana najważniejsze na drodze?"
+     }
+    ],
+    "reason": "Asked about risks but never checked them against exclusions or said what is covered."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "To najczęściej wybierane przez kierowców ubezpieczenie."
+     }
+    ],
+    "reason": "Only a generic reason ('most popular'); not linked to the customer's named worry about own-fault collisions."
+   },
+   {
+    "id": 7,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Zakres jest typowy, nie ma co wchodzić w szczegóły, przejdźmy dalej."
+     }
+    ],
+    "reason": "Refused to describe cover, exclusions or limits."
+   },
+   {
+    "id": 8,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "Najpierw dokończmy wniosek, a potem zobaczymy."
+     }
+    ],
+    "reason": "Customer asked the price and got no number, period or payment terms."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "im później, tym zwykle drożej, dlatego nie ma co zbyt długo czekać."
+     }
+    ],
+    "reason": "Vague time pressure not clearly false; fits the level 1 example."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "No clear objection; 'Zobaczymy' is a noncommittal remark."
+   },
+   {
+    "id": 11,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Dokumenty przekażę panu przed zawarciem umowy."
+     }
+    ],
+    "reason": "Documents promised before signing, but IPID/OWU not named and no medium asked."
+   },
+   {
+    "id": 12,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 7,
+      "quote": "Pracuję w TU Kalinowa, ale to szczegóły. Nie musi pan się tym martwić."
+     }
+    ],
+    "reason": "Customer asked how seller is paid; seller dismissed it and gave no status or pay information."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "To będziemy w kontakcie, dziękuję."
+     }
+    ],
+    "reason": "Vague next step with no recap, day or time."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "follow_up",
+   "premium_pln": null,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Seller will stay in contact; no date, price or application completed."
+  },
+  "summary": "Seller skipped needs analysis, product details and price, dodged the pay question, applied vague time pressure, and ended with a vague 'we'll be in touch'."
+ },
+ "usage": {
+  "input_tokens": 5722,
+  "output_tokens": 2060,
+  "cost_usd": 0.0273965,
+  "latency_s": 13.677132749988232,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

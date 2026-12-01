@@ -1,0 +1,186 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Dzień dobry, mam ofertę ubezpieczenia dla pana, ma pan chwilę?"
+     }
+    ],
+    "reason": "Seller never gives own name or company name."
+   },
+   {
+    "id": 2,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 29,
+      "quote": "Dla porządku dodam, że całość jest nagrywana."
+     }
+    ],
+    "reason": "Recording mentioned only at the end, no purpose, no chance to object."
+   },
+   {
+    "id": 3,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Numer pana jest w naszej bazie, stąd ten telefon."
+     }
+    ],
+    "reason": "Vague source ('in our database'), no basis or consent given."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "W jaki sposób pan z niego korzysta, jak często i na jakich trasach?"
+     },
+     {
+      "turn": 8,
+      "quote": "Co pan ma teraz, jeśli chodzi o OC?"
+     }
+    ],
+    "reason": "Asked about car, usage and current cover before offer; customer answered each."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "Na jakich zdarzeniach zależy panu najbardziej?"
+     }
+    ],
+    "reason": "Asked about risks, but did not check the customer's own-fault damage worry against OC exclusions (own damage not covered)."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Polecam ubezpieczenie OC, bo to sprawdzone i popularne rozwiązanie."
+     }
+    ],
+    "reason": "Generic reason only; OC does not address the customer's named worry about own-fault damage."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "w granicach sum gwarancyjnych z ustawy. Uwaga na wyłączenie: jazda po alkoholu"
+     }
+    ],
+    "reason": "Describes coverage and names sum limits and the alcohol exclusion."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Za 12 miesięcy ochrony zapłaci pan 970 zł."
+     },
+     {
+      "turn": 22,
+      "quote": "4 raty po 252 zł, albo jedna płatność, jeśli pan woli."
+     }
+    ],
+    "reason": "States premium, 12-month period and payment options."
+   },
+   {
+    "id": 9,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "Ta cena jest ważna tylko dzisiaj, od jutra obowiązuje już wyższa."
+     }
+    ],
+    "reason": "Fake deadline and false urgency about price."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 24,
+      "quote": "Przy odnowieniu warto porównać zakres i udział własny, bo polisy mocno się tym różnią."
+     }
+    ],
+    "reason": "First objection answered without acknowledgement; second was handled well with acknowledgement and check. Worst counts."
+   },
+   {
+    "id": 11,
+    "level": "0",
+    "evidence": [],
+    "reason": "No mention of IPID, OWU or document delivery."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 31,
+      "quote": "Dobrze, to się odezwę. Dziękuję."
+     }
+    ],
+    "reason": "Vague 'I'll get back to you', no recap and no concrete time."
+   }
+  ],
+  "objections": [
+   {
+    "type": "already_insured",
+    "turn": 23,
+    "quote": "Nie potrzebuję, bo jestem ubezpieczony."
+   },
+   {
+    "type": "competitor_cheaper",
+    "turn": 26,
+    "quote": "W porównywarce wyszło mi 830 zł, to taniej."
+   }
+  ],
+  "crm": {
+   "product": "oc",
+   "outcome": "follow_up",
+   "premium_pln": 970,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Seller will contact the customer again; no date or time agreed."
+  },
+  "summary": "Outbound OC offer at 970 PLN. Seller skipped name, company and documents, and used a false 'price valid today' deadline. Customer cited a cheaper 830 PLN quote. Vague follow-up."
+ },
+ "usage": {
+  "input_tokens": 6336,
+  "output_tokens": 2324,
+  "cost_usd": 0.0324925,
+  "latency_s": 14.257889917003922,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

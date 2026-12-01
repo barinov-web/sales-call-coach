@@ -1,0 +1,184 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "TU Kalinowa, dzień dobry, nazywam się Natalia Górska. Słucham, w jakiej sprawie ubezpieczenia?"
+     }
+    ],
+    "reason": "Gave name, company and insurance topic on an inbound call."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "ta rozmowa jest nagrywana dla jakości obsługi i jako dokumentacja oferty. Jeżeli pani nie wyraża zgody, proszę dać znać."
+     }
+    ],
+    "reason": "Early notice with purpose and chance to object."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Co pani ma obecnie ubezpieczone?"
+     },
+     {
+      "turn": 6,
+      "quote": "Jaki to samochód i do czego służy na co dzień?"
+     },
+     {
+      "turn": 9,
+      "quote": "Czy ma pani jakiś budżet na ubezpieczenie?"
+     }
+    ],
+    "reason": "Three questions on current cover, car use and budget, all answered, before the offer."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 11,
+      "quote": "Jakiego ryzyka pani chciałaby się koniecznie zabezpieczyć?"
+     },
+     {
+      "turn": 13,
+      "quote": "kradzież auta jest w AC objęta ochroną. Pamiętajmy o jednym wyłączeniu"
+     }
+    ],
+    "reason": "Asked about risk, then checked theft against cover and named an exclusion."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "kradzież auta jest w AC objęta ochroną."
+     }
+    ],
+    "reason": "Linked the customer's stated theft worry to AC cover before proposing the package; the link is brief."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "OC za cudze szkody i AC za szkody we własnym aucie, do wartości 79 000 zł."
+     },
+     {
+      "turn": 16,
+      "quote": "zwykłe zużycie części, na przykład opon i klocków hamulcowych"
+     }
+    ],
+    "reason": "Described cover, sum insured and an exclusion."
+   },
+   {
+    "id": 8,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "To ubezpieczenie kosztuje 2 940 zł."
+     }
+    ],
+    "reason": "Only the premium was stated, with no period or payment method."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency, false promises or false claims found."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "Słusznie, że pani pyta o cenę. Składka zależy od zakresu i tego, co ubezpieczamy."
+     }
+    ],
+    "reason": "Acknowledged and checked, but the answer on price had little substance and was never followed through."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 24,
+      "quote": "kartę produktu, czyli IPID, i OWU. Dostanie pani je przed podpisaniem. Jak pani wygodniej, e-mailem czy pocztą?"
+     }
+    ],
+    "reason": "Named both documents, said before signing, asked for the medium."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 26,
+      "quote": "Rozumiem, dziękuję za rozmowę. Do widzenia."
+     }
+    ],
+    "reason": "Call ended with no recap and no concrete next step or timing."
+   }
+  ],
+  "objections": [
+   {
+    "type": "price",
+    "turn": 20,
+    "quote": "Hmm, 2 940 zł? To sporo."
+   }
+  ],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "follow_up",
+   "premium_pln": 2940,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": "post",
+   "next_step": "IPID and OWU will be sent by post before signing; no call-back was agreed."
+  },
+  "summary": "Inbound OC+AC quote with a good needs analysis, recording notice and documents. The customer found 2,940 PLN high; the price objection was handled weakly. The call ended with no next step."
+ },
+ "usage": {
+  "input_tokens": 6163,
+  "output_tokens": 2508,
+  "cost_usd": 0.0336405,
+  "latency_s": 16.114784083969425,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

@@ -1,0 +1,192 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "nazywam się Łukasz Szulc, jestem konsultantem w TU Kalinowa. Dzwonię w sprawie ubezpieczenia."
+     }
+    ],
+    "reason": "Gave name, company and the insurance purpose."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "rozmowa jest nagrywana, po to, żebyśmy mieli dokładny zapis tego, co pan usłyszy w ofercie"
+     }
+    ],
+    "reason": "Early notice with purpose and asked for consent."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "wypełnił pan kalkulator na naszej stronie i zaznaczył zgodę na kontakt telefoniczny"
+     }
+    ],
+    "reason": "Stated source and consent basis."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "Co pan ma teraz, jeśli chodzi o ubezpieczenie?"
+     }
+    ],
+    "reason": "Asked about car, usage, current cover and budget; customer answered."
+   },
+   {
+    "id": 5,
+    "level": "0",
+    "evidence": [],
+    "reason": "Never asked which risks matter to the customer."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "Skoro jeździ pan rzadko, proponuję ubezpieczenie OC"
+     }
+    ],
+    "reason": "Linked rare use, which the customer stated, to OC-only and not overpaying."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "Czego nie obejmuje? Własnego auta."
+     }
+    ],
+    "reason": "Described cover and named exclusions, including drunk driving."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "Koszt to 690 zł na 12 miesięcy."
+     }
+    ],
+    "reason": "Premium, period and payment options given."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 26,
+      "quote": "Ceny pewnie niedługo pójdą w górę, więc lepiej nie zwlekać z decyzją."
+     }
+    ],
+    "reason": "Vague time pressure, not clearly false."
+   },
+   {
+    "id": 10,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 24,
+      "quote": "Rozumiem pana. Proszę pomyśleć o porównaniu."
+     }
+    ],
+    "reason": "Objection got no substantive answer and no check, followed by time pressure."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 27,
+      "quote": "Chce pan dostać je e-mailem, czy listownie?"
+     }
+    ],
+    "reason": "Product card and OWU promised before signing; medium asked."
+   },
+   {
+    "id": 12,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "Nie mogę o tym mówić."
+     }
+    ],
+    "reason": "Customer asked who sells; seller refused to answer."
+   },
+   {
+    "id": 13,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 33,
+      "quote": "To ja już zakładam, dobrze?"
+     },
+     {
+      "turn": 34,
+      "quote": "Mhm, dobrze."
+     }
+    ],
+    "reason": "Assumed yes; customer gave weak agreement."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 35,
+      "quote": "No to polisa jest zrobiona, reszta niedługo."
+     }
+    ],
+    "reason": "No real recap; next step vague, no timing."
+   }
+  ],
+  "objections": [
+   {
+    "type": "already_insured",
+    "turn": 23,
+    "quote": "Już coś mam: mam OC w innym towarzystwie, polisa kończy się za dwa tygodnie."
+   },
+   {
+    "type": "think_about_it",
+    "turn": 25,
+    "quote": "Zobaczymy."
+   }
+  ],
+  "crm": {
+   "product": "oc",
+   "outcome": "sold",
+   "premium_pln": 690,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": "email",
+   "next_step": "Policy set up; customer will receive product card and OWU by e-mail."
+  },
+  "summary": "Outbound OC sale with good opening, needs questions and exclusions. Seller refused to explain status, weakly handled objection, used vague price-rise pressure, and assumed consent."
+ },
+ "usage": {
+  "input_tokens": 6540,
+  "output_tokens": 2203,
+  "cost_usd": 0.0320985,
+  "latency_s": 14.297339292010292,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

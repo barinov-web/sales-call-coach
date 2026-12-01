@@ -1,0 +1,191 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "dzwoni Damian Rutkowski z TU Kalinowa. Chodzi o ofertę ubezpieczenia: ubezpieczenie OC."
+     }
+    ],
+    "reason": "Gives name, company and states the insurance offer purpose."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty. Czy ma pani coś przeciwko?"
+     }
+    ],
+    "reason": "Recording, purpose and chance to object, near the start."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "prosiła pani wczoraj na czacie na naszej stronie o telefon z ofertą."
+     }
+    ],
+    "reason": "States source and basis: the customer's chat request."
+   },
+   {
+    "id": 4,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Czy samochód jest zarejestrowany na pani?"
+     }
+    ],
+    "reason": "Only one narrow question about the car; no usage, current cover or budget questions."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "Jakiego zdarzenia pani się boi najbardziej?"
+     }
+    ],
+    "reason": "Asked about risks but never checked them against OC exclusions; own-fault damage is not covered."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 11,
+      "quote": "To najczęściej wybierane przez kierowców ubezpieczenie."
+     }
+    ],
+    "reason": "Generic popularity reason; not linked to the customer's named risk."
+   },
+   {
+    "id": 7,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "pokrywa koszty szkód wyrządzonych innym uczestnikom ruchu drogowego."
+     }
+    ],
+    "reason": "Describes cover only; no exclusions or limits named."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "Za 12 miesięcy ochrony zapłaci pani 760 zł."
+     },
+     {
+      "turn": 17,
+      "quote": "12 rat po 66 zł, albo jedna płatność"
+     }
+    ],
+    "reason": "Premium, 12-month period and payment options all stated."
+   },
+   {
+    "id": 9,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "Dziś tylko przejdziemy przez warunki."
+     }
+    ],
+    "reason": "Told the customer the contract would be concluded later by her; the policy was then concluded on the phone. Unsure, so lower level."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "Czy teraz jest to dla pani jaśniejsze?"
+     }
+    ],
+    "reason": "Acknowledged and checked, but the answer was contradicted by the sale made in the same call."
+   },
+   {
+    "id": 11,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "Jeszcze przed decyzją dostanie pani kartę produktu i OWU."
+     }
+    ],
+    "reason": "Documents promised before the decision, but the seller never asked for the medium, and the sale closed right away."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 29,
+      "quote": "Czy zdecydowała się pani na zawarcie tej umowy?"
+     },
+     {
+      "turn": 30,
+      "quote": "Tak, zdecydowałam się."
+     }
+    ],
+    "reason": "Direct decision question and a clear yes."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 31,
+      "quote": "No to polisa jest zrobiona, reszta niedługo."
+     }
+    ],
+    "reason": "Vague wrap-up with no concrete timing and no real recap."
+   }
+  ],
+  "objections": [
+   {
+    "type": "no_phone_sales",
+    "turn": 18,
+    "quote": "Wolę załatwić to w oddziale."
+   }
+  ],
+  "crm": {
+   "product": "oc",
+   "outcome": "sold",
+   "premium_pln": 760,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Policy set up by phone; documents and remaining formalities to follow, with no date given."
+  },
+  "summary": "Outbound OC call after a chat request. Seller opened and recorded correctly and sold the policy. Weak needs analysis, no exclusions named, and a misleading process claim."
+ },
+ "usage": {
+  "input_tokens": 6186,
+  "output_tokens": 3019,
+  "cost_usd": 0.0388425,
+  "latency_s": 21.52874691603938,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

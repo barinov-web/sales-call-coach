@@ -1,0 +1,178 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "dzwonię z TU Kalinowa, to taki telefon grzecznościowy"
+     }
+    ],
+    "reason": "Gives company but no name, and blurs the sales purpose as a courtesy call."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "rozmowa jest nagrywana, po to, żebyśmy mieli dokładny zapis tego, co pan usłyszy w ofercie"
+     },
+     {
+      "turn": 2,
+      "quote": "Czy pan się zgadza?"
+     }
+    ],
+    "reason": "Recording notice early, with purpose and a chance to object."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "zostawił pan prośbę o kontakt w formularzu na naszej stronie"
+     }
+    ],
+    "reason": "Names the source: the customer's contact request on the website form."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Co pan ma obecnie ubezpieczone?"
+     },
+     {
+      "turn": 8,
+      "quote": "Jaki to samochód i do czego służy na co dzień?"
+     },
+     {
+      "turn": 10,
+      "quote": "Czy ma pan jakiś budżet na ubezpieczenie?"
+     }
+    ],
+    "reason": "Three questions on current cover, car use and budget before the offer; customer answered."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Jakiego zdarzenia pan się boi najbardziej?"
+     }
+    ],
+    "reason": "Asked about risk but never checked own-fault collision against exclusions."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "To nasza najlepsza propozycja dla kierowców."
+     }
+    ],
+    "reason": "Only generic reason; no link to the named risk or car use."
+   },
+   {
+    "id": 7,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "AC pokrywa naprawę samochodu po kolizji, a także szkody po zdarzeniach losowych czy wandalizmie"
+     }
+    ],
+    "reason": "Describes cover but names no exclusions or limits."
+   },
+   {
+    "id": 8,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "To się liczy indywidualnie. Proszę o jeszcze kilka danych i zobaczymy, co wyjdzie."
+     }
+    ],
+    "reason": "Customer asked for the premium and got no figure, period or payment terms."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "Only vague praise of own offer; no false urgency, deadlines or false cover claims."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer raised no objection."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "Przed podpisaniem umowy dostanie pan dokument z informacjami o produkcie, czyli kartę produktu, oraz ogólne warunki ubezpieczenia, OWU."
+     },
+     {
+      "turn": 21,
+      "quote": "Wysłać panu je e-mailem czy pocztą?"
+     }
+    ],
+    "reason": "Both documents promised before signing and medium asked."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "dziś bez umowy, a ja prześlę podsumowanie oferty mailem jeszcze dziś"
+     }
+    ],
+    "reason": "Recaps outcome and sets a concrete step with timing: offer summary by email today."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "follow_up",
+   "premium_pln": null,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": "email",
+   "next_step": "Seller emails the offer summary today; the customer decides and no call-back is planned."
+  },
+  "summary": "Outbound AC offer for a Kia Ceed. Recording notice and needs analysis were good, but no price or exclusions were given. Offer summary and documents go by email today."
+ },
+ "usage": {
+  "input_tokens": 6006,
+  "output_tokens": 2223,
+  "cost_usd": 0.030162500000000002,
+  "latency_s": 14.909267583978362,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

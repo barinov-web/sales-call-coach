@@ -1,0 +1,178 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "mówi Kamil Wieczorek z TU Kalinowa. Dzwonię z ofertą ubezpieczenia."
+     }
+    ],
+    "reason": "Gave name, company and stated insurance offer purpose."
+   },
+   {
+    "id": 2,
+    "level": "0",
+    "evidence": [],
+    "reason": "Recording never mentioned."
+   },
+   {
+    "id": 3,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Mamy pana dane w naszym systemie, dlatego dzwonię."
+     }
+    ],
+    "reason": "Vague source, no basis or consent given."
+   },
+   {
+    "id": 4,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Czyli chce pan ubezpieczyć mieszkanie, zgadza się?"
+     }
+    ],
+    "reason": "Only confirmed the wish to buy; no real needs questions about the flat or current cover."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Co pana najbardziej niepokoi, jeśli chodzi o lokal?"
+     }
+    ],
+    "reason": "Asked about risks but did not check them against exclusions."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "Dlatego ubezpieczenie mieszkania pasuje, bo zalanie przez sąsiada jest objęte ochroną."
+     }
+    ],
+    "reason": "Linked the customer's named flooding risk to coverage."
+   },
+   {
+    "id": 7,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 11,
+      "quote": "Ochrona dotyczy lokalu i wyposażenia, na przykład gdy sąsiad zaleje mieszkanie albo dojdzie do pożaru."
+     }
+    ],
+    "reason": "Described cover but named no exclusions or limits."
+   },
+   {
+    "id": 8,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "Nie chcę zgadywać. Jak uzupełnimy dane, to wszystko się okaże."
+     }
+    ],
+    "reason": "Customer asked twice and got no price."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Takie stawki nie zawsze się utrzymują, radzę zdecydować się szybko."
+     }
+    ],
+    "reason": "Vague time pressure about rates, not clearly false."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "Sprawdźmy razem, jakie ryzyko pana faktycznie dotyczy, i jeśli okaże się, że ochrona jest zbędna, nie będę nalegać."
+     }
+    ],
+    "reason": "Acknowledged and checked, but gave little substance; the customer's 'Dobrze, to proszę' was unclear, and no risk check followed."
+   },
+   {
+    "id": 11,
+    "level": "0",
+    "evidence": [],
+    "reason": "No mention of IPID, OWU or documents."
+   },
+   {
+    "id": 12,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Dzwonię w imieniu firmy, a co do zarobków, to nie mam dokładnych danych."
+     }
+    ],
+    "reason": "Avoided the pay question; did not state status or commission."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 24,
+      "quote": "Dobrze, to się odezwę. Dziękuję."
+     }
+    ],
+    "reason": "Vague callback with no time and no recap."
+   }
+  ],
+  "objections": [
+   {
+    "type": "price",
+    "turn": 14,
+    "quote": "A ile to będzie kosztowało?"
+   },
+   {
+    "type": "dont_need_it",
+    "turn": 18,
+    "quote": "Nie widzę potrzeby, żeby to kupować."
+   }
+  ],
+  "crm": {
+   "product": "home",
+   "outcome": "follow_up",
+   "premium_pln": null,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Seller will contact the customer again, no date or time agreed."
+  },
+  "summary": "Outbound home insurance call. No recording notice, price or documents given, and the pay question was dodged. The seller used vague urgency, and the call ended with a vague callback."
+ },
+ "usage": {
+  "input_tokens": 5931,
+  "output_tokens": 1462,
+  "cost_usd": 0.0222525,
+  "latency_s": 9.399966042023152,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

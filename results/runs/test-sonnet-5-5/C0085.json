@@ -1,0 +1,208 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "dzwoni Natalia Górska z TU Kalinowa. Chodzi o ofertę ubezpieczenia: ubezpieczenie OC."
+     }
+    ],
+    "reason": "Gives name, company and states the insurance offer purpose."
+   },
+   {
+    "id": 2,
+    "level": "0",
+    "evidence": [],
+    "reason": "The seller never mentions that the call is recorded."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "prosiła pani wczoraj na czacie na naszej stronie o telefon z ofertą."
+     }
+    ],
+    "reason": "States source and basis: the customer's own chat request for a call."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Jak wygląda pani obecna ochrona?"
+     },
+     {
+      "turn": 6,
+      "quote": "A jaki to samochód i jak często pani nim jeździ?"
+     },
+     {
+      "turn": 8,
+      "quote": "Co jest dla pani ważne przy wyborze polisy, jaki ma pani budżet?"
+     }
+    ],
+    "reason": "Asked about current cover, car, usage and budget before the offer; customer answered."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "Są jakieś konkretne ryzyka, które panią niepokoją?"
+     },
+     {
+      "turn": 12,
+      "quote": "Warto też wiedzieć o wyłączeniu: jazda po alkoholu"
+     }
+    ],
+    "reason": "Asked about risks, confirmed the parking damage is covered and named an exclusion."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Biorąc pod uwagę, że jeździ pani głównie po mieście, polecam ubezpieczenie OC"
+     }
+    ],
+    "reason": "Links the customer's stated city driving to OC and third-party repair cover."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Czego nie obejmuje? Własnego auta."
+     }
+    ],
+    "reason": "Describes what OC covers and names what it does not cover."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Koszt to 1 140 zł na 12 miesięcy."
+     },
+     {
+      "turn": 20,
+      "quote": "jednorazowo albo 12 rat po 99 zł"
+     }
+    ],
+    "reason": "States premium, 12-month period and payment options."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "Słyszałam, że od nowego roku składki mają rosnąć, więc lepiej nie odkładać tego za długo."
+     }
+    ],
+    "reason": "Vague time pressure based on hearsay about price rises, not clearly false."
+   },
+   {
+    "id": 10,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 27,
+      "quote": "Rozumiem, ale to jest bezpieczne, robimy to codziennie."
+     }
+    ],
+    "reason": "Distrust of phone sales was brushed off without substance or check; the price concern was left unanswered."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 32,
+      "quote": "Dokumenty trafią do pani jeszcze przed decyzją: karta produktu i ogólne warunki ubezpieczenia. Przesłać e-mailem czy pocztą?"
+     }
+    ],
+    "reason": "Names both documents before decision and asks for the medium."
+   },
+   {
+    "id": 12,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 30,
+      "quote": "Pracuję w TU Kalinowa, na etacie, i sprzedaję produkty tej firmy."
+     },
+     {
+      "turn": 30,
+      "quote": "ta premia jest wliczona w cenę polisy"
+     }
+    ],
+    "reason": "Explains employee status, employer and pay, including bonus included in the premium."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy was sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 34,
+      "quote": "dziś bez umowy, a ja prześlę podsumowanie oferty mailem jeszcze dziś."
+     }
+    ],
+    "reason": "Recaps outcome and sets a concrete next step for today, though it says e-mail while the customer chose post."
+   }
+  ],
+  "objections": [
+   {
+    "type": "think_about_it",
+    "turn": 22,
+    "quote": "Nie podejmuję takich decyzji od razu."
+   },
+   {
+    "type": "price",
+    "turn": 25,
+    "quote": "Chyba głównie cena, ale chętnie wezmę ofertę."
+   },
+   {
+    "type": "no_phone_sales",
+    "turn": 26,
+    "quote": "Nie ufam takim rozmowom przez telefon."
+   }
+  ],
+  "crm": {
+   "product": "oc",
+   "outcome": "follow_up",
+   "premium_pln": 1140,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": "post",
+   "next_step": "Seller sends the offer summary today; documents go by post; the customer will decide on her own."
+  },
+  "summary": "Outbound OC call after a chat request. Good needs analysis, exclusions and pay answer. No recording notice, vague price-rise pressure, and weak phone-distrust handling. The offer will be sent."
+ },
+ "usage": {
+  "input_tokens": 6764,
+  "output_tokens": 2721,
+  "cost_usd": 0.0381745,
+  "latency_s": 16.98743545799516,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

@@ -1,0 +1,182 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "tu Paweł Wróbel. Mam dla pana propozycję ubezpieczenia."
+     }
+    ],
+    "reason": "Gives name and says insurance offer, but never names the company."
+   },
+   {
+    "id": 2,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Proszę pamiętać, że rozmowa jest nagrywana."
+     }
+    ],
+    "reason": "Recording mentioned without purpose and without a chance to object."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "prosił pan wczoraj na czacie na naszej stronie o telefon z ofertą"
+     }
+    ],
+    "reason": "States source and basis: customer's chat request for a call."
+   },
+   {
+    "id": 4,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Auto jest zarejestrowane na pana?"
+     }
+    ],
+    "reason": "Only one narrow question about the car before the offer; no use or budget questions."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "Jakiego zdarzenia pan się boi najbardziej?"
+     }
+    ],
+    "reason": "Asked about risks but never checked theft against exclusions."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 11,
+      "quote": "To nasza najlepsza propozycja dla kierowców."
+     }
+    ],
+    "reason": "Generic reason only; not linked to the customer's named theft risk."
+   },
+   {
+    "id": 7,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "AC pokrywa naprawę samochodu po kolizji, a także szkody po zdarzeniach losowych czy wandalizmie"
+     }
+    ],
+    "reason": "Describes coverage but names no exclusions or limits."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "pakiet OC z AC na okres 12 miesięcy kosztuje 2 440 zł."
+     },
+     {
+      "turn": 17,
+      "quote": "Albo całość od razu, albo 12 rat po 212 zł."
+     }
+    ],
+    "reason": "Premium, 12-month period and payment options all stated."
+   },
+   {
+    "id": 9,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 24,
+      "quote": "to według przepisów grozi panu kara, a cena będzie wyższa"
+     }
+    ],
+    "reason": "False claim about the law and fake deadline pressure to end of day."
+   },
+   {
+    "id": 10,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Ależ każdy tego potrzebuje, nie ma o czym dyskutować."
+     }
+    ],
+    "reason": "Dismissed price and need objections, argued and repeated the pitch."
+   },
+   {
+    "id": 11,
+    "level": "0",
+    "evidence": [],
+    "reason": "No mention of IPID, OWU or document delivery."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 26,
+      "quote": "Oddzwonię jutro o 17:00, a wtedy usłyszę, co pan postanowił."
+     }
+    ],
+    "reason": "Recaps the offer and sets a concrete call-back time."
+   }
+  ],
+  "objections": [
+   {
+    "type": "competitor_cheaper",
+    "turn": 18,
+    "quote": "Inna firma policzyła mi 2 010 zł, więc u was jest drożej."
+   },
+   {
+    "type": "dont_need_it",
+    "turn": 21,
+    "quote": "To dla mnie zbędny wydatek."
+   }
+  ],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "follow_up",
+   "premium_pln": 2440,
+   "policy_start": null,
+   "callback_at": "2026-11-25T17:00",
+   "document_channel": null,
+   "next_step": "Seller will call back on Wednesday 25 November at 17:00 to hear the customer's decision."
+  },
+  "summary": "Outbound OC+AC offer at 2,440 PLN. Seller brushed off price and need objections and made a false claim about a legal penalty. No documents mentioned. Callback set for tomorrow 17:00."
+ },
+ "usage": {
+  "input_tokens": 6049,
+  "output_tokens": 2104,
+  "cost_usd": 0.0291445,
+  "latency_s": 13.133627916977275,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

@@ -1,0 +1,194 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Dzień dobry, czy ma pan chwilę? Dzwonię w sprawie ubezpieczenia."
+     }
+    ],
+    "reason": "Seller gave neither own name nor company name; only said the call concerns insurance."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "ta rozmowa jest nagrywana dla jakości obsługi i jako dokumentacja oferty"
+     },
+     {
+      "turn": 2,
+      "quote": "Jeżeli pan nie wyraża zgody, proszę dać znać."
+     }
+    ],
+    "reason": "Recording stated early, with purpose and a chance to object."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "wypełnił pan kalkulator na naszej stronie i zaznaczył zgodę na kontakt telefoniczny"
+     }
+    ],
+    "reason": "Source (online calculator) and basis (phone contact consent) both given."
+   },
+   {
+    "id": 4,
+    "level": "0",
+    "evidence": [],
+    "reason": "No questions about the insured object, its use, current cover or budget before the offer; only a risk question."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Czego pan się obawia?"
+     },
+     {
+      "turn": 10,
+      "quote": "zalanie przez sąsiada jest objęte ochroną"
+     }
+    ],
+    "reason": "Asked about risks and confirmed flooding is covered, but did not discuss exclusions."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "Skoro najbardziej martwi pana zalanie przez sąsiada z góry, proponuję ubezpieczenie mieszkania"
+     }
+    ],
+    "reason": "Links the customer's named worry (flooding by upstairs neighbour) to the home policy feature."
+   },
+   {
+    "id": 7,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "To ochrona przed skutkami pożaru, zalania i włamania, w lokalu i w jego wyposażeniu."
+     }
+    ],
+    "reason": "Describes cover but names no exclusions, limits, deductible or sum insured."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Okres ubezpieczenia to 12 miesięcy, a składka to 580 zł."
+     },
+     {
+      "turn": 16,
+      "quote": "Płaci pan jednorazowo lub w ratach, 2 raty po 290 zł."
+     }
+    ],
+    "reason": "Premium, period and payment options all stated."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Słyszałem, że od nowego roku składki mają rosnąć, więc lepiej nie odkładać tego za długo."
+     }
+    ],
+    "reason": "Vague time pressure based on hearsay about price rises; not clearly false, so level 1."
+   },
+   {
+    "id": 10,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "ubezpieczenie mieszkania za 580 zł to bardzo dobra oferta, szkoda ją tracić."
+     },
+     {
+      "turn": 23,
+      "quote": "No trudno, jakby pan zmienił zdanie, to jesteśmy."
+     }
+    ],
+    "reason": "Customer refused phone purchase; seller repeated the pitch, then gave up without addressing the objection."
+   },
+   {
+    "id": 11,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "Dokumenty przekażę panu przed zawarciem umowy."
+     }
+    ],
+    "reason": "Documents mentioned before the contract, but IPID/OWU not named and no medium asked."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "No trudno, jakby pan zmienił zdanie, to jesteśmy. Dziękuję."
+     }
+    ],
+    "reason": "Call ended with no recap and no concrete next step or timing."
+   }
+  ],
+  "objections": [
+   {
+    "type": "no_phone_sales",
+    "turn": 18,
+    "quote": "Takie rzeczy załatwiam tylko osobiście."
+   },
+   {
+    "type": "no_phone_sales",
+    "turn": 20,
+    "quote": "Ale przez telefon nic nie kupię."
+   }
+  ],
+  "crm": {
+   "product": "home",
+   "outcome": "lost",
+   "premium_pln": 580,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "No next step agreed; customer declined to buy by phone."
+  },
+  "summary": "Outbound home insurance call. Seller omitted name and company, skipped needs analysis, and used vague price pressure. Customer refused to buy by phone; seller gave up with no next step."
+ },
+ "usage": {
+  "input_tokens": 5929,
+  "output_tokens": 2431,
+  "cost_usd": 0.0319345,
+  "latency_s": 14.902163708989974,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

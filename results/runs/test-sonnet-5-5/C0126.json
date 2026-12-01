@@ -1,0 +1,167 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Nazywam się Joanna Baran i dzwonię z TU Kalinowa. Mam ofertę ubezpieczeniową"
+     }
+    ],
+    "reason": "Gives name, company and says the call is about an insurance offer."
+   },
+   {
+    "id": 2,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Informuję, że nagrywamy tę rozmowę."
+     }
+    ],
+    "reason": "Recording mentioned near the start, but no purpose and no chance to object."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "prosił pan wczoraj na czacie na naszej stronie o telefon z ofertą"
+     }
+    ],
+    "reason": "States the source and basis: customer's request via website chat."
+   },
+   {
+    "id": 4,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Rozumiem, że interesuje pana ubezpieczenie mieszkania, dobrze?"
+     }
+    ],
+    "reason": "Only confirms the product; no open needs questions about the flat, its use, current cover or budget."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Czego pan się obawia?"
+     }
+    ],
+    "reason": "Asked about worries, but did not check them against exclusions; only said fire is covered."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "Skoro najbardziej martwi pana pożar od starej instalacji, proponuję ubezpieczenie mieszkania"
+     }
+    ],
+    "reason": "Links the customer's named fire-from-old-wiring worry to the covered feature."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "Suma ubezpieczenia to 500 000 zł, a w szkodzie obowiązuje udział własny: 200 zł."
+     }
+    ],
+    "reason": "Describes the cover and names a sum insured and a deductible."
+   },
+   {
+    "id": 8,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "Składka za ubezpieczenie mieszkania wynosi 600 zł."
+     }
+    ],
+    "reason": "Premium only; no period or payment method."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "Ceny pewnie niedługo pójdą w górę, więc lepiej nie zwlekać z decyzją."
+     }
+    ],
+    "reason": "Vague time pressure about prices going up, not clearly false. Mandatory item, so the vague claim gets 1."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "The customer raised no objection."
+   },
+   {
+    "id": 11,
+    "level": "0",
+    "evidence": [],
+    "reason": "No mention of IPID or OWU documents."
+   },
+   {
+    "id": 12,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "a co do zarobków, to nie mam dokładnych danych."
+     }
+    ],
+    "reason": "Customer asked how the seller is paid; the answer avoids it and gives no status or commission."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy was sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Do końca dnia wyślę panu krótkie zestawienie warunków i ceny"
+     }
+    ],
+    "reason": "Concrete timing (today) for the send, but no real recap. The ending refers to a decision the customer never voiced."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "home",
+   "outcome": "follow_up",
+   "premium_pln": 600,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": "email",
+   "next_step": "Seller will email a summary of terms and price by the end of the day."
+  },
+  "summary": "Outbound home-insurance call after a chat request. Good intro, source and need-to-feature link. Weak needs analysis, no documents, evasive on pay, vague price pressure. Summary will be emailed."
+ },
+ "usage": {
+  "input_tokens": 5940,
+  "output_tokens": 1390,
+  "cost_usd": 0.021568499999999997,
+  "latency_s": 9.520910250023007,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

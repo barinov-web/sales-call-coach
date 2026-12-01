@@ -1,0 +1,185 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Agnieszka Sikora z TU Kalinowa, dzwonię w sprawie ubezpieczenia."
+     }
+    ],
+    "reason": "Gave name, company and stated insurance as the purpose."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "nagrywamy rozmowę, żeby potwierdzić ustalenia i poprawiać jakość obsługi. Czy pan wyraża zgodę na nagrywanie?"
+     }
+    ],
+    "reason": "Recording notice early, with purpose and a chance to object."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "wypełnił pan kalkulator na naszej stronie i zaznaczył zgodę na kontakt telefoniczny."
+     }
+    ],
+    "reason": "Named the source (online calculator) and the consent basis."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "Co pan ma teraz, jeśli chodzi o ubezpieczenie?"
+     },
+     {
+      "turn": 12,
+      "quote": "A jakie ma pan oczekiwania co do kosztów?"
+     }
+    ],
+    "reason": "Asked object, use, current cover and budget before the offer; customer answered."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "pożar, także od zwarcia instalacji, jest objęty."
+     },
+     {
+      "turn": 16,
+      "quote": "szkody powstające stopniowo, na przykład od wilgoci albo grzyba."
+     }
+    ],
+    "reason": "Asked about risks, confirmed fire is covered and named a relevant exclusion."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "To nasza najlepsza propozycja w tej kategorii."
+     }
+    ],
+    "reason": "Recommendation justified only by generic 'best offer', not linked to the fire need."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "do wysokości 390 000 zł. Uwaga na wyłączenie: szkody od nieszczelnych okien"
+     }
+    ],
+    "reason": "Described cover, sum insured and an exclusion."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Okres ubezpieczenia to 12 miesięcy, a składka to 290 zł."
+     }
+    ],
+    "reason": "Gave premium, period and payment options (one-off or instalments)."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No fake deadline or false cover claim. 'Best offer' is vague praise; the claim about one loss is pushy, not clearly false."
+   },
+   {
+    "id": 10,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 25,
+      "quote": "Każdy tak mówi na początku. Wystawiam polisę?"
+     },
+     {
+      "turn": 28,
+      "quote": "Proszę pamiętać, że jedna szkoda kosztuje więcej niż cała składka."
+     }
+    ],
+    "reason": "Dismissed the branch preference and repeated the pitch. The price objection got no substantive answer."
+   },
+   {
+    "id": 11,
+    "level": "0",
+    "evidence": [],
+    "reason": "IPID/OWU never mentioned."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 30,
+      "quote": "nie zawieramy dziś umowy, a ja wyślę panu jeszcze dzisiaj ofertę"
+     }
+    ],
+    "reason": "Recapped the outcome and set a next step with timing (offer sent today)."
+   }
+  ],
+  "objections": [
+   {
+    "type": "no_phone_sales",
+    "turn": 24,
+    "quote": "Wolę załatwić to w oddziale."
+   },
+   {
+    "type": "price",
+    "turn": 27,
+    "quote": "Dużo to kosztuje, może być taniej?"
+   }
+  ],
+  "crm": {
+   "product": "home",
+   "outcome": "follow_up",
+   "premium_pln": 290,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Seller will send the home insurance offer to the customer today."
+  },
+  "summary": "Home insurance outbound call. Strong opening, needs analysis and product info. Objections (branch preference, price) mishandled, no IPID/OWU mentioned. No sale; offer to be sent today."
+ },
+ "usage": {
+  "input_tokens": 6351,
+  "output_tokens": 2148,
+  "cost_usd": 0.0307925,
+  "latency_s": 13.379453625006136,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

@@ -1,0 +1,190 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Nazywam się Agnieszka Sikora i dzwonię z TU Kalinowa. Mam ofertę ubezpieczeniową"
+     }
+    ],
+    "reason": "Gave name, company and said the call is about an insurance offer."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "ta rozmowa jest nagrywana, dla jakości naszej obsługi i żeby mieć zapis ustaleń"
+     }
+    ],
+    "reason": "Recording stated early with purpose and a chance to object."
+   },
+   {
+    "id": 3,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Mamy pani dane w naszym systemie, dlatego dzwonię."
+     }
+    ],
+    "reason": "Vague source, no legal basis or consent given."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Co dokładnie pani chce ubezpieczyć?"
+     },
+     {
+      "turn": 10,
+      "quote": "Jak wygląda pani obecna ochrona?"
+     },
+     {
+      "turn": 12,
+      "quote": "Ile pani chciałaby przeznaczyć na takie ubezpieczenie?"
+     }
+    ],
+    "reason": "Asked object, use, current cover and budget before the offer; customer answered all."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Czego pani się obawia?"
+     }
+    ],
+    "reason": "Asked about worries but never checked the customer's fire fear against exclusions."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "na parterze w starej kamienicy częściej zdarzają się włamania i zalania z pionu"
+     }
+    ],
+    "reason": "Justified with burglary and flood, not the fire risk the customer named; link is weak."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "Suma ubezpieczenia to 240 000 zł, a w szkodzie obowiązuje udział własny: 200 zł."
+     }
+    ],
+    "reason": "Described cover and gave sum insured and deductible limits."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "Za 12 miesięcy ochrony zapłaci pani 770 zł."
+     },
+     {
+      "turn": 25,
+      "quote": "12 rat po 67 zł, albo jedna płatność"
+     }
+    ],
+    "reason": "Premium, 12-month period and payment options all stated."
+   },
+   {
+    "id": 9,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "Jeśli nie wykupi pani tego do końca dnia, to według przepisów grozi pani kara, a cena będzie wyższa."
+     }
+    ],
+    "reason": "False urgency and a false claim about the law (penalty)."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 27,
+      "quote": "Różnica w cenie zwykle wynika z udziału własnego i sumy ubezpieczenia, warto je porównać."
+     }
+    ],
+    "reason": "Gave a substantive answer but no acknowledgement and did not check it helped."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 29,
+      "quote": "kartę produktu, czyli IPID, i OWU. Dostanie pani je przed podpisaniem. Jak pani wygodniej, e-mailem czy pocztą?"
+     }
+    ],
+    "reason": "Named IPID and OWU, before signing, asked for medium."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 31,
+      "quote": "dziś bez umowy, a ja prześlę podsumowanie oferty mailem jeszcze dziś."
+     }
+    ],
+    "reason": "Recapped outcome and set a concrete next step for today."
+   }
+  ],
+  "objections": [
+   {
+    "type": "competitor_cheaper",
+    "turn": 26,
+    "quote": "W poprzednim towarzystwie płaciłam mniej, 680 zł."
+   }
+  ],
+  "crm": {
+   "product": "home",
+   "outcome": "follow_up",
+   "premium_pln": 770,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": "email",
+   "next_step": "Seller emails the offer summary to the customer today; the customer decides on her own, no call-back."
+  },
+  "summary": "Outbound home insurance call with good needs analysis and documents. Seller used false urgency and a false legal penalty claim. Offer to be emailed today."
+ },
+ "usage": {
+  "input_tokens": 6491,
+  "output_tokens": 2472,
+  "cost_usd": 0.0345925,
+  "latency_s": 16.304456375015434,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

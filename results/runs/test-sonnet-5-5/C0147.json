@@ -1,0 +1,183 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Damian Rutkowski z TU Kalinowa. Dzwonię z krótkim badaniem opinii"
+     }
+    ],
+    "reason": "Gave name and company but framed the call as a survey, hiding the sales purpose."
+   },
+   {
+    "id": 2,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "Dla porządku dodam, że całość jest nagrywana."
+     }
+    ],
+    "reason": "Recording mentioned only at the end, no purpose and no chance to object."
+   },
+   {
+    "id": 3,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 5,
+      "quote": "To nieistotne, ważne, że mam coś interesującego dla pani."
+     }
+    ],
+    "reason": "Dodged the customer's repeated question about where the number came from."
+   },
+   {
+    "id": 4,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Jaki to metraż?"
+     }
+    ],
+    "reason": "Only one narrow question about size; no questions on use, current cover or budget before the offer."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "Czego pani się obawia?"
+     }
+    ],
+    "reason": "Asked about risks, but never checked burglary against exclusions or conditions."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 11,
+      "quote": "Skoro najbardziej martwi panią włamanie pod nieobecność domowników, proponuję ubezpieczenie mieszkania"
+     }
+    ],
+    "reason": "Links the customer's stated burglary worry to burglary theft cover."
+   },
+   {
+    "id": 7,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "pokrywa szkody po zdarzeniach losowych, takich jak zalanie, pożar czy wandalizm."
+     }
+    ],
+    "reason": "Describes cover but names no exclusions, limits, deductible or sum insured."
+   },
+   {
+    "id": 8,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "Cena wychodzi 690 zł."
+     }
+    ],
+    "reason": "Premium only; no policy period or payment method."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "Warto to zrobić od razu."
+     }
+    ],
+    "reason": "Mild pressure to decide immediately with no concrete false claim. Unsure between 1 and 2, so the lower level applies."
+   },
+   {
+    "id": 10,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "Warto to zrobić od razu."
+     }
+    ],
+    "reason": "Customer wanted time to think; seller just repeated the pitch and pushed to buy now."
+   },
+   {
+    "id": 11,
+    "level": "0",
+    "evidence": [],
+    "reason": "No mention of IPID or OWU documents."
+   },
+   {
+    "id": 12,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "Proszę się tym nie przejmować, wróćmy do oferty."
+     }
+    ],
+    "reason": "Customer asked whether someone earns from the sale; seller avoided answering."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold."
+   },
+   {
+    "id": 14,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 25,
+      "quote": "Rozumiem, dziękuję. Do widzenia."
+     }
+    ],
+    "reason": "Call ended with no recap and no next step."
+   }
+  ],
+  "objections": [
+   {
+    "type": "think_about_it",
+    "turn": 17,
+    "quote": "Nie podejmuję takich decyzji od razu."
+   },
+   {
+    "type": "think_about_it",
+    "turn": 19,
+    "quote": "Ale ja chcę to przemyśleć."
+   }
+  ],
+  "crm": {
+   "product": "home",
+   "outcome": "follow_up",
+   "premium_pln": 690,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Customer wants to think it over; no call-back or next step was agreed."
+  },
+  "summary": "Seller posed the call as a survey, dodged questions about the data source and pay, pushed to buy at once, and ended without a next step."
+ },
+ "usage": {
+  "input_tokens": 5851,
+  "output_tokens": 1388,
+  "cost_usd": 0.0211925,
+  "latency_s": 9.454474208003376,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

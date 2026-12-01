@@ -1,0 +1,170 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "mówi Damian Rutkowski, słucham?"
+     }
+    ],
+    "reason": "Gives only own name; no company name and no mention of an insurance offer."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty. Czy ma pan coś przeciwko?"
+     }
+    ],
+    "reason": "Early notice with purpose and a chance to object."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call."
+   },
+   {
+    "id": 4,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Czyli chodzi o mieszkanie, tak?"
+     }
+    ],
+    "reason": "Only confirms the object; no questions about use, current cover or budget before the offer."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Czego pan najbardziej się obawia, jeśli chodzi o lokal?"
+     },
+     {
+      "turn": 8,
+      "quote": "pożar, także od zwarcia instalacji, jest objęty."
+     }
+    ],
+    "reason": "Asked about risks, confirmed fire is covered and named a non-covered situation."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "Dlatego ubezpieczenie mieszkania pasuje, bo pożar, także od zwarcia instalacji, jest objęty."
+     }
+    ],
+    "reason": "Links the customer's named fire risk to the covered feature."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "w szkodzie obowiązuje udział własny: 200 zł."
+     }
+    ],
+    "reason": "Describes the cover and names the sum insured, a deductible and an exclusion."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "Składka wynosi 410 zł, polisa obowiązuje 12 miesięcy."
+     }
+    ],
+    "reason": "States premium, period and payment options (one-off or 4 instalments)."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Takie stawki nie zawsze się utrzymują, radzę zdecydować się szybko."
+     }
+    ],
+    "reason": "Vague time pressure about rates, not clearly false."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "The customer raised no objection."
+   },
+   {
+    "id": 11,
+    "level": "0",
+    "evidence": [],
+    "reason": "No mention of IPID, OWU or documents at all."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "The customer did not ask about the seller's status or pay."
+   },
+   {
+    "id": 13,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "w takim razie zakładam ubezpieczenie od 18 grudnia."
+     },
+     {
+      "turn": 22,
+      "quote": "Aha."
+     }
+    ],
+    "reason": "No direct decision question; the seller assumed yes and the customer gave only a weak 'aha'."
+   },
+   {
+    "id": 14,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "Dobrze, dziękuję, do widzenia."
+     }
+    ],
+    "reason": "The call ends with no recap and no next step."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "home",
+   "outcome": "sold",
+   "premium_pln": 410,
+   "policy_start": "2026-12-18",
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Home policy is set up to start on 18 December 2026, with payment in one lump sum."
+  },
+  "summary": "Inbound home insurance call. Good recording notice, risk check and offer link, but there was no company name, no documents and no real decision question. It ended with no recap, and the seller used vague time pressure."
+ },
+ "usage": {
+  "input_tokens": 5933,
+  "output_tokens": 2287,
+  "cost_usd": 0.030510500000000003,
+  "latency_s": 15.212252292025369,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

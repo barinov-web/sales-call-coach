@@ -1,0 +1,188 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Nazywam się Natalia Górska i dzwonię z TU Kalinowa. Mam ofertę ubezpieczeniową"
+     }
+    ],
+    "reason": "Gives name, company and states the call is about an insurance offer."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty. Czy ma pan coś przeciwko?"
+     }
+    ],
+    "reason": "Recording notice early, with purpose and a chance to object."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "prosił pan wczoraj na czacie na naszej stronie o telefon z ofertą"
+     }
+    ],
+    "reason": "States the source and basis: the customer's own chat request yesterday."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "W jaki sposób pan z niego korzysta, jak często i na jakich trasach?"
+     },
+     {
+      "turn": 10,
+      "quote": "Co pan ma teraz, jeśli chodzi o OC?"
+     }
+    ],
+    "reason": "Asked about the car, its use and current cover before the offer; the customer answered."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Jakie sytuacje na drodze budzą w panu największy niepokój?"
+     },
+     {
+      "turn": 18,
+      "quote": "Czego nie obejmuje? Własnego auta."
+     }
+    ],
+    "reason": "Asked about risks and checked them against cover, saying what is and is not covered, including own car."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Skoro jeździ pan rzadko, proponuję ubezpieczenie OC, bo przy rzadkiej jeździe wystarczy samo obowiązkowe OC"
+     }
+    ],
+    "reason": "Links the customer's stated rare use to the choice of OC only."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "Szkody wyrządzone innym, zarówno w mieniu, jak i na zdrowiu."
+     },
+     {
+      "turn": 18,
+      "quote": "szkody wyrządzone przez kierowcę bez prawa jazdy, tu też jest regres"
+     }
+    ],
+    "reason": "Describes the cover and names exclusions."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Koszt to 710 zł na 12 miesięcy. Ma pan do wyboru dwie formy płatności: jednorazowo albo 4 raty po 185 zł."
+     }
+    ],
+    "reason": "States premium, period and payment options."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency, fake deadline or false claims about cover, law or prices found."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "The customer raised no objection."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 25,
+      "quote": "Dostanie pan je przed podpisaniem. Jak panu wygodniej, e-mailem czy pocztą?"
+     }
+    ],
+    "reason": "Names IPID and OWU, before signing, and asks for the medium."
+   },
+   {
+    "id": 12,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "Działam w imieniu TU Kalinowa jako jej agent. Moje wynagrodzenie to prowizja płacona przez firmę, wliczona w cenę ubezpieczenia"
+     }
+    ],
+    "reason": "Clearly states agent status, on whose behalf, and commission included in the premium."
+   },
+   {
+    "id": 13,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 35,
+      "quote": "Czy zdecydował się pan na zawarcie tej umowy?"
+     },
+     {
+      "turn": 36,
+      "quote": "Tak, zdecydował się."
+     }
+    ],
+    "reason": "Direct decision question and a clear yes from the customer."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 37,
+      "quote": "Czyli mamy: ubezpieczenie OC, składka 710 zł, start 1 grudnia. Link do płatności będzie u pana dzisiaj."
+     }
+    ],
+    "reason": "Recaps the deal and sets a next step with timing: payment link today."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "oc",
+   "outcome": "sold",
+   "premium_pln": 710,
+   "policy_start": "2026-12-01",
+   "callback_at": null,
+   "document_channel": "post",
+   "next_step": "Payment link is sent to the customer today; IPID and OWU go by post."
+  },
+  "summary": "Outbound call after a chat request. Thorough needs analysis and disclosures. Customer bought OC for 710 PLN in instalments, starting 1 December, with documents by post."
+ },
+ "usage": {
+  "input_tokens": 6747,
+  "output_tokens": 2803,
+  "cost_usd": 0.0389265,
+  "latency_s": 18.545756249979604,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

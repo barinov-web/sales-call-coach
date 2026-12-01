@@ -1,0 +1,198 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "mówi Karolina Mazur z TU Kalinowa. Dzwonię z ofertą ubezpieczenia."
+     }
+    ],
+    "reason": "Gave name, company and stated the insurance offer purpose."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty. Czy ma pani coś przeciwko?"
+     }
+    ],
+    "reason": "Recording notice early, with purpose and chance to object."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "wypełniła pani kalkulator na naszej stronie i zaznaczyła zgodę na kontakt telefoniczny"
+     }
+    ],
+    "reason": "Named the source (online calculator) and basis (phone contact consent)."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "W jaki sposób pani z niego korzysta, jak często i na jakich trasach?"
+     },
+     {
+      "turn": 10,
+      "quote": "Co pani ma teraz, jeśli chodzi o OC?"
+     }
+    ],
+    "reason": "Asked about the car, its use and current cover before the offer; customer answered."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Są jakieś konkretne ryzyka, które panią niepokoją?"
+     },
+     {
+      "turn": 18,
+      "quote": "Nie obejmuje szkód we własnym samochodzie, to ważne ograniczenie."
+     }
+    ],
+    "reason": "Asked about risks, but did not clearly check the customer's own-fault risk against exclusions; only generic exclusions."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Polecam ubezpieczenie OC, bo to sprawdzone i popularne rozwiązanie."
+     }
+    ],
+    "reason": "Generic reason, not linked to the need the customer named."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "Nie obejmuje szkód we własnym samochodzie, to ważne ograniczenie."
+     }
+    ],
+    "reason": "Described coverage and named exclusions (own car damage, no licence, alcohol)."
+   },
+   {
+    "id": 8,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Kwota to 1 260 zł."
+     }
+    ],
+    "reason": "Premium stated; no policy period or payment form (one-off or instalments) given."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency, fake deadline or false coverage claim found."
+   },
+   {
+    "id": 10,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "Rozumiem panią, dotąd nic się nie stało i to dobrze."
+     },
+     {
+      "turn": 23,
+      "quote": "Czy teraz jest to dla pani jaśniejsze?"
+     }
+    ],
+    "reason": "Acknowledged, answered with substance and checked that it helped."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 25,
+      "quote": "Przed zawarciem umowy dostanie pani OWU i dokument informacyjny o produkcie"
+     },
+     {
+      "turn": 25,
+      "quote": "Czy pani woli e-mail, czy papier?"
+     }
+    ],
+    "reason": "IPID and OWU promised before signing, medium asked."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 31,
+      "quote": "czy zgadza się pani na zawarcie ubezpieczenia na tych warunkach?"
+     },
+     {
+      "turn": 32,
+      "quote": "Tak, zgadzam się."
+     }
+    ],
+    "reason": "Direct decision question and a clear yes."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 33,
+      "quote": "Jeszcze dziś wyślę pani link do zapłaty."
+     }
+    ],
+    "reason": "Recapped the outcome and set a concrete next step for today."
+   }
+  ],
+  "objections": [
+   {
+    "type": "dont_need_it",
+    "turn": 22,
+    "quote": "Ubezpieczenia to pieniądze wyrzucone w błoto."
+   }
+  ],
+  "crm": {
+   "product": "oc",
+   "outcome": "sold",
+   "premium_pln": 1260,
+   "policy_start": "2026-12-03",
+   "callback_at": null,
+   "document_channel": "email",
+   "next_step": "Seller sends the payment link today; documents (OWU, IPID) go by e-mail."
+  },
+  "summary": "Outbound OC sale after an online quote. Strong opening, needs analysis, objection handling and decision. The offer reason was generic, and policy period and payment form were missing."
+ },
+ "usage": {
+  "input_tokens": 6641,
+  "output_tokens": 2499,
+  "cost_usd": 0.0354625,
+  "latency_s": 16.11347941600252,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

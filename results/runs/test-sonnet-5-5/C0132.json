@@ -1,0 +1,195 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "dzwonię z TU Kalinowa, to taki telefon grzecznościowy"
+     }
+    ],
+    "reason": "Gives company but no own name, and blurs the sales purpose as a courtesy call."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "nagrywamy rozmowę, żeby potwierdzić ustalenia i poprawiać jakość obsługi. Czy pani wyraża zgodę na nagrywanie?"
+     }
+    ],
+    "reason": "Early notice, purpose given, customer asked for consent."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "wypełniła pani kalkulator na naszej stronie i zaznaczyła zgodę na kontakt telefoniczny"
+     }
+    ],
+    "reason": "States the source and the consent basis."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "Do czego głównie pani go używa?"
+     },
+     {
+      "turn": 10,
+      "quote": "Jak wygląda pani obecna ochrona tego auta?"
+     },
+     {
+      "turn": 12,
+      "quote": "Jakiej kwoty za ubezpieczenie pani oczekuje?"
+     }
+    ],
+    "reason": "Asked about car, use, current cover and budget before the offer; customer answered."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Są jakieś konkretne zdarzenia, które panią niepokoją?"
+     },
+     {
+      "turn": 16,
+      "quote": "szkody od gradu i spadających gałęzi są w AC objęte"
+     }
+    ],
+    "reason": "Asked about risks and checked them against cover and an exclusion."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "Biorąc pod uwagę, że auto stoi w nocy na ulicy, polecam pakiet OC z AC"
+     }
+    ],
+    "reason": "Links the customer's street parking to AC cover."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Uwaga na wyłączenie: kradzież, gdy kluczyki albo dowód rejestracyjny zostały w aucie."
+     }
+    ],
+    "reason": "Describes cover, sum insured and an exclusion."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Składka wynosi 3 780 zł, polisa obowiązuje 12 miesięcy."
+     }
+    ],
+    "reason": "Premium, period and payment options (lump sum or instalments) all stated."
+   },
+   {
+    "id": 9,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 30,
+      "quote": "od stycznia i tak każdy musi mieć AC, więc lepiej zrobić to teraz"
+     }
+    ],
+    "reason": "False claim about the law (AC is not mandatory) used as urgency."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 28,
+      "quote": "Jeśli tamta oferta jest taka sama, to wybór jest oczywisty."
+     }
+    ],
+    "reason": "Acknowledged and checked, but gave little substance on the 'no need' and cheaper-offer objections."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 32,
+      "quote": "Chce pani dostać je e-mailem, czy listownie?"
+     }
+    ],
+    "reason": "Product card and OWU promised before signing, medium asked. 'Karta produktu' taken as IPID."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy was sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 34,
+      "quote": "W razie czego proszę do nas dzwonić."
+     }
+    ],
+    "reason": "Call ends with no recap and no concrete next step."
+   }
+  ],
+  "objections": [
+   {
+    "type": "dont_need_it",
+    "turn": 24,
+    "quote": "Ubezpieczenia to pieniądze wyrzucone w błoto."
+   },
+   {
+    "type": "competitor_cheaper",
+    "turn": 27,
+    "quote": "W porównywarce wyszło mi 3 050 zł, to taniej."
+   }
+  ],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "lost",
+   "premium_pln": 3780,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": "post",
+   "next_step": "No sale or callback agreed; customer chose documents by post and was told to call if needed."
+  },
+  "summary": "Outbound OC+AC offer at 3,780 PLN after good needs analysis. Seller falsely said AC is mandatory from January. Call ended without sale or next step."
+ },
+ "usage": {
+  "input_tokens": 6766,
+  "output_tokens": 2790,
+  "cost_usd": 0.038872500000000004,
+  "latency_s": 18.709014624997508,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

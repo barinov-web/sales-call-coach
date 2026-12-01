@@ -1,0 +1,204 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "nazywam się Joanna Baran, jestem konsultantem w TU Kalinowa. Dzwonię w sprawie ubezpieczenia."
+     }
+    ],
+    "reason": "Gives name, company and says the call is about insurance."
+   },
+   {
+    "id": 2,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 39,
+      "quote": "rozmowa jest nagrywana"
+     }
+    ],
+    "reason": "Recording mentioned only at the end, with no purpose and no chance to object."
+   },
+   {
+    "id": 3,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Mamy pana numer w systemie."
+     }
+    ],
+    "reason": "Vague source, no basis or consent given."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Jak wygląda użytkowanie tego samochodu na co dzień?"
+     },
+     {
+      "turn": 8,
+      "quote": "Jak wygląda obecne ubezpieczenie tego pojazdu?"
+     }
+    ],
+    "reason": "Asked about object, usage and current cover before the offer. Customer answered all."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Co pana najbardziej niepokoi w związku z samochodem?"
+     }
+    ],
+    "reason": "Asked about worries but never checked the risk against exclusions."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "to dobry pakiet, klienci są z niego zadowoleni."
+     }
+    ],
+    "reason": "Generic reason. The customer's at-fault collision worry was not linked to a feature."
+   },
+   {
+    "id": 7,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "ochrona zarówno przy cudzych szkodach, jak i przy uszkodzeniu lub kradzieży pana auta"
+     }
+    ],
+    "reason": "Describes cover but names no exclusion, deductible or limit."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Składka za pakiet OC z AC na 12 miesięcy wynosi 3 230 zł."
+     }
+    ],
+    "reason": "States premium, 12-month period, and one-off or instalment payment."
+   },
+   {
+    "id": 9,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Nigdzie indziej nie dostanie pan takiej ochrony, inne firmy nie chcą takich klientów"
+     }
+    ],
+    "reason": "False claims about other insurers, plus an unsupported replacement-car promise."
+   },
+   {
+    "id": 10,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 25,
+      "quote": "Rozumiem, że to wydatek, który trudno uzasadnić, dopóki nic się nie dzieje."
+     },
+     {
+      "turn": 25,
+      "quote": "Czy to odpowiada na pana wątpliwość?"
+     }
+    ],
+    "reason": "Acknowledged, answered with substance, and checked that it helped."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 27,
+      "quote": "Przed złożeniem podpisu pan zapozna się z kartą produktu i z OWU"
+     },
+     {
+      "turn": 27,
+      "quote": "Chce pan dostać je e-mailem, czy listownie?"
+     }
+    ],
+    "reason": "Product card and OWU promised before signing. Asked for the medium."
+   },
+   {
+    "id": 12,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 11,
+      "quote": "Jakaś prowizja jest, ale nic konkretnego nie powiem."
+     }
+    ],
+    "reason": "Did not say employee or agent. Only vaguely confirmed a commission."
+   },
+   {
+    "id": 13,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 37,
+      "quote": "Czyli robimy to dzisiaj, zgoda?"
+     },
+     {
+      "turn": 38,
+      "quote": "No, chyba tak."
+     }
+    ],
+    "reason": "Assumed yes. Customer gave only a hesitant 'chyba tak'."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 41,
+      "quote": "wszystko załatwione, wkrótce coś pan dostanie"
+     }
+    ],
+    "reason": "Vague next step with no concrete timing and no real recap."
+   }
+  ],
+  "objections": [
+   {
+    "type": "dont_need_it",
+    "turn": 24,
+    "quote": "Nie potrzebuję tego."
+   }
+  ],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "sold",
+   "premium_pln": 3230,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": "email",
+   "next_step": "Customer will receive the product card and OWU by e-mail; the policy is being set up."
+  },
+  "summary": "Outbound OC+AC sale at 3,230 PLN, with good needs analysis and objection handling. Serious breaches: false claims about other insurers, recording notice only at the end, vague seller status."
+ },
+ "usage": {
+  "input_tokens": 6676,
+  "output_tokens": 2455,
+  "cost_usd": 0.0351625,
+  "latency_s": 15.552027541038115,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

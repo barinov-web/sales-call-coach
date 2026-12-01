@@ -1,0 +1,6 @@
+{
+ "run": "test-sonnet-5-5",
+ "brain": "claude-code-cli",
+ "model": "claude-sonnet-5-5",
+ "n": 140
+}

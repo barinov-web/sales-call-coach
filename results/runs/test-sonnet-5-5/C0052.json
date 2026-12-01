@@ -1,0 +1,181 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "TU Kalinowa. Dzwonię w sprawie ubezpieczenia, ma pan chwilę?"
+     }
+    ],
+    "reason": "Gives company and insurance purpose but no personal name."
+   },
+   {
+    "id": 2,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 24,
+      "quote": "Dla porządku dodam, że całość jest nagrywana."
+     }
+    ],
+    "reason": "Recording mentioned only near the end, no purpose, no chance to object."
+   },
+   {
+    "id": 3,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Mamy pana numer w systemie."
+     }
+    ],
+    "reason": "Vague source, no basis for contact."
+   },
+   {
+    "id": 4,
+    "level": "0",
+    "evidence": [],
+    "reason": "No questions about the insured object, use, current cover or budget before the offer."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Czego pan się obawia?"
+     }
+    ],
+    "reason": "Asked about worries (fire), but never checked against exclusions."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 7,
+      "quote": "bo to sprawdzone rozwiązanie, które wybiera wielu klientów"
+     }
+    ],
+    "reason": "Generic reason; no explicit link to the customer's fire concern."
+   },
+   {
+    "id": 7,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "pokrywa szkody po zdarzeniach losowych, takich jak zalanie, pożar czy wandalizm"
+     }
+    ],
+    "reason": "Describes cover but names no exclusions or limits."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "Za 12 miesięcy ochrony zapłaci pan 660 zł."
+     },
+     {
+      "turn": 17,
+      "quote": "2 raty po 330 zł, albo jedna płatność, jeśli pan woli."
+     }
+    ],
+    "reason": "Premium, 12-month period and payment options all stated."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency, false cover or false claims found."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Zastanowię się i oddzwonię."
+     },
+     {
+      "turn": 13,
+      "quote": "Rozumiem pana. Mogę przygotować ofertę na piśmie."
+     }
+    ],
+    "reason": "Acknowledged, but no substantive answer or check; seller moved on to PESEL."
+   },
+   {
+    "id": 11,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Po wszystkim dostanie pan dokumenty do domu."
+     }
+    ],
+    "reason": "Documents mentioned only after the contract; no IPID/OWU named, no medium asked."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Dobrze, zakładam polisę, ochrona zaczyna się 17 grudnia."
+     }
+    ],
+    "reason": "Policy set up without asking for a decision, right after the customer said he would think."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 26,
+      "quote": "to mamy to z głowy, resztę wyślę niebawem"
+     }
+    ],
+    "reason": "Vague next step, no recap and no concrete timing."
+   }
+  ],
+  "objections": [
+   {
+    "type": "think_about_it",
+    "turn": 12,
+    "quote": "Zastanowię się i oddzwonię."
+   }
+  ],
+  "crm": {
+   "product": "home",
+   "outcome": "sold",
+   "premium_pln": 660,
+   "policy_start": "2026-12-17",
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Seller will send the remaining policy documents shortly; delivery was mentioned as by post but not chosen by the customer."
+  },
+  "summary": "Outbound home insurance call. Seller skipped needs analysis, set up the policy after the customer said he'd think, gave late recording notice and vague documents and next step."
+ },
+ "usage": {
+  "input_tokens": 5837,
+  "output_tokens": 2728,
+  "cost_usd": 0.0345365,
+  "latency_s": 19.297470457968302,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

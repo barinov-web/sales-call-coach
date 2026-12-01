@@ -1,0 +1,190 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Nazywam się Karolina Mazur i dzwonię z TU Kalinowa. Mam ofertę ubezpieczeniową"
+     }
+    ],
+    "reason": "Gave name, company and said the call is about an insurance offer."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "nagrywamy rozmowę, żeby potwierdzić ustalenia i poprawiać jakość obsługi. Czy pan wyraża zgodę na nagrywanie?"
+     }
+    ],
+    "reason": "Recording notice at the start, with purpose and a request for consent."
+   },
+   {
+    "id": 3,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 5,
+      "quote": "trudno powiedzieć, to się dzieje automatycznie"
+     }
+    ],
+    "reason": "Customer asked where the number came from; seller dodged and gave no source or basis."
+   },
+   {
+    "id": 4,
+    "level": "0",
+    "evidence": [],
+    "reason": "No questions about the car, its use, current cover or budget before the offer; only a question about worries."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 11,
+      "quote": "Czego pan się obawia?"
+     }
+    ],
+    "reason": "Asked about risks; customer named theft, but the seller never checked theft against the exclusions."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "To nasz najpopularniejszy pakiet."
+     }
+    ],
+    "reason": "Generic reason only; not linked to the customer's stated theft concern."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Udział własny wynosi 500 zł, czyli tyle pan pokrywa sam w szkodzie."
+     },
+     {
+      "turn": 16,
+      "quote": "szkody, gdy kierowca był pod wpływem alkoholu"
+     }
+    ],
+    "reason": "Described the cover and named a deductible and an exclusion."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "Składka wynosi 2 980 zł, polisa obowiązuje 12 miesięcy."
+     },
+     {
+      "turn": 21,
+      "quote": "w jednej kwocie lub w ratach: 12 rat po 259 zł"
+     }
+    ],
+    "reason": "Gave premium, period and payment options."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency, fake deadline or false cover claims found."
+   },
+   {
+    "id": 10,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "zakres, wysokość składki i warunki płatności są już ustalone, więc przy namyśle ma pan wszystko w jednym miejscu"
+     }
+    ],
+    "reason": "Said 'Rozumiem' but then only repeated the pitch; no substantive answer to consulting the family."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "Dokumenty trafią do pana jeszcze przed decyzją: karta produktu i ogólne warunki ubezpieczenia. Przesłać e-mailem czy pocztą?"
+     }
+    ],
+    "reason": "Named IPID and OWU, said before the decision, and asked for the medium."
+   },
+   {
+    "id": 12,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "Jestem od TU Kalinowa. Zarobki są normalne, jak wszędzie."
+     }
+    ],
+    "reason": "Did not say employee or agent, and did not explain pay; the answer was evasive."
+   },
+   {
+    "id": 13,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 31,
+      "quote": "to zakładam ubezpieczenie, okej?"
+     },
+     {
+      "turn": 32,
+      "quote": "Hm… no."
+     }
+    ],
+    "reason": "Assumed the yes; the customer gave only a weak 'no' (meaning yes), after earlier wanting to consult family."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 33,
+      "quote": "resztę wyślę niebawem"
+     }
+    ],
+    "reason": "Vague next step with no concrete timing and no real recap."
+   }
+  ],
+  "objections": [
+   {
+    "type": "think_about_it",
+    "turn": 18,
+    "quote": "Muszę to omówić z rodziną."
+   }
+  ],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "sold",
+   "premium_pln": 2980,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": "email",
+   "next_step": "Seller will send the documents by email soon; the policy was set up with a weak customer agreement."
+  },
+  "summary": "Outbound OC/AC call. Good intro, recording notice, product info, price and documents. Dodged number source and pay question, skipped needs analysis, weak decision confirmation, vague ending."
+ },
+ "usage": {
+  "input_tokens": 6366,
+  "output_tokens": 2813,
+  "cost_usd": 0.0375025,
+  "latency_s": 19.266944500035606,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

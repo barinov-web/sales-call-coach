@@ -1,0 +1,163 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "TU Kalinowa, dzień dobry, mówi Tomasz Pawlak. Chciałem przedstawić pani propozycję: ubezpieczenie OC."
+     }
+    ],
+    "reason": "Gives name, company and states the call is about an OC insurance offer."
+   },
+   {
+    "id": 2,
+    "level": "0",
+    "evidence": [],
+    "reason": "Seller never mentions that the call is recorded."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "zostawiła pani prośbę o kontakt w formularzu na naszej stronie"
+     }
+    ],
+    "reason": "States source and basis: the customer's contact request on the website form."
+   },
+   {
+    "id": 4,
+    "level": "0",
+    "evidence": [],
+    "reason": "No questions about the vehicle, usage, current cover or budget; goes straight to product and price."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Jakiego zdarzenia pani się boi najbardziej?"
+     }
+    ],
+    "reason": "Asks about risks but never checks own-fault collision against OC exclusions."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 7,
+      "quote": "To najczęściej wybierane przez kierowców ubezpieczenie."
+     }
+    ],
+    "reason": "Only a generic reason, not linked to the customer's named risks."
+   },
+   {
+    "id": 7,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "To normalne OC, jak każde inne. Jest po prostu dobre."
+     }
+    ],
+    "reason": "Asked what is covered, gets no real product information and no exclusions."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 11,
+      "quote": "Składka za ubezpieczenie OC na 12 miesięcy wynosi 1 420 zł. Może pani zapłacić jednorazowo albo w ratach"
+     }
+    ],
+    "reason": "States premium, 12-month period and payment options."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 7,
+      "quote": "To najczęściej wybierane przez kierowców ubezpieczenie."
+     }
+    ],
+    "reason": "Unverifiable popularity claim, and silence on own-fault damage not covered by OC; unsure, so lower level for mandatory item."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Ale warto zestawić zakres, bo składki bywają niższe przy mniejszej ochronie."
+     }
+    ],
+    "reason": "Acknowledges and checks, but answer is thin: no details of own scope to compare."
+   },
+   {
+    "id": 11,
+    "level": "0",
+    "evidence": [],
+    "reason": "No mention of IPID, OWU or documents."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "przemyśli pani ofertę, a ja zadzwonię w poniedziałek o 12:00."
+     }
+    ],
+    "reason": "Recaps that customer will consider and sets a concrete callback day and time."
+   }
+  ],
+  "objections": [
+   {
+    "type": "competitor_cheaper",
+    "turn": 13,
+    "quote": "W porównywarce wyszło mi 1 170 zł, to taniej."
+   }
+  ],
+  "crm": {
+   "product": "oc",
+   "outcome": "follow_up",
+   "premium_pln": 1420,
+   "policy_start": null,
+   "callback_at": "2026-11-30T12:00",
+   "document_channel": null,
+   "next_step": "Seller calls the customer on Monday 30 Nov at 12:00 after she compares the cheaper quote's scope."
+  },
+  "summary": "Outbound OC call after web form. No recording notice, needs analysis, product details or documents. Customer cited a cheaper quote; callback set for Monday 12:00."
+ },
+ "usage": {
+  "input_tokens": 5686,
+  "output_tokens": 2362,
+  "cost_usd": 0.0302725,
+  "latency_s": 17.031082917004824,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

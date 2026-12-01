@@ -1,0 +1,181 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "TU Kalinowa, dzień dobry, mówi Marta Zielińska. Chciałam przedstawić pani propozycję: ubezpieczenie mieszkania."
+     }
+    ],
+    "reason": "Gives name, company and states the call is about a home insurance offer."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty. Czy ma pani coś przeciwko?"
+     }
+    ],
+    "reason": "Recording notice early, with purpose and a chance to object."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "zostawiła pani prośbę o kontakt w formularzu na naszej stronie. Dlatego dzwonię teraz."
+     }
+    ],
+    "reason": "Names the source and basis: customer's web form contact request."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "Jak wygląda korzystanie z tego miejsca na co dzień?"
+     },
+     {
+      "turn": 10,
+      "quote": "Jak wygląda obecna ochrona?"
+     }
+    ],
+    "reason": "Asked about the object, its use and current cover before the offer; customer answered each."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Jakiego zdarzenia pani się boi najbardziej?"
+     }
+    ],
+    "reason": "Asked about risk; customer named burglary, but seller never checked it against exclusions or coverage."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "po remoncie wykończenie i wyposażenie są warte najwięcej, a polisa obejmuje i mury, i wyposażenie."
+     }
+    ],
+    "reason": "Links the customer's stated renovation to coverage of finishes and equipment."
+   },
+   {
+    "id": 7,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "Ochrona dotyczy lokalu i wyposażenia, na przykład gdy sąsiad zaleje mieszkanie albo dojdzie do pożaru."
+     }
+    ],
+    "reason": "Describes coverage but names no exclusions, limits or sum insured."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "Okres ubezpieczenia to 12 miesięcy, a składka to 290 zł."
+     }
+    ],
+    "reason": "States premium, 12-month period and payment options (one-off or 2 instalments)."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency, fake deadlines or unsupported coverage claims found."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Rozumiem, ale to jest bezpieczne, robimy to codziennie."
+     }
+    ],
+    "reason": "Brief acknowledgement, but the answer has little substance and the seller did not check whether it helped."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 24,
+      "quote": "Przed złożeniem podpisu pani zapozna się z kartą produktu i z OWU"
+     },
+     {
+      "turn": 24,
+      "quote": "Chce pani dostać je e-mailem, czy listownie?"
+     }
+    ],
+    "reason": "Product card and OWU promised before signing, and medium asked."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 26,
+      "quote": "Do końca dnia wyślę pani krótkie zestawienie warunków i ceny"
+     }
+    ],
+    "reason": "Ends with a concrete next step and timing (today by e-mail), though the recap is brief."
+   }
+  ],
+  "objections": [
+   {
+    "type": "no_phone_sales",
+    "turn": 21,
+    "quote": "Nie ufam takim rozmowom przez telefon."
+   }
+  ],
+  "crm": {
+   "product": "home",
+   "outcome": "follow_up",
+   "premium_pln": 290,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": "email",
+   "next_step": "Seller emails a summary of terms and price by end of day; customer may reply to the email."
+  },
+  "summary": "Outbound home insurance call after web request. Good opening, needs analysis and price. No exclusions given, burglary risk unchecked, weak handling of phone-distrust objection. Offer to be emailed today."
+ },
+ "usage": {
+  "input_tokens": 6222,
+  "output_tokens": 2587,
+  "cost_usd": 0.034666499999999996,
+  "latency_s": 17.65918816602789,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}
