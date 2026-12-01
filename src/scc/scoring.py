@@ -156,7 +156,8 @@ def postprocess(call: dict, raw: dict, usage: Usage, brain_name: str, model: str
                 "start": t["start"] if t else None,
                 "speaker": t["speaker"] if t else None,
             })
-        if level == 2 and not any(e["verified"] for e in evidence):
+        # "met" needs proof, except for inverse items (item 9 is met when nothing misleading was said)
+        if level == 2 and not spec.inverse and not any(e["verified"] for e in evidence):
             review_reasons.append(f"item {spec.id} scored 'met' without a verified quote")
         if evidence and not all(e["verified"] for e in evidence):
             review_reasons.append(f"item {spec.id} has a quote that is not in the transcript")
@@ -211,7 +212,7 @@ def score_call(call: dict, brain: Brain, save_dir: Path | None = None, retries: 
         save_dir.mkdir(parents=True, exist_ok=True)
         (save_dir / f"{call['call_id']}.json").write_text(
             json.dumps({"raw": raw, "usage": usage.__dict__}, ensure_ascii=False, indent=1), encoding="utf-8")
-    return postprocess(call, raw, usage, brain.name, brain.model)
+    return postprocess(call, raw, usage, getattr(brain, "source_brain", brain.name), brain.model)
 
 
 def run_dir(name: str) -> Path:

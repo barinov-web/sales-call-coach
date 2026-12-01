@@ -156,6 +156,7 @@ class ReplayBrain(Brain):
         meta = self.dir / "run.json"
         self.meta = json.loads(meta.read_text(encoding="utf-8")) if meta.exists() else {}
         self.model = self.meta.get("model", "replay")
+        self.source_brain = self.meta.get("brain", "replay")  # replayed reviews look like the original run
 
     def complete_json(self, system, user, schema, key=None):
         if key is None:
