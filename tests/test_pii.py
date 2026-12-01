@@ -3,7 +3,7 @@ from scc.pii import mask, mask_call
 
 def test_masks_common_polish_personal_data():
     text = ("PESEL 85010212345, telefon 999 123 456, mail j.kowalska27@example.com, "
-            "konto PL61 1090 1014 0000 0712 1981 2874, kod 50-123, auto DW 4821K.")
+            "konto PL60 1090 1014 0000 0712 1981 2874, kod 50-123, auto DW 4821K.")
     out, found = mask(text, ["Anna Kowalska"])
     for raw in ["85010212345", "999 123 456", "j.kowalska27@example.com", "50-123", "DW 4821K", "1090 1014"]:
         assert raw not in out
