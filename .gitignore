@@ -12,3 +12,5 @@ dist/
 data/audio/*.wav
 data/audio/_parts/
 data/audio/_tmp/
+results/runs/replay-check/
+results/evals/replay-check*.json

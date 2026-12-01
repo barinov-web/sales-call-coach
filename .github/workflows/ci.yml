@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: pip install -e ".[dev]"
+      - name: Unit tests (offline, no keys)
+        run: pytest -q
+      - name: Generator is reproducible
+        run: |
+          scc generate
+          git diff --exit-code data/calls/calls.jsonl data/calls/truth.jsonl
+      - name: Quality gate on the held-out test set (replay of saved model outputs)
+        run: |
+          scc score --brain replay --replay-from test-sonnet-5-5 --run replay-check --split test
+          scc eval --run replay-check --split test --min-kappa 0.6
+      - name: Demo builds from saved results
+        run: scc build-site
