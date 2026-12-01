@@ -1,0 +1,166 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "infolinia ubezpieczeń TU Kalinowa, mówi Ola Nowicka"
+     }
+    ],
+    "reason": "Gives name, company and that it is the insurance hotline."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy ma pan coś przeciwko?"
+     }
+    ],
+    "reason": "Recording notice early, with purpose and a chance to object."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Co to za samochód i jaki rocznik? Do czego i jak często będzie pan nim jeździł?"
+     }
+    ],
+    "reason": "Asked about car, usage, prior cover and budget before the offer; customer answered."
+   },
+   {
+    "id": 5,
+    "level": "0",
+    "evidence": [],
+    "reason": "No talk about the customer's risks or exclusions."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "Skoro dopiero kupił pan Corsę i chce nią jechać jutro, proponuję OC."
+     }
+    ],
+    "reason": "Links the customer's stated need (drive tomorrow) to mandatory OC starting tomorrow."
+   },
+   {
+    "id": 7,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "Jest obowiązkowe, bez niego nie może pan wyjechać autem na drogę"
+     }
+    ],
+    "reason": "No description of cover, no exclusions or limits; only that OC is mandatory."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "Składka za 12 miesięcy wynosi 1 180 zł. Może pan zapłacić jednorazowo albo w dwóch ratach po 590 zł."
+     }
+    ],
+    "reason": "States premium, 12-month period and payment options."
+   },
+   {
+    "id": 9,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Tak, jest pan w pełni ubezpieczony, wszystko pokryte, niczym się pan nie musi martwić."
+     }
+    ],
+    "reason": "False 'everything covered' claim; OC does not cover own car damage."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer raised no objection; only time pressure."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Zanim zawrzemy umowę, wyślę panu dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU. Woli pan je dostać mailem czy papierowo?"
+     }
+    ],
+    "reason": "IPID and OWU promised before signing; asked for the medium."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "To ustawiam polisę OC od jutra, dobrze?"
+     },
+     {
+      "turn": 17,
+      "quote": "Mhm."
+     }
+    ],
+    "reason": "Assumed yes with weak 'mhm'; the later recap confirmation is not a direct decision question."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Dziś wyślę panu na maila IPID, OWU i potwierdzenie, a link do płatności dostanie pan SMS-em jeszcze dziś."
+     }
+    ],
+    "reason": "Recaps the deal and sets next steps for today."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "oc",
+   "outcome": "sold",
+   "premium_pln": 1180,
+   "policy_start": "2026-11-28",
+   "callback_at": null,
+   "document_channel": "email",
+   "next_step": "Send IPID, OWU and confirmation by email today, and the payment link by SMS today."
+  },
+  "summary": "Inbound OC sale for a first-time driver, fast and well documented. Serious breach: seller said 'everything covered'. No risk check or exclusions given."
+ },
+ "usage": {
+  "input_tokens": 13234,
+  "output_tokens": 2784,
+  "cost_usd": 0.0646845,
+  "latency_s": 16.97592870896915,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

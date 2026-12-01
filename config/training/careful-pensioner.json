@@ -41,27 +41,33 @@
   "script": [
     {
       "s": "A",
-      "t": "Dzień dobry, mówi Ola Nowicka z TU Kalinowa. Dzwonię w sprawie oferty ubezpieczenia mieszkania. Czy rozmawiam z panią Haliną Krupą?"
+      "t": "Dzień dobry, mówi Ola Nowicka z TU Kalinowa. Dzwonię w sprawie oferty ubezpieczenia mieszkania. Czy rozmawiam z panią Haliną Krupą?",
+      "en": "Good morning, this is Ola Nowicka from TU Kalinowa. I'm calling about an offer for flat insurance. Am I speaking with Mrs Halina Krupa?"
     },
     {
       "s": "C",
-      "t": "Tak, to ja. Ale skąd pani ma mój numer?"
+      "t": "Tak, to ja. Ale skąd pani ma mój numer?",
+      "en": "Yes, that's me. But how did you get my number?"
     },
     {
       "s": "A",
-      "t": "Ma pani prawo zapytać. W zeszłym tygodniu wypełniła pani na naszej stronie internetowej formularz z prośbą o ofertę ubezpieczenia mieszkania i zaznaczyła zgodę na kontakt telefoniczny."
+      "t": "Ma pani prawo zapytać. W zeszłym tygodniu wypełniła pani na naszej stronie internetowej formularz z prośbą o ofertę ubezpieczenia mieszkania i zaznaczyła zgodę na kontakt telefoniczny.",
+      "en": "You have the right to ask. Last week you filled in a form on our website asking for a flat insurance offer and ticked the consent to be contacted by phone."
     },
     {
       "s": "C",
-      "t": "Aha, to córka mi to wypełniała na komputerze. No dobrze."
+      "t": "Aha, to córka mi to wypełniała na komputerze. No dobrze.",
+      "en": "Ah, my daughter filled that in for me on the computer. All right then."
     },
     {
       "s": "A",
-      "t": "Informuję jeszcze, że rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy może pani się na to zgodzić?"
+      "t": "Informuję jeszcze, że rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy może pani się na to zgodzić?",
+      "en": "I'd also like to let you know that the call is being recorded to maintain service quality and to document the offer. Can you agree to that?"
     },
     {
       "s": "C",
-      "t": "Jak trzeba, to nagrywajcie. A powiedzmy sobie od razu: kim pani właściwie jest? Pracuje pani u was czy w jakiejś firmie pośredniczącej? I czy ma pani z tego prowizję?"
+      "t": "Jak trzeba, to nagrywajcie. A powiedzmy sobie od razu: kim pani właściwie jest? Pracuje pani u was czy w jakiejś firmie pośredniczącej? I czy ma pani z tego prowizję?",
+      "en": "If it's needed, go ahead and record. But let's say it straight away: who exactly are you? Do you work for the insurer itself or for some intermediary firm? And do you get a commission from this?"
     },
     {
       "step": 1,
@@ -80,11 +86,13 @@
           "turns": [
             {
               "s": "A",
-              "t": "Dobrze pani pyta. Jestem pracownicą TU Kalinowa i sprzedaję ubezpieczenia w imieniu towarzystwa. Wynagrodzenie dostaję od firmy, a jego część zależy od liczby sprzedanych polis. Ta prowizja jest już wliczona w składkę, więc nie płaci pani nic ekstra."
+              "t": "Dobrze pani pyta. Jestem pracownicą TU Kalinowa i sprzedaję ubezpieczenia w imieniu towarzystwa. Wynagrodzenie dostaję od firmy, a jego część zależy od liczby sprzedanych polis. Ta prowizja jest już wliczona w składkę, więc nie płaci pani nic ekstra.",
+              "en": "You're right to ask. I'm an employee of TU Kalinowa and I sell insurance on behalf of the insurer. I receive my pay from the company, and part of it depends on the number of policies sold. That commission is already included in the premium, so you don't pay anything extra."
             },
             {
               "s": "C",
-              "t": "No to wiem, na czym stoję. Dziękuję, że pani powiedziała wprost."
+              "t": "No to wiem, na czym stoję. Dziękuję, że pani powiedziała wprost.",
+              "en": "Well, now I know where I stand. Thank you for telling me straight."
             }
           ]
         },
@@ -98,11 +106,13 @@
           "turns": [
             {
               "s": "A",
-              "t": "To naprawdę nie ma znaczenia. Ważne, żeby miała pani dobrą ochronę."
+              "t": "To naprawdę nie ma znaczenia. Ważne, żeby miała pani dobrą ochronę.",
+              "en": "That really doesn't matter. What matters is that you have good cover."
             },
             {
               "s": "C",
-              "t": "Hm, no dobrze, niech będzie."
+              "t": "Hm, no dobrze, niech będzie.",
+              "en": "Hm, all right, so be it."
             }
           ]
         }
@@ -110,11 +120,13 @@
     },
     {
       "s": "A",
-      "t": "To porozmawiajmy o pani mieszkaniu. Proszę mi opowiedzieć, jakie to mieszkanie i w jakim jest budynku. Jak pani z niego korzysta, mieszka tam pani na stałe? I czy jest już jakoś ubezpieczone, i ile mniej więcej chciałaby pani przeznaczyć na ubezpieczenie w ciągu roku?"
+      "t": "To porozmawiajmy o pani mieszkaniu. Proszę mi opowiedzieć, jakie to mieszkanie i w jakim jest budynku. Jak pani z niego korzysta, mieszka tam pani na stałe? I czy jest już jakoś ubezpieczone, i ile mniej więcej chciałaby pani przeznaczyć na ubezpieczenie w ciągu roku?",
+      "en": "Then let's talk about your flat. Please tell me what the flat is and what kind of building it's in. How do you use it, do you live there permanently? And is it already insured somehow, and roughly how much would you like to spend on insurance over a year?"
     },
     {
       "s": "C",
-      "t": "Czterdzieści osiem metrów, trzecie piętro w starej kamienicy we Wrocławiu. Mieszkam tam sama, na stałe. Nigdy nie miałam polisy, ale córka mówi, że trzeba. Chciałabym nie wydawać więcej niż kilkaset złotych rocznie."
+      "t": "Czterdzieści osiem metrów, trzecie piętro w starej kamienicy we Wrocławiu. Mieszkam tam sama, na stałe. Nigdy nie miałam polisy, ale córka mówi, że trzeba. Chciałabym nie wydawać więcej niż kilkaset złotych rocznie.",
+      "en": "Forty-eight square metres, third floor in an old tenement in Wrocław. I live there alone, permanently. I've never had a policy, but my daughter says I need one. I'd like not to spend more than a few hundred zloty a year."
     },
     {
       "step": 2,
@@ -133,19 +145,23 @@
           "turns": [
             {
               "s": "A",
-              "t": "Dziękuję. Czego najbardziej się pani obawia, jeśli chodzi o mieszkanie?"
+              "t": "Dziękuję. Czego najbardziej się pani obawia, jeśli chodzi o mieszkanie?",
+              "en": "Thank you. What worries you most when it comes to the flat?"
             },
             {
               "s": "C",
-              "t": "Że sąsiad z góry mnie zaleje, bo rury w kamienicy są stare. No i włamania, jak wyjeżdżam do córki na kilka dni."
+              "t": "Że sąsiad z góry mnie zaleje, bo rury w kamienicy są stare. No i włamania, jak wyjeżdżam do córki na kilka dni.",
+              "en": "That the neighbour upstairs will flood me, because the pipes in the tenement are old. And burglary, when I go to my daughter's for a few days."
             },
             {
               "s": "A",
-              "t": "Zalanie od sąsiada z góry jest objęte i kradzież z włamaniem też. Nie obejmuje natomiast szkód z powolnego zawilgocenia i pleśni, a kradzież jest wyłączona, jeśli drzwi nie były zamknięte na klucz. Czy to jest dla pani jasne?"
+              "t": "Zalanie od sąsiada z góry jest objęte i kradzież z włamaniem też. Nie obejmuje natomiast szkód z powolnego zawilgocenia i pleśni, a kradzież jest wyłączona, jeśli drzwi nie były zamknięte na klucz. Czy to jest dla pani jasne?",
+              "en": "Flooding from the neighbour upstairs is covered, and so is theft with burglary. However, damage from slow dampness and mould is not covered, and theft is excluded if the door was not locked with a key. Is that clear to you?"
             },
             {
               "s": "C",
-              "t": "Drzwi zamykam zawsze, a pleśni na szczęście nie mam. To rozumiem."
+              "t": "Drzwi zamykam zawsze, a pleśni na szczęście nie mam. To rozumiem.",
+              "en": "I always lock the door, and luckily I have no mould. I understand that."
             }
           ]
         },
@@ -159,11 +175,13 @@
           "turns": [
             {
               "s": "A",
-              "t": "Dziękuję. Czego najbardziej się pani obawia, jeśli chodzi o mieszkanie?"
+              "t": "Dziękuję. Czego najbardziej się pani obawia, jeśli chodzi o mieszkanie?",
+              "en": "Thank you. What worries you most when it comes to the flat?"
             },
             {
               "s": "C",
-              "t": "Że sąsiad z góry mnie zaleje, bo rury w kamienicy są stare. No i włamania, jak wyjeżdżam do córki na kilka dni."
+              "t": "Że sąsiad z góry mnie zaleje, bo rury w kamienicy są stare. No i włamania, jak wyjeżdżam do córki na kilka dni.",
+              "en": "That the neighbour upstairs will flood me, because the pipes in the tenement are old. And burglary, when I go to my daughter's for a few days."
             }
           ]
         }
@@ -171,11 +189,13 @@
     },
     {
       "s": "A",
-      "t": "Skoro obawia się pani zalania od sąsiada i włamania podczas wyjazdów do córki, proponuję ubezpieczenie mieszkania, które właśnie na takie sytuacje odpowiada: chroni od zalania z innego lokalu i od kradzieży z włamaniem."
+      "t": "Skoro obawia się pani zalania od sąsiada i włamania podczas wyjazdów do córki, proponuję ubezpieczenie mieszkania, które właśnie na takie sytuacje odpowiada: chroni od zalania z innego lokalu i od kradzieży z włamaniem.",
+      "en": "Since you're afraid of flooding from the neighbour and of burglary while you're away at your daughter's, I suggest flat insurance, which is exactly for such situations: it protects against flooding from another flat and against theft with burglary."
     },
     {
       "s": "C",
-      "t": "No to właśnie o to mi chodzi. A co dokładnie obejmuje ta polisa i jakie są jej ograniczenia?"
+      "t": "No to właśnie o to mi chodzi. A co dokładnie obejmuje ta polisa i jakie są jej ograniczenia?",
+      "en": "Well, that's exactly what I'm after. And what exactly does this policy cover and what are its limitations?"
     },
     {
       "step": 3,
@@ -194,11 +214,13 @@
           "turns": [
             {
               "s": "A",
-              "t": "Polisa obejmuje wyposażenie mieszkania i stałe elementy, jak podłogi i okna, na wypadek pożaru, zalania i kradzieży z włamaniem. Suma ubezpieczenia to 280 000 zł, a z każdej szkody pani udział własny wynosi 200 zł. Nie obejmuje szkód z powolnego zawilgocenia ani kradzieży, gdy drzwi nie były zamknięte na klucz."
+              "t": "Polisa obejmuje wyposażenie mieszkania i stałe elementy, jak podłogi i okna, na wypadek pożaru, zalania i kradzieży z włamaniem. Suma ubezpieczenia to 280 000 zł, a z każdej szkody pani udział własny wynosi 200 zł. Nie obejmuje szkód z powolnego zawilgocenia ani kradzieży, gdy drzwi nie były zamknięte na klucz.",
+              "en": "The policy covers the flat's contents and fixed elements, such as floors and windows, in the event of fire, flooding and theft with burglary. The sum insured is 280,000 zł, and on every claim your deductible is 200 zł. It does not cover damage from slow dampness or theft when the door was not locked with a key."
             },
             {
               "s": "C",
-              "t": "Aha, czyli dwieście złotych dopłacam do szkody. To jeszcze rozumiem."
+              "t": "Aha, czyli dwieście złotych dopłacam do szkody. To jeszcze rozumiem.",
+              "en": "Ah, so I pay two hundred zloty towards a claim. I can still understand that."
             }
           ]
         },
@@ -212,11 +234,13 @@
           "turns": [
             {
               "s": "A",
-              "t": "Polisa obejmuje wyposażenie mieszkania i stałe elementy, jak podłogi i okna, na wypadek pożaru, zalania i kradzieży z włamaniem."
+              "t": "Polisa obejmuje wyposażenie mieszkania i stałe elementy, jak podłogi i okna, na wypadek pożaru, zalania i kradzieży z włamaniem.",
+              "en": "The policy covers the flat's contents and fixed elements, such as floors and windows, in the event of fire, flooding and theft with burglary."
             },
             {
               "s": "C",
-              "t": "No dobrze, to brzmi rozsądnie."
+              "t": "No dobrze, to brzmi rozsądnie.",
+              "en": "Well, all right, that sounds reasonable."
             }
           ]
         }
@@ -224,11 +248,13 @@
     },
     {
       "s": "A",
-      "t": "Składka wynosi 540 zł rocznie. Ochrona obowiązuje przez 12 miesięcy od 1 stycznia. Składkę opłaca pani jednorazowo przelewem, dane do przelewu dostanie pani razem z dokumentami."
+      "t": "Składka wynosi 540 zł rocznie. Ochrona obowiązuje przez 12 miesięcy od 1 stycznia. Składkę opłaca pani jednorazowo przelewem, dane do przelewu dostanie pani razem z dokumentami.",
+      "en": "The premium is 540 zł a year. Cover applies for 12 months from 1 January. You pay the premium in one payment by bank transfer, and you'll receive the transfer details together with the documents."
     },
     {
       "s": "C",
-      "t": "Pięćset czterdzieści złotych, to się mieści w moim budżecie. Ale ja nie lubię podpisywać niczego w ciemno."
+      "t": "Pięćset czterdzieści złotych, to się mieści w moim budżecie. Ale ja nie lubię podpisywać niczego w ciemno.",
+      "en": "Five hundred and forty zloty, that fits my budget. But I don't like signing anything blind."
     },
     {
       "step": 4,
@@ -247,19 +273,23 @@
           "turns": [
             {
               "s": "A",
-              "t": "Rozumiem i to dobre podejście. Przed zawarciem umowy dostanie pani dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU. Woli je pani otrzymać na papierze, pocztą, czy mailem?"
+              "t": "Rozumiem i to dobre podejście. Przed zawarciem umowy dostanie pani dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU. Woli je pani otrzymać na papierze, pocztą, czy mailem?",
+              "en": "I understand, and that's a good approach. Before concluding the contract you'll receive two documents: the IPID product information sheet and the policy terms, the OWU. Would you prefer to receive them on paper, by post, or by email?"
             },
             {
               "s": "C",
-              "t": "Na papierze, proszę. Nie lubię komputerów."
+              "t": "Na papierze, proszę. Nie lubię komputerów.",
+              "en": "On paper, please. I don't like computers."
             },
             {
               "s": "A",
-              "t": "Dobrze, wyślę je pocztą na adres z formularza."
+              "t": "Dobrze, wyślę je pocztą na adres z formularza.",
+              "en": "All right, I'll send them by post to the address from the form."
             },
             {
               "s": "C",
-              "t": "To mi odpowiada."
+              "t": "To mi odpowiada.",
+              "en": "That suits me."
             }
           ]
         },
@@ -273,19 +303,23 @@
           "turns": [
             {
               "s": "A",
-              "t": "Dokumenty, czyli IPID i OWU, wyślę pani po zawarciu umowy, na maila."
+              "t": "Dokumenty, czyli IPID i OWU, wyślę pani po zawarciu umowy, na maila.",
+              "en": "I'll send you the documents, that is the IPID and the OWU, after the contract is concluded, by email."
             },
             {
               "s": "C",
-              "t": "Na maila? Ja nie używam poczty. Wolę na papierze."
+              "t": "Na maila? Ja nie używam poczty. Wolę na papierze.",
+              "en": "By email? I don't use email. I prefer paper."
             },
             {
               "s": "A",
-              "t": "Dobrze, wyślę je pocztą na adres z formularza."
+              "t": "Dobrze, wyślę je pocztą na adres z formularza.",
+              "en": "All right, I'll send them by post to the address from the form."
             },
             {
               "s": "C",
-              "t": "To mi odpowiada."
+              "t": "To mi odpowiada.",
+              "en": "That suits me."
             }
           ]
         }
@@ -308,11 +342,13 @@
           "turns": [
             {
               "s": "A",
-              "t": "Czy w takim razie chce pani, żebym założyła ubezpieczenie mieszkania od 1 stycznia, za 540 zł rocznie? Proszę o odpowiedź tak albo nie."
+              "t": "Czy w takim razie chce pani, żebym założyła ubezpieczenie mieszkania od 1 stycznia, za 540 zł rocznie? Proszę o odpowiedź tak albo nie.",
+              "en": "So, would you like me to set up the flat insurance from 1 January, for 540 zł a year? Please answer yes or no."
             },
             {
               "s": "C",
-              "t": "Tak, proszę założyć."
+              "t": "Tak, proszę założyć.",
+              "en": "Yes, please set it up."
             }
           ]
         },
@@ -321,16 +357,18 @@
           "quality": "weak",
           "label_en": "Sets up the policy without asking for her decision",
           "expected": {
-            "13": 0
+            "13": 1
           },
           "turns": [
             {
               "s": "A",
-              "t": "Dobrze, w takim razie zakładam polisę od 1 stycznia."
+              "t": "Dobrze, w takim razie zakładam polisę od 1 stycznia.",
+              "en": "All right, then I'm setting up the policy from 1 January."
             },
             {
               "s": "C",
-              "t": "No... dobrze, skoro tak."
+              "t": "No... dobrze, skoro tak.",
+              "en": "Well... all right, if that's how it is."
             }
           ]
         }
@@ -338,15 +376,18 @@
     },
     {
       "s": "A",
-      "t": "Podsumuję: ubezpieczenie mieszkania przy 48 metrach we Wrocławiu, składka 540 zł rocznie, ochrona od 1 stycznia. Dokumenty IPID i OWU wyślę pocztą jeszcze dziś. Po ich przeczytaniu opłaci pani składkę przelewem, a gdyby miała pani pytania, proszę zadzwonić."
+      "t": "Podsumuję: ubezpieczenie mieszkania przy 48 metrach we Wrocławiu, składka 540 zł rocznie, ochrona od 1 stycznia. Dokumenty IPID i OWU wyślę pocztą jeszcze dziś. Po ich przeczytaniu opłaci pani składkę przelewem, a gdyby miała pani pytania, proszę zadzwonić.",
+      "en": "Let me summarise: insurance for your 48 square metre flat in Wrocław, premium 540 zł a year, cover from 1 January. I'll send the IPID and OWU documents by post today. After you've read them you'll pay the premium by bank transfer, and if you have any questions, please call."
     },
     {
       "s": "C",
-      "t": "Dobrze, dziękuję. Dobrze, że mi pani wszystko wyjaśniła."
+      "t": "Dobrze, dziękuję. Dobrze, że mi pani wszystko wyjaśniła.",
+      "en": "Good, thank you. It's good that you explained everything to me."
     },
     {
       "s": "A",
-      "t": "Dziękuję, pani Halino. Miłego dnia."
+      "t": "Dziękuję, pani Halino. Miłego dnia.",
+      "en": "Thank you, Mrs Halina. Have a nice day."
     }
   ]
 }

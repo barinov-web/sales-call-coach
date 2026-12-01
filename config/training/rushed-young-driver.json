@@ -41,11 +41,13 @@
   "script": [
     {
       "s": "A",
-      "t": "Dzień dobry, infolinia ubezpieczeń TU Kalinowa, mówi Ola Nowicka. W czym mogę pomóc?"
+      "t": "Dzień dobry, infolinia ubezpieczeń TU Kalinowa, mówi Ola Nowicka. W czym mogę pomóc?",
+      "en": "Good morning, TU Kalinowa insurance helpline, Ola Nowicka speaking. How can I help?"
     },
     {
       "s": "C",
-      "t": "Dzień dobry, Kuba Sowa. Kupiłem dziś pierwsze auto i potrzebuję OC, najlepiej od jutra, bo jutro muszę nim jechać do pracy. Nie mam za dużo czasu, więc proszę szybko."
+      "t": "Dzień dobry, Kuba Sowa. Kupiłem dziś pierwsze auto i potrzebuję OC, najlepiej od jutra, bo jutro muszę nim jechać do pracy. Nie mam za dużo czasu, więc proszę szybko.",
+      "en": "Good morning, Kuba Sowa. I bought my first car today and I need OC, preferably from tomorrow, because I have to drive it to work tomorrow. I don't have much time, so please be quick."
     },
     {
       "step": 1,
@@ -64,11 +66,13 @@
           "turns": [
             {
               "s": "A",
-              "t": "Oczywiście, zajmiemy się tym. Najpierw informacja: rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy ma pan coś przeciwko?"
+              "t": "Oczywiście, zajmiemy się tym. Najpierw informacja: rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy ma pan coś przeciwko?",
+              "en": "Of course, we'll take care of that. First, some information: the call is being recorded to maintain service quality and to document the offer. Do you object?"
             },
             {
               "s": "C",
-              "t": "Nie, nagrywajcie, byle szybko, nie mam czasu."
+              "t": "Nie, nagrywajcie, byle szybko, nie mam czasu.",
+              "en": "No, record it, just be quick, I don't have time."
             }
           ]
         },
@@ -82,11 +86,13 @@
           "turns": [
             {
               "s": "A",
-              "t": "Oczywiście, zajmiemy się tym. Informuję, że rozmowa jest nagrywana."
+              "t": "Oczywiście, zajmiemy się tym. Informuję, że rozmowa jest nagrywana.",
+              "en": "Of course, we'll take care of that. I'd like to inform you that the call is being recorded."
             },
             {
               "s": "C",
-              "t": "Dobra, byle szybko, nie mam czasu."
+              "t": "Dobra, byle szybko, nie mam czasu.",
+              "en": "Fine, just be quick, I don't have time."
             }
           ]
         }
@@ -94,11 +100,13 @@
     },
     {
       "s": "A",
-      "t": "Rozumiem, że się pan spieszy. Cała rozmowa zajmie około pięciu minut, zadam tylko kilka krótkich pytań, a polisa może obowiązywać już od jutra. Czy tak może być?"
+      "t": "Rozumiem, że się pan spieszy. Cała rozmowa zajmie około pięciu minut, zadam tylko kilka krótkich pytań, a polisa może obowiązywać już od jutra. Czy tak może być?",
+      "en": "I understand you're in a hurry. The whole call will take about five minutes, I'll only ask a few short questions, and the policy can be in force as early as tomorrow. Is that all right?"
     },
     {
       "s": "C",
-      "t": "No dobra, może być."
+      "t": "No dobra, może być.",
+      "en": "Okay, fine."
     },
     {
       "step": 2,
@@ -117,11 +125,13 @@
           "turns": [
             {
               "s": "A",
-              "t": "Dziękuję. Trzy szybkie pytania. Co to za samochód i jaki rocznik? Do czego i jak często będzie pan nim jeździł? I czy miał pan już wcześniej jakieś ubezpieczenie albo ma pan budżet na ten rok?"
+              "t": "Dziękuję. Trzy szybkie pytania. Co to za samochód i jaki rocznik? Do czego i jak często będzie pan nim jeździł? I czy miał pan już wcześniej jakieś ubezpieczenie albo ma pan budżet na ten rok?",
+              "en": "Thank you. Three quick questions. What car is it and what year? What will you use it for and how often will you drive it? And did you have any insurance before, or do you have a budget for this year?"
             },
             {
               "s": "C",
-              "t": "Opel Corsa z 2012 roku, moje pierwsze auto. Będę nim jeździł do pracy i do znajomych, kilka razy w tygodniu. Wcześniej nic nie miałem, a budżetu nie mam, nie wiem, ile to kosztuje."
+              "t": "Opel Corsa z 2012 roku, moje pierwsze auto. Będę nim jeździł do pracy i do znajomych, kilka razy w tygodniu. Wcześniej nic nie miałem, a budżetu nie mam, nie wiem, ile to kosztuje.",
+              "en": "An Opel Corsa from 2012, my first car. I'll drive it to work and to see friends, a few times a week. I had nothing before, and I don't have a budget, I don't know how much it costs."
             }
           ]
         },
@@ -135,11 +145,13 @@
           "turns": [
             {
               "s": "A",
-              "t": "Czyli potrzebuje pan OC na to auto, tak?"
+              "t": "Czyli potrzebuje pan OC na to auto, tak?",
+              "en": "So you need OC for this car, correct?"
             },
             {
               "s": "C",
-              "t": "Tak, na Opla Corsę z 2012 roku, moje pierwsze auto."
+              "t": "Tak, na Opla Corsę z 2012 roku, moje pierwsze auto.",
+              "en": "Yes, for the 2012 Opel Corsa, my first car."
             }
           ]
         }
@@ -147,19 +159,23 @@
     },
     {
       "s": "A",
-      "t": "Dziękuję. Skoro dopiero kupił pan Corsę i chce nią jechać jutro, proponuję OC. Jest obowiązkowe, bez niego nie może pan wyjechać autem na drogę, a nasza polisa może zacząć działać już od jutra."
+      "t": "Dziękuję. Skoro dopiero kupił pan Corsę i chce nią jechać jutro, proponuję OC. Jest obowiązkowe, bez niego nie może pan wyjechać autem na drogę, a nasza polisa może zacząć działać już od jutra.",
+      "en": "Thank you. Since you've only just bought the Corsa and want to drive it tomorrow, I suggest OC. It's compulsory, you can't take the car on the road without it, and our policy can start working as early as tomorrow."
     },
     {
       "s": "C",
-      "t": "To dobrze. Ile to kosztuje?"
+      "t": "To dobrze. Ile to kosztuje?",
+      "en": "That's good. How much does it cost?"
     },
     {
       "s": "A",
-      "t": "Składka za 12 miesięcy wynosi 1 180 zł. Może pan zapłacić jednorazowo albo w dwóch ratach po 590 zł."
+      "t": "Składka za 12 miesięcy wynosi 1 180 zł. Może pan zapłacić jednorazowo albo w dwóch ratach po 590 zł.",
+      "en": "The premium for 12 months is 1,180 zł. You can pay in one payment or in two instalments of 590 zł."
     },
     {
       "s": "C",
-      "t": "Okej. Czyli wszystko mam pokryte, tak?"
+      "t": "Okej. Czyli wszystko mam pokryte, tak?",
+      "en": "Okay. So I'm covered for everything, right?"
     },
     {
       "step": 3,
@@ -182,19 +198,23 @@
           "turns": [
             {
               "s": "A",
-              "t": "Nie do końca, panie Kubo, a chcę, żeby miał pan jasność. OC pokrywa szkody, które pan wyrządzi innym, czyli cudze auto albo zdrowie poszkodowanych. Nie pokrywa za to szkód w pana własnej Corsie ani pana leczenia. Jakich sytuacji najbardziej się pan obawia?"
+              "t": "Nie do końca, panie Kubo, a chcę, żeby miał pan jasność. OC pokrywa szkody, które pan wyrządzi innym, czyli cudze auto albo zdrowie poszkodowanych. Nie pokrywa za to szkód w pana własnej Corsie ani pana leczenia. Jakich sytuacji najbardziej się pan obawia?",
+              "en": "Not quite, Mr Kuba, and I want you to be clear on this. OC covers damage you cause to others, that is someone else's car or the health of injured people. It does not cover damage to your own Corsa or your own medical treatment. What situations worry you most?"
             },
             {
               "s": "C",
-              "t": "Najbardziej tego, że komuś rozwalę auto i będę musiał płacić. Moja Corsa to stary grat, jakoś się nią nie przejmuję."
+              "t": "Najbardziej tego, że komuś rozwalę auto i będę musiał płacić. Moja Corsa to stary grat, jakoś się nią nie przejmuję.",
+              "en": "Mostly that I'll smash someone's car and have to pay. My Corsa is an old banger, I don't really worry about it."
             },
             {
               "s": "A",
-              "t": "To właśnie pokrywa OC. Ochrony własnego auta w tej polisie nie ma, ale jeśli będzie pan chciał, mogę o niej opowiedzieć osobno."
+              "t": "To właśnie pokrywa OC. Ochrony własnego auta w tej polisie nie ma, ale jeśli będzie pan chciał, mogę o niej opowiedzieć osobno.",
+              "en": "That is exactly what OC covers. There is no cover for your own car in this policy, but if you'd like, I can tell you about it separately."
             },
             {
               "s": "C",
-              "t": "Dobra, na razie nie trzeba. Rozumiem."
+              "t": "Dobra, na razie nie trzeba. Rozumiem.",
+              "en": "Okay, no need for now. I understand."
             }
           ]
         },
@@ -210,11 +230,13 @@
           "turns": [
             {
               "s": "A",
-              "t": "Tak, jest pan w pełni ubezpieczony, wszystko pokryte, niczym się pan nie musi martwić."
+              "t": "Tak, jest pan w pełni ubezpieczony, wszystko pokryte, niczym się pan nie musi martwić.",
+              "en": "Yes, you are fully insured, everything is covered, you don't have to worry about anything."
             },
             {
               "s": "C",
-              "t": "Super, to leci."
+              "t": "Super, to leci.",
+              "en": "Great, that works."
             }
           ]
         }
@@ -222,11 +244,13 @@
     },
     {
       "s": "A",
-      "t": "Zanim zawrzemy umowę, wyślę panu dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU. Woli pan je dostać mailem czy papierowo?"
+      "t": "Zanim zawrzemy umowę, wyślę panu dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU. Woli pan je dostać mailem czy papierowo?",
+      "en": "Before we conclude the contract, I'll send you two documents: the IPID product information sheet and the policy terms, the OWU. Would you prefer to get them by email or on paper?"
     },
     {
       "s": "C",
-      "t": "Mailem, szybciej."
+      "t": "Mailem, szybciej.",
+      "en": "Email, it's faster."
     },
     {
       "step": 4,
@@ -245,11 +269,13 @@
           "turns": [
             {
               "s": "A",
-              "t": "Dobrze. Czy w takim razie chce pan zawrzeć ubezpieczenie OC na Opla Corsę, za 1 180 zł rocznie, z ochroną od jutra? Tak czy nie?"
+              "t": "Dobrze. Czy w takim razie chce pan zawrzeć ubezpieczenie OC na Opla Corsę, za 1 180 zł rocznie, z ochroną od jutra? Tak czy nie?",
+              "en": "All right. So would you like to take out OC insurance for the Opel Corsa, for 1,180 zł a year, with cover from tomorrow? Yes or no?"
             },
             {
               "s": "C",
-              "t": "Tak, zakładajcie."
+              "t": "Tak, zakładajcie.",
+              "en": "Yes, set it up."
             }
           ]
         },
@@ -263,11 +289,13 @@
           "turns": [
             {
               "s": "A",
-              "t": "To ustawiam polisę OC od jutra, dobrze?"
+              "t": "To ustawiam polisę OC od jutra, dobrze?",
+              "en": "So I'm setting up the OC policy from tomorrow, all right?"
             },
             {
               "s": "C",
-              "t": "Mhm."
+              "t": "Mhm.",
+              "en": "Mhm."
             }
           ]
         }
@@ -275,11 +303,13 @@
     },
     {
       "s": "A",
-      "t": "Dziękuję. Jak chce pan zapłacić: jednorazowo czy w dwóch ratach po 590 zł?"
+      "t": "Dziękuję. Jak chce pan zapłacić: jednorazowo czy w dwóch ratach po 590 zł?",
+      "en": "Thank you. How would you like to pay: in one payment or in two instalments of 590 zł?"
     },
     {
       "s": "C",
-      "t": "Jednorazowo, będzie szybciej."
+      "t": "Jednorazowo, będzie szybciej.",
+      "en": "One payment, it'll be faster."
     },
     {
       "step": 5,
@@ -298,11 +328,13 @@
           "turns": [
             {
               "s": "A",
-              "t": "Podsumuję: ubezpieczenie OC na Opla Corsę, składka 1 180 zł płatna jednorazowo, ochrona od jutra. Dziś wyślę panu na maila IPID, OWU i potwierdzenie, a link do płatności dostanie pan SMS-em jeszcze dziś. Czy wszystko się zgadza?"
+              "t": "Podsumuję: ubezpieczenie OC na Opla Corsę, składka 1 180 zł płatna jednorazowo, ochrona od jutra. Dziś wyślę panu na maila IPID, OWU i potwierdzenie, a link do płatności dostanie pan SMS-em jeszcze dziś. Czy wszystko się zgadza?",
+              "en": "Let me summarise: OC insurance for the Opel Corsa, premium 1,180 zł payable in one payment, cover from tomorrow. Today I'll send you the IPID, the OWU and the confirmation by email, and you'll get the payment link by SMS today. Is everything correct?"
             },
             {
               "s": "C",
-              "t": "Zgadza się. Dzięki, lecę."
+              "t": "Zgadza się. Dzięki, lecę.",
+              "en": "That's right. Thanks, I'm off."
             }
           ]
         },
@@ -316,11 +348,13 @@
           "turns": [
             {
               "s": "A",
-              "t": "Dziękuję za rozmowę, do widzenia."
+              "t": "Dziękuję za rozmowę, do widzenia.",
+              "en": "Thank you for calling, goodbye."
             },
             {
               "s": "C",
-              "t": "Cześć."
+              "t": "Cześć.",
+              "en": "Bye."
             }
           ]
         }

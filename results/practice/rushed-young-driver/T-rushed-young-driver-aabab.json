@@ -1,0 +1,170 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "infolinia ubezpieczeń TU Kalinowa, mówi Ola Nowicka. W czym mogę pomóc?"
+     }
+    ],
+    "reason": "Inbound call: seller gave name, company and insurance hotline context; the customer stated the purpose themselves."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy ma pan coś przeciwko?"
+     }
+    ],
+    "reason": "Notice near start with purpose and chance to object."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Co to za samochód i jaki rocznik? Do czego i jak często będzie pan nim jeździł?"
+     },
+     {
+      "turn": 6,
+      "quote": "czy miał pan już wcześniej jakieś ubezpieczenie albo ma pan budżet na ten rok?"
+     }
+    ],
+    "reason": "Asked about car, usage, current cover and budget before the offer; customer answered."
+   },
+   {
+    "id": 5,
+    "level": "0",
+    "evidence": [],
+    "reason": "Seller never asked about the customer's risks or checked exclusions."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "Skoro dopiero kupił pan Corsę i chce nią jechać jutro, proponuję OC. Jest obowiązkowe"
+     }
+    ],
+    "reason": "Links OC to the customer's stated need to drive tomorrow with the newly bought car."
+   },
+   {
+    "id": 7,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "Jest obowiązkowe, bez niego nie może pan wyjechać autem na drogę"
+     }
+    ],
+    "reason": "No description of what OC covers, no exclusions or limits, no sum insured."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "Składka za 12 miesięcy wynosi 1 180 zł. Może pan zapłacić jednorazowo albo w dwóch ratach po 590 zł."
+     }
+    ],
+    "reason": "Premium, 12-month period and payment options stated."
+   },
+   {
+    "id": 9,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Tak, jest pan w pełni ubezpieczony, wszystko pokryte, niczym się pan nie musi martwić."
+     }
+    ],
+    "reason": "OC does not cover own damage; 'everything covered' is a clearly false claim."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer raised no objection."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Zanim zawrzemy umowę, wyślę panu dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU. Woli pan je dostać mailem czy papierowo?"
+     }
+    ],
+    "reason": "Both documents named before signing and medium asked."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Czy w takim razie chce pan zawrzeć ubezpieczenie OC na Opla Corsę, za 1 180 zł rocznie, z ochroną od jutra? Tak czy nie?"
+     },
+     {
+      "turn": 17,
+      "quote": "Tak, zakładajcie."
+     }
+    ],
+    "reason": "Direct decision question and a clear yes."
+   },
+   {
+    "id": 14,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Dziękuję za rozmowę, do widzenia."
+     }
+    ],
+    "reason": "Call ends with no recap and no next step."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "oc",
+   "outcome": "sold",
+   "premium_pln": 1180,
+   "policy_start": "2026-11-28",
+   "callback_at": null,
+   "document_channel": "email",
+   "next_step": "Policy set up with one-off payment; IPID and OWU to be emailed to the customer."
+  },
+  "summary": "Inbound OC sale for a first car. Good recording notice, needs questions, documents and decision. Serious breach: false 'everything covered' claim; no exclusions explained, no risk check, no closing recap."
+ },
+ "usage": {
+  "input_tokens": 13178,
+  "output_tokens": 1557,
+  "cost_usd": 0.0521905,
+  "latency_s": 9.679938875022344,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

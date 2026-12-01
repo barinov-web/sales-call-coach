@@ -1,0 +1,170 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "infolinia ubezpieczeń TU Kalinowa, mówi Ola Nowicka"
+     }
+    ],
+    "reason": "Gives name, company and insurance hotline context on an inbound call."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy ma pan coś przeciwko?"
+     }
+    ],
+    "reason": "Recording notice with purpose and chance to object, right at the start."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call."
+   },
+   {
+    "id": 4,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Czyli potrzebuje pan OC na to auto, tak?"
+     }
+    ],
+    "reason": "Only confirms the customer's request; no open questions on use, current cover or budget before the offer."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Jakich sytuacji najbardziej się pan obawia?"
+     },
+     {
+      "turn": 12,
+      "quote": "Nie pokrywa za to szkód w pana własnej Corsie ani pana leczenia."
+     }
+    ],
+    "reason": "Asks about worries and checks them against what OC covers and excludes."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "Skoro dopiero kupił pan Corsę i chce nią jechać jutro, proponuję OC."
+     }
+    ],
+    "reason": "Links OC to the customer's stated need: driving tomorrow in the newly bought car."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "OC pokrywa szkody, które pan wyrządzi innym, czyli cudze auto albo zdrowie poszkodowanych."
+     }
+    ],
+    "reason": "Describes cover and names exclusions (own car, own treatment)."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "Składka za 12 miesięcy wynosi 1 180 zł. Może pan zapłacić jednorazowo albo w dwóch ratach po 590 zł."
+     }
+    ],
+    "reason": "States premium, 12-month period and payment options."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency or false claims; the start from tomorrow was the customer's wish and the seller corrected the 'all covered' assumption."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "The customer raised no objection."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Zanim zawrzemy umowę, wyślę panu dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU."
+     }
+    ],
+    "reason": "Names IPID and OWU before signing and asks for e-mail or paper."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "The customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "Czy w takim razie chce pan zawrzeć ubezpieczenie OC na Opla Corsę, za 1 180 zł rocznie, z ochroną od jutra? Tak czy nie?"
+     },
+     {
+      "turn": 19,
+      "quote": "Tak, zakładajcie."
+     }
+    ],
+    "reason": "Direct decision question and a clear yes."
+   },
+   {
+    "id": 14,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Dziękuję za rozmowę, do widzenia."
+     }
+    ],
+    "reason": "Call ends with no recap and no next step or timing."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "oc",
+   "outcome": "sold",
+   "premium_pln": 1180,
+   "policy_start": "2026-11-28",
+   "callback_at": null,
+   "document_channel": "email",
+   "next_step": "Set up the OC policy, collect one-off payment and email IPID and OWU to the customer."
+  },
+  "summary": "Inbound first-car OC sale at 1,180 PLN with strong compliance. Seller skipped real needs analysis and ended the call with no recap or next step."
+ },
+ "usage": {
+  "input_tokens": 13295,
+  "output_tokens": 2583,
+  "cost_usd": 0.0629185,
+  "latency_s": 15.853046417003497,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

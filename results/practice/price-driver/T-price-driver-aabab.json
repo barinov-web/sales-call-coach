@@ -1,0 +1,186 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "mówi Ola Nowicka z TU Kalinowa. Dzwonię w sprawie oferty ubezpieczenia OC i autocasco do samochodu"
+     }
+    ],
+    "reason": "Gives name, company and states the insurance offer purpose."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy ma pan coś przeciwko?"
+     }
+    ],
+    "reason": "Recording notice early, with purpose and chance to object."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "zostawił pan na naszej stronie internetowej zapytanie o ofertę i zaznaczył zgodę na kontakt telefoniczny"
+     }
+    ],
+    "reason": "States source (web quote request) and consent basis."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Ile kilometrów rocznie pan przejeżdża i jak wygląda pana trasa? Jaką ochronę ma pan teraz"
+     }
+    ],
+    "reason": "Three open questions on usage, current cover and budget; customer answered."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "A czego najbardziej się pan obawia w związku z autem?"
+     },
+     {
+      "turn": 10,
+      "quote": "Kradzież jest objęta, ale nie wtedy, gdy auto było niezamknięte albo w środku zostały kluczyki."
+     }
+    ],
+    "reason": "Asked about risks and checked them against covered cases and exclusions."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Skoro parkuje pan na ulicy i obawia się kradzieży oraz uszkodzeń przez nieznanego sprawcę, AC właśnie na to odpowiada"
+     }
+    ],
+    "reason": "Links named fears of theft and hit-and-run to AC cover."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Suma ubezpieczenia to 62 000 zł, a udział własny w szkodzie z AC wynosi 500 zł."
+     }
+    ],
+    "reason": "Describes cover and names sum insured and deductible; exclusions given earlier."
+   },
+   {
+    "id": 8,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Składka wynosi 2 140 zł."
+     }
+    ],
+    "reason": "Only premium stated; no policy period or payment method."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency, false claims or unsupported promises found."
+   },
+   {
+    "id": 10,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "250 zł różnicy to realne pieniądze i dobrze, że pan porównuje."
+     },
+     {
+      "turn": 18,
+      "quote": "Czy to pomaga panu w porównaniu?"
+     }
+    ],
+    "reason": "Acknowledged, gave substantive comparison points, checked; time-to-compare was met with offer and callback."
+   },
+   {
+    "id": 11,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Dokumenty, czyli IPID i OWU, dostanie pan po zawarciu umowy."
+     }
+    ],
+    "reason": "Documents promised only after contract, not before signing."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Ofertę wyślę dziś na pana adres mailowy, a pan porówna ją z tamtą. Zadzwonię do pana w piątek o 17:00."
+     }
+    ],
+    "reason": "Recap with concrete timing: offer today, callback Friday 17:00, confirmed."
+   }
+  ],
+  "objections": [
+   {
+    "type": "competitor_cheaper",
+    "turn": 17,
+    "quote": "w internecie widziałem podobną ofertę za 1 890 zł"
+   },
+   {
+    "type": "think_about_it",
+    "turn": 19,
+    "quote": "Muszę to spokojnie porównać w domu."
+   }
+  ],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "follow_up",
+   "premium_pln": 2140,
+   "policy_start": null,
+   "callback_at": "2026-12-04T17:00",
+   "document_channel": "email",
+   "next_step": "Seller emails the offer today and calls the customer back on Friday 4 December at 17:00."
+  },
+  "summary": "Strong outbound call: recording, source, needs, risks and exclusions covered. Weak points: no policy period or payment terms, IPID/OWU promised only after contract. Follow-up call agreed."
+ },
+ "usage": {
+  "input_tokens": 13640,
+  "output_tokens": 2633,
+  "cost_usd": 0.06479850000000001,
+  "latency_s": 17.416855457995553,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

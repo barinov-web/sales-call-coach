@@ -1,0 +1,195 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "mówi Ola Nowicka z TU Kalinowa. Dzwonię w sprawie oferty ubezpieczenia OC i autocasco do samochodu."
+     }
+    ],
+    "reason": "Gives name, company and states the insurance offer purpose."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy ma pan coś przeciwko?"
+     }
+    ],
+    "reason": "Recording notice early, with purpose and chance to object."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "zostawił pan na naszej stronie internetowej zapytanie o ofertę i zaznaczył zgodę na kontakt telefoniczny"
+     }
+    ],
+    "reason": "States the source (online quote request) and the consent basis."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Ile kilometrów rocznie pan przejeżdża i jak wygląda pana trasa?"
+     },
+     {
+      "turn": 6,
+      "quote": "Jaką ochronę ma pan teraz i co by pan w niej zmienił?"
+     }
+    ],
+    "reason": "Three open questions on usage, current cover and budget, answered before the offer."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "A czego najbardziej się pan obawia w związku z autem?"
+     },
+     {
+      "turn": 10,
+      "quote": "Kradzież jest objęta, ale nie wtedy, gdy auto było niezamknięte albo w środku zostały kluczyki."
+     }
+    ],
+    "reason": "Asked about risks and checked them against covered cases and exclusions."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Mam dla pana pakiet OC i AC do Octavii."
+     }
+    ],
+    "reason": "Recommendation itself has no reason; needs were only linked to cover earlier during the risk check."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Suma ubezpieczenia to 62 000 zł, a udział własny w szkodzie z AC wynosi 500 zł."
+     }
+    ],
+    "reason": "Describes cover and names sum insured and deductible limits."
+   },
+   {
+    "id": 8,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Składka wynosi 2 140 zł."
+     }
+    ],
+    "reason": "Only the premium; no policy period and no payment method."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency, false cover claims or false legal claims found."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "Czy to pomaga panu w porównaniu?"
+     },
+     {
+      "turn": 20,
+      "quote": "Wyślę panu ofertę mailem."
+     }
+    ],
+    "reason": "Price objection handled well, but the need-to-compare-at-home objection got no acknowledgement or check."
+   },
+   {
+    "id": 11,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Dokumenty, czyli IPID i OWU, dostanie pan po zawarciu umowy."
+     }
+    ],
+    "reason": "Documents promised only after the contract; medium not asked about the documents."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Zadzwonię do pana w piątek o 17:00. Czy ten termin panu odpowiada?"
+     }
+    ],
+    "reason": "Recaps offer and premium, sends offer today, sets confirmed call-back time."
+   }
+  ],
+  "objections": [
+   {
+    "type": "price",
+    "turn": 17,
+    "quote": "Hm, 2 140 zł. To sporo"
+   },
+   {
+    "type": "competitor_cheaper",
+    "turn": 17,
+    "quote": "w internecie widziałem podobną ofertę za 1 890 zł"
+   },
+   {
+    "type": "think_about_it",
+    "turn": 19,
+    "quote": "Muszę to spokojnie porównać w domu."
+   }
+  ],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "follow_up",
+   "premium_pln": 2140,
+   "policy_start": null,
+   "callback_at": "2026-12-04T17:00",
+   "document_channel": "email",
+   "next_step": "Seller emails the offer today and calls the customer back on Friday 4 December at 17:00."
+  },
+  "summary": "Well-run outbound OC/AC call with recording notice, needs analysis and exclusions. Gaps: no policy period or payment terms, documents promised only after contract. Price objection handled; follow-up set."
+ },
+ "usage": {
+  "input_tokens": 13545,
+  "output_tokens": 3426,
+  "cost_usd": 0.0723485,
+  "latency_s": 21.669325833034236,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

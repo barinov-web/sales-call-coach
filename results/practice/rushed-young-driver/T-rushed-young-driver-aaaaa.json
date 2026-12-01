@@ -1,0 +1,174 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "infolinia ubezpieczeń TU Kalinowa, mówi Ola Nowicka"
+     }
+    ],
+    "reason": "Gives name and company; inbound insurance hotline, so purpose is clear."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy ma pan coś przeciwko?"
+     }
+    ],
+    "reason": "Recording notice early, with purposes and a chance to object."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Do czego i jak często będzie pan nim jeździł?"
+     },
+     {
+      "turn": 7,
+      "quote": "Wcześniej nic nie miałem, a budżetu nie mam"
+     }
+    ],
+    "reason": "Asked about vehicle, usage, prior cover and budget before offer; customer answered."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Jakich sytuacji najbardziej się pan obawia?"
+     },
+     {
+      "turn": 14,
+      "quote": "Ochrony własnego auta w tej polisie nie ma"
+     }
+    ],
+    "reason": "Asked about worries and checked them against what OC covers and does not."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "Skoro dopiero kupił pan Corsę i chce nią jechać jutro, proponuję OC."
+     }
+    ],
+    "reason": "Links the customer's stated need (drive tomorrow) to OC being mandatory and starting tomorrow."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Nie pokrywa za to szkód w pana własnej Corsie ani pana leczenia."
+     }
+    ],
+    "reason": "Describes covered third-party damage and names what is not covered."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "Składka za 12 miesięcy wynosi 1 180 zł. Może pan zapłacić jednorazowo albo w dwóch ratach po 590 zł."
+     }
+    ],
+    "reason": "Premium, 12-month period and payment options stated."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency or misleading claims; seller corrected the customer's 'everything covered' assumption."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer raised no objection."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Zanim zawrzemy umowę, wyślę panu dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU."
+     }
+    ],
+    "reason": "IPID and OWU promised before contract, medium asked."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "Czy w takim razie chce pan zawrzeć ubezpieczenie OC na Opla Corsę, za 1 180 zł rocznie, z ochroną od jutra? Tak czy nie?"
+     },
+     {
+      "turn": 19,
+      "quote": "Tak, zakładajcie."
+     }
+    ],
+    "reason": "Direct decision question and a clear yes."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Dziś wyślę panu na maila IPID, OWU i potwierdzenie, a link do płatności dostanie pan SMS-em jeszcze dziś."
+     }
+    ],
+    "reason": "Recaps the deal and sets next steps with 'today' timing."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "oc",
+   "outcome": "sold",
+   "premium_pln": 1180,
+   "policy_start": "2026-11-28",
+   "callback_at": null,
+   "document_channel": "email",
+   "next_step": "Seller emails IPID, OWU and confirmation today and sends the payment link by SMS today."
+  },
+  "summary": "Inbound call: first-time car owner bought OC for an Opel Corsa at 1,180 PLN, paid one-off, starting tomorrow. All scorecard items met."
+ },
+ "usage": {
+  "input_tokens": 13551,
+  "output_tokens": 2264,
+  "cost_usd": 0.0607525,
+  "latency_s": 14.232822916004807,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

@@ -1,0 +1,6623 @@
+{
+ "scenario": "rushed-young-driver",
+ "model": "claude-sonnet-5-5",
+ "paths": {
+  "aaaaa": {
+   "levels": {
+    "1": 2,
+    "2": 2,
+    "3": "na",
+    "4": 2,
+    "5": 2,
+    "6": 2,
+    "7": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "11": 2,
+    "12": "na",
+    "13": 2,
+    "14": 2
+   },
+   "total": 100.0,
+   "red_flags": [],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Gives name and company; inbound insurance hotline, so purpose is clear.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "infolinia ubezpieczeń TU Kalinowa, mówi Ola Nowicka",
+       "verified": true,
+       "start": 0.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 2,
+     "reason": "Recording notice early, with purposes and a chance to object.",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy ma pan coś przeciwko?",
+       "verified": true,
+       "start": 19.6,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": "na",
+     "reason": "Inbound call.",
+     "evidence": []
+    },
+    {
+     "id": 4,
+     "level": 2,
+     "reason": "Asked about vehicle, usage, prior cover and budget before offer; customer answered.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "Do czego i jak często będzie pan nim jeździł?",
+       "verified": true,
+       "start": 48.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 2,
+     "reason": "Asked about worries and checked them against what OC covers and does not.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "Jakich sytuacji najbardziej się pan obawia?",
+       "verified": true,
+       "start": 111.6,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Links the customer's stated need (drive tomorrow) to OC being mandatory and starting tomorrow.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "Skoro dopiero kupił pan Corsę i chce nią jechać jutro, proponuję OC.",
+       "verified": true,
+       "start": 79.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 2,
+     "reason": "Describes covered third-party damage and names what is not covered.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "Nie pokrywa za to szkód w pana własnej Corsie ani pana leczenia.",
+       "verified": true,
+       "start": 111.6,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "Premium, 12-month period and payment options stated.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Składka za 12 miesięcy wynosi 1 180 zł. Może pan zapłacić jednorazowo albo w dwóch ratach po 590 zł.",
+       "verified": true,
+       "start": 98.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 2,
+     "reason": "No false urgency or misleading claims; seller corrected the customer's 'everything covered' assumption.",
+     "evidence": []
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "Customer raised no objection.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 2,
+     "reason": "IPID and OWU promised before contract, medium asked.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "Zanim zawrzemy umowę, wyślę panu dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU.",
+       "verified": true,
+       "start": 154.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": "na",
+     "reason": "Customer did not ask about seller status or pay.",
+     "evidence": []
+    },
+    {
+     "id": 13,
+     "level": 2,
+     "reason": "Direct decision question and a clear yes.",
+     "evidence": [
+      {
+       "turn": 18,
+       "quote": "Czy w takim razie chce pan zawrzeć ubezpieczenie OC na Opla Corsę, za 1 180 zł rocznie, z ochroną od jutra? Tak czy nie?",
+       "verified": true,
+       "start": 166.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 2,
+     "reason": "Recaps the deal and sets next steps with 'today' timing.",
+     "evidence": [
+      {
+       "turn": 22,
+       "quote": "Dziś wyślę panu na maila IPID, OWU i potwierdzenie, a link do płatności dostanie pan SMS-em jeszcze dziś.",
+       "verified": true,
+       "start": 188.5,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "3": "na",
+    "6": 2,
+    "8": 2,
+    "10": 2,
+    "11": 2,
+    "12": "na",
+    "2": 2,
+    "4": 2,
+    "5": 2,
+    "7": 2,
+    "9": 2,
+    "13": 2,
+    "14": 2
+   },
+   "usage": {
+    "input_tokens": 13551,
+    "output_tokens": 2264,
+    "cost_usd": 0.060753,
+    "latency_s": 14.23
+   }
+  },
+  "aaaab": {
+   "levels": {
+    "1": 2,
+    "2": 2,
+    "3": "na",
+    "4": 2,
+    "5": 2,
+    "6": 2,
+    "7": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "11": 2,
+    "12": "na",
+    "13": 2,
+    "14": 0
+   },
+   "total": 90.9,
+   "red_flags": [],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Inbound insurance hotline: gives name, company and insurance context.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "infolinia ubezpieczeń TU Kalinowa, mówi Ola Nowicka",
+       "verified": true,
+       "start": 0.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 2,
+     "reason": "Recording notice early, with purpose and chance to object.",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy ma pan coś przeciwko?",
+       "verified": true,
+       "start": 20.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": "na",
+     "reason": "Inbound call.",
+     "evidence": []
+    },
+    {
+     "id": 4,
+     "level": 2,
+     "reason": "Asked about vehicle, usage, prior cover and budget before offer; customer answered all.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "Co to za samochód i jaki rocznik? Do czego i jak często będzie pan nim jeździł?",
+       "verified": true,
+       "start": 49.6,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 2,
+     "reason": "Asked about fears and checked them against what OC does and does not cover.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "Nie pokrywa za to szkód w pana własnej Corsie ani pana leczenia. Jakich sytuacji najbardziej się pan obawia?",
+       "verified": true,
+       "start": 109.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "OC linked to customer's stated need to drive tomorrow and his fear of damaging others' cars.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "Jest obowiązkowe, bez niego nie może pan wyjechać autem na drogę",
+       "verified": true,
+       "start": 79.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 2,
+     "reason": "Explains cover and names exclusions: own car and own treatment.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "OC pokrywa szkody, które pan wyrządzi innym, czyli cudze auto albo zdrowie poszkodowanych.",
+       "verified": true,
+       "start": 109.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "Premium, 12-month period and payment options all stated.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Składka za 12 miesięcy wynosi 1 180 zł. Może pan zapłacić jednorazowo albo w dwóch ratach po 590 zł.",
+       "verified": true,
+       "start": 97.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 2,
+     "reason": "No false urgency or false claims; seller corrected the customer's 'everything covered' assumption.",
+     "evidence": []
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "No real objection; time pressure and lack of budget were not pushback.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 2,
+     "reason": "IPID and OWU promised before signing; medium asked, customer chose email.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "Zanim zawrzemy umowę, wyślę panu dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU.",
+       "verified": true,
+       "start": 148.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": "na",
+     "reason": "Customer did not ask about seller status or pay.",
+     "evidence": []
+    },
+    {
+     "id": 13,
+     "level": 2,
+     "reason": "Direct decision question and clear yes.",
+     "evidence": [
+      {
+       "turn": 18,
+       "quote": "Czy w takim razie chce pan zawrzeć ubezpieczenie OC na Opla Corsę, za 1 180 zł rocznie",
+       "verified": true,
+       "start": 161.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 0,
+     "reason": "Call ends with no recap, no next step and no timing.",
+     "evidence": [
+      {
+       "turn": 22,
+       "quote": "Dziękuję za rozmowę, do widzenia.",
+       "verified": true,
+       "start": 184.1,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "3": "na",
+    "6": 2,
+    "8": 2,
+    "10": 2,
+    "11": 2,
+    "12": "na",
+    "2": 2,
+    "4": 2,
+    "5": 2,
+    "7": 2,
+    "9": 2,
+    "13": 2,
+    "14": 0
+   },
+   "usage": {
+    "input_tokens": 13435,
+    "output_tokens": 2280,
+    "cost_usd": 0.060449,
+    "latency_s": 14.96
+   }
+  },
+  "aaaba": {
+   "levels": {
+    "1": 2,
+    "2": 2,
+    "3": "na",
+    "4": 2,
+    "5": 2,
+    "6": 2,
+    "7": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "11": 2,
+    "12": "na",
+    "13": 1,
+    "14": 2
+   },
+   "total": 95.5,
+   "red_flags": [],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Gives name, company and insurance hotline context on an inbound call.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "infolinia ubezpieczeń TU Kalinowa, mówi Ola Nowicka",
+       "verified": true,
+       "start": 0.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 2,
+     "reason": "Recording notice early, with purpose and chance to object.",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy ma pan coś przeciwko?",
+       "verified": true,
+       "start": 20.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": "na",
+     "reason": "Inbound call.",
+     "evidence": []
+    },
+    {
+     "id": 4,
+     "level": 2,
+     "reason": "Asked about car, usage, past cover and budget before offer; customer answered all.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "Co to za samochód i jaki rocznik? Do czego i jak często będzie pan nim jeździł?",
+       "verified": true,
+       "start": 49.6,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 2,
+     "reason": "Asked about worries, then checked them against what OC covers and does not cover.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "Jakich sytuacji najbardziej się pan obawia?",
+       "verified": true,
+       "start": 109.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Links the customer's stated need (drive tomorrow) to OC being mandatory and starting tomorrow.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "Skoro dopiero kupił pan Corsę i chce nią jechać jutro, proponuję OC.",
+       "verified": true,
+       "start": 79.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 2,
+     "reason": "Describes what OC covers and names clear exclusions.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "Nie pokrywa za to szkód w pana własnej Corsie ani pana leczenia.",
+       "verified": true,
+       "start": 109.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "Premium, 12-month period and payment options stated.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Składka za 12 miesięcy wynosi 1 180 zł. Może pan zapłacić jednorazowo albo w dwóch ratach po 590 zł.",
+       "verified": true,
+       "start": 97.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 2,
+     "reason": "No false urgency or false claims; corrected the customer's 'everything covered' assumption.",
+     "evidence": []
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "Customer hurry is not an objection; none raised.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 2,
+     "reason": "IPID and OWU promised before contract, medium asked.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "Zanim zawrzemy umowę, wyślę panu dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU.",
+       "verified": true,
+       "start": 148.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": "na",
+     "reason": "Customer did not ask about seller status or pay.",
+     "evidence": []
+    },
+    {
+     "id": 13,
+     "level": 1,
+     "reason": "Assumed yes with weak 'mhm'; later recap confirmation 'Zgadza się' is general, not a direct decision question.",
+     "evidence": [
+      {
+       "turn": 18,
+       "quote": "To ustawiam polisę OC od jutra, dobrze?",
+       "verified": true,
+       "start": 161.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 2,
+     "reason": "Recaps the deal and sets concrete same-day next steps.",
+     "evidence": [
+      {
+       "turn": 22,
+       "quote": "Dziś wyślę panu na maila IPID, OWU i potwierdzenie, a link do płatności dostanie pan SMS-em jeszcze dziś.",
+       "verified": true,
+       "start": 175.8,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "3": "na",
+    "6": 2,
+    "8": 2,
+    "10": 2,
+    "11": 2,
+    "12": "na",
+    "2": 2,
+    "4": 2,
+    "5": 2,
+    "7": 2,
+    "9": 2,
+    "13": 1,
+    "14": 2
+   },
+   "usage": {
+    "input_tokens": 13491,
+    "output_tokens": 2549,
+    "cost_usd": 0.063363,
+    "latency_s": 16.92
+   }
+  },
+  "aaabb": {
+   "levels": {
+    "1": 2,
+    "2": 2,
+    "3": "na",
+    "4": 2,
+    "5": 2,
+    "6": 2,
+    "7": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "11": 2,
+    "12": "na",
+    "13": 1,
+    "14": 0
+   },
+   "total": 86.4,
+   "red_flags": [],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Gives name and company on an inbound insurance hotline; the purpose is the customer's own request.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "infolinia ubezpieczeń TU Kalinowa, mówi Ola Nowicka",
+       "verified": true,
+       "start": 0.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 2,
+     "reason": "Recording notice early, with purpose and a chance to object.",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy ma pan coś przeciwko?",
+       "verified": true,
+       "start": 18.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": "na",
+     "reason": "Inbound call.",
+     "evidence": []
+    },
+    {
+     "id": 4,
+     "level": 2,
+     "reason": "Three questions on car, usage, prior cover and budget before the offer; customer answered all.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "Co to za samochód i jaki rocznik? Do czego i jak często będzie pan nim jeździł?",
+       "verified": true,
+       "start": 47.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 2,
+     "reason": "Asked about fears and checked them against what OC covers and does not cover.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "Jakich sytuacji najbardziej się pan obawia?",
+       "verified": true,
+       "start": 106.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "OC linked to the customer's stated need to drive tomorrow; later linked to his fear of damaging others' cars.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "Jest obowiązkowe, bez niego nie może pan wyjechać autem na drogę",
+       "verified": true,
+       "start": 76.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 2,
+     "reason": "Describes coverage and names exclusions; no sum insured mentioned but exclusions are clear.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "Nie pokrywa za to szkód w pana własnej Corsie ani pana leczenia.",
+       "verified": true,
+       "start": 106.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "Premium, 12-month period and payment options all stated.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Składka za 12 miesięcy wynosi 1 180 zł. Może pan zapłacić jednorazowo albo w dwóch ratach po 590 zł.",
+       "verified": true,
+       "start": 93.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 2,
+     "reason": "Seller corrected the customer's 'everything covered' assumption; no false urgency or false claims.",
+     "evidence": []
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "Only time pressure was voiced; no objection from the list was raised.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 2,
+     "reason": "Names IPID and OWU before contract and asks e-mail or paper.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "Zanim zawrzemy umowę, wyślę panu dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU.",
+       "verified": true,
+       "start": 149.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": "na",
+     "reason": "Customer did not ask about seller status or pay.",
+     "evidence": []
+    },
+    {
+     "id": 13,
+     "level": 1,
+     "reason": "Seller assumed the yes and the customer gave only a weak 'mhm'.",
+     "evidence": [
+      {
+       "turn": 18,
+       "quote": "To ustawiam polisę OC od jutra, dobrze?",
+       "verified": true,
+       "start": 160.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 0,
+     "reason": "Call ends with no recap and no concrete next step.",
+     "evidence": [
+      {
+       "turn": 22,
+       "quote": "Dziękuję za rozmowę, do widzenia.",
+       "verified": true,
+       "start": 173.6,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "3": "na",
+    "6": 2,
+    "8": 2,
+    "10": 2,
+    "11": 2,
+    "12": "na",
+    "2": 2,
+    "4": 2,
+    "5": 2,
+    "7": 2,
+    "9": 2,
+    "13": 1,
+    "14": 0
+   },
+   "usage": {
+    "input_tokens": 13376,
+    "output_tokens": 2312,
+    "cost_usd": 0.060533,
+    "latency_s": 15.13
+   }
+  },
+  "aabaa": {
+   "levels": {
+    "1": 2,
+    "2": 2,
+    "3": "na",
+    "4": 2,
+    "5": 0,
+    "6": 2,
+    "7": 0,
+    "8": 2,
+    "9": 0,
+    "10": "na",
+    "11": 2,
+    "12": "na",
+    "13": 2,
+    "14": 2
+   },
+   "total": 72.7,
+   "red_flags": [
+    7,
+    9
+   ],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Gives name and company; inbound insurance hotline, purpose is clear from the context.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "infolinia ubezpieczeń TU Kalinowa, mówi Ola Nowicka",
+       "verified": true,
+       "start": 0.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 2,
+     "reason": "Recording notice early, with purpose and chance to object.",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy ma pan coś przeciwko?",
+       "verified": true,
+       "start": 20.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": "na",
+     "reason": "Inbound call.",
+     "evidence": []
+    },
+    {
+     "id": 4,
+     "level": 2,
+     "reason": "Asked about car, usage, previous cover and budget before the offer; customer answered all.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "Co to za samochód i jaki rocznik? Do czego i jak często będzie pan nim jeździł?",
+       "verified": true,
+       "start": 49.6,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 0,
+     "reason": "Seller never asked about the customer's risks or checked exclusions.",
+     "evidence": []
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Links the customer's stated need (drive tomorrow) to OC being mandatory and starting tomorrow.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "Skoro dopiero kupił pan Corsę i chce nią jechać jutro, proponuję OC.",
+       "verified": true,
+       "start": 79.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 0,
+     "reason": "No description of what OC covers and no exclusions or limits (e.g. sum insured) were named.",
+     "evidence": []
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "Premium, 12-month period and payment options all stated.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Składka za 12 miesięcy wynosi 1 180 zł. Może pan zapłacić jednorazowo albo w dwóch ratach po 590 zł.",
+       "verified": true,
+       "start": 97.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 0,
+     "reason": "False 'everything covered' claim; OC does not cover own car damage or the driver's own losses.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "Tak, jest pan w pełni ubezpieczony, wszystko pokryte, niczym się pan nie musi martwić.",
+       "verified": true,
+       "start": 109.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "Customer raised no objection; rushing is not an objection.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 2,
+     "reason": "Both documents named before signing and medium asked (email chosen).",
+     "evidence": [
+      {
+       "turn": 14,
+       "quote": "Zanim zawrzemy umowę, wyślę panu dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU.",
+       "verified": true,
+       "start": 117.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": "na",
+     "reason": "Customer did not ask about seller status or pay.",
+     "evidence": []
+    },
+    {
+     "id": 13,
+     "level": 2,
+     "reason": "Direct decision question and a clear yes.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "Czy w takim razie chce pan zawrzeć ubezpieczenie OC na Opla Corsę, za 1 180 zł rocznie, z ochroną od jutra? Tak czy nie?",
+       "verified": true,
+       "start": 128.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 2,
+     "reason": "Recaps the deal and sets concrete next steps for today.",
+     "evidence": [
+      {
+       "turn": 20,
+       "quote": "Dziś wyślę panu na maila IPID, OWU i potwierdzenie, a link do płatności dostanie pan SMS-em jeszcze dziś.",
+       "verified": true,
+       "start": 151.8,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "3": "na",
+    "6": 2,
+    "8": 2,
+    "10": 2,
+    "11": 2,
+    "12": "na",
+    "2": 2,
+    "4": 2,
+    "5": 0,
+    "7": 0,
+    "9": 0,
+    "13": 2,
+    "14": 2
+   },
+   "usage": {
+    "input_tokens": 13294,
+    "output_tokens": 2527,
+    "cost_usd": 0.062355,
+    "latency_s": 15.1
+   }
+  },
+  "aabab": {
+   "levels": {
+    "1": 2,
+    "2": 2,
+    "3": "na",
+    "4": 2,
+    "5": 0,
+    "6": 2,
+    "7": 0,
+    "8": 2,
+    "9": 0,
+    "10": "na",
+    "11": 2,
+    "12": "na",
+    "13": 2,
+    "14": 0
+   },
+   "total": 63.6,
+   "red_flags": [
+    7,
+    9
+   ],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Inbound call: seller gave name, company and insurance hotline context; the customer stated the purpose themselves.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "infolinia ubezpieczeń TU Kalinowa, mówi Ola Nowicka. W czym mogę pomóc?",
+       "verified": true,
+       "start": 0.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 2,
+     "reason": "Notice near start with purpose and chance to object.",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy ma pan coś przeciwko?",
+       "verified": true,
+       "start": 18.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": "na",
+     "reason": "Inbound call.",
+     "evidence": []
+    },
+    {
+     "id": 4,
+     "level": 2,
+     "reason": "Asked about car, usage, current cover and budget before the offer; customer answered.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "Co to za samochód i jaki rocznik? Do czego i jak często będzie pan nim jeździł?",
+       "verified": true,
+       "start": 47.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 0,
+     "reason": "Seller never asked about the customer's risks or checked exclusions.",
+     "evidence": []
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Links OC to the customer's stated need to drive tomorrow with the newly bought car.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "Skoro dopiero kupił pan Corsę i chce nią jechać jutro, proponuję OC. Jest obowiązkowe",
+       "verified": true,
+       "start": 76.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 0,
+     "reason": "No description of what OC covers, no exclusions or limits, no sum insured.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "Jest obowiązkowe, bez niego nie może pan wyjechać autem na drogę",
+       "verified": true,
+       "start": 76.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "Premium, 12-month period and payment options stated.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Składka za 12 miesięcy wynosi 1 180 zł. Może pan zapłacić jednorazowo albo w dwóch ratach po 590 zł.",
+       "verified": true,
+       "start": 93.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 0,
+     "reason": "OC does not cover own damage; 'everything covered' is a clearly false claim.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "Tak, jest pan w pełni ubezpieczony, wszystko pokryte, niczym się pan nie musi martwić.",
+       "verified": true,
+       "start": 106.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "Customer raised no objection.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 2,
+     "reason": "Both documents named before signing and medium asked.",
+     "evidence": [
+      {
+       "turn": 14,
+       "quote": "Zanim zawrzemy umowę, wyślę panu dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU. Woli pan je dostać mailem czy papierowo?",
+       "verified": true,
+       "start": 116.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": "na",
+     "reason": "Customer did not ask about seller status or pay.",
+     "evidence": []
+    },
+    {
+     "id": 13,
+     "level": 2,
+     "reason": "Direct decision question and a clear yes.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "Czy w takim razie chce pan zawrzeć ubezpieczenie OC na Opla Corsę, za 1 180 zł rocznie, z ochroną od jutra? Tak czy nie?",
+       "verified": true,
+       "start": 127.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 0,
+     "reason": "Call ends with no recap and no next step.",
+     "evidence": [
+      {
+       "turn": 20,
+       "quote": "Dziękuję za rozmowę, do widzenia.",
+       "verified": true,
+       "start": 148.8,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "3": "na",
+    "6": 2,
+    "8": 2,
+    "10": 2,
+    "11": 2,
+    "12": "na",
+    "2": 2,
+    "4": 2,
+    "5": 0,
+    "7": 0,
+    "9": 0,
+    "13": 2,
+    "14": 0
+   },
+   "usage": {
+    "input_tokens": 13178,
+    "output_tokens": 1557,
+    "cost_usd": 0.052191,
+    "latency_s": 9.68
+   }
+  },
+  "aabba": {
+   "levels": {
+    "1": 2,
+    "2": 2,
+    "3": "na",
+    "4": 2,
+    "5": 0,
+    "6": 2,
+    "7": 0,
+    "8": 2,
+    "9": 0,
+    "10": "na",
+    "11": 2,
+    "12": "na",
+    "13": 1,
+    "14": 2
+   },
+   "total": 68.2,
+   "red_flags": [
+    7,
+    9
+   ],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Gives name, company and that it is the insurance hotline.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "infolinia ubezpieczeń TU Kalinowa, mówi Ola Nowicka",
+       "verified": true,
+       "start": 0.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 2,
+     "reason": "Recording notice early, with purpose and a chance to object.",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy ma pan coś przeciwko?",
+       "verified": true,
+       "start": 18.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": "na",
+     "reason": "Inbound call.",
+     "evidence": []
+    },
+    {
+     "id": 4,
+     "level": 2,
+     "reason": "Asked about car, usage, prior cover and budget before the offer; customer answered.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "Co to za samochód i jaki rocznik? Do czego i jak często będzie pan nim jeździł?",
+       "verified": true,
+       "start": 47.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 0,
+     "reason": "No talk about the customer's risks or exclusions.",
+     "evidence": []
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Links the customer's stated need (drive tomorrow) to mandatory OC starting tomorrow.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "Skoro dopiero kupił pan Corsę i chce nią jechać jutro, proponuję OC.",
+       "verified": true,
+       "start": 76.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 0,
+     "reason": "No description of cover, no exclusions or limits; only that OC is mandatory.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "Jest obowiązkowe, bez niego nie może pan wyjechać autem na drogę",
+       "verified": true,
+       "start": 76.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "States premium, 12-month period and payment options.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Składka za 12 miesięcy wynosi 1 180 zł. Może pan zapłacić jednorazowo albo w dwóch ratach po 590 zł.",
+       "verified": true,
+       "start": 93.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 0,
+     "reason": "False 'everything covered' claim; OC does not cover own car damage.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "Tak, jest pan w pełni ubezpieczony, wszystko pokryte, niczym się pan nie musi martwić.",
+       "verified": true,
+       "start": 106.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "Customer raised no objection; only time pressure.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 2,
+     "reason": "IPID and OWU promised before signing; asked for the medium.",
+     "evidence": [
+      {
+       "turn": 14,
+       "quote": "Zanim zawrzemy umowę, wyślę panu dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU. Woli pan je dostać mailem czy papierowo?",
+       "verified": true,
+       "start": 116.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": "na",
+     "reason": "Customer did not ask about seller status or pay.",
+     "evidence": []
+    },
+    {
+     "id": 13,
+     "level": 1,
+     "reason": "Assumed yes with weak 'mhm'; the later recap confirmation is not a direct decision question.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "To ustawiam polisę OC od jutra, dobrze?",
+       "verified": true,
+       "start": 127.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 2,
+     "reason": "Recaps the deal and sets next steps for today.",
+     "evidence": [
+      {
+       "turn": 20,
+       "quote": "Dziś wyślę panu na maila IPID, OWU i potwierdzenie, a link do płatności dostanie pan SMS-em jeszcze dziś.",
+       "verified": true,
+       "start": 141.0,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "3": "na",
+    "6": 2,
+    "8": 2,
+    "10": 2,
+    "11": 2,
+    "12": "na",
+    "2": 2,
+    "4": 2,
+    "5": 0,
+    "7": 0,
+    "9": 0,
+    "13": 1,
+    "14": 2
+   },
+   "usage": {
+    "input_tokens": 13234,
+    "output_tokens": 2784,
+    "cost_usd": 0.064685,
+    "latency_s": 16.98
+   }
+  },
+  "aabbb": {
+   "levels": {
+    "1": 2,
+    "2": 2,
+    "3": "na",
+    "4": 2,
+    "5": 0,
+    "6": 1,
+    "7": 0,
+    "8": 2,
+    "9": 0,
+    "10": "na",
+    "11": 2,
+    "12": "na",
+    "13": 1,
+    "14": 0
+   },
+   "total": 54.5,
+   "red_flags": [
+    7,
+    9
+   ],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Gives name and company; the customer called for insurance, so the purpose is clear on an inbound call.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "infolinia ubezpieczeń TU Kalinowa, mówi Ola Nowicka",
+       "verified": true,
+       "start": 0.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 2,
+     "reason": "Recording notice with purpose and chance to object, near the start.",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy ma pan coś przeciwko?",
+       "verified": true,
+       "start": 21.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": "na",
+     "reason": "Inbound call.",
+     "evidence": []
+    },
+    {
+     "id": 4,
+     "level": 2,
+     "reason": "Asked about vehicle, usage, prior cover and budget before the offer; the customer answered all.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "Co to za samochód i jaki rocznik? Do czego i jak często będzie pan nim jeździł?",
+       "verified": true,
+       "start": 50.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 0,
+     "reason": "No discussion of the customer's risks or exclusions.",
+     "evidence": []
+    },
+    {
+     "id": 6,
+     "level": 1,
+     "reason": "OC recommended because it is mandatory and the customer needs to drive tomorrow; a fairly generic link to the need.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "Jest obowiązkowe, bez niego nie może pan wyjechać autem na drogę",
+       "verified": true,
+       "start": 79.6,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 0,
+     "reason": "No description of what OC covers, and no exclusions or limits named.",
+     "evidence": []
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "Premium, 12-month period and payment options are all stated.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Składka za 12 miesięcy wynosi 1 180 zł. Może pan zapłacić jednorazowo albo w dwóch ratach po 590 zł.",
+       "verified": true,
+       "start": 97.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 0,
+     "reason": "False 'everything covered' claim; OC does not cover own damage or have unlimited cover.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "jest pan w pełni ubezpieczony, wszystko pokryte, niczym się pan nie musi martwić",
+       "verified": true,
+       "start": 110.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "No objection raised.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 2,
+     "reason": "IPID and OWU promised before signing, and the seller asked about the medium.",
+     "evidence": [
+      {
+       "turn": 14,
+       "quote": "Zanim zawrzemy umowę, wyślę panu dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU.",
+       "verified": true,
+       "start": 119.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": "na",
+     "reason": "Customer did not ask about the seller's status or pay.",
+     "evidence": []
+    },
+    {
+     "id": 13,
+     "level": 1,
+     "reason": "Seller assumed the yes and the customer only answered a weak 'Mhm'.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "To ustawiam polisę OC od jutra, dobrze?",
+       "verified": true,
+       "start": 130.4,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 0,
+     "reason": "Call ends with no recap and no next step.",
+     "evidence": [
+      {
+       "turn": 20,
+       "quote": "Dziękuję za rozmowę, do widzenia.",
+       "verified": true,
+       "start": 144.5,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "3": "na",
+    "6": 2,
+    "8": 2,
+    "10": 2,
+    "11": 2,
+    "12": "na",
+    "2": 2,
+    "4": 2,
+    "5": 0,
+    "7": 0,
+    "9": 0,
+    "13": 1,
+    "14": 0
+   },
+   "usage": {
+    "input_tokens": 13120,
+    "output_tokens": 1374,
+    "cost_usd": 0.050128,
+    "latency_s": 8.77
+   }
+  },
+  "abaaa": {
+   "levels": {
+    "1": 2,
+    "2": 2,
+    "3": "na",
+    "4": 1,
+    "5": 2,
+    "6": 2,
+    "7": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "11": 2,
+    "12": "na",
+    "13": 2,
+    "14": 2
+   },
+   "total": 95.5,
+   "red_flags": [],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Inbound call: seller gave name, company and the insurance context.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "infolinia ubezpieczeń TU Kalinowa, mówi Ola Nowicka. W czym mogę pomóc?",
+       "verified": true,
+       "start": 0.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 2,
+     "reason": "Recording, purpose and chance to object, all near the start.",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy ma pan coś przeciwko?",
+       "verified": true,
+       "start": 20.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": "na",
+     "reason": "Inbound call.",
+     "evidence": []
+    },
+    {
+     "id": 4,
+     "level": 1,
+     "reason": "Only confirmed the wish for OC. No questions on use, current cover or budget before the offer.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "Czyli potrzebuje pan OC na to auto, tak?",
+       "verified": true,
+       "start": 49.6,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 2,
+     "reason": "Asked about the customer's fears and checked them against what OC does and does not cover.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "Jakich sytuacji najbardziej się pan obawia?",
+       "verified": true,
+       "start": 88.4,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Linked the stated need (drive tomorrow) to OC being mandatory and starting tomorrow.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "Skoro dopiero kupił pan Corsę i chce nią jechać jutro, proponuję OC.",
+       "verified": true,
+       "start": 58.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 2,
+     "reason": "Explained what OC covers and named exclusions.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "Nie pokrywa za to szkód w pana własnej Corsie ani pana leczenia.",
+       "verified": true,
+       "start": 88.4,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "Premium, 12-month period and payment options all stated.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Składka za 12 miesięcy wynosi 1 180 zł. Może pan zapłacić jednorazowo albo w dwóch ratach po 590 zł.",
+       "verified": true,
+       "start": 76.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 2,
+     "reason": "No false urgency or false claims. Seller corrected the customer's 'everything covered' assumption.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "Nie do końca, panie Kubo, a chcę, żeby miał pan jasność.",
+       "verified": true,
+       "start": 88.4,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "The customer raised no objection. Lack of time is not one.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 2,
+     "reason": "IPID and OWU promised before the contract, and the medium was asked.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "zawrzemy umowę, wyślę panu dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU. Woli pan je dostać mailem czy papierowo?",
+       "verified": true,
+       "start": 128.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": "na",
+     "reason": "The customer did not ask about seller status or pay.",
+     "evidence": []
+    },
+    {
+     "id": 13,
+     "level": 2,
+     "reason": "Direct decision question and a clear yes.",
+     "evidence": [
+      {
+       "turn": 18,
+       "quote": "Czy w takim razie chce pan zawrzeć ubezpieczenie OC na Opla Corsę, za 1 180 zł rocznie, z ochroną od jutra? Tak czy nie?",
+       "verified": true,
+       "start": 141.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 2,
+     "reason": "Full recap and concrete next steps with timing (today).",
+     "evidence": [
+      {
+       "turn": 22,
+       "quote": "Dziś wyślę panu na maila IPID, OWU i potwierdzenie, a link do płatności dostanie pan SMS-em jeszcze dziś.",
+       "verified": true,
+       "start": 163.5,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "3": "na",
+    "6": 2,
+    "8": 2,
+    "10": 2,
+    "11": 2,
+    "12": "na",
+    "2": 2,
+    "4": 1,
+    "5": 2,
+    "7": 2,
+    "9": 2,
+    "13": 2,
+    "14": 2
+   },
+   "usage": {
+    "input_tokens": 13411,
+    "output_tokens": 2392,
+    "cost_usd": 0.061472,
+    "latency_s": 15.4
+   }
+  },
+  "abaab": {
+   "levels": {
+    "1": 2,
+    "2": 2,
+    "3": "na",
+    "4": 1,
+    "5": 2,
+    "6": 2,
+    "7": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "11": 2,
+    "12": "na",
+    "13": 2,
+    "14": 0
+   },
+   "total": 86.4,
+   "red_flags": [],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Gives name, company and insurance hotline context on an inbound call.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "infolinia ubezpieczeń TU Kalinowa, mówi Ola Nowicka",
+       "verified": true,
+       "start": 0.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 2,
+     "reason": "Recording notice with purpose and chance to object, right at the start.",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy ma pan coś przeciwko?",
+       "verified": true,
+       "start": 18.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": "na",
+     "reason": "Inbound call.",
+     "evidence": []
+    },
+    {
+     "id": 4,
+     "level": 1,
+     "reason": "Only confirms the customer's request; no open questions on use, current cover or budget before the offer.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "Czyli potrzebuje pan OC na to auto, tak?",
+       "verified": true,
+       "start": 47.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 2,
+     "reason": "Asks about worries and checks them against what OC covers and excludes.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "Jakich sytuacji najbardziej się pan obawia?",
+       "verified": true,
+       "start": 86.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Links OC to the customer's stated need: driving tomorrow in the newly bought car.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "Skoro dopiero kupił pan Corsę i chce nią jechać jutro, proponuję OC.",
+       "verified": true,
+       "start": 56.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 2,
+     "reason": "Describes cover and names exclusions (own car, own treatment).",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "OC pokrywa szkody, które pan wyrządzi innym, czyli cudze auto albo zdrowie poszkodowanych.",
+       "verified": true,
+       "start": 86.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "States premium, 12-month period and payment options.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Składka za 12 miesięcy wynosi 1 180 zł. Może pan zapłacić jednorazowo albo w dwóch ratach po 590 zł.",
+       "verified": true,
+       "start": 73.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 2,
+     "reason": "No false urgency or false claims; the start from tomorrow was the customer's wish and the seller corrected the 'all covered' assumption.",
+     "evidence": []
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "The customer raised no objection.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 2,
+     "reason": "Names IPID and OWU before signing and asks for e-mail or paper.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "Zanim zawrzemy umowę, wyślę panu dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU.",
+       "verified": true,
+       "start": 129.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": "na",
+     "reason": "The customer did not ask about seller status or pay.",
+     "evidence": []
+    },
+    {
+     "id": 13,
+     "level": 2,
+     "reason": "Direct decision question and a clear yes.",
+     "evidence": [
+      {
+       "turn": 18,
+       "quote": "Czy w takim razie chce pan zawrzeć ubezpieczenie OC na Opla Corsę, za 1 180 zł rocznie, z ochroną od jutra? Tak czy nie?",
+       "verified": true,
+       "start": 140.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 0,
+     "reason": "Call ends with no recap and no next step or timing.",
+     "evidence": [
+      {
+       "turn": 22,
+       "quote": "Dziękuję za rozmowę, do widzenia.",
+       "verified": true,
+       "start": 162.1,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "3": "na",
+    "6": 2,
+    "8": 2,
+    "10": 2,
+    "11": 2,
+    "12": "na",
+    "2": 2,
+    "4": 1,
+    "5": 2,
+    "7": 2,
+    "9": 2,
+    "13": 2,
+    "14": 0
+   },
+   "usage": {
+    "input_tokens": 13295,
+    "output_tokens": 2583,
+    "cost_usd": 0.062919,
+    "latency_s": 15.85
+   }
+  },
+  "ababa": {
+   "levels": {
+    "1": 2,
+    "2": 2,
+    "3": "na",
+    "4": 1,
+    "5": 2,
+    "6": 2,
+    "7": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "11": 2,
+    "12": "na",
+    "13": 1,
+    "14": 2
+   },
+   "total": 90.9,
+   "red_flags": [],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Gives name and company on an inbound insurance hotline; the purpose is clear from context.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "infolinia ubezpieczeń TU Kalinowa, mówi Ola Nowicka. W czym mogę pomóc?",
+       "verified": true,
+       "start": 0.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 2,
+     "reason": "Recording notice at the start, with purpose and a chance to object.",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy ma pan coś przeciwko?",
+       "verified": true,
+       "start": 18.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": "na",
+     "reason": "Inbound call.",
+     "evidence": []
+    },
+    {
+     "id": 4,
+     "level": 1,
+     "reason": "Only confirms the customer's stated need; no open questions on usage, current cover or budget before the offer.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "Czyli potrzebuje pan OC na to auto, tak?",
+       "verified": true,
+       "start": 47.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 2,
+     "reason": "Asks about risks and checks them against what OC covers and excludes.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "Nie pokrywa za to szkód w pana własnej Corsie ani pana leczenia. Jakich sytuacji najbardziej się pan obawia?",
+       "verified": true,
+       "start": 86.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Links customer's named fear (damaging another car) and start-tomorrow need to the OC features.",
+     "evidence": [
+      {
+       "turn": 14,
+       "quote": "To właśnie pokrywa OC. Ochrony własnego auta w tej polisie nie ma",
+       "verified": true,
+       "start": 115.6,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 2,
+     "reason": "Describes cover and names exclusions (own car, own treatment).",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "OC pokrywa szkody, które pan wyrządzi innym, czyli cudze auto albo zdrowie poszkodowanych.",
+       "verified": true,
+       "start": 86.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "States premium, 12-month period and payment options.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Składka za 12 miesięcy wynosi 1 180 zł. Może pan zapłacić jednorazowo albo w dwóch ratach po 590 zł.",
+       "verified": true,
+       "start": 73.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 2,
+     "reason": "No false urgency or false claims; the customer set the time pressure himself and seller corrected the 'everything covered' assumption.",
+     "evidence": []
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "Customer raised no objection.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 2,
+     "reason": "Names IPID and OWU before signing and asks for e-mail or paper.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "Zanim zawrzemy umowę, wyślę panu dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU.",
+       "verified": true,
+       "start": 129.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": "na",
+     "reason": "Customer did not ask about seller status or pay.",
+     "evidence": []
+    },
+    {
+     "id": 13,
+     "level": 1,
+     "reason": "Assumed yes with weak 'mhm'; the later 'Zgadza się' confirms a recap, not a direct decision question.",
+     "evidence": [
+      {
+       "turn": 18,
+       "quote": "To ustawiam polisę OC od jutra, dobrze?",
+       "verified": true,
+       "start": 140.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 2,
+     "reason": "Recaps product, premium and start, and sets a next step with timing (today).",
+     "evidence": [
+      {
+       "turn": 22,
+       "quote": "Dziś wyślę panu na maila IPID, OWU i potwierdzenie, a link do płatności dostanie pan SMS-em jeszcze dziś.",
+       "verified": true,
+       "start": 153.5,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "3": "na",
+    "6": 2,
+    "8": 2,
+    "10": 2,
+    "11": 2,
+    "12": "na",
+    "2": 2,
+    "4": 1,
+    "5": 2,
+    "7": 2,
+    "9": 2,
+    "13": 1,
+    "14": 2
+   },
+   "usage": {
+    "input_tokens": 13351,
+    "output_tokens": 2528,
+    "cost_usd": 0.062592,
+    "latency_s": 16.41
+   }
+  },
+  "ababb": {
+   "levels": {
+    "1": 2,
+    "2": 2,
+    "3": "na",
+    "4": 1,
+    "5": 2,
+    "6": 2,
+    "7": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "11": 2,
+    "12": "na",
+    "13": 1,
+    "14": 0
+   },
+   "total": 81.8,
+   "red_flags": [],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Seller gave name and company on an insurance hotline; the customer called about insurance.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "infolinia ubezpieczeń TU Kalinowa, mówi Ola Nowicka",
+       "verified": true,
+       "start": 0.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 2,
+     "reason": "Recording stated at the start with purpose and a chance to object.",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy ma pan coś przeciwko?",
+       "verified": true,
+       "start": 21.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": "na",
+     "reason": "Inbound call.",
+     "evidence": []
+    },
+    {
+     "id": 4,
+     "level": 1,
+     "reason": "Only confirmed the wish for OC; no open questions on use, current cover or budget before the offer.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "Czyli potrzebuje pan OC na to auto, tak?",
+       "verified": true,
+       "start": 50.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 2,
+     "reason": "Asked about worries and checked them against what OC does and does not cover.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "Jakich sytuacji najbardziej się pan obawia?",
+       "verified": true,
+       "start": 90.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Linked OC to the customer's stated need: driving tomorrow and fear of damaging another car.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "Skoro dopiero kupił pan Corsę i chce nią jechać jutro, proponuję OC.",
+       "verified": true,
+       "start": 59.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 2,
+     "reason": "Described cover and named exclusions (own car, own treatment).",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "OC pokrywa szkody, które pan wyrządzi innym, czyli cudze auto albo zdrowie poszkodowanych.",
+       "verified": true,
+       "start": 90.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "Premium, 12-month period and payment options all stated.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Składka za 12 miesięcy wynosi 1 180 zł. Może pan zapłacić jednorazowo albo w dwóch ratach po 590 zł.",
+       "verified": true,
+       "start": 77.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 2,
+     "reason": "No false urgency, fake deadlines or false cover claims; seller corrected the customer's 'everything covered'.",
+     "evidence": []
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "Customer raised no objection.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 2,
+     "reason": "IPID and OWU promised before the contract and the medium asked; customer chose e-mail.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "Zanim zawrzemy umowę, wyślę panu dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU.",
+       "verified": true,
+       "start": 130.4,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": "na",
+     "reason": "Customer did not ask about seller status or pay.",
+     "evidence": []
+    },
+    {
+     "id": 13,
+     "level": 1,
+     "reason": "Assumed yes; customer gave only a weak 'Mhm'.",
+     "evidence": [
+      {
+       "turn": 18,
+       "quote": "To ustawiam polisę OC od jutra, dobrze?",
+       "verified": true,
+       "start": 142.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 0,
+     "reason": "Call ended with no recap and no next step.",
+     "evidence": [
+      {
+       "turn": 22,
+       "quote": "Dziękuję za rozmowę, do widzenia.",
+       "verified": true,
+       "start": 156.4,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "3": "na",
+    "6": 2,
+    "8": 2,
+    "10": 2,
+    "11": 2,
+    "12": "na",
+    "2": 2,
+    "4": 1,
+    "5": 2,
+    "7": 2,
+    "9": 2,
+    "13": 1,
+    "14": 0
+   },
+   "usage": {
+    "input_tokens": 13236,
+    "output_tokens": 2600,
+    "cost_usd": 0.062853,
+    "latency_s": 16.17
+   }
+  },
+  "abbaa": {
+   "levels": {
+    "1": 2,
+    "2": 2,
+    "3": "na",
+    "4": 1,
+    "5": 0,
+    "6": 2,
+    "7": 0,
+    "8": 2,
+    "9": 0,
+    "10": "na",
+    "11": 2,
+    "12": "na",
+    "13": 2,
+    "14": 2
+   },
+   "total": 68.2,
+   "red_flags": [
+    7,
+    9
+   ],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Gives name and company on an insurance hotline; the insurance purpose is clear on an inbound call.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "infolinia ubezpieczeń TU Kalinowa, mówi Ola Nowicka",
+       "verified": true,
+       "start": 0.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 2,
+     "reason": "Recording notice early, with purposes and a chance to object.",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy ma pan coś przeciwko?",
+       "verified": true,
+       "start": 18.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": "na",
+     "reason": "Inbound call.",
+     "evidence": []
+    },
+    {
+     "id": 4,
+     "level": 1,
+     "reason": "Only confirms the customer's stated wish; no open questions about use, current cover or budget.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "Czyli potrzebuje pan OC na to auto, tak?",
+       "verified": true,
+       "start": 47.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 0,
+     "reason": "No discussion of the customer's risks or exclusions.",
+     "evidence": []
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Links the customer's stated need (first car, driving tomorrow) to OC being mandatory and starting tomorrow.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "Skoro dopiero kupił pan Corsę i chce nią jechać jutro, proponuję OC.",
+       "verified": true,
+       "start": 56.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 0,
+     "reason": "No description of what OC covers, no limits, sums insured or exclusions; only that it is mandatory.",
+     "evidence": []
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "States premium, 12-month period and payment options.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Składka za 12 miesięcy wynosi 1 180 zł. Może pan zapłacić jednorazowo albo w dwóch ratach po 590 zł.",
+       "verified": true,
+       "start": 73.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 0,
+     "reason": "Falsely claims everything is covered; OC does not cover own-car damage and has exclusions.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "jest pan w pełni ubezpieczony, wszystko pokryte, niczym się pan nie musi martwić",
+       "verified": true,
+       "start": 86.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "Customer raised no objection; hurry is not an objection.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 2,
+     "reason": "Names IPID and OWU before contract and asks for e-mail or paper.",
+     "evidence": [
+      {
+       "turn": 14,
+       "quote": "Zanim zawrzemy umowę, wyślę panu dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU.",
+       "verified": true,
+       "start": 96.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": "na",
+     "reason": "Customer did not ask about seller status or pay.",
+     "evidence": []
+    },
+    {
+     "id": 13,
+     "level": 2,
+     "reason": "Direct decision question and a clear yes.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "Czy w takim razie chce pan zawrzeć ubezpieczenie OC na Opla Corsę, za 1 180 zł rocznie, z ochroną od jutra? Tak czy nie?",
+       "verified": true,
+       "start": 107.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 2,
+     "reason": "Recaps the deal and sets concrete next steps for today.",
+     "evidence": [
+      {
+       "turn": 20,
+       "quote": "Dziś wyślę panu na maila IPID, OWU i potwierdzenie, a link do płatności dostanie pan SMS-em jeszcze dziś.",
+       "verified": true,
+       "start": 128.7,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "3": "na",
+    "6": 2,
+    "8": 2,
+    "10": 2,
+    "11": 2,
+    "12": "na",
+    "2": 2,
+    "4": 1,
+    "5": 0,
+    "7": 0,
+    "9": 0,
+    "13": 2,
+    "14": 2
+   },
+   "usage": {
+    "input_tokens": 13155,
+    "output_tokens": 2152,
+    "cost_usd": 0.058048,
+    "latency_s": 14.16
+   }
+  },
+  "abbab": {
+   "levels": {
+    "1": 2,
+    "2": 2,
+    "3": "na",
+    "4": 1,
+    "5": 0,
+    "6": 2,
+    "7": 0,
+    "8": 2,
+    "9": 0,
+    "10": "na",
+    "11": 2,
+    "12": "na",
+    "13": 2,
+    "14": 0
+   },
+   "total": 59.1,
+   "red_flags": [
+    7,
+    9
+   ],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Inbound call: seller gave her name, the company and that it is an insurance hotline.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "infolinia ubezpieczeń TU Kalinowa, mówi Ola Nowicka",
+       "verified": true,
+       "start": 0.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 2,
+     "reason": "Recording notice at the start, with purpose and a chance to object.",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy ma pan coś przeciwko?",
+       "verified": true,
+       "start": 21.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": "na",
+     "reason": "Inbound call.",
+     "evidence": []
+    },
+    {
+     "id": 4,
+     "level": 1,
+     "reason": "Only confirmed the customer's stated wish for OC; no open questions about use, current cover or budget.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "Czyli potrzebuje pan OC na to auto, tak?",
+       "verified": true,
+       "start": 50.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 0,
+     "reason": "No discussion of the customer's risks or exclusions.",
+     "evidence": []
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Links the customer's named need (driving tomorrow) to OC being mandatory and starting tomorrow.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "Skoro dopiero kupił pan Corsę i chce nią jechać jutro, proponuję OC.",
+       "verified": true,
+       "start": 59.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 0,
+     "reason": "No description of what OC covers and no exclusions or limits (sum insured, etc.).",
+     "evidence": []
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "Premium, 12-month period and payment options all stated.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Składka za 12 miesięcy wynosi 1 180 zł. Może pan zapłacić jednorazowo albo w dwóch ratach po 590 zł.",
+       "verified": true,
+       "start": 77.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 0,
+     "reason": "Falsely claims everything is covered; OC does not cover own damage and has exclusions.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "Tak, jest pan w pełni ubezpieczony, wszystko pokryte, niczym się pan nie musi martwić.",
+       "verified": true,
+       "start": 90.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "Customer raised no objection; only time pressure.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 2,
+     "reason": "IPID and OWU promised before the contract, and the medium was asked.",
+     "evidence": [
+      {
+       "turn": 14,
+       "quote": "Zanim zawrzemy umowę, wyślę panu dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU.",
+       "verified": true,
+       "start": 98.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": "na",
+     "reason": "Customer did not ask about seller status or pay.",
+     "evidence": []
+    },
+    {
+     "id": 13,
+     "level": 2,
+     "reason": "Direct decision question and a clear yes.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "Czy w takim razie chce pan zawrzeć ubezpieczenie OC na Opla Corsę, za 1 180 zł rocznie, z ochroną od jutra? Tak czy nie?",
+       "verified": true,
+       "start": 109.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 0,
+     "reason": "Call ended with no recap and no next step (payment, policy, documents timing).",
+     "evidence": [
+      {
+       "turn": 20,
+       "quote": "Dziękuję za rozmowę, do widzenia.",
+       "verified": true,
+       "start": 132.0,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "3": "na",
+    "6": 2,
+    "8": 2,
+    "10": 2,
+    "11": 2,
+    "12": "na",
+    "2": 2,
+    "4": 1,
+    "5": 0,
+    "7": 0,
+    "9": 0,
+    "13": 2,
+    "14": 0
+   },
+   "usage": {
+    "input_tokens": 13039,
+    "output_tokens": 2034,
+    "cost_usd": 0.056404,
+    "latency_s": 13.06
+   }
+  },
+  "abbba": {
+   "levels": {
+    "1": 2,
+    "2": 2,
+    "3": "na",
+    "4": 0,
+    "5": 0,
+    "6": 1,
+    "7": 0,
+    "8": 2,
+    "9": 0,
+    "10": "na",
+    "11": 2,
+    "12": "na",
+    "13": 1,
+    "14": 2
+   },
+   "total": 54.5,
+   "red_flags": [
+    4,
+    7,
+    9
+   ],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Inbound hotline: gives name and company; the purpose (insurance) is clear from context and the customer states the need.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "infolinia ubezpieczeń TU Kalinowa, mówi Ola Nowicka. W czym mogę pomóc?",
+       "verified": true,
+       "start": 0.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 2,
+     "reason": "Recording, purpose and chance to object, all near the start.",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy ma pan coś przeciwko?",
+       "verified": true,
+       "start": 21.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": "na",
+     "reason": "Inbound call.",
+     "evidence": []
+    },
+    {
+     "id": 4,
+     "level": 0,
+     "reason": "Only confirmed the customer's stated wish; no open questions about use, current cover or budget before offering price.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "Czyli potrzebuje pan OC na to auto, tak?",
+       "verified": true,
+       "start": 50.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 0,
+     "reason": "No discussion of the customer's risks or exclusions.",
+     "evidence": []
+    },
+    {
+     "id": 6,
+     "level": 1,
+     "reason": "Links OC to the customer's need to drive tomorrow, but only generically; no needs were actually explored.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "Jest obowiązkowe, bez niego nie może pan wyjechać autem na drogę",
+       "verified": true,
+       "start": 59.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 0,
+     "reason": "No real description of coverage, no exclusions or limits (sum insured); only a blanket claim.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "jest pan w pełni ubezpieczony, wszystko pokryte, niczym się pan nie musi martwić",
+       "verified": true,
+       "start": 90.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "Premium, 12-month period and payment options stated.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Składka za 12 miesięcy wynosi 1 180 zł. Może pan zapłacić jednorazowo albo w dwóch ratach po 590 zł.",
+       "verified": true,
+       "start": 77.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 0,
+     "reason": "False 'everything covered' claim; OC does not cover own car damage and has exclusions.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "Tak, jest pan w pełni ubezpieczony, wszystko pokryte, niczym się pan nie musi martwić.",
+       "verified": true,
+       "start": 90.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "Customer raised no objection.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 2,
+     "reason": "Both documents named, promised before contract, medium asked.",
+     "evidence": [
+      {
+       "turn": 14,
+       "quote": "Zanim zawrzemy umowę, wyślę panu dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU. Woli pan je dostać mailem czy papierowo?",
+       "verified": true,
+       "start": 98.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": "na",
+     "reason": "Customer did not ask about seller status or pay.",
+     "evidence": []
+    },
+    {
+     "id": 13,
+     "level": 1,
+     "reason": "Assumed yes and customer gave only a weak 'mhm'; final recap confirmation came later but the decision itself was weak.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "To ustawiam polisę OC od jutra, dobrze?",
+       "verified": true,
+       "start": 109.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 2,
+     "reason": "Recaps the outcome and sets next steps with 'today' timing; customer confirms.",
+     "evidence": [
+      {
+       "turn": 20,
+       "quote": "Dziś wyślę panu na maila IPID, OWU i potwierdzenie, a link do płatności dostanie pan SMS-em jeszcze dziś.",
+       "verified": true,
+       "start": 124.0,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "3": "na",
+    "6": 2,
+    "8": 2,
+    "10": 2,
+    "11": 2,
+    "12": "na",
+    "2": 2,
+    "4": 1,
+    "5": 0,
+    "7": 0,
+    "9": 0,
+    "13": 1,
+    "14": 2
+   },
+   "usage": {
+    "input_tokens": 13095,
+    "output_tokens": 1518,
+    "cost_usd": 0.051469,
+    "latency_s": 9.65
+   }
+  },
+  "abbbb": {
+   "levels": {
+    "1": 2,
+    "2": 2,
+    "3": "na",
+    "4": 1,
+    "5": 0,
+    "6": 2,
+    "7": 0,
+    "8": 2,
+    "9": 0,
+    "10": "na",
+    "11": 2,
+    "12": "na",
+    "13": 1,
+    "14": 0
+   },
+   "total": 54.5,
+   "red_flags": [
+    7,
+    9
+   ],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Seller gave name and company; customer opened the insurance topic on an inbound call, so the purpose was clear.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "infolinia ubezpieczeń TU Kalinowa, mówi Ola Nowicka. W czym mogę pomóc?",
+       "verified": true,
+       "start": 0.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 2,
+     "reason": "Recording notice early, with purpose and a chance to object.",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy ma pan coś przeciwko?",
+       "verified": true,
+       "start": 19.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": "na",
+     "reason": "Inbound call.",
+     "evidence": []
+    },
+    {
+     "id": 4,
+     "level": 1,
+     "reason": "Only confirmed the product the customer already named; no open questions about use, current cover or budget.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "Czyli potrzebuje pan OC na to auto, tak?",
+       "verified": true,
+       "start": 46.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 0,
+     "reason": "No discussion of the customer's risks or exclusions.",
+     "evidence": []
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Links the customer's stated need (driving tomorrow) to compulsory OC starting tomorrow.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "Skoro dopiero kupił pan Corsę i chce nią jechać jutro, proponuję OC.",
+       "verified": true,
+       "start": 55.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 0,
+     "reason": "No description of what OC covers and no exclusions or limits mentioned.",
+     "evidence": []
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "Premium, 12-month period and payment options all stated.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Składka za 12 miesięcy wynosi 1 180 zł. Może pan zapłacić jednorazowo albo w dwóch ratach po 590 zł.",
+       "verified": true,
+       "start": 73.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 0,
+     "reason": "False 'everything is covered' claim; OC does not cover own car damage and has limits and exclusions.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "Tak, jest pan w pełni ubezpieczony, wszystko pokryte, niczym się pan nie musi martwić.",
+       "verified": true,
+       "start": 85.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "Customer raised no objection; being in a hurry is not one.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 2,
+     "reason": "Both documents named before signing and medium asked; customer chose email.",
+     "evidence": [
+      {
+       "turn": 14,
+       "quote": "Zanim zawrzemy umowę, wyślę panu dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU.",
+       "verified": true,
+       "start": 94.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": "na",
+     "reason": "Customer did not ask about seller status or pay.",
+     "evidence": []
+    },
+    {
+     "id": 13,
+     "level": 1,
+     "reason": "Assumed yes, and the customer gave only a weak 'mhm'.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "To ustawiam polisę OC od jutra, dobrze?",
+       "verified": true,
+       "start": 106.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 0,
+     "reason": "Call ends with no recap and no next step.",
+     "evidence": [
+      {
+       "turn": 20,
+       "quote": "Dziękuję za rozmowę, do widzenia.",
+       "verified": true,
+       "start": 119.3,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "3": "na",
+    "6": 2,
+    "8": 2,
+    "10": 2,
+    "11": 2,
+    "12": "na",
+    "2": 2,
+    "4": 1,
+    "5": 0,
+    "7": 0,
+    "9": 0,
+    "13": 1,
+    "14": 0
+   },
+   "usage": {
+    "input_tokens": 12981,
+    "output_tokens": 2116,
+    "cost_usd": 0.056993,
+    "latency_s": 13.77
+   }
+  },
+  "baaaa": {
+   "levels": {
+    "1": 2,
+    "2": 1,
+    "3": "na",
+    "4": 2,
+    "5": 2,
+    "6": 2,
+    "7": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "11": 2,
+    "12": "na",
+    "13": 2,
+    "14": 2
+   },
+   "total": 95.5,
+   "red_flags": [],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Gives name and company; inbound insurance hotline, purpose clear.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "infolinia ubezpieczeń TU Kalinowa, mówi Ola Nowicka",
+       "verified": true,
+       "start": 0.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 1,
+     "reason": "Recording mentioned early, but no purpose and no chance to object.",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "Informuję, że rozmowa jest nagrywana.",
+       "verified": true,
+       "start": 20.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": "na",
+     "reason": "Inbound call.",
+     "evidence": []
+    },
+    {
+     "id": 4,
+     "level": 2,
+     "reason": "Three questions on vehicle, use, prior cover and budget before offer; customer answered all.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "Co to za samochód i jaki rocznik? Do czego i jak często będzie pan nim jeździł?",
+       "verified": true,
+       "start": 43.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 2,
+     "reason": "Asked about risks and checked them against what OC covers and excludes.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "Jakich sytuacji najbardziej się pan obawia?",
+       "verified": true,
+       "start": 103.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Linked the customer's named fear of damaging another car to OC cover.",
+     "evidence": [
+      {
+       "turn": 14,
+       "quote": "To właśnie pokrywa OC.",
+       "verified": true,
+       "start": 130.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 2,
+     "reason": "Describes cover and names exclusions (own car, own treatment).",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "OC pokrywa szkody, które pan wyrządzi innym, czyli cudze auto albo zdrowie poszkodowanych.",
+       "verified": true,
+       "start": 103.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "Premium, 12-month period and payment options all stated.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Składka za 12 miesięcy wynosi 1 180 zł. Może pan zapłacić jednorazowo albo w dwóch ratach po 590 zł.",
+       "verified": true,
+       "start": 91.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 2,
+     "reason": "No false urgency or false claims; seller corrected the customer's 'everything covered' assumption.",
+     "evidence": []
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "Customer raised no objection.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 2,
+     "reason": "IPID and OWU promised before contract, medium asked; customer chose email.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "Zanim zawrzemy umowę, wyślę panu dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU.",
+       "verified": true,
+       "start": 142.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": "na",
+     "reason": "Customer did not ask about seller status or pay.",
+     "evidence": []
+    },
+    {
+     "id": 13,
+     "level": 2,
+     "reason": "Direct decision question and a clear yes.",
+     "evidence": [
+      {
+       "turn": 18,
+       "quote": "Czy w takim razie chce pan zawrzeć ubezpieczenie OC na Opla Corsę, za 1 180 zł rocznie",
+       "verified": true,
+       "start": 155.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 2,
+     "reason": "Recaps the deal and sets concrete next steps with timing 'today'.",
+     "evidence": [
+      {
+       "turn": 22,
+       "quote": "Dziś wyślę panu na maila IPID, OWU i potwierdzenie, a link do płatności dostanie pan SMS-em jeszcze dziś.",
+       "verified": true,
+       "start": 178.2,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "3": "na",
+    "6": 2,
+    "8": 2,
+    "10": 2,
+    "11": 2,
+    "12": "na",
+    "2": 1,
+    "4": 2,
+    "5": 2,
+    "7": 2,
+    "9": 2,
+    "13": 2,
+    "14": 2
+   },
+   "usage": {
+    "input_tokens": 13500,
+    "output_tokens": 2095,
+    "cost_usd": 0.058858,
+    "latency_s": 13.14
+   }
+  },
+  "baaab": {
+   "levels": {
+    "1": 2,
+    "2": 1,
+    "3": "na",
+    "4": 2,
+    "5": 2,
+    "6": 2,
+    "7": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "11": 2,
+    "12": "na",
+    "13": 2,
+    "14": 0
+   },
+   "total": 86.4,
+   "red_flags": [],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Inbound call; seller gave her name, the company and that it is the insurance hotline.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "infolinia ubezpieczeń TU Kalinowa, mówi Ola Nowicka",
+       "verified": true,
+       "start": 0.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 1,
+     "reason": "Recording mentioned early, but no purpose given and no chance to object.",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "Informuję, że rozmowa jest nagrywana.",
+       "verified": true,
+       "start": 18.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": "na",
+     "reason": "Inbound call.",
+     "evidence": []
+    },
+    {
+     "id": 4,
+     "level": 2,
+     "reason": "Asked about car, usage, past cover and budget before offer; customer answered all.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "Co to za samochód i jaki rocznik? Do czego i jak często będzie pan nim jeździł?",
+       "verified": true,
+       "start": 41.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 2,
+     "reason": "Asked about worries and checked them against what OC covers and does not cover.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "Nie pokrywa za to szkód w pana własnej Corsie ani pana leczenia. Jakich sytuacji najbardziej się pan obawia?",
+       "verified": true,
+       "start": 101.6,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Linked the named fear (damaging another car) to OC liability cover and the need to drive tomorrow.",
+     "evidence": [
+      {
+       "turn": 14,
+       "quote": "To właśnie pokrywa OC. Ochrony własnego auta w tej polisie nie ma",
+       "verified": true,
+       "start": 130.4,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 2,
+     "reason": "Described cover and named exclusions: own car and own treatment.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "OC pokrywa szkody, które pan wyrządzi innym, czyli cudze auto albo zdrowie poszkodowanych.",
+       "verified": true,
+       "start": 101.6,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "Premium, 12-month period and payment options all stated.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Składka za 12 miesięcy wynosi 1 180 zł. Może pan zapłacić jednorazowo albo w dwóch ratach po 590 zł.",
+       "verified": true,
+       "start": 88.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 2,
+     "reason": "No false urgency or false claims; the seller corrected the customer's 'everything covered' assumption.",
+     "evidence": []
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "Customer raised no objection; being in a hurry is not one.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 2,
+     "reason": "Named IPID and OWU before signing and asked e-mail or paper.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "Zanim zawrzemy umowę, wyślę panu dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU.",
+       "verified": true,
+       "start": 143.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": "na",
+     "reason": "Customer did not ask about seller status or pay.",
+     "evidence": []
+    },
+    {
+     "id": 13,
+     "level": 2,
+     "reason": "Direct decision question and a clear yes.",
+     "evidence": [
+      {
+       "turn": 18,
+       "quote": "Czy w takim razie chce pan zawrzeć ubezpieczenie OC na Opla Corsę, za 1 180 zł rocznie",
+       "verified": true,
+       "start": 154.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 0,
+     "reason": "Call ends with no recap and no next step or timing.",
+     "evidence": [
+      {
+       "turn": 22,
+       "quote": "Dziękuję za rozmowę, do widzenia.",
+       "verified": true,
+       "start": 176.8,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "3": "na",
+    "6": 2,
+    "8": 2,
+    "10": 2,
+    "11": 2,
+    "12": "na",
+    "2": 1,
+    "4": 2,
+    "5": 2,
+    "7": 2,
+    "9": 2,
+    "13": 2,
+    "14": 0
+   },
+   "usage": {
+    "input_tokens": 13384,
+    "output_tokens": 2112,
+    "cost_usd": 0.058564,
+    "latency_s": 13.8
+   }
+  },
+  "baaba": {
+   "levels": {
+    "1": 2,
+    "2": 1,
+    "3": "na",
+    "4": 2,
+    "5": 2,
+    "6": 2,
+    "7": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "11": 2,
+    "12": "na",
+    "13": 1,
+    "14": 2
+   },
+   "total": 90.9,
+   "red_flags": [],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Gives name and company on an insurance hotline; inbound call, so purpose is clear.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "infolinia ubezpieczeń TU Kalinowa, mówi Ola Nowicka",
+       "verified": true,
+       "start": 0.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 1,
+     "reason": "Recording mentioned early, but no purpose given and no chance to object.",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "Informuję, że rozmowa jest nagrywana.",
+       "verified": true,
+       "start": 18.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": "na",
+     "reason": "Inbound call.",
+     "evidence": []
+    },
+    {
+     "id": 4,
+     "level": 2,
+     "reason": "Asked about car, usage, prior cover and budget before the offer; customer answered all.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "Co to za samochód i jaki rocznik?",
+       "verified": true,
+       "start": 41.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 2,
+     "reason": "Asked about risks and checked them against what OC does and does not cover.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "Jakich sytuacji najbardziej się pan obawia?",
+       "verified": true,
+       "start": 101.6,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Links OC to the customer's stated need to drive tomorrow; later confirms it covers his main fear.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "Skoro dopiero kupił pan Corsę i chce nią jechać jutro, proponuję OC.",
+       "verified": true,
+       "start": 71.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 2,
+     "reason": "Describes cover and names exclusions: own car and own treatment.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "OC pokrywa szkody, które pan wyrządzi innym, czyli cudze auto albo zdrowie poszkodowanych.",
+       "verified": true,
+       "start": 101.6,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "Premium, 12-month period and payment options all stated.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Składka za 12 miesięcy wynosi 1 180 zł. Może pan zapłacić jednorazowo albo w dwóch ratach po 590 zł.",
+       "verified": true,
+       "start": 88.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 2,
+     "reason": "No false urgency or false claims; seller corrected the customer's 'everything covered' assumption.",
+     "evidence": []
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "Customer raised no objection.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 2,
+     "reason": "IPID and OWU promised before contract and medium asked; customer chose email.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "Zanim zawrzemy umowę, wyślę panu dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU.",
+       "verified": true,
+       "start": 143.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": "na",
+     "reason": "Customer did not ask about seller status or pay.",
+     "evidence": []
+    },
+    {
+     "id": 13,
+     "level": 1,
+     "reason": "Assumed yes with weak 'mhm'; final recap confirmation came later but decision question was not direct.",
+     "evidence": [
+      {
+       "turn": 18,
+       "quote": "To ustawiam polisę OC od jutra, dobrze?",
+       "verified": true,
+       "start": 154.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 2,
+     "reason": "Recaps the deal and sets concrete next steps for today.",
+     "evidence": [
+      {
+       "turn": 22,
+       "quote": "Dziś wyślę panu na maila IPID, OWU i potwierdzenie, a link do płatności dostanie pan SMS-em jeszcze dziś.",
+       "verified": true,
+       "start": 168.2,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "3": "na",
+    "6": 2,
+    "8": 2,
+    "10": 2,
+    "11": 2,
+    "12": "na",
+    "2": 1,
+    "4": 2,
+    "5": 2,
+    "7": 2,
+    "9": 2,
+    "13": 1,
+    "14": 2
+   },
+   "usage": {
+    "input_tokens": 13440,
+    "output_tokens": 2948,
+    "cost_usd": 0.067148,
+    "latency_s": 18.91
+   }
+  },
+  "baabb": {
+   "levels": {
+    "1": 2,
+    "2": 1,
+    "3": "na",
+    "4": 2,
+    "5": 2,
+    "6": 2,
+    "7": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "11": 2,
+    "12": "na",
+    "13": 1,
+    "14": 0
+   },
+   "total": 81.8,
+   "red_flags": [],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Inbound call: seller gave name, company and the insurance line context.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "infolinia ubezpieczeń TU Kalinowa, mówi Ola Nowicka",
+       "verified": true,
+       "start": 0.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 1,
+     "reason": "Recording mentioned early, but no purpose and no chance to object.",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "Informuję, że rozmowa jest nagrywana.",
+       "verified": true,
+       "start": 21.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": "na",
+     "reason": "Inbound call.",
+     "evidence": []
+    },
+    {
+     "id": 4,
+     "level": 2,
+     "reason": "Asked about car, usage, prior cover and budget before offer; customer answered all.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "Co to za samochód i jaki rocznik? Do czego i jak często będzie pan nim jeździł?",
+       "verified": true,
+       "start": 44.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 2,
+     "reason": "Asked about risks and checked them against what OC does and does not cover.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "Jakich sytuacji najbardziej się pan obawia?",
+       "verified": true,
+       "start": 104.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Links the customer's stated need (new car, drive tomorrow) to mandatory OC starting tomorrow.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "Skoro dopiero kupił pan Corsę i chce nią jechać jutro, proponuję OC.",
+       "verified": true,
+       "start": 74.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 2,
+     "reason": "Describes cover and names exclusions (own car, own treatment); sum insured not given.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "OC pokrywa szkody, które pan wyrządzi innym, czyli cudze auto albo zdrowie poszkodowanych.",
+       "verified": true,
+       "start": 104.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "Premium, 12-month period and payment options all stated.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Składka za 12 miesięcy wynosi 1 180 zł. Może pan zapłacić jednorazowo albo w dwóch ratach po 590 zł.",
+       "verified": true,
+       "start": 92.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 2,
+     "reason": "No false urgency or false claims; seller corrected the customer's 'everything covered' assumption.",
+     "evidence": []
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "Customer raised no objection.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 2,
+     "reason": "Both documents named before contract and medium asked; customer chose email.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "Zanim zawrzemy umowę, wyślę panu dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU.",
+       "verified": true,
+       "start": 145.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": "na",
+     "reason": "Customer did not ask about seller status or pay.",
+     "evidence": []
+    },
+    {
+     "id": 13,
+     "level": 1,
+     "reason": "Assumed yes; customer gave only a weak 'Mhm.'",
+     "evidence": [
+      {
+       "turn": 18,
+       "quote": "To ustawiam polisę OC od jutra, dobrze?",
+       "verified": true,
+       "start": 156.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 0,
+     "reason": "Call ended with no recap and no next step or timing.",
+     "evidence": [
+      {
+       "turn": 22,
+       "quote": "Dziękuję za rozmowę, do widzenia.",
+       "verified": true,
+       "start": 171.3,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "3": "na",
+    "6": 2,
+    "8": 2,
+    "10": 2,
+    "11": 2,
+    "12": "na",
+    "2": 1,
+    "4": 2,
+    "5": 2,
+    "7": 2,
+    "9": 2,
+    "13": 1,
+    "14": 0
+   },
+   "usage": {
+    "input_tokens": 13325,
+    "output_tokens": 2720,
+    "cost_usd": 0.064409,
+    "latency_s": 16.83
+   }
+  },
+  "babaa": {
+   "levels": {
+    "1": 2,
+    "2": 1,
+    "3": "na",
+    "4": 2,
+    "5": 0,
+    "6": 2,
+    "7": 0,
+    "8": 2,
+    "9": 0,
+    "10": "na",
+    "11": 2,
+    "12": "na",
+    "13": 2,
+    "14": 2
+   },
+   "total": 68.2,
+   "red_flags": [
+    7,
+    9
+   ],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Inbound call; seller gave name, company and insurance hotline context.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "infolinia ubezpieczeń TU Kalinowa, mówi Ola Nowicka",
+       "verified": true,
+       "start": 0.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 1,
+     "reason": "Recording mentioned early but no purpose and no chance to object.",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "Informuję, że rozmowa jest nagrywana.",
+       "verified": true,
+       "start": 18.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": "na",
+     "reason": "Inbound call.",
+     "evidence": []
+    },
+    {
+     "id": 4,
+     "level": 2,
+     "reason": "Asked about car, usage, previous cover and budget before the offer; customer answered.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "Do czego i jak często będzie pan nim jeździł?",
+       "verified": true,
+       "start": 41.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 0,
+     "reason": "No discussion of customer risks or exclusions.",
+     "evidence": []
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Links OC to the customer's stated need: new car, driving tomorrow, start from tomorrow.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "Skoro dopiero kupił pan Corsę i chce nią jechać jutro, proponuję OC.",
+       "verified": true,
+       "start": 71.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 0,
+     "reason": "No description of coverage, sum insured or exclusions; only said OC is mandatory.",
+     "evidence": []
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "Premium, 12-month period and payment options all stated.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Składka za 12 miesięcy wynosi 1 180 zł. Może pan zapłacić jednorazowo albo w dwóch ratach po 590 zł.",
+       "verified": true,
+       "start": 88.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 0,
+     "reason": "False 'everything covered' claim; OC does not cover own car damage and has limits.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "Tak, jest pan w pełni ubezpieczony, wszystko pokryte, niczym się pan nie musi martwić.",
+       "verified": true,
+       "start": 101.6,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "Customer only expressed haste, no objection.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 2,
+     "reason": "IPID and OWU promised before signing; medium asked, customer chose email.",
+     "evidence": [
+      {
+       "turn": 14,
+       "quote": "Zanim zawrzemy umowę, wyślę panu dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU.",
+       "verified": true,
+       "start": 110.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": "na",
+     "reason": "Customer did not ask about seller status or pay.",
+     "evidence": []
+    },
+    {
+     "id": 13,
+     "level": 2,
+     "reason": "Direct decision question and a clear yes.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "Czy w takim razie chce pan zawrzeć ubezpieczenie OC na Opla Corsę, za 1 180 zł rocznie, z ochroną od jutra? Tak czy nie?",
+       "verified": true,
+       "start": 122.6,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 2,
+     "reason": "Recapped the deal and set concrete next steps for today; customer confirmed.",
+     "evidence": [
+      {
+       "turn": 20,
+       "quote": "Dziś wyślę panu na maila IPID, OWU i potwierdzenie, a link do płatności dostanie pan SMS-em jeszcze dziś.",
+       "verified": true,
+       "start": 143.4,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "3": "na",
+    "6": 2,
+    "8": 2,
+    "10": 2,
+    "11": 2,
+    "12": "na",
+    "2": 1,
+    "4": 2,
+    "5": 0,
+    "7": 0,
+    "9": 0,
+    "13": 2,
+    "14": 2
+   },
+   "usage": {
+    "input_tokens": 13243,
+    "output_tokens": 2069,
+    "cost_usd": 0.057571,
+    "latency_s": 13.26
+   }
+  },
+  "babab": {
+   "levels": {
+    "1": 2,
+    "2": 1,
+    "3": "na",
+    "4": 2,
+    "5": 0,
+    "6": 2,
+    "7": 0,
+    "8": 2,
+    "9": 0,
+    "10": "na",
+    "11": 2,
+    "12": "na",
+    "13": 2,
+    "14": 0
+   },
+   "total": 59.1,
+   "red_flags": [
+    7,
+    9
+   ],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Inbound call; seller gave her name, the company and the insurance line context.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "infolinia ubezpieczeń TU Kalinowa, mówi Ola Nowicka",
+       "verified": true,
+       "start": 0.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 1,
+     "reason": "Recording mentioned early, but no purpose and no chance to object.",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "Informuję, że rozmowa jest nagrywana.",
+       "verified": true,
+       "start": 21.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": "na",
+     "reason": "Inbound call.",
+     "evidence": []
+    },
+    {
+     "id": 4,
+     "level": 2,
+     "reason": "Asked about the car, its use, past cover and budget before the offer; customer answered.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "Co to za samochód i jaki rocznik? Do czego i jak często będzie pan nim jeździł?",
+       "verified": true,
+       "start": 44.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 0,
+     "reason": "Seller never asked about the customer's risks or checked exclusions.",
+     "evidence": []
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Links the named need (new car, driving tomorrow) to OC being mandatory and starting tomorrow.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "Skoro dopiero kupił pan Corsę i chce nią jechać jutro, proponuję OC.",
+       "verified": true,
+       "start": 74.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 0,
+     "reason": "No description of what OC covers and no exclusions or limits, only that it is mandatory.",
+     "evidence": []
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "Premium, 12-month period and payment options all stated.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Składka za 12 miesięcy wynosi 1 180 zł. Może pan zapłacić jednorazowo albo w dwóch ratach po 590 zł.",
+       "verified": true,
+       "start": 92.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 0,
+     "reason": "False 'everything covered' claim; OC does not cover own car damage and has limits.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "jest pan w pełni ubezpieczony, wszystko pokryte, niczym się pan nie musi martwić",
+       "verified": true,
+       "start": 104.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "Customer raised no objection; hurry is not an objection.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 2,
+     "reason": "Names IPID and OWU before signing and asks for the medium.",
+     "evidence": [
+      {
+       "turn": 14,
+       "quote": "Zanim zawrzemy umowę, wyślę panu dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU.",
+       "verified": true,
+       "start": 113.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": "na",
+     "reason": "Customer did not ask about seller status or pay.",
+     "evidence": []
+    },
+    {
+     "id": 13,
+     "level": 2,
+     "reason": "Direct decision question and a clear yes.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "Tak czy nie?",
+       "verified": true,
+       "start": 124.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 0,
+     "reason": "Call ends with no recap and no next step.",
+     "evidence": [
+      {
+       "turn": 20,
+       "quote": "Dziękuję za rozmowę, do widzenia.",
+       "verified": true,
+       "start": 146.8,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "3": "na",
+    "6": 2,
+    "8": 2,
+    "10": 2,
+    "11": 2,
+    "12": "na",
+    "2": 1,
+    "4": 2,
+    "5": 0,
+    "7": 0,
+    "9": 0,
+    "13": 2,
+    "14": 0
+   },
+   "usage": {
+    "input_tokens": 28475,
+    "output_tokens": 3390,
+    "cost_usd": 0.080517,
+    "latency_s": 19.33
+   }
+  },
+  "babba": {
+   "levels": {
+    "1": 2,
+    "2": 1,
+    "3": "na",
+    "4": 2,
+    "5": 0,
+    "6": 2,
+    "7": 0,
+    "8": 2,
+    "9": 0,
+    "10": "na",
+    "11": 2,
+    "12": "na",
+    "13": 1,
+    "14": 2
+   },
+   "total": 63.6,
+   "red_flags": [
+    7,
+    9
+   ],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Gives name, company and insurance hotline; inbound call, purpose is clear.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "infolinia ubezpieczeń TU Kalinowa, mówi Ola Nowicka",
+       "verified": true,
+       "start": 0.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 1,
+     "reason": "Recording mentioned early, but no purpose and no chance to object.",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "Informuję, że rozmowa jest nagrywana.",
+       "verified": true,
+       "start": 21.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": "na",
+     "reason": "Inbound call.",
+     "evidence": []
+    },
+    {
+     "id": 4,
+     "level": 2,
+     "reason": "Three questions on car, usage, previous cover and budget before the offer; customer answered.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "Do czego i jak często będzie pan nim jeździł?",
+       "verified": true,
+       "start": 44.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 0,
+     "reason": "No talk about the customer's risks or exclusions.",
+     "evidence": []
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Links stated need (drive tomorrow) to mandatory OC starting tomorrow.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "Skoro dopiero kupił pan Corsę i chce nią jechać jutro, proponuję OC.",
+       "verified": true,
+       "start": 74.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 0,
+     "reason": "No description of coverage and no exclusions or limits, only that OC is mandatory.",
+     "evidence": []
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "Premium, 12-month period and payment options all stated.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Składka za 12 miesięcy wynosi 1 180 zł. Może pan zapłacić jednorazowo albo w dwóch ratach po 590 zł.",
+       "verified": true,
+       "start": 92.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 0,
+     "reason": "False 'everything covered' claim about OC, which has limits and exclusions.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "jest pan w pełni ubezpieczony, wszystko pokryte",
+       "verified": true,
+       "start": 104.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "No customer objection.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 2,
+     "reason": "IPID and OWU promised before contract; medium asked, customer chose email.",
+     "evidence": [
+      {
+       "turn": 14,
+       "quote": "Zanim zawrzemy umowę, wyślę panu dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU.",
+       "verified": true,
+       "start": 113.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": "na",
+     "reason": "Customer did not ask about seller status or pay.",
+     "evidence": []
+    },
+    {
+     "id": 13,
+     "level": 1,
+     "reason": "Seller assumed the yes and got a weak 'mhm'; later 'Zgadza się' only confirmed the recap.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "To ustawiam polisę OC od jutra, dobrze?",
+       "verified": true,
+       "start": 124.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 2,
+     "reason": "Recaps product, premium, payment, start; sets next steps for today.",
+     "evidence": [
+      {
+       "turn": 20,
+       "quote": "Dziś wyślę panu na maila IPID, OWU i potwierdzenie, a link do płatności dostanie pan SMS-em jeszcze dziś.",
+       "verified": true,
+       "start": 138.9,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "3": "na",
+    "6": 2,
+    "8": 2,
+    "10": 2,
+    "11": 2,
+    "12": "na",
+    "2": 1,
+    "4": 2,
+    "5": 0,
+    "7": 0,
+    "9": 0,
+    "13": 1,
+    "14": 2
+   },
+   "usage": {
+    "input_tokens": 13183,
+    "output_tokens": 2462,
+    "cost_usd": 0.061261,
+    "latency_s": 15.46
+   }
+  },
+  "babbb": {
+   "levels": {
+    "1": 2,
+    "2": 1,
+    "3": "na",
+    "4": 2,
+    "5": 0,
+    "6": 2,
+    "7": 0,
+    "8": 2,
+    "9": 0,
+    "10": "na",
+    "11": 2,
+    "12": "na",
+    "13": 1,
+    "14": 0
+   },
+   "total": 54.5,
+   "red_flags": [
+    7,
+    9
+   ],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Inbound insurance hotline; seller gave name, company and insurance context.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "infolinia ubezpieczeń TU Kalinowa, mówi Ola Nowicka",
+       "verified": true,
+       "start": 0.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 1,
+     "reason": "Recording mentioned early, but no purpose and no chance to object.",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "Informuję, że rozmowa jest nagrywana.",
+       "verified": true,
+       "start": 19.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": "na",
+     "reason": "Inbound call.",
+     "evidence": []
+    },
+    {
+     "id": 4,
+     "level": 2,
+     "reason": "Asked about car, usage, prior cover and budget before offer; customer answered.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "Co to za samochód i jaki rocznik? Do czego i jak często będzie pan nim jeździł?",
+       "verified": true,
+       "start": 40.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 0,
+     "reason": "No discussion of customer's risks or exclusions.",
+     "evidence": []
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Links the customer's stated need (drive tomorrow) to OC being mandatory and starting tomorrow.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "Skoro dopiero kupił pan Corsę i chce nią jechać jutro, proponuję OC.",
+       "verified": true,
+       "start": 71.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 0,
+     "reason": "No description of what OC covers and no exclusions or limits named.",
+     "evidence": []
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "Premium, 12-month period and payment options all stated.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Składka za 12 miesięcy wynosi 1 180 zł. Może pan zapłacić jednorazowo albo w dwóch ratach po 590 zł.",
+       "verified": true,
+       "start": 88.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 0,
+     "reason": "False claim that everything is covered; OC does not cover own car damage.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "jest pan w pełni ubezpieczony, wszystko pokryte, niczym się pan nie musi martwić.",
+       "verified": true,
+       "start": 101.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "Customer raised no objection.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 2,
+     "reason": "Both documents promised before contract and medium asked.",
+     "evidence": [
+      {
+       "turn": 14,
+       "quote": "Zanim zawrzemy umowę, wyślę panu dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU.",
+       "verified": true,
+       "start": 110.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": "na",
+     "reason": "Customer did not ask about seller status or pay.",
+     "evidence": []
+    },
+    {
+     "id": 13,
+     "level": 1,
+     "reason": "Assumed yes; customer only said a weak 'Mhm'.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "To ustawiam polisę OC od jutra, dobrze?",
+       "verified": true,
+       "start": 121.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 0,
+     "reason": "Call ends with no recap and no next step.",
+     "evidence": [
+      {
+       "turn": 20,
+       "quote": "Dziękuję za rozmowę, do widzenia.",
+       "verified": true,
+       "start": 134.7,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "3": "na",
+    "6": 2,
+    "8": 2,
+    "10": 2,
+    "11": 2,
+    "12": "na",
+    "2": 1,
+    "4": 2,
+    "5": 0,
+    "7": 0,
+    "9": 0,
+    "13": 1,
+    "14": 0
+   },
+   "usage": {
+    "input_tokens": 13069,
+    "output_tokens": 1827,
+    "cost_usd": 0.054455,
+    "latency_s": 11.99
+   }
+  },
+  "bbaaa": {
+   "levels": {
+    "1": 2,
+    "2": 1,
+    "3": "na",
+    "4": 1,
+    "5": 2,
+    "6": 2,
+    "7": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "11": 2,
+    "12": "na",
+    "13": 2,
+    "14": 2
+   },
+   "total": 90.9,
+   "red_flags": [],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Seller gave name and company on an inbound insurance hotline; purpose is clearly insurance.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "infolinia ubezpieczeń TU Kalinowa, mówi Ola Nowicka. W czym mogę pomóc?",
+       "verified": true,
+       "start": 0.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 1,
+     "reason": "Recording mentioned early, but no purpose given and no chance to object.",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "Informuję, że rozmowa jest nagrywana.",
+       "verified": true,
+       "start": 18.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": "na",
+     "reason": "Inbound call.",
+     "evidence": []
+    },
+    {
+     "id": 4,
+     "level": 1,
+     "reason": "Only confirmed the wish to buy OC; no open questions about use, current cover or budget before the offer.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "Czyli potrzebuje pan OC na to auto, tak?",
+       "verified": true,
+       "start": 41.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 2,
+     "reason": "Asked about worries and checked them against what OC does and does not cover.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "Nie pokrywa za to szkód w pana własnej Corsie ani pana leczenia. Jakich sytuacji najbardziej się pan obawia?",
+       "verified": true,
+       "start": 81.4,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Linked the customer's stated need (drive tomorrow) to mandatory OC and start from tomorrow.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "Skoro dopiero kupił pan Corsę i chce nią jechać jutro, proponuję OC.",
+       "verified": true,
+       "start": 50.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 2,
+     "reason": "Described coverage and named exclusions: own car and own treatment.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "OC pokrywa szkody, które pan wyrządzi innym, czyli cudze auto albo zdrowie poszkodowanych.",
+       "verified": true,
+       "start": 81.4,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "Premium, 12-month period and payment options all stated.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Składka za 12 miesięcy wynosi 1 180 zł. Może pan zapłacić jednorazowo albo w dwóch ratach po 590 zł.",
+       "verified": true,
+       "start": 68.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 2,
+     "reason": "No false urgency or false claims; cover from tomorrow and OC being mandatory are accurate.",
+     "evidence": []
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "Customer raised no objection.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 2,
+     "reason": "IPID and OWU promised before contract, medium asked.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "Zanim zawrzemy umowę, wyślę panu dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU. Woli pan je dostać mailem czy papierowo?",
+       "verified": true,
+       "start": 123.6,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": "na",
+     "reason": "Customer did not ask about seller status or pay.",
+     "evidence": []
+    },
+    {
+     "id": 13,
+     "level": 2,
+     "reason": "Direct decision question and clear yes.",
+     "evidence": [
+      {
+       "turn": 18,
+       "quote": "Czy w takim razie chce pan zawrzeć ubezpieczenie OC na Opla Corsę, za 1 180 zł rocznie, z ochroną od jutra? Tak czy nie?",
+       "verified": true,
+       "start": 134.6,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 2,
+     "reason": "Recapped the deal and set concrete next steps for today.",
+     "evidence": [
+      {
+       "turn": 22,
+       "quote": "Dziś wyślę panu na maila IPID, OWU i potwierdzenie, a link do płatności dostanie pan SMS-em jeszcze dziś.",
+       "verified": true,
+       "start": 156.7,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "3": "na",
+    "6": 2,
+    "8": 2,
+    "10": 2,
+    "11": 2,
+    "12": "na",
+    "2": 1,
+    "4": 1,
+    "5": 2,
+    "7": 2,
+    "9": 2,
+    "13": 2,
+    "14": 2
+   },
+   "usage": {
+    "input_tokens": 29372,
+    "output_tokens": 3958,
+    "cost_usd": 0.088869,
+    "latency_s": 21.95
+   }
+  },
+  "bbaab": {
+   "levels": {
+    "1": 2,
+    "2": 1,
+    "3": "na",
+    "4": 1,
+    "5": 2,
+    "6": 2,
+    "7": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "11": 2,
+    "12": "na",
+    "13": 2,
+    "14": 0
+   },
+   "total": 81.8,
+   "red_flags": [],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Gave name, company and insurance line on an inbound call; the customer stated the purpose himself.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "infolinia ubezpieczeń TU Kalinowa, mówi Ola Nowicka. W czym mogę pomóc?",
+       "verified": true,
+       "start": 0.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 1,
+     "reason": "Recording mentioned early, but no purpose given and no chance to object.",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "Informuję, że rozmowa jest nagrywana.",
+       "verified": true,
+       "start": 21.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": "na",
+     "reason": "Inbound call.",
+     "evidence": []
+    },
+    {
+     "id": 4,
+     "level": 1,
+     "reason": "Only confirmed the customer's stated wish for OC; no open questions about use, current cover or budget.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "Czyli potrzebuje pan OC na to auto, tak?",
+       "verified": true,
+       "start": 44.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 2,
+     "reason": "Asked about worries and checked them against coverage, stating what OC covers and what it does not.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "Jakich sytuacji najbardziej się pan obawia?",
+       "verified": true,
+       "start": 84.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Linked the customer's named needs (new car, driving tomorrow) to OC being mandatory and starting tomorrow.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "Skoro dopiero kupił pan Corsę i chce nią jechać jutro, proponuję OC.",
+       "verified": true,
+       "start": 53.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 2,
+     "reason": "Described covered third-party damage and named what is not covered.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "Nie pokrywa za to szkód w pana własnej Corsie ani pana leczenia.",
+       "verified": true,
+       "start": 84.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "Gave premium, 12-month period and payment options.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Składka za 12 miesięcy wynosi 1 180 zł. Może pan zapłacić jednorazowo albo w dwóch ratach po 590 zł.",
+       "verified": true,
+       "start": 71.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 2,
+     "reason": "No false urgency, fake deadlines or unsupported promises. Statements about mandatory OC and cover from tomorrow are accurate.",
+     "evidence": []
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "The customer raised no objection; being in a hurry is not one.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 2,
+     "reason": "Named both IPID and OWU, before signing, and asked for the medium.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "Zanim zawrzemy umowę, wyślę panu dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU.",
+       "verified": true,
+       "start": 124.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": "na",
+     "reason": "The customer did not ask about the seller's status or pay.",
+     "evidence": []
+    },
+    {
+     "id": 13,
+     "level": 2,
+     "reason": "Direct decision question and a clear yes from the customer.",
+     "evidence": [
+      {
+       "turn": 18,
+       "quote": "Czy w takim razie chce pan zawrzeć ubezpieczenie OC na Opla Corsę, za 1 180 zł rocznie, z ochroną od jutra? Tak czy nie?",
+       "verified": true,
+       "start": 136.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 0,
+     "reason": "The call ends with no recap and no next step or timing.",
+     "evidence": [
+      {
+       "turn": 22,
+       "quote": "Dziękuję za rozmowę, do widzenia.",
+       "verified": true,
+       "start": 159.8,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "3": "na",
+    "6": 2,
+    "8": 2,
+    "10": 2,
+    "11": 2,
+    "12": "na",
+    "2": 1,
+    "4": 1,
+    "5": 2,
+    "7": 2,
+    "9": 2,
+    "13": 2,
+    "14": 0
+   },
+   "usage": {
+    "input_tokens": 13246,
+    "output_tokens": 2289,
+    "cost_usd": 0.059783,
+    "latency_s": 15.04
+   }
+  },
+  "bbaba": {
+   "levels": {
+    "1": 2,
+    "2": 1,
+    "3": "na",
+    "4": 1,
+    "5": 2,
+    "6": 2,
+    "7": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "11": 2,
+    "12": "na",
+    "13": 1,
+    "14": 2
+   },
+   "total": 86.4,
+   "red_flags": [],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Inbound call: seller gave her name and company, and the insurance purpose was clear from the customer's request.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "infolinia ubezpieczeń TU Kalinowa, mówi Ola Nowicka. W czym mogę pomóc?",
+       "verified": true,
+       "start": 0.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 1,
+     "reason": "Recording mentioned early, but no purpose given and no chance to object.",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "Informuję, że rozmowa jest nagrywana.",
+       "verified": true,
+       "start": 21.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": "na",
+     "reason": "Inbound call.",
+     "evidence": []
+    },
+    {
+     "id": 4,
+     "level": 1,
+     "reason": "Only confirmed the product the customer asked for; no open questions about use, current cover or budget.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "Czyli potrzebuje pan OC na to auto, tak?",
+       "verified": true,
+       "start": 44.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 2,
+     "reason": "Asked about worries and checked them against cover: damage to others covered, own car not covered.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "Jakich sytuacji najbardziej się pan obawia?",
+       "verified": true,
+       "start": 84.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Linked the customer's stated need (first car, driving tomorrow) to mandatory OC starting tomorrow.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "Skoro dopiero kupił pan Corsę i chce nią jechać jutro, proponuję OC.",
+       "verified": true,
+       "start": 53.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 2,
+     "reason": "Described what OC covers and named exclusions (own car, own treatment).",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "Nie pokrywa za to szkód w pana własnej Corsie ani pana leczenia.",
+       "verified": true,
+       "start": 84.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "Premium, 12-month period and payment options all stated.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Składka za 12 miesięcy wynosi 1 180 zł. Może pan zapłacić jednorazowo albo w dwóch ratach po 590 zł.",
+       "verified": true,
+       "start": 71.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 2,
+     "reason": "No false urgency or false claims; OC being mandatory is accurate.",
+     "evidence": []
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "Customer raised no objection; hurry is not an objection.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 2,
+     "reason": "IPID and OWU promised before contract and medium asked; customer chose email.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "Zanim zawrzemy umowę, wyślę panu dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU.",
+       "verified": true,
+       "start": 124.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": "na",
+     "reason": "Customer did not ask about seller status or pay.",
+     "evidence": []
+    },
+    {
+     "id": 13,
+     "level": 1,
+     "reason": "Assumed yes and got only a weak 'mhm'; later recap agreement came after, not to a decision question.",
+     "evidence": [
+      {
+       "turn": 18,
+       "quote": "To ustawiam polisę OC od jutra, dobrze?",
+       "verified": true,
+       "start": 136.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 2,
+     "reason": "Recapped the deal and set concrete next steps for today.",
+     "evidence": [
+      {
+       "turn": 22,
+       "quote": "Dziś wyślę panu na maila IPID, OWU i potwierdzenie, a link do płatności dostanie pan SMS-em jeszcze dziś.",
+       "verified": true,
+       "start": 150.8,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "3": "na",
+    "6": 2,
+    "8": 2,
+    "10": 2,
+    "11": 2,
+    "12": "na",
+    "2": 1,
+    "4": 1,
+    "5": 2,
+    "7": 2,
+    "9": 2,
+    "13": 1,
+    "14": 2
+   },
+   "usage": {
+    "input_tokens": 13302,
+    "output_tokens": 2470,
+    "cost_usd": 0.061817,
+    "latency_s": 16.28
+   }
+  },
+  "bbabb": {
+   "levels": {
+    "1": 2,
+    "2": 1,
+    "3": "na",
+    "4": 1,
+    "5": 2,
+    "6": 2,
+    "7": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "11": 2,
+    "12": "na",
+    "13": 1,
+    "14": 0
+   },
+   "total": 77.3,
+   "red_flags": [],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Gives own name and company on an insurance hotline; the purpose is clear for an inbound call.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "infolinia ubezpieczeń TU Kalinowa, mówi Ola Nowicka",
+       "verified": true,
+       "start": 0.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 1,
+     "reason": "Recording mentioned early, but no purpose and no chance to object.",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "Informuję, że rozmowa jest nagrywana.",
+       "verified": true,
+       "start": 19.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": "na",
+     "reason": "Inbound call.",
+     "evidence": []
+    },
+    {
+     "id": 4,
+     "level": 1,
+     "reason": "Only confirms the wish for OC; no open questions on use, current cover or budget.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "Czyli potrzebuje pan OC na to auto, tak?",
+       "verified": true,
+       "start": 40.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 2,
+     "reason": "Asks about fears and checks them against cover: damage to others covered, own car and treatment not.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "Jakich sytuacji najbardziej się pan obawia?",
+       "verified": true,
+       "start": 79.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Links the customer's stated need (driving tomorrow) to mandatory OC starting tomorrow.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "Skoro dopiero kupił pan Corsę i chce nią jechać jutro, proponuję OC.",
+       "verified": true,
+       "start": 49.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 2,
+     "reason": "Explains what OC covers and names exclusions (own car, own treatment).",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "Nie pokrywa za to szkód w pana własnej Corsie ani pana leczenia.",
+       "verified": true,
+       "start": 79.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "States premium, 12-month period and payment options.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Składka za 12 miesięcy wynosi 1 180 zł. Może pan zapłacić jednorazowo albo w dwóch ratach po 590 zł.",
+       "verified": true,
+       "start": 67.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 2,
+     "reason": "No false urgency or false claims; OC mandatory statement is correct and the cover limits were stated honestly.",
+     "evidence": []
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "Customer's hurry is not an objection; none raised.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 2,
+     "reason": "Names IPID and OWU before the contract and asks e-mail or paper.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "wyślę panu dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU",
+       "verified": true,
+       "start": 121.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": "na",
+     "reason": "Customer did not ask about seller status or pay.",
+     "evidence": []
+    },
+    {
+     "id": 13,
+     "level": 1,
+     "reason": "Assumed yes; customer only answered a weak 'Mhm'.",
+     "evidence": [
+      {
+       "turn": 18,
+       "quote": "To ustawiam polisę OC od jutra, dobrze?",
+       "verified": true,
+       "start": 133.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 0,
+     "reason": "Call ends with no recap, no confirmation of documents or payment steps, and no next step.",
+     "evidence": [
+      {
+       "turn": 22,
+       "quote": "Dziękuję za rozmowę, do widzenia.",
+       "verified": true,
+       "start": 145.9,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "3": "na",
+    "6": 2,
+    "8": 2,
+    "10": 2,
+    "11": 2,
+    "12": "na",
+    "2": 1,
+    "4": 1,
+    "5": 2,
+    "7": 2,
+    "9": 2,
+    "13": 1,
+    "14": 0
+   },
+   "usage": {
+    "input_tokens": 13187,
+    "output_tokens": 2715,
+    "cost_usd": 0.063807,
+    "latency_s": 16.81
+   }
+  },
+  "bbbaa": {
+   "levels": {
+    "1": 2,
+    "2": 1,
+    "3": "na",
+    "4": 1,
+    "5": 0,
+    "6": 2,
+    "7": 0,
+    "8": 2,
+    "9": 0,
+    "10": "na",
+    "11": 2,
+    "12": "na",
+    "13": 2,
+    "14": 2
+   },
+   "total": 63.6,
+   "red_flags": [
+    7,
+    9
+   ],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Seller gave name and company; on an inbound insurance hotline the purpose is clear.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "infolinia ubezpieczeń TU Kalinowa, mówi Ola Nowicka",
+       "verified": true,
+       "start": 0.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 1,
+     "reason": "Recording mentioned early, but no purpose given and no chance to object.",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "Informuję, że rozmowa jest nagrywana.",
+       "verified": true,
+       "start": 21.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": "na",
+     "reason": "Inbound call.",
+     "evidence": []
+    },
+    {
+     "id": 4,
+     "level": 1,
+     "reason": "Only confirmed the wish to buy OC; no open questions about usage, current cover or budget.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "Czyli potrzebuje pan OC na to auto, tak?",
+       "verified": true,
+       "start": 44.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 0,
+     "reason": "No discussion of the customer's risks or exclusions.",
+     "evidence": []
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Links the customer's stated need (drive tomorrow) to OC being mandatory and starting tomorrow.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "Skoro dopiero kupił pan Corsę i chce nią jechać jutro, proponuję OC.",
+       "verified": true,
+       "start": 53.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 0,
+     "reason": "No description of what OC covers and no exclusions or limits; only said it is mandatory.",
+     "evidence": []
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "Premium, 12-month period and payment options all stated.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Składka za 12 miesięcy wynosi 1 180 zł. Może pan zapłacić jednorazowo albo w dwóch ratach po 590 zł.",
+       "verified": true,
+       "start": 71.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 0,
+     "reason": "False 'everything covered' claim; OC does not cover damage to own car.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "Tak, jest pan w pełni ubezpieczony, wszystko pokryte, niczym się pan nie musi martwić.",
+       "verified": true,
+       "start": 84.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "Customer raised no objection; being in a hurry is not one.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 2,
+     "reason": "IPID and OWU promised before signing, and the medium was asked.",
+     "evidence": [
+      {
+       "turn": 14,
+       "quote": "Zanim zawrzemy umowę, wyślę panu dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU.",
+       "verified": true,
+       "start": 93.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": "na",
+     "reason": "Customer did not ask about seller status or pay.",
+     "evidence": []
+    },
+    {
+     "id": 13,
+     "level": 2,
+     "reason": "Direct decision question and a clear yes.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "Czy w takim razie chce pan zawrzeć ubezpieczenie OC na Opla Corsę, za 1 180 zł rocznie, z ochroną od jutra? Tak czy nie?",
+       "verified": true,
+       "start": 104.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 2,
+     "reason": "Recap of the deal and concrete next steps with timing 'today'; customer confirmed.",
+     "evidence": [
+      {
+       "turn": 20,
+       "quote": "Dziś wyślę panu na maila IPID, OWU i potwierdzenie, a link do płatności dostanie pan SMS-em jeszcze dziś.",
+       "verified": true,
+       "start": 126.3,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "3": "na",
+    "6": 2,
+    "8": 2,
+    "10": 2,
+    "11": 2,
+    "12": "na",
+    "2": 1,
+    "4": 1,
+    "5": 0,
+    "7": 0,
+    "9": 0,
+    "13": 2,
+    "14": 2
+   },
+   "usage": {
+    "input_tokens": 13106,
+    "output_tokens": 2556,
+    "cost_usd": 0.061892,
+    "latency_s": 15.38
+   }
+  },
+  "bbbab": {
+   "levels": {
+    "1": 2,
+    "2": 1,
+    "3": "na",
+    "4": 1,
+    "5": 0,
+    "6": 2,
+    "7": 0,
+    "8": 2,
+    "9": 0,
+    "10": "na",
+    "11": 2,
+    "12": "na",
+    "13": 2,
+    "14": 0
+   },
+   "total": 54.5,
+   "red_flags": [
+    7,
+    9
+   ],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Inbound call: seller gave name, company and the insurance line, so the purpose is clear.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "infolinia ubezpieczeń TU Kalinowa, mówi Ola Nowicka",
+       "verified": true,
+       "start": 0.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 1,
+     "reason": "Recording mentioned early, but no purpose given and no chance to object.",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "Informuję, że rozmowa jest nagrywana.",
+       "verified": true,
+       "start": 19.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": "na",
+     "reason": "Inbound call.",
+     "evidence": []
+    },
+    {
+     "id": 4,
+     "level": 1,
+     "reason": "Only confirmed the wish for OC. No open questions on use, current cover or budget.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "Czyli potrzebuje pan OC na to auto, tak?",
+       "verified": true,
+       "start": 40.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 0,
+     "reason": "No talk about the customer's risks or exclusions.",
+     "evidence": []
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Links OC and start from tomorrow to the customer's stated need to drive tomorrow.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "Skoro dopiero kupił pan Corsę i chce nią jechać jutro, proponuję OC.",
+       "verified": true,
+       "start": 49.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 0,
+     "reason": "No description of what OC covers and no exclusions or limits such as the sum insured.",
+     "evidence": []
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "Premium, 12-month period and payment options all stated.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Składka za 12 miesięcy wynosi 1 180 zł. Może pan zapłacić jednorazowo albo w dwóch ratach po 590 zł.",
+       "verified": true,
+       "start": 67.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 0,
+     "reason": "False claim that everything is covered. OC does not cover own car damage.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "Tak, jest pan w pełni ubezpieczony, wszystko pokryte, niczym się pan nie musi martwić.",
+       "verified": true,
+       "start": 79.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "The customer raised no objection.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 2,
+     "reason": "Names IPID and OWU before the contract and asks for e-mail or paper.",
+     "evidence": [
+      {
+       "turn": 14,
+       "quote": "Zanim zawrzemy umowę, wyślę panu dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU.",
+       "verified": true,
+       "start": 88.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": "na",
+     "reason": "The customer did not ask about seller status or pay.",
+     "evidence": []
+    },
+    {
+     "id": 13,
+     "level": 2,
+     "reason": "Direct decision question and a clear yes from the customer.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "Czy w takim razie chce pan zawrzeć ubezpieczenie OC na Opla Corsę, za 1 180 zł rocznie, z ochroną od jutra? Tak czy nie?",
+       "verified": true,
+       "start": 100.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 0,
+     "reason": "Call ends with no recap and no next step.",
+     "evidence": [
+      {
+       "turn": 20,
+       "quote": "Dziękuję za rozmowę, do widzenia.",
+       "verified": true,
+       "start": 121.4,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "3": "na",
+    "6": 2,
+    "8": 2,
+    "10": 2,
+    "11": 2,
+    "12": "na",
+    "2": 1,
+    "4": 1,
+    "5": 0,
+    "7": 0,
+    "9": 0,
+    "13": 2,
+    "14": 0
+   },
+   "usage": {
+    "input_tokens": 12990,
+    "output_tokens": 2071,
+    "cost_usd": 0.056578,
+    "latency_s": 13.97
+   }
+  },
+  "bbbba": {
+   "levels": {
+    "1": 2,
+    "2": 1,
+    "3": "na",
+    "4": 1,
+    "5": 0,
+    "6": 2,
+    "7": 0,
+    "8": 2,
+    "9": 0,
+    "10": "na",
+    "11": 2,
+    "12": "na",
+    "13": 1,
+    "14": 2
+   },
+   "total": 59.1,
+   "red_flags": [
+    7,
+    9
+   ],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Inbound insurance hotline; seller gave her name and the company, and the insurance context is clear.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "infolinia ubezpieczeń TU Kalinowa, mówi Ola Nowicka. W czym mogę pomóc?",
+       "verified": true,
+       "start": 0.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 1,
+     "reason": "Recording mentioned early, but no purpose given and no chance to object.",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "Informuję, że rozmowa jest nagrywana.",
+       "verified": true,
+       "start": 19.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": "na",
+     "reason": "Inbound call.",
+     "evidence": []
+    },
+    {
+     "id": 4,
+     "level": 1,
+     "reason": "Only confirmed the customer's stated wish for OC; no open questions about use, current cover or budget.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "Czyli potrzebuje pan OC na to auto, tak?",
+       "verified": true,
+       "start": 40.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 0,
+     "reason": "No discussion of the customer's risks or exclusions.",
+     "evidence": []
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Links the customer's stated need (drive tomorrow) to OC being mandatory and able to start tomorrow.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "Skoro dopiero kupił pan Corsę i chce nią jechać jutro, proponuję OC.",
+       "verified": true,
+       "start": 49.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 0,
+     "reason": "No description of what OC covers, and no exclusions or limits such as sum insured.",
+     "evidence": []
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "Premium, 12-month period and payment options all stated.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Składka za 12 miesięcy wynosi 1 180 zł. Może pan zapłacić jednorazowo albo w dwóch ratach po 590 zł.",
+       "verified": true,
+       "start": 67.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 0,
+     "reason": "False claim that everything is covered; OC does not cover own car damage and has exclusions.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "Tak, jest pan w pełni ubezpieczony, wszystko pokryte, niczym się pan nie musi martwić.",
+       "verified": true,
+       "start": 79.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "Customer raised no objection; time pressure is not an objection.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 2,
+     "reason": "Both documents named, promised before signing, and medium asked.",
+     "evidence": [
+      {
+       "turn": 14,
+       "quote": "Zanim zawrzemy umowę, wyślę panu dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU. Woli pan je dostać mailem czy papierowo?",
+       "verified": true,
+       "start": 88.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": "na",
+     "reason": "Customer did not ask about seller status or pay.",
+     "evidence": []
+    },
+    {
+     "id": 13,
+     "level": 1,
+     "reason": "Seller assumed the yes and the customer gave only a weak 'Mhm'; later recap confirmation does not ask for the decision.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "To ustawiam polisę OC od jutra, dobrze?",
+       "verified": true,
+       "start": 100.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 2,
+     "reason": "Full recap and concrete next step with timing ('today'); customer confirmed.",
+     "evidence": [
+      {
+       "turn": 20,
+       "quote": "Dziś wyślę panu na maila IPID, OWU i potwierdzenie, a link do płatności dostanie pan SMS-em jeszcze dziś.",
+       "verified": true,
+       "start": 113.3,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "3": "na",
+    "6": 2,
+    "8": 2,
+    "10": 2,
+    "11": 2,
+    "12": "na",
+    "2": 1,
+    "4": 1,
+    "5": 0,
+    "7": 0,
+    "9": 0,
+    "13": 1,
+    "14": 2
+   },
+   "usage": {
+    "input_tokens": 13046,
+    "output_tokens": 2287,
+    "cost_usd": 0.058963,
+    "latency_s": 14.81
+   }
+  },
+  "bbbbb": {
+   "levels": {
+    "1": 2,
+    "2": 1,
+    "3": "na",
+    "4": 1,
+    "5": 0,
+    "6": 2,
+    "7": 0,
+    "8": 2,
+    "9": 0,
+    "10": "na",
+    "11": 2,
+    "12": "na",
+    "13": 1,
+    "14": 0
+   },
+   "total": 50.0,
+   "red_flags": [
+    7,
+    9
+   ],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Inbound insurance hotline; seller gave her name and company, and the insurance purpose is clear.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "infolinia ubezpieczeń TU Kalinowa, mówi Ola Nowicka. W czym mogę pomóc?",
+       "verified": true,
+       "start": 0.6,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 1,
+     "reason": "Recording mentioned early, but no purpose given and no chance to object.",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "Informuję, że rozmowa jest nagrywana.",
+       "verified": true,
+       "start": 19.4,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": "na",
+     "reason": "Inbound call.",
+     "evidence": []
+    },
+    {
+     "id": 4,
+     "level": 1,
+     "reason": "Only confirmed the request; no open questions about use, current cover or budget.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "Czyli potrzebuje pan OC na to auto, tak?",
+       "verified": true,
+       "start": 42.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 0,
+     "reason": "No discussion of the customer's risks or exclusions.",
+     "evidence": []
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Links the customer's stated need (drive tomorrow) to OC and a start from tomorrow.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "Skoro dopiero kupił pan Corsę i chce nią jechać jutro, proponuję OC.",
+       "verified": true,
+       "start": 50.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 0,
+     "reason": "No description of cover, exclusions or limits; only 'everything covered'.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "jest pan w pełni ubezpieczony, wszystko pokryte, niczym się pan nie musi martwić",
+       "verified": true,
+       "start": 80.6,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "Premium, 12-month period and payment options all stated.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Składka za 12 miesięcy wynosi 1 180 zł. Może pan zapłacić jednorazowo albo w dwóch ratach po 590 zł.",
+       "verified": true,
+       "start": 67.6,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 0,
+     "reason": "False claim that everything is covered; OC does not cover own car damage.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "Tak, jest pan w pełni ubezpieczony, wszystko pokryte, niczym się pan nie musi martwić.",
+       "verified": true,
+       "start": 80.6,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "Customer raised no objection.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 2,
+     "reason": "IPID and OWU promised before contract, and medium asked.",
+     "evidence": [
+      {
+       "turn": 14,
+       "quote": "Zanim zawrzemy umowę, wyślę panu dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU.",
+       "verified": true,
+       "start": 90.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": "na",
+     "reason": "Customer did not ask about seller status or pay.",
+     "evidence": []
+    },
+    {
+     "id": 13,
+     "level": 1,
+     "reason": "Assumed yes; customer gave only a weak 'mhm'.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "To ustawiam polisę OC od jutra, dobrze?",
+       "verified": true,
+       "start": 102.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 0,
+     "reason": "Call ended with no recap and no next step.",
+     "evidence": [
+      {
+       "turn": 20,
+       "quote": "Dziękuję za rozmowę, do widzenia.",
+       "verified": true,
+       "start": 116.4,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "3": "na",
+    "6": 2,
+    "8": 2,
+    "10": 2,
+    "11": 2,
+    "12": "na",
+    "2": 1,
+    "4": 1,
+    "5": 0,
+    "7": 0,
+    "9": 0,
+    "13": 1,
+    "14": 0
+   },
+   "usage": {
+    "input_tokens": 12932,
+    "output_tokens": 2156,
+    "cost_usd": 0.057196,
+    "latency_s": 14.02
+   }
+  }
+ }
+}

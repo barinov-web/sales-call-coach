@@ -1,0 +1,166 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "infolinia ubezpieczeń TU Kalinowa, mówi Ola Nowicka. W czym mogę pomóc?"
+     }
+    ],
+    "reason": "Inbound hotline: gives name and company; the purpose (insurance) is clear from context and the customer states the need."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy ma pan coś przeciwko?"
+     }
+    ],
+    "reason": "Recording, purpose and chance to object, all near the start."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call."
+   },
+   {
+    "id": 4,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Czyli potrzebuje pan OC na to auto, tak?"
+     }
+    ],
+    "reason": "Only confirmed the customer's stated wish; no open questions about use, current cover or budget before offering price."
+   },
+   {
+    "id": 5,
+    "level": "0",
+    "evidence": [],
+    "reason": "No discussion of the customer's risks or exclusions."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "Jest obowiązkowe, bez niego nie może pan wyjechać autem na drogę"
+     }
+    ],
+    "reason": "Links OC to the customer's need to drive tomorrow, but only generically; no needs were actually explored."
+   },
+   {
+    "id": 7,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "jest pan w pełni ubezpieczony, wszystko pokryte, niczym się pan nie musi martwić"
+     }
+    ],
+    "reason": "No real description of coverage, no exclusions or limits (sum insured); only a blanket claim."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "Składka za 12 miesięcy wynosi 1 180 zł. Może pan zapłacić jednorazowo albo w dwóch ratach po 590 zł."
+     }
+    ],
+    "reason": "Premium, 12-month period and payment options stated."
+   },
+   {
+    "id": 9,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Tak, jest pan w pełni ubezpieczony, wszystko pokryte, niczym się pan nie musi martwić."
+     }
+    ],
+    "reason": "False 'everything covered' claim; OC does not cover own car damage and has exclusions."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer raised no objection."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Zanim zawrzemy umowę, wyślę panu dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU. Woli pan je dostać mailem czy papierowo?"
+     }
+    ],
+    "reason": "Both documents named, promised before contract, medium asked."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "To ustawiam polisę OC od jutra, dobrze?"
+     },
+     {
+      "turn": 17,
+      "quote": "Mhm."
+     }
+    ],
+    "reason": "Assumed yes and customer gave only a weak 'mhm'; final recap confirmation came later but the decision itself was weak."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Dziś wyślę panu na maila IPID, OWU i potwierdzenie, a link do płatności dostanie pan SMS-em jeszcze dziś."
+     }
+    ],
+    "reason": "Recaps the outcome and sets next steps with 'today' timing; customer confirms."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "oc",
+   "outcome": "sold",
+   "premium_pln": 1180,
+   "policy_start": "2026-11-28",
+   "callback_at": null,
+   "document_channel": "email",
+   "next_step": "Seller emails IPID, OWU and confirmation today and sends the payment link by SMS today."
+  },
+  "summary": "Inbound OC sale for a first car. Recording and documents handled well, but no needs analysis and a false 'everything covered' claim; weak yes at decision."
+ },
+ "usage": {
+  "input_tokens": 13095,
+  "output_tokens": 1518,
+  "cost_usd": 0.0514685,
+  "latency_s": 9.646060708968434,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

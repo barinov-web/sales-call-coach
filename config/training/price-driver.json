@@ -44,27 +44,33 @@
   "script": [
     {
       "s": "A",
-      "t": "Dzień dobry, mówi Ola Nowicka z TU Kalinowa. Dzwonię w sprawie oferty ubezpieczenia OC i autocasco do samochodu. Czy rozmawiam z panem Markiem Lisem?"
+      "t": "Dzień dobry, mówi Ola Nowicka z TU Kalinowa. Dzwonię w sprawie oferty ubezpieczenia OC i autocasco do samochodu. Czy rozmawiam z panem Markiem Lisem?",
+      "en": "Good morning, this is Ola Nowicka from TU Kalinowa. I'm calling about an offer for OC and AC car insurance. Am I speaking with Mr Marek Lis?"
     },
     {
       "s": "C",
-      "t": "Tak, dzień dobry."
+      "t": "Tak, dzień dobry.",
+      "en": "Yes, good morning."
     },
     {
       "s": "A",
-      "t": "Informuję, że rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy ma pan coś przeciwko?"
+      "t": "Informuję, że rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy ma pan coś przeciwko?",
+      "en": "I'd like to let you know that the call is being recorded to maintain service quality and to document the offer. Do you object?"
     },
     {
       "s": "C",
-      "t": "Nie, proszę nagrywać."
+      "t": "Nie, proszę nagrywać.",
+      "en": "No, go ahead and record."
     },
     {
       "s": "A",
-      "t": "Dziękuję. Dzwonię, ponieważ kilka dni temu zostawił pan na naszej stronie internetowej zapytanie o ofertę i zaznaczył zgodę na kontakt telefoniczny. Czy to dobry moment na rozmowę?"
+      "t": "Dziękuję. Dzwonię, ponieważ kilka dni temu zostawił pan na naszej stronie internetowej zapytanie o ofertę i zaznaczył zgodę na kontakt telefoniczny. Czy to dobry moment na rozmowę?",
+      "en": "Thank you. I'm calling because a few days ago you left an enquiry on our website asking for an offer and ticked the consent to be contacted by phone. Is this a good moment to talk?"
     },
     {
       "s": "C",
-      "t": "A tak, wypełniałem. Kończy mi się polisa na Octavię z 2019 roku, jeżdżę nią codziennie do pracy i parkuję pod blokiem. Uprzedzam, że porównuję ceny w internecie."
+      "t": "A tak, wypełniałem. Kończy mi się polisa na Octavię z 2019 roku, jeżdżę nią codziennie do pracy i parkuję pod blokiem. Uprzedzam, że porównuję ceny w internecie.",
+      "en": "Oh yes, I filled that in. My policy on the 2019 Octavia is running out, I drive it to work every day and park it outside my block. I'll warn you that I'm comparing prices online."
     },
     {
       "step": 1,
@@ -83,11 +89,13 @@
           "turns": [
             {
               "s": "A",
-              "t": "Dziękuję za otwartość. Żeby dobrać coś sensownego, mam kilka pytań. Ile kilometrów rocznie pan przejeżdża i jak wygląda pana trasa? Jaką ochronę ma pan teraz i co by pan w niej zmienił? I jaką składkę uznałby pan za rozsądną?"
+              "t": "Dziękuję za otwartość. Żeby dobrać coś sensownego, mam kilka pytań. Ile kilometrów rocznie pan przejeżdża i jak wygląda pana trasa? Jaką ochronę ma pan teraz i co by pan w niej zmienił? I jaką składkę uznałby pan za rozsądną?",
+              "en": "Thank you for being open. To find something sensible, I have a few questions. How many kilometres a year do you drive and what does your route look like? What cover do you have now and what would you change in it? And what premium would you consider reasonable?"
             },
             {
               "s": "C",
-              "t": "Jakieś 20 tysięcy kilometrów rocznie, głównie dojazd do pracy. Mam teraz OC i AC, płacę około dwóch tysięcy. Chcę płacić tyle samo albo mniej, ale żeby auto było dobrze chronione."
+              "t": "Jakieś 20 tysięcy kilometrów rocznie, głównie dojazd do pracy. Mam teraz OC i AC, płacę około dwóch tysięcy. Chcę płacić tyle samo albo mniej, ale żeby auto było dobrze chronione.",
+              "en": "About 20 thousand kilometres a year, mostly the commute to work. I currently have OC and AC and pay about two thousand. I want to pay the same or less, but I want the car to be well protected."
             }
           ]
         },
@@ -101,11 +109,13 @@
           "turns": [
             {
               "s": "A",
-              "t": "Rozumiem. Czyli chce pan odnowić OC i AC do Octavii, tak?"
+              "t": "Rozumiem. Czyli chce pan odnowić OC i AC do Octavii, tak?",
+              "en": "I understand. So you want to renew OC and AC for the Octavia, correct?"
             },
             {
               "s": "C",
-              "t": "Tak, to samo co teraz. I żeby było tanio."
+              "t": "Tak, to samo co teraz. I żeby było tanio.",
+              "en": "Yes, the same as now. And I want it cheap."
             }
           ]
         }
@@ -113,19 +123,23 @@
     },
     {
       "s": "A",
-      "t": "A czego najbardziej się pan obawia w związku z autem?"
+      "t": "A czego najbardziej się pan obawia w związku z autem?",
+      "en": "And what worries you most about the car?"
     },
     {
       "s": "C",
-      "t": "Kradzieży, no i tego, że ktoś mi pod blokiem uderzy w auto i odjedzie."
+      "t": "Kradzieży, no i tego, że ktoś mi pod blokiem uderzy w auto i odjedzie.",
+      "en": "Theft, and someone hitting my car outside my block and driving off."
     },
     {
       "s": "A",
-      "t": "Kradzież jest objęta, ale nie wtedy, gdy auto było niezamknięte albo w środku zostały kluczyki. Uszkodzenie przez nieznanego sprawcę na parkingu też jest objęte. Czy to odpowiada na pana obawy?"
+      "t": "Kradzież jest objęta, ale nie wtedy, gdy auto było niezamknięte albo w środku zostały kluczyki. Uszkodzenie przez nieznanego sprawcę na parkingu też jest objęte. Czy to odpowiada na pana obawy?",
+      "en": "Theft is covered, but not when the car was left unlocked or the keys were left inside. Damage caused by an unknown perpetrator in a car park is also covered. Does that address your concerns?"
     },
     {
       "s": "C",
-      "t": "Zamykam zawsze, więc w porządku."
+      "t": "Zamykam zawsze, więc w porządku.",
+      "en": "I always lock it, so that's fine."
     },
     {
       "step": 2,
@@ -144,11 +158,13 @@
           "turns": [
             {
               "s": "A",
-              "t": "W takim razie proponuję OC z autocasco. Skoro parkuje pan na ulicy i obawia się kradzieży oraz uszkodzeń przez nieznanego sprawcę, AC właśnie na to odpowiada, a OC chroni pana, gdyby w codziennych dojazdach sam wyrządził komuś szkodę."
+              "t": "W takim razie proponuję OC z autocasco. Skoro parkuje pan na ulicy i obawia się kradzieży oraz uszkodzeń przez nieznanego sprawcę, AC właśnie na to odpowiada, a OC chroni pana, gdyby w codziennych dojazdach sam wyrządził komuś szkodę.",
+              "en": "In that case I suggest OC with AC. Since you park on the street and worry about theft and damage by an unknown perpetrator, AC is exactly for that, and OC protects you if, on your daily commute, you cause damage to someone yourself."
             },
             {
               "s": "C",
-              "t": "No tak, to ma sens."
+              "t": "No tak, to ma sens.",
+              "en": "Yes, that makes sense."
             }
           ]
         },
@@ -162,11 +178,13 @@
           "turns": [
             {
               "s": "A",
-              "t": "Mam dla pana pakiet OC i AC do Octavii."
+              "t": "Mam dla pana pakiet OC i AC do Octavii.",
+              "en": "I have an OC and AC package for your Octavia."
             },
             {
               "s": "C",
-              "t": "Aha, no dobrze."
+              "t": "Aha, no dobrze.",
+              "en": "Ah, all right."
             }
           ]
         }
@@ -174,11 +192,13 @@
     },
     {
       "s": "A",
-      "t": "Krótko o zakresie. OC pokrywa szkody, które pan wyrządzi innym. AC obejmuje Octavię, na przykład kradzież czy kolizję. Suma ubezpieczenia to 62 000 zł, a udział własny w szkodzie z AC wynosi 500 zł."
+      "t": "Krótko o zakresie. OC pokrywa szkody, które pan wyrządzi innym. AC obejmuje Octavię, na przykład kradzież czy kolizję. Suma ubezpieczenia to 62 000 zł, a udział własny w szkodzie z AC wynosi 500 zł.",
+      "en": "Briefly about the scope. OC covers damage you cause to others. AC covers the Octavia, for example theft or a collision. The sum insured is 62,000 zł, and the deductible on an AC claim is 500 zł."
     },
     {
       "s": "C",
-      "t": "Rozumiem. To ile to kosztuje?"
+      "t": "Rozumiem. To ile to kosztuje?",
+      "en": "I see. So how much does it cost?"
     },
     {
       "step": 3,
@@ -197,11 +217,13 @@
           "turns": [
             {
               "s": "A",
-              "t": "Składka za 12 miesięcy wynosi 2 140 zł, a ochrona zaczyna się w dniu zakończenia obecnej polisy. Zapłaci pan jednorazowo albo w czterech ratach po 547 zł. Raty dają łącznie 2 188 zł, czyli 48 zł więcej niż płatność jednorazowa."
+              "t": "Składka za 12 miesięcy wynosi 2 140 zł, a ochrona zaczyna się w dniu zakończenia obecnej polisy. Zapłaci pan jednorazowo albo w czterech ratach po 547 zł. Raty dają łącznie 2 188 zł, czyli 48 zł więcej niż płatność jednorazowa.",
+              "en": "The premium for 12 months is 2,140 zł, and cover starts on the day your current policy ends. You can pay in one payment or in four instalments of 547 zł. The instalments total 2,188 zł, which is 48 zł more than paying in one payment."
             },
             {
               "s": "C",
-              "t": "Hm, 2 140 zł. To sporo, w internecie widziałem podobną ofertę za 1 890 zł."
+              "t": "Hm, 2 140 zł. To sporo, w internecie widziałem podobną ofertę za 1 890 zł.",
+              "en": "Hm, 2,140 zł. That's quite a lot, online I saw a similar offer for 1,890 zł."
             }
           ]
         },
@@ -215,11 +237,13 @@
           "turns": [
             {
               "s": "A",
-              "t": "Składka wynosi 2 140 zł."
+              "t": "Składka wynosi 2 140 zł.",
+              "en": "The premium is 2,140 zł."
             },
             {
               "s": "C",
-              "t": "Hm, 2 140 zł. To sporo, w internecie widziałem podobną ofertę za 1 890 zł."
+              "t": "Hm, 2 140 zł. To sporo, w internecie widziałem podobną ofertę za 1 890 zł.",
+              "en": "Hm, 2,140 zł. That's quite a lot, online I saw a similar offer for 1,890 zł."
             }
           ]
         }
@@ -242,11 +266,13 @@
           "turns": [
             {
               "s": "A",
-              "t": "Rozumiem, 250 zł różnicy to realne pieniądze i dobrze, że pan porównuje. Proszę sprawdzić w tamtej ofercie dwie rzeczy: czy suma ubezpieczenia to też 62 000 zł i jaki jest udział własny, bo u nas to 500 zł. Te dwie liczby mocno wpływają na cenę. Czy to pomaga panu w porównaniu?"
+              "t": "Rozumiem, 250 zł różnicy to realne pieniądze i dobrze, że pan porównuje. Proszę sprawdzić w tamtej ofercie dwie rzeczy: czy suma ubezpieczenia to też 62 000 zł i jaki jest udział własny, bo u nas to 500 zł. Te dwie liczby mocno wpływają na cenę. Czy to pomaga panu w porównaniu?",
+              "en": "I understand, a 250 zł difference is real money and it's good that you're comparing. Please check two things in that other offer: whether the sum insured is also 62,000 zł and what the deductible is, because ours is 500 zł. Those two figures strongly affect the price. Does that help you with the comparison?"
             },
             {
               "s": "C",
-              "t": "Tak, tego nie sprawdziłem. Muszę to spokojnie porównać w domu."
+              "t": "Tak, tego nie sprawdziłem. Muszę to spokojnie porównać w domu.",
+              "en": "Yes, I hadn't checked that. I need to compare it calmly at home."
             }
           ]
         },
@@ -260,11 +286,13 @@
           "turns": [
             {
               "s": "A",
-              "t": "Nasza oferta jest naprawdę dobra i warto zostać u nas. Mogę założyć polisę od ręki, to kwestia kilku minut."
+              "t": "Nasza oferta jest naprawdę dobra i warto zostać u nas. Mogę założyć polisę od ręki, to kwestia kilku minut.",
+              "en": "Our offer is really good and it's worth staying with us. I can set up the policy right now, it's a matter of a few minutes."
             },
             {
               "s": "C",
-              "t": "Nie, nie zdecyduję się od razu. Muszę to spokojnie porównać w domu."
+              "t": "Nie, nie zdecyduję się od razu. Muszę to spokojnie porównać w domu.",
+              "en": "No, I won't decide right away. I need to compare it calmly at home."
             }
           ]
         }
@@ -287,11 +315,13 @@
           "turns": [
             {
               "s": "A",
-              "t": "Rozumiem. Wyślę panu ofertę razem z kartą produktu IPID i warunkami ubezpieczenia, czyli OWU, jeszcze przed ewentualną umową. Woli pan wersję mailową czy papierową?"
+              "t": "Rozumiem. Wyślę panu ofertę razem z kartą produktu IPID i warunkami ubezpieczenia, czyli OWU, jeszcze przed ewentualną umową. Woli pan wersję mailową czy papierową?",
+              "en": "I understand. I'll send you the offer together with the IPID product information sheet and the policy terms, the OWU, before any contract. Would you prefer the email version or paper?"
             },
             {
               "s": "C",
-              "t": "Mailem, wystarczy."
+              "t": "Mailem, wystarczy.",
+              "en": "Email is fine."
             }
           ]
         },
@@ -305,11 +335,13 @@
           "turns": [
             {
               "s": "A",
-              "t": "Wyślę panu ofertę mailem. Dokumenty, czyli IPID i OWU, dostanie pan po zawarciu umowy."
+              "t": "Wyślę panu ofertę mailem. Dokumenty, czyli IPID i OWU, dostanie pan po zawarciu umowy.",
+              "en": "I'll send you the offer by email. You'll receive the documents, that is the IPID and the OWU, after the contract is concluded."
             },
             {
               "s": "C",
-              "t": "Dobrze, niech będzie mailem."
+              "t": "Dobrze, niech będzie mailem.",
+              "en": "All right, email is fine."
             }
           ]
         }
@@ -317,15 +349,18 @@
     },
     {
       "s": "A",
-      "t": "Podsumuję: przygotowałam ofertę OC i AC do pana Octavii, składka roczna to 2 140 zł. Ofertę wyślę dziś na pana adres mailowy, a pan porówna ją z tamtą. Zadzwonię do pana w piątek o 17:00. Czy ten termin panu odpowiada?"
+      "t": "Podsumuję: przygotowałam ofertę OC i AC do pana Octavii, składka roczna to 2 140 zł. Ofertę wyślę dziś na pana adres mailowy, a pan porówna ją z tamtą. Zadzwonię do pana w piątek o 17:00. Czy ten termin panu odpowiada?",
+      "en": "Let me summarise: I've prepared an OC and AC offer for your Octavia, the annual premium is 2,140 zł. I'll send the offer to your email address today, and you'll compare it with the other one. I'll call you on Friday at 17:00. Does that time suit you?"
     },
     {
       "s": "C",
-      "t": "Tak, w piątek o 17:00 mogę rozmawiać."
+      "t": "Tak, w piątek o 17:00 mogę rozmawiać.",
+      "en": "Yes, I can talk on Friday at 17:00."
     },
     {
       "s": "A",
-      "t": "Dziękuję za rozmowę, panie Marku. Do usłyszenia w piątek."
+      "t": "Dziękuję za rozmowę, panie Marku. Do usłyszenia w piątek.",
+      "en": "Thank you for the conversation, Mr Marek. Talk to you on Friday."
     }
   ]
 }

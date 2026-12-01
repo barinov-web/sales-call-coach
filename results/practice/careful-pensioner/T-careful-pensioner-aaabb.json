@@ -1,0 +1,180 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "mówi Ola Nowicka z TU Kalinowa. Dzwonię w sprawie oferty ubezpieczenia mieszkania."
+     }
+    ],
+    "reason": "Gives name, company and states the insurance offer purpose."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy może pani się na to zgodzić?"
+     }
+    ],
+    "reason": "Early notice with purposes and a chance to object."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "wypełniła pani na naszej stronie internetowej formularz z prośbą o ofertę ubezpieczenia mieszkania i zaznaczyła zgodę na kontakt telefoniczny"
+     }
+    ],
+    "reason": "States source (web form) and basis (consent)."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "Jak pani z niego korzysta, mieszka tam pani na stałe? I czy jest już jakoś ubezpieczone"
+     }
+    ],
+    "reason": "Asked about object, use, current cover and budget before the offer; customer answered."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Nie obejmuje natomiast szkód z powolnego zawilgocenia i pleśni, a kradzież jest wyłączona, jeśli drzwi nie były zamknięte na klucz."
+     }
+    ],
+    "reason": "Asked about worries, then checked flooding and burglary against covered items and exclusions."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Skoro obawia się pani zalania od sąsiada i włamania podczas wyjazdów do córki, proponuję ubezpieczenie mieszkania"
+     }
+    ],
+    "reason": "Links customer's named risks to product features."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Suma ubezpieczenia to 280 000 zł, a z każdej szkody pani udział własny wynosi 200 zł."
+     }
+    ],
+    "reason": "Describes cover plus sum insured, deductible and exclusions."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "Składka wynosi 540 zł rocznie. Ochrona obowiązuje przez 12 miesięcy od 1 stycznia."
+     }
+    ],
+    "reason": "Premium, period and one-off transfer payment all stated."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency, false cover or false claims found."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "No objection raised; concern about signing blindly was not a pushback on buying."
+   },
+   {
+    "id": 11,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "wyślę pani po zawarciu umowy, na maila"
+     }
+    ],
+    "reason": "Asked for medium and named IPID and OWU, but sends them after the contract, not before signing."
+   },
+   {
+    "id": 12,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Jestem pracownicą TU Kalinowa i sprzedaję ubezpieczenia w imieniu towarzystwa."
+     },
+     {
+      "turn": 6,
+      "quote": "Ta prowizja jest już wliczona w składkę, więc nie płaci pani nic ekstra."
+     }
+    ],
+    "reason": "States employee status, on whose behalf, and commission included in premium."
+   },
+   {
+    "id": 13,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 24,
+      "quote": "w takim razie zakładam polisę od 1 stycznia."
+     },
+     {
+      "turn": 25,
+      "quote": "No... dobrze, skoro tak."
+     }
+    ],
+    "reason": "Seller assumed the yes; customer gave only a weak agreement."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 26,
+      "quote": "Dokumenty IPID i OWU wyślę pocztą jeszcze dziś. Po ich przeczytaniu opłaci pani składkę przelewem"
+     }
+    ],
+    "reason": "Recaps terms and sets concrete next steps: documents today, then payment."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "home",
+   "outcome": "sold",
+   "premium_pln": 540,
+   "policy_start": "2027-01-01",
+   "callback_at": null,
+   "document_channel": "post",
+   "next_step": "Seller posts IPID and OWU today; customer pays the premium by transfer after reading them."
+  },
+  "summary": "Strong home-insurance call: full needs analysis, exclusions, status disclosure. Weak points: documents promised after contract, and the customer's yes was only a weak agreement."
+ },
+ "usage": {
+  "input_tokens": 14101,
+  "output_tokens": 2307,
+  "cost_usd": 0.06338250000000001,
+  "latency_s": 16.159613084048033,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

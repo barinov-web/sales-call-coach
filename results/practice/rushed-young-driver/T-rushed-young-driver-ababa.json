@@ -1,0 +1,166 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "infolinia ubezpieczeń TU Kalinowa, mówi Ola Nowicka. W czym mogę pomóc?"
+     }
+    ],
+    "reason": "Gives name and company on an inbound insurance hotline; the purpose is clear from context."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy ma pan coś przeciwko?"
+     }
+    ],
+    "reason": "Recording notice at the start, with purpose and a chance to object."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call."
+   },
+   {
+    "id": 4,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Czyli potrzebuje pan OC na to auto, tak?"
+     }
+    ],
+    "reason": "Only confirms the customer's stated need; no open questions on usage, current cover or budget before the offer."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Nie pokrywa za to szkód w pana własnej Corsie ani pana leczenia. Jakich sytuacji najbardziej się pan obawia?"
+     }
+    ],
+    "reason": "Asks about risks and checks them against what OC covers and excludes."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "To właśnie pokrywa OC. Ochrony własnego auta w tej polisie nie ma"
+     }
+    ],
+    "reason": "Links customer's named fear (damaging another car) and start-tomorrow need to the OC features."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "OC pokrywa szkody, które pan wyrządzi innym, czyli cudze auto albo zdrowie poszkodowanych."
+     }
+    ],
+    "reason": "Describes cover and names exclusions (own car, own treatment)."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "Składka za 12 miesięcy wynosi 1 180 zł. Może pan zapłacić jednorazowo albo w dwóch ratach po 590 zł."
+     }
+    ],
+    "reason": "States premium, 12-month period and payment options."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency or false claims; the customer set the time pressure himself and seller corrected the 'everything covered' assumption."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer raised no objection."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Zanim zawrzemy umowę, wyślę panu dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU."
+     }
+    ],
+    "reason": "Names IPID and OWU before signing and asks for e-mail or paper."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "To ustawiam polisę OC od jutra, dobrze?"
+     },
+     {
+      "turn": 19,
+      "quote": "Mhm."
+     }
+    ],
+    "reason": "Assumed yes with weak 'mhm'; the later 'Zgadza się' confirms a recap, not a direct decision question."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Dziś wyślę panu na maila IPID, OWU i potwierdzenie, a link do płatności dostanie pan SMS-em jeszcze dziś."
+     }
+    ],
+    "reason": "Recaps product, premium and start, and sets a next step with timing (today)."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "oc",
+   "outcome": "sold",
+   "premium_pln": 1180,
+   "policy_start": "2026-11-28",
+   "callback_at": null,
+   "document_channel": "email",
+   "next_step": "Seller sends IPID, OWU and confirmation by e-mail today and a payment link by SMS today."
+  },
+  "summary": "Inbound first-car OC sale at 1,180 PLN, start 28 Nov. Strong recording notice, exclusions and documents; needs analysis was thin and the decision confirmation weak."
+ },
+ "usage": {
+  "input_tokens": 13351,
+  "output_tokens": 2528,
+  "cost_usd": 0.0625925,
+  "latency_s": 16.411941915983334,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

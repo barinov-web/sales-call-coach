@@ -32,7 +32,8 @@ class Dispute:
 
 
 class ReviewDesk:
-    def __init__(self, folder: Path):
+    def __init__(self, folder: Path, clock=None):
+        self.clock = clock or _now
         self.folder = folder
         folder.mkdir(parents=True, exist_ok=True)
         self.log_path = folder / "audit_log.jsonl"
@@ -50,7 +51,7 @@ class ReviewDesk:
 
     def _log(self, actor: str, action: str, **details):
         with self.log_path.open("a", encoding="utf-8") as fh:
-            fh.write(json.dumps({"at": _now(), "actor": actor, "action": action, **details}, ensure_ascii=False) + "\n")
+            fh.write(json.dumps({"at": self.clock(), "actor": actor, "action": action, **details}, ensure_ascii=False) + "\n")
 
     def log(self) -> list[dict]:
         if not self.log_path.exists():

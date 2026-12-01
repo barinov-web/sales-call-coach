@@ -1,0 +1,166 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "infolinia ubezpieczeń TU Kalinowa, mówi Ola Nowicka"
+     }
+    ],
+    "reason": "Gives own name and company on an insurance hotline; the purpose is clear for an inbound call."
+   },
+   {
+    "id": 2,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Informuję, że rozmowa jest nagrywana."
+     }
+    ],
+    "reason": "Recording mentioned early, but no purpose and no chance to object."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call."
+   },
+   {
+    "id": 4,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Czyli potrzebuje pan OC na to auto, tak?"
+     }
+    ],
+    "reason": "Only confirms the wish for OC; no open questions on use, current cover or budget."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Jakich sytuacji najbardziej się pan obawia?"
+     },
+     {
+      "turn": 14,
+      "quote": "Ochrony własnego auta w tej polisie nie ma"
+     }
+    ],
+    "reason": "Asks about fears and checks them against cover: damage to others covered, own car and treatment not."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "Skoro dopiero kupił pan Corsę i chce nią jechać jutro, proponuję OC."
+     }
+    ],
+    "reason": "Links the customer's stated need (driving tomorrow) to mandatory OC starting tomorrow."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Nie pokrywa za to szkód w pana własnej Corsie ani pana leczenia."
+     }
+    ],
+    "reason": "Explains what OC covers and names exclusions (own car, own treatment)."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "Składka za 12 miesięcy wynosi 1 180 zł. Może pan zapłacić jednorazowo albo w dwóch ratach po 590 zł."
+     }
+    ],
+    "reason": "States premium, 12-month period and payment options."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency or false claims; OC mandatory statement is correct and the cover limits were stated honestly."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer's hurry is not an objection; none raised."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "wyślę panu dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU"
+     }
+    ],
+    "reason": "Names IPID and OWU before the contract and asks e-mail or paper."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "To ustawiam polisę OC od jutra, dobrze?"
+     }
+    ],
+    "reason": "Assumed yes; customer only answered a weak 'Mhm'."
+   },
+   {
+    "id": 14,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Dziękuję za rozmowę, do widzenia."
+     }
+    ],
+    "reason": "Call ends with no recap, no confirmation of documents or payment steps, and no next step."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "oc",
+   "outcome": "sold",
+   "premium_pln": 1180,
+   "policy_start": "2026-11-28",
+   "callback_at": null,
+   "document_channel": "email",
+   "next_step": "Set up OC policy from 28 Nov, pay one-off, and e-mail IPID and OWU to the customer."
+  },
+  "summary": "Inbound first-car buyer got OC for 1,180 PLN starting tomorrow. Good risk and exclusion talk and documents; weak needs analysis, recording notice and decision; no closing recap."
+ },
+ "usage": {
+  "input_tokens": 13187,
+  "output_tokens": 2715,
+  "cost_usd": 0.0638065,
+  "latency_s": 16.8055975419702,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

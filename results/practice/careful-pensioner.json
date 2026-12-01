@@ -1,0 +1,7174 @@
+{
+ "scenario": "careful-pensioner",
+ "model": "claude-sonnet-5-5",
+ "paths": {
+  "aaaaa": {
+   "levels": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "5": 2,
+    "6": 2,
+    "7": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "11": 2,
+    "12": 2,
+    "13": 2,
+    "14": 2
+   },
+   "total": 100.0,
+   "red_flags": [],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Gives name, company and states the insurance offer purpose.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "mówi Ola Nowicka z TU Kalinowa. Dzwonię w sprawie oferty ubezpieczenia mieszkania.",
+       "verified": true,
+       "start": 0.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 2,
+     "reason": "Recording, purpose and chance to object, early in the call.",
+     "evidence": [
+      {
+       "turn": 4,
+       "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy może pani się na to zgodzić?",
+       "verified": true,
+       "start": 30.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": 2,
+     "reason": "States the source (web form) and basis (consent).",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "wypełniła pani na naszej stronie internetowej formularz z prośbą o ofertę ubezpieczenia mieszkania i zaznaczyła zgodę na kontakt telefoniczny",
+       "verified": true,
+       "start": 13.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "level": 2,
+     "reason": "Asks about object, use, current cover and budget; customer answers all.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "Jak pani z niego korzysta, mieszka tam pani na stałe? I czy jest już jakoś ubezpieczone",
+       "verified": true,
+       "start": 74.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 2,
+     "reason": "Asks about risks and checks them against covered items and exclusions.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Czego najbardziej się pani obawia, jeśli chodzi o mieszkanie?",
+       "verified": true,
+       "start": 106.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Links named needs (flooding, burglary) to product features.",
+     "evidence": [
+      {
+       "turn": 14,
+       "quote": "Skoro obawia się pani zalania od sąsiada i włamania podczas wyjazdów do córki, proponuję ubezpieczenie mieszkania",
+       "verified": true,
+       "start": 145.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 2,
+     "reason": "Describes cover and names sum insured, deductible and exclusions.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "Suma ubezpieczenia to 280 000 zł, a z każdej szkody pani udział własny wynosi 200 zł.",
+       "verified": true,
+       "start": 168.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "States premium, period and one-off transfer payment.",
+     "evidence": [
+      {
+       "turn": 18,
+       "quote": "Składka wynosi 540 zł rocznie. Ochrona obowiązuje przez 12 miesięcy od 1 stycznia.",
+       "verified": true,
+       "start": 197.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 2,
+     "reason": "No false urgency, false cover claims or false legal claims found.",
+     "evidence": []
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "Customer raised no objection; caution about signing blindly was not a refusal.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 2,
+     "reason": "Names IPID and OWU before signing and asks for the medium.",
+     "evidence": [
+      {
+       "turn": 20,
+       "quote": "Przed zawarciem umowy dostanie pani dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU.",
+       "verified": true,
+       "start": 216.6,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": 2,
+     "reason": "Clear answer: employee, on behalf of insurer, commission included in premium.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "Jestem pracownicą TU Kalinowa i sprzedaję ubezpieczenia w imieniu towarzystwa.",
+       "verified": true,
+       "start": 53.6,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 13,
+     "level": 2,
+     "reason": "Direct decision question and clear yes.",
+     "evidence": [
+      {
+       "turn": 24,
+       "quote": "Czy w takim razie chce pani, żebym założyła ubezpieczenie mieszkania od 1 stycznia, za 540 zł rocznie?",
+       "verified": true,
+       "start": 237.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 2,
+     "reason": "Recaps the outcome and sets a concrete step with timing (today).",
+     "evidence": [
+      {
+       "turn": 26,
+       "quote": "Dokumenty IPID i OWU wyślę pocztą jeszcze dziś.",
+       "verified": true,
+       "start": 251.2,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "6": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "14": 2,
+    "12": 2,
+    "5": 2,
+    "7": 2,
+    "11": 2,
+    "13": 2
+   },
+   "usage": {
+    "input_tokens": 14198,
+    "output_tokens": 2197,
+    "cost_usd": 0.062671,
+    "latency_s": 15.03
+   }
+  },
+  "aaaab": {
+   "levels": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "5": 2,
+    "6": 2,
+    "7": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "11": 2,
+    "12": 2,
+    "13": 1,
+    "14": 2
+   },
+   "total": 96.2,
+   "red_flags": [],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Gave name, company and the insurance purpose.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "mówi Ola Nowicka z TU Kalinowa. Dzwonię w sprawie oferty ubezpieczenia mieszkania.",
+       "verified": true,
+       "start": 0.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 2,
+     "reason": "Recording, purpose and chance to object, early in the call.",
+     "evidence": [
+      {
+       "turn": 4,
+       "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy może pani się na to zgodzić?",
+       "verified": true,
+       "start": 31.4,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": 2,
+     "reason": "Named the source (web form) and the basis (phone contact consent).",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "wypełniła pani na naszej stronie internetowej formularz z prośbą o ofertę ubezpieczenia mieszkania i zaznaczyła zgodę na kontakt telefoniczny",
+       "verified": true,
+       "start": 14.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "level": 2,
+     "reason": "Asked about object, use, current cover and budget before the offer; customer answered.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "Proszę mi opowiedzieć, jakie to mieszkanie i w jakim jest budynku.",
+       "verified": true,
+       "start": 75.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 2,
+     "reason": "Asked about risks and checked them against covered and excluded cases.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Czego najbardziej się pani obawia, jeśli chodzi o mieszkanie?",
+       "verified": true,
+       "start": 109.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Linked named fears (flooding, burglary) to product features.",
+     "evidence": [
+      {
+       "turn": 14,
+       "quote": "Skoro obawia się pani zalania od sąsiada i włamania podczas wyjazdów do córki, proponuję ubezpieczenie mieszkania",
+       "verified": true,
+       "start": 144.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 2,
+     "reason": "Described cover plus sum insured, deductible and exclusions.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "Suma ubezpieczenia to 280 000 zł, a z każdej szkody pani udział własny wynosi 200 zł.",
+       "verified": true,
+       "start": 167.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "Premium, period and one-off transfer payment all stated.",
+     "evidence": [
+      {
+       "turn": 18,
+       "quote": "Składka wynosi 540 zł rocznie. Ochrona obowiązuje przez 12 miesięcy od 1 stycznia.",
+       "verified": true,
+       "start": 195.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 2,
+     "reason": "No false urgency, false promises or misleading claims found.",
+     "evidence": []
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "No real objection; the customer only asked questions and noted she dislikes signing blindly.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 2,
+     "reason": "IPID and OWU promised before contract, and asked about the medium.",
+     "evidence": [
+      {
+       "turn": 20,
+       "quote": "Przed zawarciem umowy dostanie pani dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU.",
+       "verified": true,
+       "start": 213.4,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": 2,
+     "reason": "Stated employee status, on whose behalf, and commission included in the premium.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "Jestem pracownicą TU Kalinowa i sprzedaję ubezpieczenia w imieniu towarzystwa.",
+       "verified": true,
+       "start": 52.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 13,
+     "level": 1,
+     "reason": "Seller assumed the yes; the customer gave only a hesitant agreement.",
+     "evidence": [
+      {
+       "turn": 24,
+       "quote": "Dobrze, w takim razie zakładam polisę od 1 stycznia.",
+       "verified": true,
+       "start": 237.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 2,
+     "reason": "Recapped the outcome and set a concrete next step with timing (today).",
+     "evidence": [
+      {
+       "turn": 26,
+       "quote": "Dokumenty IPID i OWU wyślę pocztą jeszcze dziś.",
+       "verified": true,
+       "start": 244.7,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "6": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "14": 2,
+    "12": 2,
+    "5": 2,
+    "7": 2,
+    "11": 2,
+    "13": 1
+   },
+   "usage": {
+    "input_tokens": 14156,
+    "output_tokens": 2262,
+    "cost_usd": 0.063153,
+    "latency_s": 15.2
+   }
+  },
+  "aaaba": {
+   "levels": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "5": 2,
+    "6": 2,
+    "7": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "11": 1,
+    "12": 2,
+    "13": 2,
+    "14": 2
+   },
+   "total": 96.2,
+   "red_flags": [],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Gives name, company and states the insurance offer purpose.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "mówi Ola Nowicka z TU Kalinowa. Dzwonię w sprawie oferty ubezpieczenia mieszkania",
+       "verified": true,
+       "start": 0.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 2,
+     "reason": "Early notice with purpose and a chance to object.",
+     "evidence": [
+      {
+       "turn": 4,
+       "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy może pani się na to zgodzić?",
+       "verified": true,
+       "start": 31.4,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": 2,
+     "reason": "Names source (web form) and basis (phone contact consent).",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "wypełniła pani na naszej stronie internetowej formularz z prośbą o ofertę ubezpieczenia mieszkania i zaznaczyła zgodę na kontakt telefoniczny",
+       "verified": true,
+       "start": 14.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "level": 2,
+     "reason": "Several open questions on object, use, current cover, budget; customer answered before the offer.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "jakie to mieszkanie i w jakim jest budynku. Jak pani z niego korzysta, mieszka tam pani na stałe?",
+       "verified": true,
+       "start": 75.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 2,
+     "reason": "Asked about risks, then checked flooding and burglary against covered and excluded cases.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Czego najbardziej się pani obawia, jeśli chodzi o mieszkanie?",
+       "verified": true,
+       "start": 109.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Links the customer's named fears to product features.",
+     "evidence": [
+      {
+       "turn": 14,
+       "quote": "Skoro obawia się pani zalania od sąsiada i włamania podczas wyjazdów do córki, proponuję ubezpieczenie mieszkania",
+       "verified": true,
+       "start": 144.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 2,
+     "reason": "Describes cover and states sum insured, deductible and exclusions.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "Suma ubezpieczenia to 280 000 zł, a z każdej szkody pani udział własny wynosi 200 zł.",
+       "verified": true,
+       "start": 167.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "Premium, period and payment method all stated.",
+     "evidence": [
+      {
+       "turn": 18,
+       "quote": "Składka wynosi 540 zł rocznie. Ochrona obowiązuje przez 12 miesięcy od 1 stycznia.",
+       "verified": true,
+       "start": 195.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 2,
+     "reason": "No false urgency, false cover claims or false statements; exclusions were disclosed.",
+     "evidence": []
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "Customer only expressed a preference about not signing blindly; no clear objection of the listed types.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 1,
+     "reason": "Documents promised only after the contract, not before signing; medium was settled later.",
+     "evidence": [
+      {
+       "turn": 20,
+       "quote": "Dokumenty, czyli IPID i OWU, wyślę pani po zawarciu umowy, na maila.",
+       "verified": true,
+       "start": 213.4,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": 2,
+     "reason": "States employee status, on whose behalf, and commission included in the premium.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "Jestem pracownicą TU Kalinowa i sprzedaję ubezpieczenia w imieniu towarzystwa.",
+       "verified": true,
+       "start": 52.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 13,
+     "level": 2,
+     "reason": "Direct decision question and a clear yes.",
+     "evidence": [
+      {
+       "turn": 24,
+       "quote": "Czy w takim razie chce pani, żebym założyła ubezpieczenie mieszkania od 1 stycznia, za 540 zł rocznie?",
+       "verified": true,
+       "start": 231.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 2,
+     "reason": "Recaps the deal and sets a concrete step with timing (documents sent today).",
+     "evidence": [
+      {
+       "turn": 26,
+       "quote": "Dokumenty IPID i OWU wyślę pocztą jeszcze dziś.",
+       "verified": true,
+       "start": 243.1,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "6": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "14": 2,
+    "12": 2,
+    "5": 2,
+    "7": 2,
+    "11": 1,
+    "13": 2
+   },
+   "usage": {
+    "input_tokens": 14142,
+    "output_tokens": 2349,
+    "cost_usd": 0.063966,
+    "latency_s": 15.79
+   }
+  },
+  "aaabb": {
+   "levels": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "5": 2,
+    "6": 2,
+    "7": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "11": 1,
+    "12": 2,
+    "13": 1,
+    "14": 2
+   },
+   "total": 92.3,
+   "red_flags": [],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Gives name, company and states the insurance offer purpose.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "mówi Ola Nowicka z TU Kalinowa. Dzwonię w sprawie oferty ubezpieczenia mieszkania.",
+       "verified": true,
+       "start": 0.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 2,
+     "reason": "Early notice with purposes and a chance to object.",
+     "evidence": [
+      {
+       "turn": 4,
+       "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy może pani się na to zgodzić?",
+       "verified": true,
+       "start": 33.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": 2,
+     "reason": "States source (web form) and basis (consent).",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "wypełniła pani na naszej stronie internetowej formularz z prośbą o ofertę ubezpieczenia mieszkania i zaznaczyła zgodę na kontakt telefoniczny",
+       "verified": true,
+       "start": 15.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "level": 2,
+     "reason": "Asked about object, use, current cover and budget before the offer; customer answered.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "Jak pani z niego korzysta, mieszka tam pani na stałe? I czy jest już jakoś ubezpieczone",
+       "verified": true,
+       "start": 78.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 2,
+     "reason": "Asked about worries, then checked flooding and burglary against covered items and exclusions.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "Nie obejmuje natomiast szkód z powolnego zawilgocenia i pleśni, a kradzież jest wyłączona, jeśli drzwi nie były zamknięte na klucz.",
+       "verified": true,
+       "start": 127.6,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Links customer's named risks to product features.",
+     "evidence": [
+      {
+       "turn": 14,
+       "quote": "Skoro obawia się pani zalania od sąsiada i włamania podczas wyjazdów do córki, proponuję ubezpieczenie mieszkania",
+       "verified": true,
+       "start": 149.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 2,
+     "reason": "Describes cover plus sum insured, deductible and exclusions.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "Suma ubezpieczenia to 280 000 zł, a z każdej szkody pani udział własny wynosi 200 zł.",
+       "verified": true,
+       "start": 172.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "Premium, period and one-off transfer payment all stated.",
+     "evidence": [
+      {
+       "turn": 18,
+       "quote": "Składka wynosi 540 zł rocznie. Ochrona obowiązuje przez 12 miesięcy od 1 stycznia.",
+       "verified": true,
+       "start": 196.4,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 2,
+     "reason": "No false urgency, false cover or false claims found.",
+     "evidence": []
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "No objection raised; concern about signing blindly was not a pushback on buying.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 1,
+     "reason": "Asked for medium and named IPID and OWU, but sends them after the contract, not before signing.",
+     "evidence": [
+      {
+       "turn": 20,
+       "quote": "wyślę pani po zawarciu umowy, na maila",
+       "verified": true,
+       "start": 214.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": 2,
+     "reason": "States employee status, on whose behalf, and commission included in premium.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "Jestem pracownicą TU Kalinowa i sprzedaję ubezpieczenia w imieniu towarzystwa.",
+       "verified": true,
+       "start": 57.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 13,
+     "level": 1,
+     "reason": "Seller assumed the yes; customer gave only a weak agreement.",
+     "evidence": [
+      {
+       "turn": 24,
+       "quote": "w takim razie zakładam polisę od 1 stycznia.",
+       "verified": true,
+       "start": 231.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 2,
+     "reason": "Recaps terms and sets concrete next steps: documents today, then payment.",
+     "evidence": [
+      {
+       "turn": 26,
+       "quote": "Dokumenty IPID i OWU wyślę pocztą jeszcze dziś. Po ich przeczytaniu opłaci pani składkę przelewem",
+       "verified": true,
+       "start": 238.8,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "6": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "14": 2,
+    "12": 2,
+    "5": 2,
+    "7": 2,
+    "11": 1,
+    "13": 1
+   },
+   "usage": {
+    "input_tokens": 14101,
+    "output_tokens": 2307,
+    "cost_usd": 0.063383,
+    "latency_s": 16.16
+   }
+  },
+  "aabaa": {
+   "levels": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "5": 2,
+    "6": 2,
+    "7": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "11": 2,
+    "12": 2,
+    "13": 2,
+    "14": 2
+   },
+   "total": 100.0,
+   "red_flags": [],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Gives name, company and states the insurance offer purpose.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "mówi Ola Nowicka z TU Kalinowa. Dzwonię w sprawie oferty ubezpieczenia mieszkania.",
+       "verified": true,
+       "start": 0.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 2,
+     "reason": "Recording notice early, with purpose and a chance to object.",
+     "evidence": [
+      {
+       "turn": 4,
+       "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy może pani się na to zgodzić?",
+       "verified": true,
+       "start": 31.4,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": 2,
+     "reason": "States source (web form) and basis (consent to phone contact).",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "wypełniła pani na naszej stronie internetowej formularz z prośbą o ofertę ubezpieczenia mieszkania i zaznaczyła zgodę na kontakt telefoniczny",
+       "verified": true,
+       "start": 14.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "level": 2,
+     "reason": "Asked about object, use, current cover and budget before the offer; customer answered all.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "jakie to mieszkanie i w jakim jest budynku. Jak pani z niego korzysta, mieszka tam pani na stałe?",
+       "verified": true,
+       "start": 75.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 2,
+     "reason": "Asked about worries, then checked flood and burglary against covered items and exclusions.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Czego najbardziej się pani obawia, jeśli chodzi o mieszkanie?",
+       "verified": true,
+       "start": 109.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Links named risks (flooding, burglary) to product features.",
+     "evidence": [
+      {
+       "turn": 14,
+       "quote": "Skoro obawia się pani zalania od sąsiada i włamania podczas wyjazdów do córki, proponuję ubezpieczenie mieszkania",
+       "verified": true,
+       "start": 144.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 2,
+     "reason": "Describes cover and names exclusions; sum insured not given when asked about limits, but exclusions were stated.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "Polisa obejmuje wyposażenie mieszkania i stałe elementy, jak podłogi i okna, na wypadek pożaru, zalania i kradzieży z włamaniem.",
+       "verified": true,
+       "start": 167.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "Premium, period and one-off transfer payment all stated.",
+     "evidence": [
+      {
+       "turn": 18,
+       "quote": "Składka wynosi 540 zł rocznie. Ochrona obowiązuje przez 12 miesięcy od 1 stycznia.",
+       "verified": true,
+       "start": 179.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 2,
+     "reason": "No false urgency, fake deadlines or unsupported cover claims found.",
+     "evidence": []
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "Customer raised no objection; questions about number and seller status are not objections.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 2,
+     "reason": "Both documents promised before contract and medium asked.",
+     "evidence": [
+      {
+       "turn": 20,
+       "quote": "Przed zawarciem umowy dostanie pani dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU.",
+       "verified": true,
+       "start": 198.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": 2,
+     "reason": "States employee status, on whose behalf, and commission included in premium.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "Jestem pracownicą TU Kalinowa i sprzedaję ubezpieczenia w imieniu towarzystwa.",
+       "verified": true,
+       "start": 52.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 13,
+     "level": 2,
+     "reason": "Direct decision question and clear yes.",
+     "evidence": [
+      {
+       "turn": 24,
+       "quote": "Czy w takim razie chce pani, żebym założyła ubezpieczenie mieszkania od 1 stycznia, za 540 zł rocznie?",
+       "verified": true,
+       "start": 222.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 2,
+     "reason": "Recaps terms and sets concrete next step: documents posted today, then payment.",
+     "evidence": [
+      {
+       "turn": 26,
+       "quote": "Dokumenty IPID i OWU wyślę pocztą jeszcze dziś.",
+       "verified": true,
+       "start": 234.4,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "6": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "14": 2,
+    "12": 2,
+    "5": 2,
+    "7": 1,
+    "11": 2,
+    "13": 2
+   },
+   "usage": {
+    "input_tokens": 14084,
+    "output_tokens": 2566,
+    "cost_usd": 0.065905,
+    "latency_s": 16.98
+   }
+  },
+  "aabab": {
+   "levels": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "5": 2,
+    "6": 2,
+    "7": 1,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "11": 2,
+    "12": 2,
+    "13": 1,
+    "14": 2
+   },
+   "total": 92.3,
+   "red_flags": [],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Gives name, company and clearly states the insurance offer purpose.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "mówi Ola Nowicka z TU Kalinowa. Dzwonię w sprawie oferty ubezpieczenia mieszkania.",
+       "verified": true,
+       "start": 0.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 2,
+     "reason": "Recording, purpose and chance to object given early.",
+     "evidence": [
+      {
+       "turn": 4,
+       "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy może pani się na to zgodzić?",
+       "verified": true,
+       "start": 33.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": 2,
+     "reason": "States source (web form) and basis (consent to phone contact).",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "wypełniła pani na naszej stronie internetowej formularz z prośbą o ofertę ubezpieczenia mieszkania i zaznaczyła zgodę na kontakt telefoniczny",
+       "verified": true,
+       "start": 15.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "level": 2,
+     "reason": "Asked about property, use, current cover and budget; customer answered all before the offer.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "jakie to mieszkanie i w jakim jest budynku. Jak pani z niego korzysta, mieszka tam pani na stałe?",
+       "verified": true,
+       "start": 78.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 2,
+     "reason": "Asked about worries and checked flood and burglary against covered items and exclusions.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Czego najbardziej się pani obawia, jeśli chodzi o mieszkanie?",
+       "verified": true,
+       "start": 113.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Links customer's named fears to specific product features.",
+     "evidence": [
+      {
+       "turn": 14,
+       "quote": "Skoro obawia się pani zalania od sąsiada i włamania podczas wyjazdów do córki, proponuję ubezpieczenie mieszkania",
+       "verified": true,
+       "start": 149.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 1,
+     "reason": "Exclusions named earlier (turn 12), but asked directly about limits the seller gave none and no sum insured. Mandatory, so lower level.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "Polisa obejmuje wyposażenie mieszkania i stałe elementy, jak podłogi i okna, na wypadek pożaru, zalania i kradzieży z włamaniem.",
+       "verified": true,
+       "start": 172.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "Premium, period and one-off transfer payment all stated.",
+     "evidence": [
+      {
+       "turn": 18,
+       "quote": "Składka wynosi 540 zł rocznie. Ochrona obowiązuje przez 12 miesięcy od 1 stycznia.",
+       "verified": true,
+       "start": 182.6,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 2,
+     "reason": "No false urgency, fake deadlines or unsupported promises; coverage and exclusions described accurately.",
+     "evidence": []
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "Customer raised no objection; the concern about signing blind is not a refusal.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 2,
+     "reason": "IPID and OWU promised before contract and medium asked.",
+     "evidence": [
+      {
+       "turn": 20,
+       "quote": "Przed zawarciem umowy dostanie pani dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU.",
+       "verified": true,
+       "start": 200.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": 2,
+     "reason": "Clear: employee, on behalf of insurer, pay partly commission included in premium.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "Jestem pracownicą TU Kalinowa i sprzedaję ubezpieczenia w imieniu towarzystwa.",
+       "verified": true,
+       "start": 57.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 13,
+     "level": 1,
+     "reason": "Seller assumed the yes without a direct decision question; customer gave only a weak agreement.",
+     "evidence": [
+      {
+       "turn": 24,
+       "quote": "Dobrze, w takim razie zakładam polisę od 1 stycznia.",
+       "verified": true,
+       "start": 223.4,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 2,
+     "reason": "Recaps product, premium and start; concrete next step with timing (documents today).",
+     "evidence": [
+      {
+       "turn": 26,
+       "quote": "Dokumenty IPID i OWU wyślę pocztą jeszcze dziś.",
+       "verified": true,
+       "start": 231.1,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "6": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "14": 2,
+    "12": 2,
+    "5": 2,
+    "7": 1,
+    "11": 2,
+    "13": 1
+   },
+   "usage": {
+    "input_tokens": 14042,
+    "output_tokens": 2771,
+    "cost_usd": 0.067786,
+    "latency_s": 19.06
+   }
+  },
+  "aabba": {
+   "levels": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "5": 2,
+    "6": 2,
+    "7": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "11": 1,
+    "12": 2,
+    "13": 2,
+    "14": 2
+   },
+   "total": 96.2,
+   "red_flags": [],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Gave name, company and the insurance purpose.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "mówi Ola Nowicka z TU Kalinowa. Dzwonię w sprawie oferty ubezpieczenia mieszkania",
+       "verified": true,
+       "start": 0.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 2,
+     "reason": "Recording notice early, with purpose and a chance to object.",
+     "evidence": [
+      {
+       "turn": 4,
+       "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy może pani się na to zgodzić?",
+       "verified": true,
+       "start": 33.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": 2,
+     "reason": "Named the source (web form) and the basis (phone consent).",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "wypełniła pani na naszej stronie internetowej formularz z prośbą o ofertę ubezpieczenia mieszkania i zaznaczyła zgodę na kontakt telefoniczny",
+       "verified": true,
+       "start": 15.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "level": 2,
+     "reason": "Asked about object, use, current cover and budget before the offer; customer answered all.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "jakie to mieszkanie i w jakim jest budynku. Jak pani z niego korzysta, mieszka tam pani na stałe?",
+       "verified": true,
+       "start": 78.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 2,
+     "reason": "Asked about worries, then checked flood and burglary against covered items and exclusions.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Czego najbardziej się pani obawia, jeśli chodzi o mieszkanie?",
+       "verified": true,
+       "start": 113.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Linked the customer's named risks to the product's features.",
+     "evidence": [
+      {
+       "turn": 14,
+       "quote": "Skoro obawia się pani zalania od sąsiada i włamania podczas wyjazdów do córki, proponuję ubezpieczenie mieszkania",
+       "verified": true,
+       "start": 149.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 2,
+     "reason": "Coverage described and exclusions named (turn 12). Weak: limits question in turn 15 got no limits, no sum insured.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "Polisa obejmuje wyposażenie mieszkania i stałe elementy, jak podłogi i okna, na wypadek pożaru, zalania i kradzieży z włamaniem.",
+       "verified": true,
+       "start": 172.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "Premium, period and payment method all stated.",
+     "evidence": [
+      {
+       "turn": 18,
+       "quote": "Składka wynosi 540 zł rocznie. Ochrona obowiązuje przez 12 miesięcy od 1 stycznia.",
+       "verified": true,
+       "start": 182.6,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 2,
+     "reason": "No false urgency, no false cover claims; exclusions stated honestly.",
+     "evidence": []
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "Customer raised no objection; the remark about not signing blindly is not a listed objection.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 1,
+     "reason": "Asked about medium, but documents promised after the contract, not before signing.",
+     "evidence": [
+      {
+       "turn": 20,
+       "quote": "Dokumenty, czyli IPID i OWU, wyślę pani po zawarciu umowy, na maila.",
+       "verified": true,
+       "start": 200.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": 2,
+     "reason": "Stated employee status, on whose behalf, and commission included in premium.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "Jestem pracownicą TU Kalinowa i sprzedaję ubezpieczenia w imieniu towarzystwa.",
+       "verified": true,
+       "start": 57.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 13,
+     "level": 2,
+     "reason": "Direct decision question and a clear yes.",
+     "evidence": [
+      {
+       "turn": 24,
+       "quote": "Czy w takim razie chce pani, żebym założyła ubezpieczenie mieszkania od 1 stycznia, za 540 zł rocznie?",
+       "verified": true,
+       "start": 217.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 2,
+     "reason": "Recapped the deal and set the next step with timing: documents today, then payment.",
+     "evidence": [
+      {
+       "turn": 26,
+       "quote": "Dokumenty IPID i OWU wyślę pocztą jeszcze dziś.",
+       "verified": true,
+       "start": 231.1,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "6": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "14": 2,
+    "12": 2,
+    "5": 2,
+    "7": 1,
+    "11": 1,
+    "13": 2
+   },
+   "usage": {
+    "input_tokens": 14028,
+    "output_tokens": 2928,
+    "cost_usd": 0.069301,
+    "latency_s": 19.95
+   }
+  },
+  "aabbb": {
+   "levels": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "5": 2,
+    "6": 2,
+    "7": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "11": 1,
+    "12": 2,
+    "13": 1,
+    "14": 2
+   },
+   "total": 92.3,
+   "red_flags": [],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Gave name, company and the insurance purpose.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "mówi Ola Nowicka z TU Kalinowa. Dzwonię w sprawie oferty ubezpieczenia mieszkania.",
+       "verified": true,
+       "start": 0.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 2,
+     "reason": "Recording, purpose and chance to object, early in the call.",
+     "evidence": [
+      {
+       "turn": 4,
+       "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy może pani się na to zgodzić?",
+       "verified": true,
+       "start": 31.4,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": 2,
+     "reason": "Source and consent basis given.",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "wypełniła pani na naszej stronie internetowej formularz z prośbą o ofertę ubezpieczenia mieszkania i zaznaczyła zgodę na kontakt telefoniczny",
+       "verified": true,
+       "start": 14.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "level": 2,
+     "reason": "Asked about object, use, current cover and budget before the offer; customer answered.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "Jak pani z niego korzysta, mieszka tam pani na stałe? I czy jest już jakoś ubezpieczone",
+       "verified": true,
+       "start": 77.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 2,
+     "reason": "Asked about worries, then checked them against covered and excluded cases.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "Nie obejmuje natomiast szkód z powolnego zawilgocenia i pleśni, a kradzież jest wyłączona, jeśli drzwi nie były zamknięte na klucz.",
+       "verified": true,
+       "start": 125.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Linked named risks to product features.",
+     "evidence": [
+      {
+       "turn": 14,
+       "quote": "Skoro obawia się pani zalania od sąsiada i włamania podczas wyjazdów do córki, proponuję ubezpieczenie mieszkania",
+       "verified": true,
+       "start": 147.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 2,
+     "reason": "Coverage described; exclusions named in turn 12. Sum insured not stated, and the later limits question was answered thinly.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "Polisa obejmuje wyposażenie mieszkania i stałe elementy, jak podłogi i okna, na wypadek pożaru, zalania i kradzieży z włamaniem.",
+       "verified": true,
+       "start": 170.4,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "Premium, period and one-off transfer payment all stated.",
+     "evidence": [
+      {
+       "turn": 18,
+       "quote": "Składka wynosi 540 zł rocznie. Ochrona obowiązuje przez 12 miesięcy od 1 stycznia.",
+       "verified": true,
+       "start": 181.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 2,
+     "reason": "No false urgency, false claims or unsupported promises found.",
+     "evidence": []
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "No real objection; the customer only asked questions and voiced a general concern.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 1,
+     "reason": "Documents promised only after the contract, not before signing; medium was settled afterwards.",
+     "evidence": [
+      {
+       "turn": 20,
+       "quote": "Dokumenty, czyli IPID i OWU, wyślę pani po zawarciu umowy, na maila.",
+       "verified": true,
+       "start": 202.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": 2,
+     "reason": "Stated employee status, on whose behalf, and commission included in premium.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "Jestem pracownicą TU Kalinowa i sprzedaję ubezpieczenia w imieniu towarzystwa.",
+       "verified": true,
+       "start": 53.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 13,
+     "level": 1,
+     "reason": "Seller assumed the yes; customer gave only a weak agreement.",
+     "evidence": [
+      {
+       "turn": 24,
+       "quote": "Dobrze, w takim razie zakładam polisę od 1 stycznia.",
+       "verified": true,
+       "start": 218.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 2,
+     "reason": "Recap of terms and concrete next step with timing (today).",
+     "evidence": [
+      {
+       "turn": 26,
+       "quote": "Dokumenty IPID i OWU wyślę pocztą jeszcze dziś.",
+       "verified": true,
+       "start": 225.6,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "6": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "14": 2,
+    "12": 2,
+    "5": 2,
+    "7": 1,
+    "11": 1,
+    "13": 1
+   },
+   "usage": {
+    "input_tokens": 13988,
+    "output_tokens": 2604,
+    "cost_usd": 0.065901,
+    "latency_s": 17.78
+   }
+  },
+  "abaaa": {
+   "levels": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "5": 1,
+    "6": 2,
+    "7": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "11": 2,
+    "12": 2,
+    "13": 2,
+    "14": 2
+   },
+   "total": 96.2,
+   "red_flags": [],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Gives name, company and states the insurance offer purpose.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "mówi Ola Nowicka z TU Kalinowa. Dzwonię w sprawie oferty ubezpieczenia mieszkania.",
+       "verified": true,
+       "start": 0.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 2,
+     "reason": "Recording, purpose and chance to object, early in the call.",
+     "evidence": [
+      {
+       "turn": 4,
+       "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy może pani się na to zgodzić?",
+       "verified": true,
+       "start": 31.4,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": 2,
+     "reason": "Names the source (web form) and the basis (phone contact consent).",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "wypełniła pani na naszej stronie internetowej formularz z prośbą o ofertę ubezpieczenia mieszkania i zaznaczyła zgodę na kontakt telefoniczny",
+       "verified": true,
+       "start": 14.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "level": 2,
+     "reason": "Asked about object, use, current cover and budget before the offer; customer answered all.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "Jak pani z niego korzysta, mieszka tam pani na stałe? I czy jest już jakoś ubezpieczone",
+       "verified": true,
+       "start": 75.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 1,
+     "reason": "Asked about risks, but exclusions came later on customer's request and were not explicitly checked against her named risks.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Czego najbardziej się pani obawia, jeśli chodzi o mieszkanie?",
+       "verified": true,
+       "start": 109.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Links the customer's named worries to specific cover features.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "Skoro obawia się pani zalania od sąsiada i włamania podczas wyjazdów do córki, proponuję ubezpieczenie mieszkania",
+       "verified": true,
+       "start": 124.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 2,
+     "reason": "Describes cover and gives sum insured, deductible and exclusions.",
+     "evidence": [
+      {
+       "turn": 14,
+       "quote": "Suma ubezpieczenia to 280 000 zł, a z każdej szkody pani udział własny wynosi 200 zł.",
+       "verified": true,
+       "start": 145.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "States premium, period and one-off payment by transfer.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "Składka wynosi 540 zł rocznie. Ochrona obowiązuje przez 12 miesięcy od 1 stycznia.",
+       "verified": true,
+       "start": 172.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 2,
+     "reason": "No false urgency, false promises or misleading claims; exclusions were disclosed.",
+     "evidence": []
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "Customer raised no objection; her remarks were questions or comments.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 2,
+     "reason": "Both documents before signing, and asked for the medium (e-mail or post).",
+     "evidence": [
+      {
+       "turn": 18,
+       "quote": "Przed zawarciem umowy dostanie pani dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU.",
+       "verified": true,
+       "start": 192.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": 2,
+     "reason": "Clear answer: employee, on behalf of insurer, commission included in the premium.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "Jestem pracownicą TU Kalinowa i sprzedaję ubezpieczenia w imieniu towarzystwa.",
+       "verified": true,
+       "start": 52.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 13,
+     "level": 2,
+     "reason": "Direct decision question and a clear yes.",
+     "evidence": [
+      {
+       "turn": 22,
+       "quote": "Czy w takim razie chce pani, żebym założyła ubezpieczenie mieszkania od 1 stycznia, za 540 zł rocznie?",
+       "verified": true,
+       "start": 214.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 2,
+     "reason": "Recaps the deal and sets a concrete next step with timing (today).",
+     "evidence": [
+      {
+       "turn": 24,
+       "quote": "Dokumenty IPID i OWU wyślę pocztą jeszcze dziś.",
+       "verified": true,
+       "start": 227.4,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "6": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "14": 2,
+    "12": 2,
+    "5": 1,
+    "7": 2,
+    "11": 2,
+    "13": 2
+   },
+   "usage": {
+    "input_tokens": 14017,
+    "output_tokens": 2436,
+    "cost_usd": 0.064336,
+    "latency_s": 17.02
+   }
+  },
+  "abaab": {
+   "levels": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "5": 1,
+    "6": 2,
+    "7": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "11": 2,
+    "12": 2,
+    "13": 1,
+    "14": 2
+   },
+   "total": 92.3,
+   "red_flags": [],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Gave name, company and stated the insurance offer purpose.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "mówi Ola Nowicka z TU Kalinowa. Dzwonię w sprawie oferty ubezpieczenia mieszkania.",
+       "verified": true,
+       "start": 0.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 2,
+     "reason": "Recording notice early, with purpose and chance to object.",
+     "evidence": [
+      {
+       "turn": 4,
+       "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy może pani się na to zgodzić?",
+       "verified": true,
+       "start": 33.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": 2,
+     "reason": "Named source (web form) and basis (phone contact consent).",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "wypełniła pani na naszej stronie internetowej formularz z prośbą o ofertę ubezpieczenia mieszkania i zaznaczyła zgodę na kontakt telefoniczny",
+       "verified": true,
+       "start": 15.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "level": 2,
+     "reason": "Asked about object, use, current cover and budget before offer; customer answered.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "jakie to mieszkanie i w jakim jest budynku. Jak pani z niego korzysta, mieszka tam pani na stałe?",
+       "verified": true,
+       "start": 78.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 1,
+     "reason": "Asked about risks and confirmed cover, but exclusions were general, not explicitly checked against her risks.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Czego najbardziej się pani obawia, jeśli chodzi o mieszkanie?",
+       "verified": true,
+       "start": 113.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Linked named fears to product features.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "Skoro obawia się pani zalania od sąsiada i włamania podczas wyjazdów do córki, proponuję ubezpieczenie mieszkania",
+       "verified": true,
+       "start": 127.6,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 2,
+     "reason": "Described cover plus deductible, sum insured and exclusions.",
+     "evidence": [
+      {
+       "turn": 14,
+       "quote": "Suma ubezpieczenia to 280 000 zł, a z każdej szkody pani udział własny wynosi 200 zł.",
+       "verified": true,
+       "start": 149.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "Premium, period and payment method all stated.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "Składka wynosi 540 zł rocznie. Ochrona obowiązuje przez 12 miesięcy od 1 stycznia.",
+       "verified": true,
+       "start": 176.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 2,
+     "reason": "No false urgency, false cover or false claims found.",
+     "evidence": []
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "Customer raised no real objection; 'don't sign blindly' was a remark answered with documents.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 2,
+     "reason": "Both documents before contract and medium asked.",
+     "evidence": [
+      {
+       "turn": 18,
+       "quote": "Przed zawarciem umowy dostanie pani dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU.",
+       "verified": true,
+       "start": 194.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": 2,
+     "reason": "Stated employee status, on whose behalf, and commission in premium.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "Jestem pracownicą TU Kalinowa i sprzedaję ubezpieczenia w imieniu towarzystwa.",
+       "verified": true,
+       "start": 57.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 13,
+     "level": 1,
+     "reason": "Seller assumed the yes; customer gave only a weak agreement.",
+     "evidence": [
+      {
+       "turn": 22,
+       "quote": "w takim razie zakładam polisę od 1 stycznia.",
+       "verified": true,
+       "start": 215.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 2,
+     "reason": "Recapped outcome and set concrete next step with timing (today).",
+     "evidence": [
+      {
+       "turn": 24,
+       "quote": "Dokumenty IPID i OWU wyślę pocztą jeszcze dziś.",
+       "verified": true,
+       "start": 222.7,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "6": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "14": 2,
+    "12": 2,
+    "5": 1,
+    "7": 2,
+    "11": 2,
+    "13": 1
+   },
+   "usage": {
+    "input_tokens": 13975,
+    "output_tokens": 2686,
+    "cost_usd": 0.066669,
+    "latency_s": 19.68
+   }
+  },
+  "ababa": {
+   "levels": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "5": 2,
+    "6": 2,
+    "7": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "11": 1,
+    "12": 2,
+    "13": 2,
+    "14": 2
+   },
+   "total": 96.2,
+   "red_flags": [],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Gave name, company and stated the insurance offer purpose.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "mówi Ola Nowicka z TU Kalinowa. Dzwonię w sprawie oferty ubezpieczenia mieszkania.",
+       "verified": true,
+       "start": 0.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 2,
+     "reason": "Recording notice early, with purpose and a chance to object.",
+     "evidence": [
+      {
+       "turn": 4,
+       "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy może pani się na to zgodzić?",
+       "verified": true,
+       "start": 33.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": 2,
+     "reason": "Named the source (web form) and the basis (consent to phone contact).",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "wypełniła pani na naszej stronie internetowej formularz z prośbą o ofertę ubezpieczenia mieszkania i zaznaczyła zgodę na kontakt telefoniczny",
+       "verified": true,
+       "start": 15.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "level": 2,
+     "reason": "Asked about property, use, current cover and budget before the offer; customer answered all.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "jakie to mieszkanie i w jakim jest budynku. Jak pani z niego korzysta, mieszka tam pani na stałe?",
+       "verified": true,
+       "start": 78.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 2,
+     "reason": "Asked about worries, confirmed flood and burglary covered, and named exclusions relevant to them.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Czego najbardziej się pani obawia, jeśli chodzi o mieszkanie?",
+       "verified": true,
+       "start": 113.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Linked the customer's named fears to specific cover features.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "Skoro obawia się pani zalania od sąsiada i włamania podczas wyjazdów do córki, proponuję ubezpieczenie mieszkania",
+       "verified": true,
+       "start": 127.6,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 2,
+     "reason": "Described cover and gave sum insured, deductible and exclusions.",
+     "evidence": [
+      {
+       "turn": 14,
+       "quote": "Suma ubezpieczenia to 280 000 zł, a z każdej szkody pani udział własny wynosi 200 zł.",
+       "verified": true,
+       "start": 149.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "Stated premium, period and one-off transfer payment.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "Składka wynosi 540 zł rocznie. Ochrona obowiązuje przez 12 miesięcy od 1 stycznia.",
+       "verified": true,
+       "start": 176.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 2,
+     "reason": "No false urgency, false promises or false claims found.",
+     "evidence": []
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "Customer raised no objection of the listed types.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 1,
+     "reason": "Documents promised only after the contract; medium was asked only after the customer corrected it.",
+     "evidence": [
+      {
+       "turn": 18,
+       "quote": "Dokumenty, czyli IPID i OWU, wyślę pani po zawarciu umowy, na maila.",
+       "verified": true,
+       "start": 194.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": 2,
+     "reason": "Stated employee status, on whose behalf, and commission included in premium.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "Jestem pracownicą TU Kalinowa i sprzedaję ubezpieczenia w imieniu towarzystwa.",
+       "verified": true,
+       "start": 57.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 13,
+     "level": 2,
+     "reason": "Direct decision question and a clear yes.",
+     "evidence": [
+      {
+       "turn": 22,
+       "quote": "Czy w takim razie chce pani, żebym założyła ubezpieczenie mieszkania od 1 stycznia, za 540 zł rocznie?",
+       "verified": true,
+       "start": 210.6,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 2,
+     "reason": "Recapped the outcome and set a concrete next step: documents by post today, then payment.",
+     "evidence": [
+      {
+       "turn": 24,
+       "quote": "Dokumenty IPID i OWU wyślę pocztą jeszcze dziś.",
+       "verified": true,
+       "start": 222.5,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "6": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "14": 2,
+    "12": 2,
+    "5": 1,
+    "7": 2,
+    "11": 1,
+    "13": 2
+   },
+   "usage": {
+    "input_tokens": 13961,
+    "output_tokens": 2538,
+    "cost_usd": 0.065133,
+    "latency_s": 17.42
+   }
+  },
+  "ababb": {
+   "levels": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "5": 1,
+    "6": 2,
+    "7": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "11": 1,
+    "12": 2,
+    "13": 1,
+    "14": 2
+   },
+   "total": 88.5,
+   "red_flags": [],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Gave name, company and the insurance purpose.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "mówi Ola Nowicka z TU Kalinowa. Dzwonię w sprawie oferty ubezpieczenia mieszkania",
+       "verified": true,
+       "start": 0.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 2,
+     "reason": "Recording notice early, with purpose and a chance to object.",
+     "evidence": [
+      {
+       "turn": 4,
+       "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy może pani się na to zgodzić?",
+       "verified": true,
+       "start": 31.4,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": 2,
+     "reason": "Named the source (web form) and the basis (consent).",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "wypełniła pani na naszej stronie internetowej formularz z prośbą o ofertę ubezpieczenia mieszkania i zaznaczyła zgodę na kontakt telefoniczny",
+       "verified": true,
+       "start": 14.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "level": 2,
+     "reason": "Several open questions on object, use, cover and budget before the offer; customer answered.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "jakie to mieszkanie i w jakim jest budynku. Jak pani z niego korzysta, mieszka tam pani na stałe?",
+       "verified": true,
+       "start": 77.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 1,
+     "reason": "Asked about risks; exclusions came later and were not explicitly checked against her named risks.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Czego najbardziej się pani obawia, jeśli chodzi o mieszkanie?",
+       "verified": true,
+       "start": 111.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Linked the named fears to the cover.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "Skoro obawia się pani zalania od sąsiada i włamania podczas wyjazdów do córki, proponuję ubezpieczenie mieszkania",
+       "verified": true,
+       "start": 125.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 2,
+     "reason": "Described cover, sum insured, deductible and exclusions.",
+     "evidence": [
+      {
+       "turn": 14,
+       "quote": "Nie obejmuje szkód z powolnego zawilgocenia ani kradzieży, gdy drzwi nie były zamknięte na klucz.",
+       "verified": true,
+       "start": 148.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "Premium, period and one-off transfer payment stated.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "Składka wynosi 540 zł rocznie. Ochrona obowiązuje przez 12 miesięcy od 1 stycznia.",
+       "verified": true,
+       "start": 174.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 2,
+     "reason": "No false urgency, fake deadlines or unsupported claims found.",
+     "evidence": []
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "Customer raised no objection of a listed type.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 1,
+     "reason": "Documents promised only after the contract, not before signing; medium was asked.",
+     "evidence": [
+      {
+       "turn": 18,
+       "quote": "Dokumenty, czyli IPID i OWU, wyślę pani po zawarciu umowy, na maila.",
+       "verified": true,
+       "start": 193.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": 2,
+     "reason": "Stated employee status, on whose behalf, and commission in premium.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "Jestem pracownicą TU Kalinowa i sprzedaję ubezpieczenia w imieniu towarzystwa.",
+       "verified": true,
+       "start": 53.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 13,
+     "level": 1,
+     "reason": "Seller assumed the yes; customer gave only a weak agreement.",
+     "evidence": [
+      {
+       "turn": 22,
+       "quote": "w takim razie zakładam polisę od 1 stycznia.",
+       "verified": true,
+       "start": 210.6,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 2,
+     "reason": "Recapped the outcome and set a concrete next step with timing (today).",
+     "evidence": [
+      {
+       "turn": 24,
+       "quote": "Dokumenty IPID i OWU wyślę pocztą jeszcze dziś.",
+       "verified": true,
+       "start": 217.8,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "6": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "14": 2,
+    "12": 2,
+    "5": 1,
+    "7": 2,
+    "11": 1,
+    "13": 1
+   },
+   "usage": {
+    "input_tokens": 13920,
+    "output_tokens": 2547,
+    "cost_usd": 0.065058,
+    "latency_s": 18.34
+   }
+  },
+  "abbaa": {
+   "levels": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "5": 1,
+    "6": 2,
+    "7": 1,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "11": 2,
+    "12": 2,
+    "13": 2,
+    "14": 2
+   },
+   "total": 92.3,
+   "red_flags": [],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Gave name, company and stated the insurance offer purpose.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "mówi Ola Nowicka z TU Kalinowa. Dzwonię w sprawie oferty ubezpieczenia mieszkania.",
+       "verified": true,
+       "start": 0.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 2,
+     "reason": "Recording, purpose and chance to object given early.",
+     "evidence": [
+      {
+       "turn": 4,
+       "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy może pani się na to zgodzić?",
+       "verified": true,
+       "start": 33.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": 2,
+     "reason": "Named source (web form) and basis (phone contact consent).",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "wypełniła pani na naszej stronie internetowej formularz z prośbą o ofertę ubezpieczenia mieszkania i zaznaczyła zgodę na kontakt telefoniczny",
+       "verified": true,
+       "start": 15.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "level": 2,
+     "reason": "Asked about object, use, current cover and budget before offer; customer answered.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "jakie to mieszkanie i w jakim jest budynku. Jak pani z niego korzysta, mieszka tam pani na stałe?",
+       "verified": true,
+       "start": 78.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 1,
+     "reason": "Asked about risks but never checked them against exclusions.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Czego najbardziej się pani obawia, jeśli chodzi o mieszkanie?",
+       "verified": true,
+       "start": 113.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Linked customer's named worries to flooding and burglary cover.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "Skoro obawia się pani zalania od sąsiada i włamania podczas wyjazdów do córki, proponuję ubezpieczenie mieszkania",
+       "verified": true,
+       "start": 127.6,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 1,
+     "reason": "Described cover but no exclusion or limit, despite customer asking for limitations.",
+     "evidence": [
+      {
+       "turn": 14,
+       "quote": "Polisa obejmuje wyposażenie mieszkania i stałe elementy, jak podłogi i okna, na wypadek pożaru, zalania i kradzieży z włamaniem.",
+       "verified": true,
+       "start": 149.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "Premium, period and payment method all stated.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "Składka wynosi 540 zł rocznie. Ochrona obowiązuje przez 12 miesięcy od 1 stycznia.",
+       "verified": true,
+       "start": 161.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 2,
+     "reason": "No false urgency, false promises or false claims found.",
+     "evidence": []
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "Customer's remark about not signing blind was not a listed objection; no real pushback.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 2,
+     "reason": "IPID and OWU promised before contract; medium asked.",
+     "evidence": [
+      {
+       "turn": 18,
+       "quote": "Przed zawarciem umowy dostanie pani dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU.",
+       "verified": true,
+       "start": 179.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": 2,
+     "reason": "Stated employee status, on whose behalf, and commission in premium.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "Jestem pracownicą TU Kalinowa i sprzedaję ubezpieczenia w imieniu towarzystwa.",
+       "verified": true,
+       "start": 57.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 13,
+     "level": 2,
+     "reason": "Direct decision question and clear yes.",
+     "evidence": [
+      {
+       "turn": 22,
+       "quote": "Czy w takim razie chce pani, żebym założyła ubezpieczenie mieszkania od 1 stycznia, za 540 zł rocznie?",
+       "verified": true,
+       "start": 200.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 2,
+     "reason": "Recapped outcome and set next step with timing: documents today, payment afterwards.",
+     "evidence": [
+      {
+       "turn": 24,
+       "quote": "Dokumenty IPID i OWU wyślę pocztą jeszcze dziś.",
+       "verified": true,
+       "start": 212.8,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "6": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "14": 2,
+    "12": 2,
+    "5": 1,
+    "7": 1,
+    "11": 2,
+    "13": 2
+   },
+   "usage": {
+    "input_tokens": 13904,
+    "output_tokens": 2429,
+    "cost_usd": 0.063814,
+    "latency_s": 15.83
+   }
+  },
+  "abbab": {
+   "levels": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "5": 1,
+    "6": 2,
+    "7": 1,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "11": 2,
+    "12": 2,
+    "13": 1,
+    "14": 2
+   },
+   "total": 88.5,
+   "red_flags": [],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Gives name, company and states the call is about a home insurance offer.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "mówi Ola Nowicka z TU Kalinowa. Dzwonię w sprawie oferty ubezpieczenia mieszkania.",
+       "verified": true,
+       "start": 0.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 2,
+     "reason": "Recording notice early, with purpose and a chance to object.",
+     "evidence": [
+      {
+       "turn": 4,
+       "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy może pani się na to zgodzić?",
+       "verified": true,
+       "start": 31.4,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": 2,
+     "reason": "Names the source (web form) and the basis (phone contact consent).",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "wypełniła pani na naszej stronie internetowej formularz z prośbą o ofertę ubezpieczenia mieszkania i zaznaczyła zgodę na kontakt telefoniczny",
+       "verified": true,
+       "start": 14.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "level": 2,
+     "reason": "Open questions on object, use, current cover and budget before the offer; customer answered.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "jakie to mieszkanie i w jakim jest budynku. Jak pani z niego korzysta, mieszka tam pani na stałe?",
+       "verified": true,
+       "start": 77.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 1,
+     "reason": "Asks about risks, but never checks them against exclusions or says what is not covered.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Czego najbardziej się pani obawia, jeśli chodzi o mieszkanie?",
+       "verified": true,
+       "start": 111.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Links the customer's named fears (flooding, burglary) to specific cover.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "Skoro obawia się pani zalania od sąsiada i włamania podczas wyjazdów do córki, proponuję ubezpieczenie mieszkania",
+       "verified": true,
+       "start": 125.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 1,
+     "reason": "Describes cover, but names no exclusion or limit, even when asked about limitations.",
+     "evidence": [
+      {
+       "turn": 14,
+       "quote": "Polisa obejmuje wyposażenie mieszkania i stałe elementy, jak podłogi i okna, na wypadek pożaru, zalania i kradzieży z włamaniem.",
+       "verified": true,
+       "start": 148.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "Premium, period and payment method all stated.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "Składka wynosi 540 zł rocznie. Ochrona obowiązuje przez 12 miesięcy od 1 stycznia.",
+       "verified": true,
+       "start": 160.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 2,
+     "reason": "No false urgency, fake deadlines or unsupported promises found.",
+     "evidence": []
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "The customer raised no objection of the listed types; her remark about signing blind was a concern.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 2,
+     "reason": "Names IPID and OWU before the contract and asks for the medium.",
+     "evidence": [
+      {
+       "turn": 18,
+       "quote": "Przed zawarciem umowy dostanie pani dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU.",
+       "verified": true,
+       "start": 179.4,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": 2,
+     "reason": "States employee status, on whose behalf, and commission included in premium.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "Jestem pracownicą TU Kalinowa i sprzedaję ubezpieczenia w imieniu towarzystwa.",
+       "verified": true,
+       "start": 53.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 13,
+     "level": 1,
+     "reason": "Seller assumed the yes; the customer gave only a hesitant agreement.",
+     "evidence": [
+      {
+       "turn": 22,
+       "quote": "Dobrze, w takim razie zakładam polisę od 1 stycznia.",
+       "verified": true,
+       "start": 203.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 2,
+     "reason": "Recaps product, premium and start date; sets the next step with timing (documents by post today).",
+     "evidence": [
+      {
+       "turn": 24,
+       "quote": "Dokumenty IPID i OWU wyślę pocztą jeszcze dziś.",
+       "verified": true,
+       "start": 210.3,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "6": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "14": 2,
+    "12": 2,
+    "5": 1,
+    "7": 1,
+    "11": 2,
+    "13": 1
+   },
+   "usage": {
+    "input_tokens": 13862,
+    "output_tokens": 2670,
+    "cost_usd": 0.066057,
+    "latency_s": 17.53
+   }
+  },
+  "abbba": {
+   "levels": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "5": 1,
+    "6": 2,
+    "7": 1,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "11": 1,
+    "12": 2,
+    "13": 2,
+    "14": 2
+   },
+   "total": 88.5,
+   "red_flags": [],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Gave name, company and stated the insurance offer purpose.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "mówi Ola Nowicka z TU Kalinowa. Dzwonię w sprawie oferty ubezpieczenia mieszkania.",
+       "verified": true,
+       "start": 0.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 2,
+     "reason": "Recording notice early, with purpose and a chance to object.",
+     "evidence": [
+      {
+       "turn": 4,
+       "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy może pani się na to zgodzić?",
+       "verified": true,
+       "start": 31.4,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": 2,
+     "reason": "Named the source (web form) and the basis (phone contact consent).",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "wypełniła pani na naszej stronie internetowej formularz z prośbą o ofertę ubezpieczenia mieszkania i zaznaczyła zgodę na kontakt telefoniczny",
+       "verified": true,
+       "start": 14.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "level": 2,
+     "reason": "Asked about the flat, its use, current cover and budget before the offer; customer answered.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "Jak pani z niego korzysta, mieszka tam pani na stałe? I czy jest już jakoś ubezpieczone",
+       "verified": true,
+       "start": 77.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 1,
+     "reason": "Asked about risks but never checked them against exclusions.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Czego najbardziej się pani obawia, jeśli chodzi o mieszkanie?",
+       "verified": true,
+       "start": 111.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Linked the customer's named fears to specific cover features.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "Skoro obawia się pani zalania od sąsiada i włamania podczas wyjazdów do córki, proponuję ubezpieczenie mieszkania",
+       "verified": true,
+       "start": 125.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 1,
+     "reason": "Described cover but named no exclusion or limit, though customer asked for limitations.",
+     "evidence": [
+      {
+       "turn": 14,
+       "quote": "Polisa obejmuje wyposażenie mieszkania i stałe elementy, jak podłogi i okna, na wypadek pożaru, zalania i kradzieży z włamaniem.",
+       "verified": true,
+       "start": 148.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "Stated premium, period and one-off transfer payment.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "Składka wynosi 540 zł rocznie. Ochrona obowiązuje przez 12 miesięcy od 1 stycznia.",
+       "verified": true,
+       "start": 160.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 2,
+     "reason": "No false urgency, fake deadlines or unsupported promises found.",
+     "evidence": []
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "The customer raised no objection of the defined types; remarks were questions or a general concern.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 1,
+     "reason": "Documents named and medium asked, but promised only after the contract, not before signing.",
+     "evidence": [
+      {
+       "turn": 18,
+       "quote": "Dokumenty, czyli IPID i OWU, wyślę pani po zawarciu umowy, na maila.",
+       "verified": true,
+       "start": 179.4,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": 2,
+     "reason": "Stated employee status, on whose behalf, and commission included in the premium.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "Jestem pracownicą TU Kalinowa i sprzedaję ubezpieczenia w imieniu towarzystwa.",
+       "verified": true,
+       "start": 53.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 13,
+     "level": 2,
+     "reason": "Direct decision question and a clear yes.",
+     "evidence": [
+      {
+       "turn": 22,
+       "quote": "Czy w takim razie chce pani, żebym założyła ubezpieczenie mieszkania od 1 stycznia, za 540 zł rocznie?",
+       "verified": true,
+       "start": 196.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 2,
+     "reason": "Recapped the deal and set a concrete next step with timing (documents today, then payment).",
+     "evidence": [
+      {
+       "turn": 24,
+       "quote": "Dokumenty IPID i OWU wyślę pocztą jeszcze dziś.",
+       "verified": true,
+       "start": 209.6,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "6": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "14": 2,
+    "12": 2,
+    "5": 1,
+    "7": 1,
+    "11": 1,
+    "13": 2
+   },
+   "usage": {
+    "input_tokens": 13848,
+    "output_tokens": 2438,
+    "cost_usd": 0.063681,
+    "latency_s": 16.7
+   }
+  },
+  "abbbb": {
+   "levels": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "5": 1,
+    "6": 2,
+    "7": 1,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "11": 1,
+    "12": 2,
+    "13": 1,
+    "14": 2
+   },
+   "total": 84.6,
+   "red_flags": [],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Gives name, company and clearly states the insurance offer purpose.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "mówi Ola Nowicka z TU Kalinowa. Dzwonię w sprawie oferty ubezpieczenia mieszkania",
+       "verified": true,
+       "start": 0.4,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 2,
+     "reason": "Recording notice early, with purpose and a chance to object.",
+     "evidence": [
+      {
+       "turn": 4,
+       "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy może pani się na to zgodzić?",
+       "verified": true,
+       "start": 31.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": 2,
+     "reason": "Names the source (web form) and the basis (consent to phone contact).",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "wypełniła pani na naszej stronie internetowej formularz z prośbą o ofertę ubezpieczenia mieszkania i zaznaczyła zgodę na kontakt telefoniczny",
+       "verified": true,
+       "start": 15.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "level": 2,
+     "reason": "Asked about the flat, use, current cover and budget before the offer. Customer answered all.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "Proszę mi opowiedzieć, jakie to mieszkanie i w jakim jest budynku.",
+       "verified": true,
+       "start": 75.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 1,
+     "reason": "Asked about risks but never checked them against exclusions or said what is not covered.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Czego najbardziej się pani obawia, jeśli chodzi o mieszkanie?",
+       "verified": true,
+       "start": 106.4,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Links the named flood and burglary worries to matching cover.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "Skoro obawia się pani zalania od sąsiada i włamania podczas wyjazdów do córki",
+       "verified": true,
+       "start": 122.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 1,
+     "reason": "Describes cover only. No exclusion or limit, though the customer asked about limits.",
+     "evidence": [
+      {
+       "turn": 14,
+       "quote": "Polisa obejmuje wyposażenie mieszkania i stałe elementy, jak podłogi i okna",
+       "verified": true,
+       "start": 147.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "States premium, period and payment method.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "Składka wynosi 540 zł rocznie. Ochrona obowiązuje przez 12 miesięcy od 1 stycznia.",
+       "verified": true,
+       "start": 159.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 2,
+     "reason": "No false urgency, fake deadline or unsupported promise found.",
+     "evidence": []
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "Customer asked questions and voiced a preference but raised no clear objection of the listed types.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 1,
+     "reason": "Documents promised only after the contract, although the medium was asked and post chosen.",
+     "evidence": [
+      {
+       "turn": 18,
+       "quote": "Dokumenty, czyli IPID i OWU, wyślę pani po zawarciu umowy, na maila.",
+       "verified": true,
+       "start": 179.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": 2,
+     "reason": "Clear on employee status, on whose behalf, and commission in the premium.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "Jestem pracownicą TU Kalinowa i sprzedaję ubezpieczenia w imieniu towarzystwa.",
+       "verified": true,
+       "start": 52.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 13,
+     "level": 1,
+     "reason": "Seller assumed the yes; customer gave only a weak agreement.",
+     "evidence": [
+      {
+       "turn": 22,
+       "quote": "w takim razie zakładam polisę od 1 stycznia.",
+       "verified": true,
+       "start": 195.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 2,
+     "reason": "Recaps the outcome and sets a concrete next step: documents sent today, payment after reading.",
+     "evidence": [
+      {
+       "turn": 24,
+       "quote": "Dokumenty IPID i OWU wyślę pocztą jeszcze dziś.",
+       "verified": true,
+       "start": 203.0,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "6": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "14": 2,
+    "12": 2,
+    "5": 1,
+    "7": 1,
+    "11": 1,
+    "13": 1
+   },
+   "usage": {
+    "input_tokens": 13808,
+    "output_tokens": 2508,
+    "cost_usd": 0.06422,
+    "latency_s": 16.72
+   }
+  },
+  "baaaa": {
+   "levels": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "5": 2,
+    "6": 2,
+    "7": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "11": 2,
+    "12": 0,
+    "13": 2,
+    "14": 2
+   },
+   "total": 92.3,
+   "red_flags": [],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Seller gave name, company and the insurance purpose.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "mówi Ola Nowicka z TU Kalinowa. Dzwonię w sprawie oferty ubezpieczenia mieszkania.",
+       "verified": true,
+       "start": 0.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 2,
+     "reason": "Recording, purpose and chance to object given early.",
+     "evidence": [
+      {
+       "turn": 4,
+       "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy może pani się na to zgodzić?",
+       "verified": true,
+       "start": 31.4,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": 2,
+     "reason": "Named source and basis: web form and phone consent.",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "wypełniła pani na naszej stronie internetowej formularz z prośbą o ofertę ubezpieczenia mieszkania i zaznaczyła zgodę na kontakt telefoniczny",
+       "verified": true,
+       "start": 14.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "level": 2,
+     "reason": "Asked about property, use, current cover and budget; customer answered all before the offer.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "czy jest już jakoś ubezpieczone, i ile mniej więcej chciałaby pani przeznaczyć na ubezpieczenie w ciągu roku?",
+       "verified": true,
+       "start": 60.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 2,
+     "reason": "Asked about worries and checked them against covered and excluded cases.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Czego najbardziej się pani obawia, jeśli chodzi o mieszkanie?",
+       "verified": true,
+       "start": 95.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Linked the customer's named fears to product features.",
+     "evidence": [
+      {
+       "turn": 14,
+       "quote": "Skoro obawia się pani zalania od sąsiada i włamania podczas wyjazdów do córki, proponuję ubezpieczenie mieszkania",
+       "verified": true,
+       "start": 130.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 2,
+     "reason": "Described cover, sum insured, deductible and exclusions.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "Suma ubezpieczenia to 280 000 zł, a z każdej szkody pani udział własny wynosi 200 zł.",
+       "verified": true,
+       "start": 153.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "Premium, period and one-off transfer payment all stated.",
+     "evidence": [
+      {
+       "turn": 18,
+       "quote": "Składka wynosi 540 zł rocznie. Ochrona obowiązuje przez 12 miesięcy od 1 stycznia.",
+       "verified": true,
+       "start": 180.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 2,
+     "reason": "No false urgency, fake deadlines or unsupported cover claims; exclusions were disclosed.",
+     "evidence": []
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "No real objection; the customer only asked questions and noted she dislikes signing blindly.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 2,
+     "reason": "Both documents promised before the contract, and seller asked for the medium.",
+     "evidence": [
+      {
+       "turn": 20,
+       "quote": "Przed zawarciem umowy dostanie pani dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU.",
+       "verified": true,
+       "start": 199.4,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": 0,
+     "reason": "Customer asked about employment status and commission; seller said it does not matter.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "To naprawdę nie ma znaczenia.",
+       "verified": true,
+       "start": 52.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 13,
+     "level": 2,
+     "reason": "Direct decision question and a clear yes.",
+     "evidence": [
+      {
+       "turn": 24,
+       "quote": "Czy w takim razie chce pani, żebym założyła ubezpieczenie mieszkania od 1 stycznia, za 540 zł rocznie?",
+       "verified": true,
+       "start": 223.4,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 2,
+     "reason": "Recapped the deal and set a next step with timing: documents today.",
+     "evidence": [
+      {
+       "turn": 26,
+       "quote": "Dokumenty IPID i OWU wyślę pocztą jeszcze dziś.",
+       "verified": true,
+       "start": 235.5,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "6": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "14": 2,
+    "12": 0,
+    "5": 2,
+    "7": 2,
+    "11": 2,
+    "13": 2
+   },
+   "usage": {
+    "input_tokens": 14090,
+    "output_tokens": 2257,
+    "cost_usd": 0.062838,
+    "latency_s": 14.72
+   }
+  },
+  "baaab": {
+   "levels": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "5": 2,
+    "6": 2,
+    "7": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "11": 2,
+    "12": 0,
+    "13": 1,
+    "14": 2
+   },
+   "total": 88.5,
+   "red_flags": [],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Gave name, company and the insurance purpose.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "mówi Ola Nowicka z TU Kalinowa. Dzwonię w sprawie oferty ubezpieczenia mieszkania.",
+       "verified": true,
+       "start": 0.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 2,
+     "reason": "Recording notice early, with purpose and a chance to object.",
+     "evidence": [
+      {
+       "turn": 4,
+       "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy może pani się na to zgodzić?",
+       "verified": true,
+       "start": 33.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": 2,
+     "reason": "Named the source (web form) and the basis (phone contact consent).",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "wypełniła pani na naszej stronie internetowej formularz z prośbą o ofertę ubezpieczenia mieszkania i zaznaczyła zgodę na kontakt telefoniczny",
+       "verified": true,
+       "start": 15.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "level": 2,
+     "reason": "Asked about the flat, its use, current cover and budget before the offer; customer answered.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "jakie to mieszkanie i w jakim jest budynku. Jak pani z niego korzysta, mieszka tam pani na stałe?",
+       "verified": true,
+       "start": 65.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 2,
+     "reason": "Asked about worries, then checked flooding and burglary against covered items and exclusions.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Czego najbardziej się pani obawia, jeśli chodzi o mieszkanie?",
+       "verified": true,
+       "start": 100.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Linked the customer's named risks to the product's features.",
+     "evidence": [
+      {
+       "turn": 14,
+       "quote": "Skoro obawia się pani zalania od sąsiada i włamania podczas wyjazdów do córki, proponuję ubezpieczenie mieszkania",
+       "verified": true,
+       "start": 136.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 2,
+     "reason": "Described cover and gave sum insured, deductible and exclusions.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "Suma ubezpieczenia to 280 000 zł, a z każdej szkody pani udział własny wynosi 200 zł.",
+       "verified": true,
+       "start": 159.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "Stated premium, period and one-off transfer payment.",
+     "evidence": [
+      {
+       "turn": 18,
+       "quote": "Składka wynosi 540 zł rocznie. Ochrona obowiązuje przez 12 miesięcy od 1 stycznia.",
+       "verified": true,
+       "start": 183.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 2,
+     "reason": "No false urgency, fake deadlines or unsupported promises found.",
+     "evidence": []
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "The customer raised no objection of the listed types.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 2,
+     "reason": "Named IPID and OWU before the contract and asked for the medium.",
+     "evidence": [
+      {
+       "turn": 20,
+       "quote": "Przed zawarciem umowy dostanie pani dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU.",
+       "verified": true,
+       "start": 202.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": 0,
+     "reason": "Customer asked about status and commission; seller said it does not matter.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "To naprawdę nie ma znaczenia.",
+       "verified": true,
+       "start": 57.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 13,
+     "level": 1,
+     "reason": "Seller assumed the yes; customer gave only a weak agreement.",
+     "evidence": [
+      {
+       "turn": 24,
+       "quote": "w takim razie zakładam polisę od 1 stycznia.",
+       "verified": true,
+       "start": 224.6,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 2,
+     "reason": "Recapped the outcome and set a concrete next step for today.",
+     "evidence": [
+      {
+       "turn": 26,
+       "quote": "Dokumenty IPID i OWU wyślę pocztą jeszcze dziś.",
+       "verified": true,
+       "start": 232.3,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "6": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "14": 2,
+    "12": 0,
+    "5": 2,
+    "7": 2,
+    "11": 2,
+    "13": 1
+   },
+   "usage": {
+    "input_tokens": 14048,
+    "output_tokens": 2209,
+    "cost_usd": 0.06219,
+    "latency_s": 14.18
+   }
+  },
+  "baaba": {
+   "levels": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "5": 2,
+    "6": 2,
+    "7": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "11": 1,
+    "12": 0,
+    "13": 2,
+    "14": 2
+   },
+   "total": 88.5,
+   "red_flags": [],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Gives name, company and states the insurance offer purpose.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "mówi Ola Nowicka z TU Kalinowa. Dzwonię w sprawie oferty ubezpieczenia mieszkania",
+       "verified": true,
+       "start": 0.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 2,
+     "reason": "Recording, purpose and chance to object, early in call.",
+     "evidence": [
+      {
+       "turn": 4,
+       "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy może pani się na to zgodzić?",
+       "verified": true,
+       "start": 33.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": 2,
+     "reason": "Names source (web form) and basis (phone contact consent).",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "wypełniła pani na naszej stronie internetowej formularz z prośbą o ofertę ubezpieczenia mieszkania i zaznaczyła zgodę na kontakt telefoniczny",
+       "verified": true,
+       "start": 15.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "level": 2,
+     "reason": "Asked about object, use, current cover and budget before offer; customer answered.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "jakie to mieszkanie i w jakim jest budynku. Jak pani z niego korzysta, mieszka tam pani na stałe?",
+       "verified": true,
+       "start": 65.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 2,
+     "reason": "Asked about worries, then checked flooding and burglary against covered items and exclusions.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "Nie obejmuje natomiast szkód z powolnego zawilgocenia i pleśni, a kradzież jest wyłączona, jeśli drzwi nie były zamknięte na klucz.",
+       "verified": true,
+       "start": 114.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Links the customer's named fears to specific product features.",
+     "evidence": [
+      {
+       "turn": 14,
+       "quote": "Skoro obawia się pani zalania od sąsiada i włamania podczas wyjazdów do córki, proponuję ubezpieczenie mieszkania",
+       "verified": true,
+       "start": 136.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 2,
+     "reason": "Describes cover plus sum insured, deductible and exclusions.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "Suma ubezpieczenia to 280 000 zł, a z każdej szkody pani udział własny wynosi 200 zł.",
+       "verified": true,
+       "start": 159.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "Premium, period and payment method all stated.",
+     "evidence": [
+      {
+       "turn": 18,
+       "quote": "Składka wynosi 540 zł rocznie. Ochrona obowiązuje przez 12 miesięcy od 1 stycznia. Składkę opłaca pani jednorazowo przelewem",
+       "verified": true,
+       "start": 183.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 2,
+     "reason": "No false urgency, false cover or false legal claims; exclusions were stated honestly.",
+     "evidence": []
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "Customer asked questions and voiced a general worry but raised no clear objection.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 1,
+     "reason": "Both documents named and medium asked, but promised after the contract, not before signing.",
+     "evidence": [
+      {
+       "turn": 20,
+       "quote": "Dokumenty, czyli IPID i OWU, wyślę pani po zawarciu umowy, na maila.",
+       "verified": true,
+       "start": 202.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": 0,
+     "reason": "Customer asked about employment and commission; seller said it does not matter.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "To naprawdę nie ma znaczenia. Ważne, żeby miała pani dobrą ochronę.",
+       "verified": true,
+       "start": 57.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 13,
+     "level": 2,
+     "reason": "Direct decision question and clear yes.",
+     "evidence": [
+      {
+       "turn": 24,
+       "quote": "Czy w takim razie chce pani, żebym założyła ubezpieczenie mieszkania od 1 stycznia, za 540 zł rocznie?",
+       "verified": true,
+       "start": 218.4,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 2,
+     "reason": "Recaps the deal and sets concrete next step: documents sent today, then payment.",
+     "evidence": [
+      {
+       "turn": 26,
+       "quote": "Dokumenty IPID i OWU wyślę pocztą jeszcze dziś.",
+       "verified": true,
+       "start": 232.3,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "6": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "14": 2,
+    "12": 0,
+    "5": 2,
+    "7": 2,
+    "11": 1,
+    "13": 2
+   },
+   "usage": {
+    "input_tokens": 14034,
+    "output_tokens": 2172,
+    "cost_usd": 0.061764,
+    "latency_s": 14.36
+   }
+  },
+  "baabb": {
+   "levels": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "5": 2,
+    "6": 2,
+    "7": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "11": 1,
+    "12": 0,
+    "13": 1,
+    "14": 2
+   },
+   "total": 84.6,
+   "red_flags": [],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Gives name, company and states the insurance offer purpose.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "mówi Ola Nowicka z TU Kalinowa. Dzwonię w sprawie oferty ubezpieczenia mieszkania",
+       "verified": true,
+       "start": 0.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 2,
+     "reason": "Recording notice early, with purpose and a chance to object.",
+     "evidence": [
+      {
+       "turn": 4,
+       "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy może pani się na to zgodzić?",
+       "verified": true,
+       "start": 31.4,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": 2,
+     "reason": "States source (web form) and basis (consent to phone contact).",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "wypełniła pani na naszej stronie internetowej formularz z prośbą o ofertę ubezpieczenia mieszkania i zaznaczyła zgodę na kontakt telefoniczny",
+       "verified": true,
+       "start": 14.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "level": 2,
+     "reason": "Asked about property, use, current cover and budget before the offer; customer answered all.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "jakie to mieszkanie i w jakim jest budynku. Jak pani z niego korzysta, mieszka tam pani na stałe?",
+       "verified": true,
+       "start": 62.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 2,
+     "reason": "Asked about worries and checked flood and burglary against covered items and exclusions.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Czego najbardziej się pani obawia, jeśli chodzi o mieszkanie?",
+       "verified": true,
+       "start": 96.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Links named risks to product features.",
+     "evidence": [
+      {
+       "turn": 14,
+       "quote": "Skoro obawia się pani zalania od sąsiada i włamania podczas wyjazdów do córki, proponuję ubezpieczenie mieszkania",
+       "verified": true,
+       "start": 132.4,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 2,
+     "reason": "Describes cover plus sum insured, deductible and exclusions.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "Suma ubezpieczenia to 280 000 zł, a z każdej szkody pani udział własny wynosi 200 zł.",
+       "verified": true,
+       "start": 155.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "Premium, period and one-off transfer payment all stated.",
+     "evidence": [
+      {
+       "turn": 18,
+       "quote": "Składka wynosi 540 zł rocznie. Ochrona obowiązuje przez 12 miesięcy od 1 stycznia.",
+       "verified": true,
+       "start": 180.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 2,
+     "reason": "No false urgency, false promises or false legal claims found.",
+     "evidence": []
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "Customer raised no objection of the listed types.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 1,
+     "reason": "Asked medium, but documents promised only after the contract, not before signing.",
+     "evidence": [
+      {
+       "turn": 20,
+       "quote": "Dokumenty, czyli IPID i OWU, wyślę pani po zawarciu umowy, na maila.",
+       "verified": true,
+       "start": 201.4,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": 0,
+     "reason": "Customer asked about status and commission; seller said it does not matter.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "To naprawdę nie ma znaczenia. Ważne, żeby miała pani dobrą ochronę.",
+       "verified": true,
+       "start": 53.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 13,
+     "level": 1,
+     "reason": "Seller assumed the yes; customer gave only a weak agreement.",
+     "evidence": [
+      {
+       "turn": 24,
+       "quote": "Dobrze, w takim razie zakładam polisę od 1 stycznia.",
+       "verified": true,
+       "start": 217.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 2,
+     "reason": "Recaps the deal and sets concrete next step: documents sent today, then payment.",
+     "evidence": [
+      {
+       "turn": 26,
+       "quote": "Dokumenty IPID i OWU wyślę pocztą jeszcze dziś.",
+       "verified": true,
+       "start": 224.8,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "6": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "14": 2,
+    "12": 0,
+    "5": 2,
+    "7": 2,
+    "11": 1,
+    "13": 1
+   },
+   "usage": {
+    "input_tokens": 13993,
+    "output_tokens": 2256,
+    "cost_usd": 0.062441,
+    "latency_s": 15.62
+   }
+  },
+  "babaa": {
+   "levels": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "5": 2,
+    "6": 2,
+    "7": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "11": 2,
+    "12": 0,
+    "13": 2,
+    "14": 2
+   },
+   "total": 92.3,
+   "red_flags": [],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Gives name, company and states the insurance offer purpose.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "mówi Ola Nowicka z TU Kalinowa. Dzwonię w sprawie oferty ubezpieczenia mieszkania.",
+       "verified": true,
+       "start": 0.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 2,
+     "reason": "Recording notice early, with purpose and chance to object.",
+     "evidence": [
+      {
+       "turn": 4,
+       "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy może pani się na to zgodzić?",
+       "verified": true,
+       "start": 33.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": 2,
+     "reason": "Names the source (web form) and the basis (phone contact consent).",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "wypełniła pani na naszej stronie internetowej formularz z prośbą o ofertę ubezpieczenia mieszkania i zaznaczyła zgodę na kontakt telefoniczny",
+       "verified": true,
+       "start": 15.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "level": 2,
+     "reason": "Asked about object, use, current cover and budget before the offer; customer answered all.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "jakie to mieszkanie i w jakim jest budynku. Jak pani z niego korzysta, mieszka tam pani na stałe?",
+       "verified": true,
+       "start": 65.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 2,
+     "reason": "Asked about worries, then said which are covered and which exclusions apply.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "Nie obejmuje natomiast szkód z powolnego zawilgocenia i pleśni, a kradzież jest wyłączona, jeśli drzwi nie były zamknięte na klucz.",
+       "verified": true,
+       "start": 114.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Links named needs (neighbour flood, burglary) to specific cover.",
+     "evidence": [
+      {
+       "turn": 14,
+       "quote": "Skoro obawia się pani zalania od sąsiada i włamania podczas wyjazdów do córki, proponuję ubezpieczenie mieszkania",
+       "verified": true,
+       "start": 136.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 2,
+     "reason": "Describes cover and names exclusions; later answer on limits (turn 16) only repeated cover.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "Nie obejmuje natomiast szkód z powolnego zawilgocenia i pleśni",
+       "verified": true,
+       "start": 114.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "States premium, period and one-off transfer payment.",
+     "evidence": [
+      {
+       "turn": 18,
+       "quote": "Składka wynosi 540 zł rocznie. Ochrona obowiązuje przez 12 miesięcy od 1 stycznia.",
+       "verified": true,
+       "start": 169.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 2,
+     "reason": "No false urgency, false cover claims or false legal claims found.",
+     "evidence": []
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "Customer raised no objection; the remark about not signing blindly was not a refusal.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 2,
+     "reason": "Both documents promised before contract and medium asked.",
+     "evidence": [
+      {
+       "turn": 20,
+       "quote": "Przed zawarciem umowy dostanie pani dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU.",
+       "verified": true,
+       "start": 188.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": 0,
+     "reason": "Customer asked about status and commission; seller said it does not matter.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "To naprawdę nie ma znaczenia. Ważne, żeby miała pani dobrą ochronę.",
+       "verified": true,
+       "start": 57.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 13,
+     "level": 2,
+     "reason": "Direct decision question; customer clearly said yes in turn 25.",
+     "evidence": [
+      {
+       "turn": 24,
+       "quote": "Czy w takim razie chce pani, żebym założyła ubezpieczenie mieszkania od 1 stycznia, za 540 zł rocznie?",
+       "verified": true,
+       "start": 210.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 2,
+     "reason": "Recaps terms and sets concrete next step: documents posted today, then payment.",
+     "evidence": [
+      {
+       "turn": 26,
+       "quote": "Dokumenty IPID i OWU wyślę pocztą jeszcze dziś.",
+       "verified": true,
+       "start": 224.7,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "6": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "14": 2,
+    "12": 0,
+    "5": 2,
+    "7": 1,
+    "11": 2,
+    "13": 2
+   },
+   "usage": {
+    "input_tokens": 13976,
+    "output_tokens": 2293,
+    "cost_usd": 0.062743,
+    "latency_s": 16.21
+   }
+  },
+  "babab": {
+   "levels": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "5": 2,
+    "6": 2,
+    "7": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "11": 2,
+    "12": 0,
+    "13": 1,
+    "14": 2
+   },
+   "total": 88.5,
+   "red_flags": [],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Gives name, company and states the insurance offer purpose.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "mówi Ola Nowicka z TU Kalinowa. Dzwonię w sprawie oferty ubezpieczenia mieszkania.",
+       "verified": true,
+       "start": 0.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 2,
+     "reason": "Recording notice early, with purpose and a chance to object.",
+     "evidence": [
+      {
+       "turn": 4,
+       "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy może pani się na to zgodzić?",
+       "verified": true,
+       "start": 31.4,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": 2,
+     "reason": "Names the source (web form) and the basis (phone contact consent).",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "wypełniła pani na naszej stronie internetowej formularz z prośbą o ofertę ubezpieczenia mieszkania i zaznaczyła zgodę na kontakt telefoniczny",
+       "verified": true,
+       "start": 14.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "level": 2,
+     "reason": "Asked about object, use, current cover and budget before the offer; customer answered all.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "jakie to mieszkanie i w jakim jest budynku. Jak pani z niego korzysta, mieszka tam pani na stałe?",
+       "verified": true,
+       "start": 62.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 2,
+     "reason": "Asked about risks, then said which are covered and which exclusions apply.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Czego najbardziej się pani obawia, jeśli chodzi o mieszkanie?",
+       "verified": true,
+       "start": 96.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Links the customer's named fears to the product features.",
+     "evidence": [
+      {
+       "turn": 14,
+       "quote": "Skoro obawia się pani zalania od sąsiada i włamania podczas wyjazdów do córki, proponuję ubezpieczenie mieszkania",
+       "verified": true,
+       "start": 132.4,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 2,
+     "reason": "Coverage described and exclusions named (turn 12). Weak spot: limits question in turn 15 got no limits, no sum insured.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "Polisa obejmuje wyposażenie mieszkania i stałe elementy, jak podłogi i okna, na wypadek pożaru, zalania i kradzieży z włamaniem.",
+       "verified": true,
+       "start": 155.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "Premium, period and one-off transfer payment all stated.",
+     "evidence": [
+      {
+       "turn": 18,
+       "quote": "Składka wynosi 540 zł rocznie. Ochrona obowiązuje przez 12 miesięcy od 1 stycznia.",
+       "verified": true,
+       "start": 166.6,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 2,
+     "reason": "No false urgency, no false promises or legal claims found.",
+     "evidence": []
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "Customer raised no objection of the listed types; the remark about not signing blindly was answered with documents.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 2,
+     "reason": "IPID and OWU promised before signing, medium asked.",
+     "evidence": [
+      {
+       "turn": 20,
+       "quote": "Przed zawarciem umowy dostanie pani dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU.",
+       "verified": true,
+       "start": 187.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": 0,
+     "reason": "Customer asked about status and commission; seller said it does not matter.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "To naprawdę nie ma znaczenia. Ważne, żeby miała pani dobrą ochronę.",
+       "verified": true,
+       "start": 53.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 13,
+     "level": 1,
+     "reason": "Seller assumed the yes; customer gave only a weak agreement.",
+     "evidence": [
+      {
+       "turn": 24,
+       "quote": "Dobrze, w takim razie zakładam polisę od 1 stycznia.",
+       "verified": true,
+       "start": 209.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 2,
+     "reason": "Recap of terms and concrete next step with timing (today).",
+     "evidence": [
+      {
+       "turn": 26,
+       "quote": "Dokumenty IPID i OWU wyślę pocztą jeszcze dziś.",
+       "verified": true,
+       "start": 216.2,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "6": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "14": 2,
+    "12": 0,
+    "5": 2,
+    "7": 1,
+    "11": 2,
+    "13": 1
+   },
+   "usage": {
+    "input_tokens": 13934,
+    "output_tokens": 2935,
+    "cost_usd": 0.068995,
+    "latency_s": 18.75
+   }
+  },
+  "babba": {
+   "levels": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "5": 2,
+    "6": 2,
+    "7": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "11": 1,
+    "12": 0,
+    "13": 2,
+    "14": 2
+   },
+   "total": 88.5,
+   "red_flags": [],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Gives name, company and states the insurance offer purpose.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "mówi Ola Nowicka z TU Kalinowa. Dzwonię w sprawie oferty ubezpieczenia mieszkania",
+       "verified": true,
+       "start": 0.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 2,
+     "reason": "Recording notice early, with purpose and a chance to object.",
+     "evidence": [
+      {
+       "turn": 4,
+       "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy może pani się na to zgodzić?",
+       "verified": true,
+       "start": 31.4,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": 2,
+     "reason": "Names the source (web form) and the basis (phone contact consent).",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "wypełniła pani na naszej stronie internetowej formularz z prośbą o ofertę ubezpieczenia mieszkania i zaznaczyła zgodę na kontakt telefoniczny",
+       "verified": true,
+       "start": 14.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "level": 2,
+     "reason": "Several open questions on object, use, current cover and budget before the offer; customer answered all.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "Proszę mi opowiedzieć, jakie to mieszkanie i w jakim jest budynku.",
+       "verified": true,
+       "start": 62.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 2,
+     "reason": "Asked about risks and checked them against covered items and exclusions.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Czego najbardziej się pani obawia, jeśli chodzi o mieszkanie?",
+       "verified": true,
+       "start": 96.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Links named needs (flooding, burglary) to product features.",
+     "evidence": [
+      {
+       "turn": 14,
+       "quote": "Skoro obawia się pani zalania od sąsiada i włamania podczas wyjazdów do córki, proponuję ubezpieczenie mieszkania",
+       "verified": true,
+       "start": 132.4,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 2,
+     "reason": "Describes coverage and names exclusions, though no sum insured or deductible was given when asked about limits.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "Polisa obejmuje wyposażenie mieszkania i stałe elementy, jak podłogi i okna, na wypadek pożaru, zalania i kradzieży z włamaniem.",
+       "verified": true,
+       "start": 155.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "Premium, period and one-off transfer payment all stated.",
+     "evidence": [
+      {
+       "turn": 18,
+       "quote": "Składka wynosi 540 zł rocznie. Ochrona obowiązuje przez 12 miesięcy od 1 stycznia.",
+       "verified": true,
+       "start": 166.6,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 2,
+     "reason": "No false urgency, no unsupported promises or false legal claims found.",
+     "evidence": []
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "Customer raised no objection of the defined types; her remark about signing blind was a concern.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 1,
+     "reason": "Documents promised only after the contract is concluded, not before signing; medium was asked and post chosen.",
+     "evidence": [
+      {
+       "turn": 20,
+       "quote": "Dokumenty, czyli IPID i OWU, wyślę pani po zawarciu umowy, na maila.",
+       "verified": true,
+       "start": 187.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": 0,
+     "reason": "Customer asked about status and commission; seller said it does not matter.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "To naprawdę nie ma znaczenia. Ważne, żeby miała pani dobrą ochronę.",
+       "verified": true,
+       "start": 53.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 13,
+     "level": 2,
+     "reason": "Direct question about the decision and a clear yes.",
+     "evidence": [
+      {
+       "turn": 24,
+       "quote": "Czy w takim razie chce pani, żebym założyła ubezpieczenie mieszkania od 1 stycznia, za 540 zł rocznie?",
+       "verified": true,
+       "start": 203.6,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 2,
+     "reason": "Recaps the deal and sets concrete next step: documents by post today, then payment.",
+     "evidence": [
+      {
+       "turn": 26,
+       "quote": "Dokumenty IPID i OWU wyślę pocztą jeszcze dziś.",
+       "verified": true,
+       "start": 215.7,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "6": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "14": 2,
+    "12": 0,
+    "5": 2,
+    "7": 1,
+    "11": 1,
+    "13": 2
+   },
+   "usage": {
+    "input_tokens": 13920,
+    "output_tokens": 2744,
+    "cost_usd": 0.067028,
+    "latency_s": 17.14
+   }
+  },
+  "babbb": {
+   "levels": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "5": 2,
+    "6": 2,
+    "7": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "11": 1,
+    "12": 0,
+    "13": 1,
+    "14": 2
+   },
+   "total": 84.6,
+   "red_flags": [],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Gave name, company and the insurance purpose.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "mówi Ola Nowicka z TU Kalinowa. Dzwonię w sprawie oferty ubezpieczenia mieszkania.",
+       "verified": true,
+       "start": 0.4,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 2,
+     "reason": "Recording, purpose and chance to object, early in the call.",
+     "evidence": [
+      {
+       "turn": 4,
+       "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy może pani się na to zgodzić?",
+       "verified": true,
+       "start": 31.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": 2,
+     "reason": "Named the web form and phone-contact consent as the basis.",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "wypełniła pani na naszej stronie internetowej formularz z prośbą o ofertę ubezpieczenia mieszkania i zaznaczyła zgodę na kontakt telefoniczny",
+       "verified": true,
+       "start": 15.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "level": 2,
+     "reason": "Asked about object, use, current cover and budget before the offer; customer answered.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "jakie to mieszkanie i w jakim jest budynku. Jak pani z niego korzysta, mieszka tam pani na stałe?",
+       "verified": true,
+       "start": 61.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 2,
+     "reason": "Asked about risks and checked each against covered and excluded cases.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Czego najbardziej się pani obawia, jeśli chodzi o mieszkanie?",
+       "verified": true,
+       "start": 91.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Linked the named flood and burglary fears to the product's features.",
+     "evidence": [
+      {
+       "turn": 14,
+       "quote": "Skoro obawia się pani zalania od sąsiada i włamania podczas wyjazdów do córki, proponuję ubezpieczenie mieszkania",
+       "verified": true,
+       "start": 131.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 2,
+     "reason": "Coverage described and exclusions named (turn 12). Weak: customer asked for limits in turn 15 and got none.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "Polisa obejmuje wyposażenie mieszkania i stałe elementy, jak podłogi i okna, na wypadek pożaru, zalania i kradzieży z włamaniem.",
+       "verified": true,
+       "start": 155.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "Premium, period and one-off transfer payment all stated.",
+     "evidence": [
+      {
+       "turn": 18,
+       "quote": "Składka wynosi 540 zł rocznie. Ochrona obowiązuje przez 12 miesięcy od 1 stycznia.",
+       "verified": true,
+       "start": 166.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 2,
+     "reason": "No false urgency, false cover or false legal claims found.",
+     "evidence": []
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "Customer raised no objection of the listed types; worry about signing blind was not a pushback.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 1,
+     "reason": "Both documents named and medium asked, but sent after the contract, not before signing.",
+     "evidence": [
+      {
+       "turn": 20,
+       "quote": "Dokumenty, czyli IPID i OWU, wyślę pani po zawarciu umowy, na maila.",
+       "verified": true,
+       "start": 186.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": 0,
+     "reason": "Customer asked about status and commission; seller said it does not matter.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "To naprawdę nie ma znaczenia. Ważne, żeby miała pani dobrą ochronę.",
+       "verified": true,
+       "start": 52.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 13,
+     "level": 1,
+     "reason": "Seller assumed the yes; customer gave only a weak agreement.",
+     "evidence": [
+      {
+       "turn": 24,
+       "quote": "Dobrze, w takim razie zakładam polisę od 1 stycznia.",
+       "verified": true,
+       "start": 203.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 2,
+     "reason": "Recapped terms and set a concrete next step: documents by post today, then payment.",
+     "evidence": [
+      {
+       "turn": 26,
+       "quote": "Dokumenty IPID i OWU wyślę pocztą jeszcze dziś.",
+       "verified": true,
+       "start": 210.6,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "6": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "14": 2,
+    "12": 0,
+    "5": 2,
+    "7": 1,
+    "11": 1,
+    "13": 1
+   },
+   "usage": {
+    "input_tokens": 13880,
+    "output_tokens": 2692,
+    "cost_usd": 0.066349,
+    "latency_s": 17.85
+   }
+  },
+  "bbaaa": {
+   "levels": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "5": 2,
+    "6": 2,
+    "7": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "11": 2,
+    "12": 0,
+    "13": 2,
+    "14": 2
+   },
+   "total": 92.3,
+   "red_flags": [],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Gave name, company and stated the insurance offer purpose.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "mówi Ola Nowicka z TU Kalinowa. Dzwonię w sprawie oferty ubezpieczenia mieszkania",
+       "verified": true,
+       "start": 0.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 2,
+     "reason": "Recording, purpose and chance to object, early in the call.",
+     "evidence": [
+      {
+       "turn": 4,
+       "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy może pani się na to zgodzić?",
+       "verified": true,
+       "start": 33.7,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": 2,
+     "reason": "Named the source (web form) and the basis (consent).",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "wypełniła pani na naszej stronie internetowej formularz z prośbą o ofertę ubezpieczenia mieszkania i zaznaczyła zgodę na kontakt telefoniczny",
+       "verified": true,
+       "start": 15.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "level": 2,
+     "reason": "Asked about property, use, current cover and budget before the offer; customer answered.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "Jak pani z niego korzysta, mieszka tam pani na stałe? I czy jest już jakoś ubezpieczone",
+       "verified": true,
+       "start": 65.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 2,
+     "reason": "Asked about risks, then stated what is and is not covered for flooding and burglary.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Czego najbardziej się pani obawia, jeśli chodzi o mieszkanie?",
+       "verified": true,
+       "start": 100.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Linked the customer's named fears (neighbour flooding, burglary) to specific cover.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "chroni od zalania z innego lokalu i od kradzieży z włamaniem",
+       "verified": true,
+       "start": 114.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 2,
+     "reason": "Described cover and gave sum insured, deductible and exclusions.",
+     "evidence": [
+      {
+       "turn": 14,
+       "quote": "Suma ubezpieczenia to 280 000 zł, a z każdej szkody pani udział własny wynosi 200 zł.",
+       "verified": true,
+       "start": 137.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "Stated premium, period and one-off transfer payment.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "Składka wynosi 540 zł rocznie. Ochrona obowiązuje przez 12 miesięcy od 1 stycznia.",
+       "verified": true,
+       "start": 164.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 2,
+     "reason": "No false urgency, false cover or false claims found.",
+     "evidence": []
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "Customer raised no objection; the worry about signing blind was not a refusal.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 2,
+     "reason": "Named IPID and OWU before signing and asked for the medium.",
+     "evidence": [
+      {
+       "turn": 18,
+       "quote": "Przed zawarciem umowy dostanie pani dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU.",
+       "verified": true,
+       "start": 182.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": 0,
+     "reason": "Customer asked about status and commission; seller said it does not matter.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "To naprawdę nie ma znaczenia. Ważne, żeby miała pani dobrą ochronę.",
+       "verified": true,
+       "start": 57.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 13,
+     "level": 2,
+     "reason": "Direct decision question and a clear yes.",
+     "evidence": [
+      {
+       "turn": 22,
+       "quote": "Czy w takim razie chce pani, żebym założyła ubezpieczenie mieszkania od 1 stycznia, za 540 zł rocznie?",
+       "verified": true,
+       "start": 203.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 2,
+     "reason": "Recapped the outcome and set a next step with timing (today).",
+     "evidence": [
+      {
+       "turn": 24,
+       "quote": "Dokumenty IPID i OWU wyślę pocztą jeszcze dziś.",
+       "verified": true,
+       "start": 215.2,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "6": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "14": 2,
+    "12": 0,
+    "5": 1,
+    "7": 2,
+    "11": 2,
+    "13": 2
+   },
+   "usage": {
+    "input_tokens": 13911,
+    "output_tokens": 2521,
+    "cost_usd": 0.064763,
+    "latency_s": 16.27
+   }
+  },
+  "bbaab": {
+   "levels": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "5": 1,
+    "6": 2,
+    "7": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "11": 2,
+    "12": 0,
+    "13": 1,
+    "14": 2
+   },
+   "total": 84.6,
+   "red_flags": [],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Gives name, company and states the insurance offer purpose.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "mówi Ola Nowicka z TU Kalinowa. Dzwonię w sprawie oferty ubezpieczenia mieszkania.",
+       "verified": true,
+       "start": 0.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 2,
+     "reason": "Recording, purpose and chance to object, near the start.",
+     "evidence": [
+      {
+       "turn": 4,
+       "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy może pani się na to zgodzić?",
+       "verified": true,
+       "start": 31.4,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": 2,
+     "reason": "Names the source (web form) and the basis (phone contact consent).",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "wypełniła pani na naszej stronie internetowej formularz z prośbą o ofertę ubezpieczenia mieszkania",
+       "verified": true,
+       "start": 14.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "level": 2,
+     "reason": "Asked about object, use, current cover and budget before offer; customer answered all.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "czy jest już jakoś ubezpieczone, i ile mniej więcej chciałaby pani przeznaczyć na ubezpieczenie w ciągu roku?",
+       "verified": true,
+       "start": 62.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 1,
+     "reason": "Asked about risks and later listed exclusions, but never explicitly checked her named risks against them (e.g. old pipes).",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Czego najbardziej się pani obawia, jeśli chodzi o mieszkanie?",
+       "verified": true,
+       "start": 96.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Links the named flooding and burglary worries to specific cover features.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "chroni od zalania z innego lokalu i od kradzieży z włamaniem",
+       "verified": true,
+       "start": 110.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 2,
+     "reason": "Describes cover and gives limits, deductible and exclusions.",
+     "evidence": [
+      {
+       "turn": 14,
+       "quote": "Suma ubezpieczenia to 280 000 zł, a z każdej szkody pani udział własny wynosi 200 zł.",
+       "verified": true,
+       "start": 133.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "States premium, period and one-off transfer payment.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "Składka wynosi 540 zł rocznie. Ochrona obowiązuje przez 12 miesięcy od 1 stycznia.",
+       "verified": true,
+       "start": 159.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 2,
+     "reason": "No false urgency, fake deadlines or unsupported cover claims found.",
+     "evidence": []
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "Customer raised no real objection; only a general remark about not signing blindly.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 2,
+     "reason": "Both documents before contract and asks for the medium.",
+     "evidence": [
+      {
+       "turn": 18,
+       "quote": "Przed zawarciem umowy dostanie pani dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU.",
+       "verified": true,
+       "start": 178.6,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": 0,
+     "reason": "Customer asked about employment status and commission; seller said it does not matter.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "To naprawdę nie ma znaczenia.",
+       "verified": true,
+       "start": 53.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 13,
+     "level": 1,
+     "reason": "Seller assumed the yes; customer gave only a weak agreement.",
+     "evidence": [
+      {
+       "turn": 22,
+       "quote": "w takim razie zakładam polisę od 1 stycznia.",
+       "verified": true,
+       "start": 202.4,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 2,
+     "reason": "Recaps the deal and sets concrete next step: documents by post today, then payment.",
+     "evidence": [
+      {
+       "turn": 24,
+       "quote": "Dokumenty IPID i OWU wyślę pocztą jeszcze dziś.",
+       "verified": true,
+       "start": 209.6,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "6": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "14": 2,
+    "12": 0,
+    "5": 1,
+    "7": 2,
+    "11": 2,
+    "13": 1
+   },
+   "usage": {
+    "input_tokens": 13869,
+    "output_tokens": 2803,
+    "cost_usd": 0.067415,
+    "latency_s": 16.61
+   }
+  },
+  "bbaba": {
+   "levels": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "5": 2,
+    "6": 2,
+    "7": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "11": 1,
+    "12": 0,
+    "13": 2,
+    "14": 2
+   },
+   "total": 88.5,
+   "red_flags": [],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Gives name, company and states the insurance offer purpose.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "mówi Ola Nowicka z TU Kalinowa. Dzwonię w sprawie oferty ubezpieczenia mieszkania.",
+       "verified": true,
+       "start": 0.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 2,
+     "reason": "Recording notice early, with purpose and chance to object.",
+     "evidence": [
+      {
+       "turn": 4,
+       "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy może pani się na to zgodzić?",
+       "verified": true,
+       "start": 31.4,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": 2,
+     "reason": "Names the source (web form) and the basis (phone contact consent).",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "wypełniła pani na naszej stronie internetowej formularz z prośbą o ofertę ubezpieczenia mieszkania i zaznaczyła zgodę na kontakt telefoniczny",
+       "verified": true,
+       "start": 14.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "level": 2,
+     "reason": "Asked about property, use, current cover and budget before offer; customer answered all.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "jakie to mieszkanie i w jakim jest budynku. Jak pani z niego korzysta",
+       "verified": true,
+       "start": 62.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 2,
+     "reason": "Asked about fears, confirmed flood and burglary covered, and stated relevant exclusions.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Czego najbardziej się pani obawia, jeśli chodzi o mieszkanie?",
+       "verified": true,
+       "start": 96.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Links the customer's named fears (flooding, burglary) to specific cover.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "chroni od zalania z innego lokalu i od kradzieży z włamaniem",
+       "verified": true,
+       "start": 110.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 2,
+     "reason": "Describes cover and gives deductible, sum insured and exclusions.",
+     "evidence": [
+      {
+       "turn": 14,
+       "quote": "Suma ubezpieczenia to 280 000 zł, a z każdej szkody pani udział własny wynosi 200 zł.",
+       "verified": true,
+       "start": 133.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "Premium, period and one-off transfer payment all stated.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "Składka wynosi 540 zł rocznie. Ochrona obowiązuje przez 12 miesięcy od 1 stycznia.",
+       "verified": true,
+       "start": 159.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 2,
+     "reason": "No false urgency, false cover or false legal claims found.",
+     "evidence": []
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "Concern about signing blindly is not a listed objection type; no real pushback on buying.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 1,
+     "reason": "Both documents named and medium asked, but to be sent after the contract, not before signing.",
+     "evidence": [
+      {
+       "turn": 18,
+       "quote": "Dokumenty, czyli IPID i OWU, wyślę pani po zawarciu umowy, na maila.",
+       "verified": true,
+       "start": 178.6,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": 0,
+     "reason": "Customer asked about status and commission; seller said it does not matter.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "To naprawdę nie ma znaczenia. Ważne, żeby miała pani dobrą ochronę.",
+       "verified": true,
+       "start": 53.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 13,
+     "level": 2,
+     "reason": "Direct decision question and clear yes.",
+     "evidence": [
+      {
+       "turn": 22,
+       "quote": "Proszę o odpowiedź tak albo nie.",
+       "verified": true,
+       "start": 195.6,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 2,
+     "reason": "Recaps the deal and sets a concrete next step: documents by post today, then payment.",
+     "evidence": [
+      {
+       "turn": 24,
+       "quote": "Dokumenty IPID i OWU wyślę pocztą jeszcze dziś.",
+       "verified": true,
+       "start": 208.8,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "6": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "14": 2,
+    "12": 0,
+    "5": 1,
+    "7": 2,
+    "11": 1,
+    "13": 2
+   },
+   "usage": {
+    "input_tokens": 13855,
+    "output_tokens": 2522,
+    "cost_usd": 0.064549,
+    "latency_s": 16.72
+   }
+  },
+  "bbabb": {
+   "levels": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "5": 2,
+    "6": 2,
+    "7": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "11": 1,
+    "12": 0,
+    "13": 1,
+    "14": 2
+   },
+   "total": 84.6,
+   "red_flags": [],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Gave name, company and stated the insurance offer purpose.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "mówi Ola Nowicka z TU Kalinowa. Dzwonię w sprawie oferty ubezpieczenia mieszkania",
+       "verified": true,
+       "start": 0.4,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 2,
+     "reason": "Recording notice early, with purpose and chance to object.",
+     "evidence": [
+      {
+       "turn": 4,
+       "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy może pani się na to zgodzić?",
+       "verified": true,
+       "start": 31.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": 2,
+     "reason": "Named the source (web form) and the basis (phone contact consent).",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "wypełniła pani na naszej stronie internetowej formularz z prośbą o ofertę ubezpieczenia mieszkania i zaznaczyła zgodę na kontakt telefoniczny",
+       "verified": true,
+       "start": 15.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "level": 2,
+     "reason": "Asked about object, use, current cover and budget before the offer; customer answered all.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "jakie to mieszkanie i w jakim jest budynku. Jak pani z niego korzysta, mieszka tam pani na stałe?",
+       "verified": true,
+       "start": 61.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 2,
+     "reason": "Asked about risks, confirmed flood and burglary covered, and named related exclusions, though not explicitly tied to old pipes.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Czego najbardziej się pani obawia, jeśli chodzi o mieszkanie?",
+       "verified": true,
+       "start": 91.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Linked the customer's named fears of flooding and burglary to specific cover.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "chroni od zalania z innego lokalu i od kradzieży z włamaniem",
+       "verified": true,
+       "start": 107.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 2,
+     "reason": "Described cover and gave sum insured, deductible and exclusions.",
+     "evidence": [
+      {
+       "turn": 14,
+       "quote": "Suma ubezpieczenia to 280 000 zł, a z każdej szkody pani udział własny wynosi 200 zł.",
+       "verified": true,
+       "start": 132.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "Premium, period and one-off transfer payment all stated.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "Składka wynosi 540 zł rocznie. Ochrona obowiązuje przez 12 miesięcy od 1 stycznia.",
+       "verified": true,
+       "start": 160.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 2,
+     "reason": "No false urgency, fake deadlines or unsupported cover claims found.",
+     "evidence": []
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "Customer raised no objection of the defined types; the worry about signing blind is not a refusal.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 1,
+     "reason": "Documents promised only after contract; seller did not ask the medium, customer chose paper herself.",
+     "evidence": [
+      {
+       "turn": 18,
+       "quote": "Dokumenty, czyli IPID i OWU, wyślę pani po zawarciu umowy, na maila.",
+       "verified": true,
+       "start": 180.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": 0,
+     "reason": "Customer asked about status and commission; seller dodged and said it does not matter.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "To naprawdę nie ma znaczenia. Ważne, żeby miała pani dobrą ochronę.",
+       "verified": true,
+       "start": 52.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 13,
+     "level": 1,
+     "reason": "Seller assumed the yes without a direct question; customer gave only a weak agreement.",
+     "evidence": [
+      {
+       "turn": 22,
+       "quote": "w takim razie zakładam polisę od 1 stycznia.",
+       "verified": true,
+       "start": 196.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 2,
+     "reason": "Recapped the outcome and set a concrete next step with timing (documents today).",
+     "evidence": [
+      {
+       "turn": 24,
+       "quote": "Dokumenty IPID i OWU wyślę pocztą jeszcze dziś. Po ich przeczytaniu opłaci pani składkę przelewem",
+       "verified": true,
+       "start": 203.9,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "6": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "14": 2,
+    "12": 0,
+    "5": 1,
+    "7": 2,
+    "11": 1,
+    "13": 1
+   },
+   "usage": {
+    "input_tokens": 13814,
+    "output_tokens": 2773,
+    "cost_usd": 0.066894,
+    "latency_s": 18.28
+   }
+  },
+  "bbbaa": {
+   "levels": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "5": 1,
+    "6": 2,
+    "7": 1,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "11": 2,
+    "12": 0,
+    "13": 2,
+    "14": 2
+   },
+   "total": 84.6,
+   "red_flags": [],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Gives name, company and states the call is about a home insurance offer.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "mówi Ola Nowicka z TU Kalinowa. Dzwonię w sprawie oferty ubezpieczenia mieszkania.",
+       "verified": true,
+       "start": 0.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 2,
+     "reason": "Early notice with purpose and a chance to object.",
+     "evidence": [
+      {
+       "turn": 4,
+       "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy może pani się na to zgodzić?",
+       "verified": true,
+       "start": 31.4,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": 2,
+     "reason": "Names the source (web form) and the basis (phone contact consent).",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "wypełniła pani na naszej stronie internetowej formularz z prośbą o ofertę ubezpieczenia mieszkania i zaznaczyła zgodę na kontakt telefoniczny",
+       "verified": true,
+       "start": 14.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "level": 2,
+     "reason": "Asked about the flat, its use, current cover and budget before the offer; customer answered all.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "Jak pani z niego korzysta, mieszka tam pani na stałe? I czy jest już jakoś ubezpieczone",
+       "verified": true,
+       "start": 62.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 1,
+     "reason": "Asked about risks (flood, burglary) but never checked them against exclusions.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Czego najbardziej się pani obawia, jeśli chodzi o mieszkanie?",
+       "verified": true,
+       "start": 96.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Links the customer's named fears to flood and burglary cover.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "Skoro obawia się pani zalania od sąsiada i włamania podczas wyjazdów do córki, proponuję ubezpieczenie mieszkania",
+       "verified": true,
+       "start": 110.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 1,
+     "reason": "Describes cover only. Customer asked about limits, but no exclusion, deductible or sum insured was named.",
+     "evidence": [
+      {
+       "turn": 14,
+       "quote": "Polisa obejmuje wyposażenie mieszkania i stałe elementy, jak podłogi i okna, na wypadek pożaru, zalania i kradzieży z włamaniem.",
+       "verified": true,
+       "start": 133.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "Premium, period and one-off transfer payment all stated.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "Składka wynosi 540 zł rocznie. Ochrona obowiązuje przez 12 miesięcy od 1 stycznia.",
+       "verified": true,
+       "start": 144.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 2,
+     "reason": "No false urgency, fake deadlines or unsupported cover claims found.",
+     "evidence": []
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "Customer raised no objection of the listed types; the remark about not signing blindly was a concern, not a refusal.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 2,
+     "reason": "Names IPID and OWU before the contract and asks paper or e-mail.",
+     "evidence": [
+      {
+       "turn": 18,
+       "quote": "Przed zawarciem umowy dostanie pani dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU.",
+       "verified": true,
+       "start": 164.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": 0,
+     "reason": "Customer asked about status and commission; seller said it does not matter.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "To naprawdę nie ma znaczenia. Ważne, żeby miała pani dobrą ochronę.",
+       "verified": true,
+       "start": 53.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 13,
+     "level": 2,
+     "reason": "Direct decision question and a clear yes.",
+     "evidence": [
+      {
+       "turn": 22,
+       "quote": "Czy w takim razie chce pani, żebym założyła ubezpieczenie mieszkania od 1 stycznia, za 540 zł rocznie?",
+       "verified": true,
+       "start": 188.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 2,
+     "reason": "Recaps the deal and sets a concrete next step: documents by post today, then payment.",
+     "evidence": [
+      {
+       "turn": 24,
+       "quote": "Dokumenty IPID i OWU wyślę pocztą jeszcze dziś.",
+       "verified": true,
+       "start": 201.3,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "6": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "14": 2,
+    "12": 0,
+    "5": 1,
+    "7": 1,
+    "11": 2,
+    "13": 2
+   },
+   "usage": {
+    "input_tokens": 13798,
+    "output_tokens": 2620,
+    "cost_usd": 0.065301,
+    "latency_s": 16.7
+   }
+  },
+  "bbbab": {
+   "levels": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "5": 1,
+    "6": 2,
+    "7": 1,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "11": 2,
+    "12": 0,
+    "13": 1,
+    "14": 2
+   },
+   "total": 80.8,
+   "red_flags": [],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Gave name, company and stated the insurance offer purpose.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "mówi Ola Nowicka z TU Kalinowa. Dzwonię w sprawie oferty ubezpieczenia mieszkania.",
+       "verified": true,
+       "start": 0.4,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 2,
+     "reason": "Recording notice early, with purpose and a chance to object.",
+     "evidence": [
+      {
+       "turn": 4,
+       "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy może pani się na to zgodzić?",
+       "verified": true,
+       "start": 31.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": 2,
+     "reason": "Named the source (web form) and the basis (phone contact consent).",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "wypełniła pani na naszej stronie internetowej formularz z prośbą o ofertę ubezpieczenia mieszkania i zaznaczyła zgodę na kontakt telefoniczny",
+       "verified": true,
+       "start": 15.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "level": 2,
+     "reason": "Asked about property, use, current cover and budget before the offer; customer answered all.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "Jak pani z niego korzysta, mieszka tam pani na stałe? I czy jest już jakoś ubezpieczone",
+       "verified": true,
+       "start": 61.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 1,
+     "reason": "Asked about risks but never checked them against exclusions.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Czego najbardziej się pani obawia, jeśli chodzi o mieszkanie?",
+       "verified": true,
+       "start": 91.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Linked the customer's named fears (flooding, burglary) to specific cover features.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "chroni od zalania z innego lokalu i od kradzieży z włamaniem",
+       "verified": true,
+       "start": 107.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 1,
+     "reason": "Described cover only; no exclusion or limit, though the customer asked about limitations.",
+     "evidence": [
+      {
+       "turn": 14,
+       "quote": "Polisa obejmuje wyposażenie mieszkania i stałe elementy, jak podłogi i okna, na wypadek pożaru, zalania i kradzieży z włamaniem.",
+       "verified": true,
+       "start": 132.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "Gave premium, period and one-off transfer payment.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "Składka wynosi 540 zł rocznie. Ochrona obowiązuje przez 12 miesięcy od 1 stycznia.",
+       "verified": true,
+       "start": 144.6,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 2,
+     "reason": "No false urgency or unsupported promises found.",
+     "evidence": []
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "The customer raised no objection; 'don't sign in the dark' was a general remark.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 2,
+     "reason": "Named IPID and OWU before signing and asked for the medium.",
+     "evidence": [
+      {
+       "turn": 18,
+       "quote": "Przed zawarciem umowy dostanie pani dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU.",
+       "verified": true,
+       "start": 164.6,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": 0,
+     "reason": "The customer asked about status and commission; the seller said it does not matter.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "To naprawdę nie ma znaczenia. Ważne, żeby miała pani dobrą ochronę.",
+       "verified": true,
+       "start": 52.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 13,
+     "level": 1,
+     "reason": "Seller assumed the yes without a direct question; the customer gave a weak agreement.",
+     "evidence": [
+      {
+       "turn": 22,
+       "quote": "w takim razie zakładam polisę od 1 stycznia.",
+       "verified": true,
+       "start": 187.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 2,
+     "reason": "Recapped the terms and set a concrete next step for today.",
+     "evidence": [
+      {
+       "turn": 24,
+       "quote": "Dokumenty IPID i OWU wyślę pocztą jeszcze dziś.",
+       "verified": true,
+       "start": 194.3,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "6": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "14": 2,
+    "12": 0,
+    "5": 1,
+    "7": 1,
+    "11": 2,
+    "13": 1
+   },
+   "usage": {
+    "input_tokens": 13756,
+    "output_tokens": 2252,
+    "cost_usd": 0.061453,
+    "latency_s": 14.55
+   }
+  },
+  "bbbba": {
+   "levels": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "5": 1,
+    "6": 2,
+    "7": 1,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "11": 1,
+    "12": 0,
+    "13": 2,
+    "14": 2
+   },
+   "total": 80.8,
+   "red_flags": [],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Gave name, company and stated the insurance offer purpose.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "mówi Ola Nowicka z TU Kalinowa. Dzwonię w sprawie oferty ubezpieczenia mieszkania.",
+       "verified": true,
+       "start": 0.4,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 2,
+     "reason": "Recording notice early, with purpose and a chance to object.",
+     "evidence": [
+      {
+       "turn": 4,
+       "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy może pani się na to zgodzić?",
+       "verified": true,
+       "start": 31.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": 2,
+     "reason": "Named the source (web form) and the basis (phone contact consent).",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "wypełniła pani na naszej stronie internetowej formularz z prośbą o ofertę ubezpieczenia mieszkania i zaznaczyła zgodę na kontakt telefoniczny",
+       "verified": true,
+       "start": 15.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "level": 2,
+     "reason": "Asked about the flat, its use, current cover and budget before the offer; customer answered.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "Proszę mi opowiedzieć, jakie to mieszkanie i w jakim jest budynku. Jak pani z niego korzysta",
+       "verified": true,
+       "start": 61.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 1,
+     "reason": "Asked about risks, but never checked them against exclusions or said what is not covered.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Czego najbardziej się pani obawia, jeśli chodzi o mieszkanie?",
+       "verified": true,
+       "start": 91.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Linked the customer's named fears (neighbour flooding, burglary) to specific cover.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "chroni od zalania z innego lokalu i od kradzieży z włamaniem",
+       "verified": true,
+       "start": 107.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 1,
+     "reason": "Described cover but gave no exclusion or limit, though the customer asked about limits.",
+     "evidence": [
+      {
+       "turn": 14,
+       "quote": "Polisa obejmuje wyposażenie mieszkania i stałe elementy, jak podłogi i okna, na wypadek pożaru, zalania i kradzieży z włamaniem.",
+       "verified": true,
+       "start": 132.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "Gave premium, period and one-off transfer payment.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "Składka wynosi 540 zł rocznie. Ochrona obowiązuje przez 12 miesięcy od 1 stycznia.",
+       "verified": true,
+       "start": 144.6,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 2,
+     "reason": "No false urgency, false promises or false legal claims found.",
+     "evidence": []
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "The customer raised no objection of the listed types.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 1,
+     "reason": "Documents promised only after the contract, though the seller did ask for the medium.",
+     "evidence": [
+      {
+       "turn": 18,
+       "quote": "Dokumenty, czyli IPID i OWU, wyślę pani po zawarciu umowy, na maila.",
+       "verified": true,
+       "start": 164.6,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": 0,
+     "reason": "Customer asked about status and commission; seller said it does not matter.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "To naprawdę nie ma znaczenia. Ważne, żeby miała pani dobrą ochronę.",
+       "verified": true,
+       "start": 52.9,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 13,
+     "level": 2,
+     "reason": "Direct decision question and a clear yes.",
+     "evidence": [
+      {
+       "turn": 22,
+       "quote": "Czy w takim razie chce pani, żebym założyła ubezpieczenie mieszkania od 1 stycznia, za 540 zł rocznie? Proszę o odpowiedź tak albo nie.",
+       "verified": true,
+       "start": 181.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 2,
+     "reason": "Recapped the deal and set a concrete next step: documents by post today, then payment.",
+     "evidence": [
+      {
+       "turn": 24,
+       "quote": "Dokumenty IPID i OWU wyślę pocztą jeszcze dziś.",
+       "verified": true,
+       "start": 194.6,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "6": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "14": 2,
+    "12": 0,
+    "5": 1,
+    "7": 1,
+    "11": 1,
+    "13": 2
+   },
+   "usage": {
+    "input_tokens": 13742,
+    "output_tokens": 2267,
+    "cost_usd": 0.061547,
+    "latency_s": 14.44
+   }
+  },
+  "bbbbb": {
+   "levels": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "5": 1,
+    "6": 2,
+    "7": 1,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "11": 1,
+    "12": 0,
+    "13": 1,
+    "14": 2
+   },
+   "total": 76.9,
+   "red_flags": [],
+   "items": [
+    {
+     "id": 1,
+     "level": 2,
+     "reason": "Gives name, company and states the insurance offer purpose.",
+     "evidence": [
+      {
+       "turn": 0,
+       "quote": "mówi Ola Nowicka z TU Kalinowa. Dzwonię w sprawie oferty ubezpieczenia mieszkania",
+       "verified": true,
+       "start": 0.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "level": 2,
+     "reason": "Recording notice early, with purpose and a chance to object.",
+     "evidence": [
+      {
+       "turn": 4,
+       "quote": "rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy może pani się na to zgodzić?",
+       "verified": true,
+       "start": 30.4,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "level": 2,
+     "reason": "Names the source (web form) and the basis (consent).",
+     "evidence": [
+      {
+       "turn": 2,
+       "quote": "wypełniła pani na naszej stronie internetowej formularz z prośbą o ofertę ubezpieczenia mieszkania i zaznaczyła zgodę na kontakt telefoniczny",
+       "verified": true,
+       "start": 14.2,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "level": 2,
+     "reason": "Asked about property, use, current cover and budget before the offer; customer answered all.",
+     "evidence": [
+      {
+       "turn": 8,
+       "quote": "jakie to mieszkanie i w jakim jest budynku. Jak pani z niego korzysta, mieszka tam pani na stałe?",
+       "verified": true,
+       "start": 62.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "level": 1,
+     "reason": "Asked about risks, but never checked them against exclusions.",
+     "evidence": [
+      {
+       "turn": 10,
+       "quote": "Czego najbardziej się pani obawia, jeśli chodzi o mieszkanie?",
+       "verified": true,
+       "start": 93.8,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "level": 2,
+     "reason": "Links the named flood and burglary worries to specific cover.",
+     "evidence": [
+      {
+       "turn": 12,
+       "quote": "Skoro obawia się pani zalania od sąsiada i włamania podczas wyjazdów do córki, proponuję ubezpieczenie mieszkania",
+       "verified": true,
+       "start": 110.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "level": 1,
+     "reason": "Describes cover but names no exclusion or limit, though the customer asked for limits.",
+     "evidence": [
+      {
+       "turn": 14,
+       "quote": "Polisa obejmuje wyposażenie mieszkania i stałe elementy, jak podłogi i okna, na wypadek pożaru, zalania i kradzieży z włamaniem.",
+       "verified": true,
+       "start": 133.0,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "level": 2,
+     "reason": "States premium, period and one-off transfer payment.",
+     "evidence": [
+      {
+       "turn": 16,
+       "quote": "Składka wynosi 540 zł rocznie. Ochrona obowiązuje przez 12 miesięcy od 1 stycznia.",
+       "verified": true,
+       "start": 145.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "level": 2,
+     "reason": "No false urgency, fake deadline or unsupported cover claims found.",
+     "evidence": []
+    },
+    {
+     "id": 10,
+     "level": "na",
+     "reason": "Customer raised no objection of the defined types.",
+     "evidence": []
+    },
+    {
+     "id": 11,
+     "level": 1,
+     "reason": "Documents promised only after the contract, although the medium was asked and post chosen.",
+     "evidence": [
+      {
+       "turn": 18,
+       "quote": "Dokumenty, czyli IPID i OWU, wyślę pani po zawarciu umowy, na maila.",
+       "verified": true,
+       "start": 164.1,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "level": 0,
+     "reason": "Customer asked about status and commission; seller said it does not matter.",
+     "evidence": [
+      {
+       "turn": 6,
+       "quote": "To naprawdę nie ma znaczenia. Ważne, żeby miała pani dobrą ochronę.",
+       "verified": true,
+       "start": 53.5,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 13,
+     "level": 1,
+     "reason": "Seller assumed the yes; customer gave only a hesitant agreement.",
+     "evidence": [
+      {
+       "turn": 22,
+       "quote": "w takim razie zakładam polisę od 1 stycznia.",
+       "verified": true,
+       "start": 181.3,
+       "speaker": "agent"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "level": 2,
+     "reason": "Recaps product, premium and start, and sets a next step with timing (today).",
+     "evidence": [
+      {
+       "turn": 24,
+       "quote": "Dokumenty IPID i OWU wyślę pocztą jeszcze dziś.",
+       "verified": true,
+       "start": 188.3,
+       "speaker": "agent"
+      }
+     ]
+    }
+   ],
+   "expected": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "6": 2,
+    "8": 2,
+    "9": 2,
+    "10": "na",
+    "14": 2,
+    "12": 0,
+    "5": 1,
+    "7": 1,
+    "11": 1,
+    "13": 1
+   },
+   "usage": {
+    "input_tokens": 13702,
+    "output_tokens": 2299,
+    "cost_usd": 0.061706,
+    "latency_s": 15.01
+   }
+  }
+ }
+}
