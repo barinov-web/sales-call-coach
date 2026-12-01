@@ -1,0 +1,230 @@
+{
+ "model": "mlx-community/whisper-large-v3-turbo",
+ "machine": "Apple M4, 16 GB",
+ "calls": [
+  "C0049",
+  "C0065",
+  "C0067",
+  "C0068",
+  "C0072",
+  "C0075",
+  "C0117",
+  "C0122",
+  "C0127",
+  "C0174"
+ ],
+ "rows": [
+  {
+   "call_id": "C0049",
+   "variant": "studio",
+   "audio_s": 147.2,
+   "asr_s": 33.9,
+   "rtf": 0.231,
+   "errors": 16,
+   "words": 256,
+   "wer": 6.2
+  },
+  {
+   "call_id": "C0049",
+   "variant": "phone",
+   "audio_s": 147.2,
+   "asr_s": 31.5,
+   "rtf": 0.214,
+   "errors": 19,
+   "words": 256,
+   "wer": 7.4
+  },
+  {
+   "call_id": "C0065",
+   "variant": "studio",
+   "audio_s": 135.1,
+   "asr_s": 35.5,
+   "rtf": 0.263,
+   "errors": 25,
+   "words": 289,
+   "wer": 8.7
+  },
+  {
+   "call_id": "C0065",
+   "variant": "phone",
+   "audio_s": 135.1,
+   "asr_s": 29.7,
+   "rtf": 0.22,
+   "errors": 23,
+   "words": 289,
+   "wer": 8.0
+  },
+  {
+   "call_id": "C0067",
+   "variant": "studio",
+   "audio_s": 130.6,
+   "asr_s": 27.7,
+   "rtf": 0.212,
+   "errors": 21,
+   "words": 279,
+   "wer": 7.5
+  },
+  {
+   "call_id": "C0067",
+   "variant": "phone",
+   "audio_s": 130.6,
+   "asr_s": 31.3,
+   "rtf": 0.239,
+   "errors": 23,
+   "words": 279,
+   "wer": 8.2
+  },
+  {
+   "call_id": "C0068",
+   "variant": "studio",
+   "audio_s": 124.7,
+   "asr_s": 31.3,
+   "rtf": 0.251,
+   "errors": 13,
+   "words": 270,
+   "wer": 4.8
+  },
+  {
+   "call_id": "C0068",
+   "variant": "phone",
+   "audio_s": 124.7,
+   "asr_s": 30.7,
+   "rtf": 0.246,
+   "errors": 16,
+   "words": 270,
+   "wer": 5.9
+  },
+  {
+   "call_id": "C0072",
+   "variant": "studio",
+   "audio_s": 144.1,
+   "asr_s": 32.9,
+   "rtf": 0.228,
+   "errors": 19,
+   "words": 261,
+   "wer": 7.3
+  },
+  {
+   "call_id": "C0072",
+   "variant": "phone",
+   "audio_s": 144.1,
+   "asr_s": 34.7,
+   "rtf": 0.241,
+   "errors": 24,
+   "words": 261,
+   "wer": 9.2
+  },
+  {
+   "call_id": "C0075",
+   "variant": "studio",
+   "audio_s": 143.1,
+   "asr_s": 29.3,
+   "rtf": 0.204,
+   "errors": 10,
+   "words": 255,
+   "wer": 3.9
+  },
+  {
+   "call_id": "C0075",
+   "variant": "phone",
+   "audio_s": 143.1,
+   "asr_s": 28.7,
+   "rtf": 0.201,
+   "errors": 9,
+   "words": 255,
+   "wer": 3.5
+  },
+  {
+   "call_id": "C0117",
+   "variant": "studio",
+   "audio_s": 141.1,
+   "asr_s": 32.4,
+   "rtf": 0.23,
+   "errors": 15,
+   "words": 270,
+   "wer": 5.6
+  },
+  {
+   "call_id": "C0117",
+   "variant": "phone",
+   "audio_s": 141.1,
+   "asr_s": 34.6,
+   "rtf": 0.245,
+   "errors": 16,
+   "words": 270,
+   "wer": 5.9
+  },
+  {
+   "call_id": "C0122",
+   "variant": "studio",
+   "audio_s": 136.3,
+   "asr_s": 30.4,
+   "rtf": 0.223,
+   "errors": 35,
+   "words": 294,
+   "wer": 11.9
+  },
+  {
+   "call_id": "C0122",
+   "variant": "phone",
+   "audio_s": 136.3,
+   "asr_s": 36.1,
+   "rtf": 0.265,
+   "errors": 37,
+   "words": 294,
+   "wer": 12.6
+  },
+  {
+   "call_id": "C0127",
+   "variant": "studio",
+   "audio_s": 130.4,
+   "asr_s": 33.9,
+   "rtf": 0.26,
+   "errors": 16,
+   "words": 269,
+   "wer": 5.9
+  },
+  {
+   "call_id": "C0127",
+   "variant": "phone",
+   "audio_s": 130.4,
+   "asr_s": 33.3,
+   "rtf": 0.255,
+   "errors": 17,
+   "words": 269,
+   "wer": 6.3
+  },
+  {
+   "call_id": "C0174",
+   "variant": "studio",
+   "audio_s": 142.0,
+   "asr_s": 36.9,
+   "rtf": 0.26,
+   "errors": 24,
+   "words": 289,
+   "wer": 8.3
+  },
+  {
+   "call_id": "C0174",
+   "variant": "phone",
+   "audio_s": 142.0,
+   "asr_s": 36.1,
+   "rtf": 0.254,
+   "errors": 31,
+   "words": 289,
+   "wer": 10.7
+  }
+ ],
+ "summary": {
+  "studio": {
+   "wer": 7.1,
+   "rtf": 0.236,
+   "audio_minutes": 22.9
+  },
+  "phone": {
+   "wer": 7.9,
+   "rtf": 0.238,
+   "audio_minutes": 22.9
+  }
+ }
+}

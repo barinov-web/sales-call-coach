@@ -1,0 +1,164 @@
+[
+ {
+  "speaker": "agent",
+  "start": 0.0,
+  "end": 6.06,
+  "text": "Tu Kalinowa, dzień dobry, z tej strony Michał Kubiak. W czym mogę pomóc w sprawie ubezpieczenia?"
+ },
+ {
+  "speaker": "customer",
+  "start": 0.0,
+  "end": 9.94,
+  "text": "Dzień dobry, chciałabym zapytać o pakiet o CZAC."
+ },
+ {
+  "speaker": "agent",
+  "start": 10.06,
+  "end": 19.6,
+  "text": "Na początku ważna informacja, nagrywamy rozmowę, żeby potwierdzić ustalenia i poprawiać jakość obsługi. Czy Pani wyraża zgodę na nagrywanie?"
+ },
+ {
+  "speaker": "agent",
+  "start": 19.6,
+  "end": 30.38,
+  "text": "Chciałem lepiej poznać Pani sytuację, co dokładnie będziemy ubezpieczać?"
+ },
+ {
+  "speaker": "customer",
+  "start": 19.86,
+  "end": 25.18,
+  "text": "Tak, wyrażam. Przepraszam, mam tu hałas, jestem w drodze."
+ },
+ {
+  "speaker": "customer",
+  "start": 30.68,
+  "end": 34.42,
+  "text": "Chodzi o Volkswagen Golf z 2017 roku."
+ },
+ {
+  "speaker": "agent",
+  "start": 34.24,
+  "end": 37.96,
+  "text": "Jak wygląda użytkowanie tego samochodu na co dzień?"
+ },
+ {
+  "speaker": "customer",
+  "start": 38.24,
+  "end": 42.58,
+  "text": "Przede wszystkim codziennie dojeżdżam autem do pracy i parkuję pod blokiem."
+ },
+ {
+  "speaker": "agent",
+  "start": 42.46,
+  "end": 46.0,
+  "text": "Jak wygląda obecne ubezpieczenie tego pojazdu?"
+ },
+ {
+  "speaker": "customer",
+  "start": 46.6,
+  "end": 53.98,
+  "text": "Teraz mam samo OC, kończy się w grudniu. A czy ktoś zarabia na tym, że to kupię? Pytam, bo chcę wiedzieć."
+ },
+ {
+  "speaker": "agent",
+  "start": 49.6,
+  "end": 59.08,
+  "text": "Dzwonię w imieniu firmy, a co do zarodków, to nie mam dokładnych danych."
+ },
+ {
+  "speaker": "customer",
+  "start": 53.98,
+  "end": 58.98,
+  "text": "OK."
+ },
+ {
+  "speaker": "customer",
+  "start": 58.98,
+  "end": 66.98,
+  "text": "No dobrze."
+ },
+ {
+  "speaker": "agent",
+  "start": 60.82,
+  "end": 66.24,
+  "text": "Polecam pakiet ocen za C, bo to sprawdzone rozwiązanie, które wybiera wielu klientów."
+ },
+ {
+  "speaker": "customer",
+  "start": 66.98,
+  "end": 82.98,
+  "text": "OK."
+ },
+ {
+  "speaker": "agent",
+  "start": 67.52,
+  "end": 75.62,
+  "text": "Co dostaje Pani w pakiecie? Ocen za cudze szkody i ocen za szkody we własnym aucie, do wartości 72 tys. zł."
+ },
+ {
+  "speaker": "agent",
+  "start": 75.62,
+  "end": 82.08,
+  "text": "Czego nie ma ochrony w takim przypadku szkody, gdy kierowca był pod wpływem alkoholu."
+ },
+ {
+  "speaker": "customer",
+  "start": 82.98,
+  "end": 97.4,
+  "text": "Jednorazowo mi pasuje."
+ },
+ {
+  "speaker": "agent",
+  "start": 83.74,
+  "end": 89.2,
+  "text": "Okres ubezpieczenia to 12 miesięcy, a składka to 3550 zł."
+ },
+ {
+  "speaker": "agent",
+  "start": 89.84,
+  "end": 95.04,
+  "text": "Płaci pani jednorazowo lub w ratach, dwa raty po 1775 zł."
+ },
+ {
+  "speaker": "customer",
+  "start": 98.0,
+  "end": 100.26,
+  "text": "Takie rzeczy załatwiam tylko osobiście."
+ },
+ {
+  "speaker": "agent",
+  "start": 100.72,
+  "end": 103.72,
+  "text": "Rozumiem, że woli pani kontakt osobisty."
+ },
+ {
+  "speaker": "agent",
+  "start": 103.72,
+  "end": 111.24,
+  "text": "Telefon przyspiesza sprawę, ale nie zamyka drogi do oddziału, jeśli Pani woli podpisać tam. Czy to wyjaśnia sprawę?"
+ },
+ {
+  "speaker": "customer",
+  "start": 111.06,
+  "end": 112.86,
+  "text": "To zmienia sprawę."
+ },
+ {
+  "speaker": "customer",
+  "start": 112.98,
+  "end": 125.68,
+  "text": "Proszę e-mailem."
+ },
+ {
+  "speaker": "agent",
+  "start": 113.36,
+  "end": 124.18,
+  "text": "Przed podpisaniem umowy dostanie Pani dokument z informacjami o produkcie, czyli kartę produktu, oraz ogólne warunki ubezpieczenia, OWU. Wysłać Pani je e-mailem czy pocztu?"
+ },
+ {
+  "speaker": "agent",
+  "start": 126.26,
+  "end": 128.46,
+  "text": "Dobrze, dziękuję, do widzenia."
+ }
+]

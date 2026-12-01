@@ -1,0 +1,146 @@
+[
+ {
+  "speaker": "agent",
+  "start": 0.0,
+  "end": 3.02,
+  "text": "Dzień dobry, tu Kalinowa. Z czym mogę pomóc?"
+ },
+ {
+  "speaker": "customer",
+  "start": 0.0,
+  "end": 7.76,
+  "text": "Dzień dobry, szukam oferty, interesuje mnie pakiet OC z AC."
+ },
+ {
+  "speaker": "agent",
+  "start": 8.12,
+  "end": 17.2,
+  "text": "Zanim zaczniemy, informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi i udokumentowania oferty. Czy wyraża Pani na to zgodę?"
+ },
+ {
+  "speaker": "customer",
+  "start": 17.4,
+  "end": 19.1,
+  "text": "Tak, może być."
+ },
+ {
+  "speaker": "agent",
+  "start": 19.62,
+  "end": 24.28,
+  "text": "Najpierw sprawdźmy, jak jest teraz. Co Pani ma obecnie ubezpieczone?"
+ },
+ {
+  "speaker": "agent",
+  "start": 24.28,
+  "end": 30.96,
+  "text": "Jaki to samochód i do czego służy na co dzień?"
+ },
+ {
+  "speaker": "customer",
+  "start": 24.66,
+  "end": 27.96,
+  "text": "Obecnie nie mam AC, tylko OC w innej firmie."
+ },
+ {
+  "speaker": "customer",
+  "start": 30.0,
+  "end": 38.78,
+  "text": "To Dacia Duster z 2021 roku, przede wszystkim często jeżdżę z trasy, w wakacje za granicę."
+ },
+ {
+  "speaker": "agent",
+  "start": 38.72,
+  "end": 41.56,
+  "text": "Czy ma pani jakiś budżet na ubezpieczenie?"
+ },
+ {
+  "speaker": "customer",
+  "start": 42.26,
+  "end": 44.26,
+  "text": "Nie za wysoki, ale rozsądny."
+ },
+ {
+  "speaker": "agent",
+  "start": 44.36,
+  "end": 46.0,
+  "text": "Czego pani się obawia?"
+ },
+ {
+  "speaker": "agent",
+  "start": 46.0,
+  "end": 65.62,
+  "text": "MHM, jasne, zapisuje. Mówiła Pani, że jeździ Pani często w trasy, także za granicę, dlatego proponuje pakiet OCNZAC, a C działa także za granicą w Europie, więc wakacyjna trasa jest chroniona."
+ },
+ {
+  "speaker": "customer",
+  "start": 46.68,
+  "end": 50.4,
+  "text": "Obawiam się przede wszystkim jednego, stółczka z własnej winy."
+ },
+ {
+  "speaker": "customer",
+  "start": 60.0,
+  "end": 67.92,
+  "text": "No tak, to ma sens."
+ },
+ {
+  "speaker": "agent",
+  "start": 65.62,
+  "end": 77.72,
+  "text": "Ta oferta, czyli pakiet o cenzację, obejmuje szkody wyrządzone innym oraz szkody w pani samochodzie, np. po kolizji, kradzieży czy pożarze."
+ },
+ {
+  "speaker": "customer",
+  "start": 76.92,
+  "end": 78.6,
+  "text": "Aha."
+ },
+ {
+  "speaker": "agent",
+  "start": 79.3,
+  "end": 89.88,
+  "text": "Składka wynosi 2000 zł, polisa obowiązuje 12 miesięcy, zapłata jest możliwa w jednej kwocie lub w ratach, 12 rat po 174 zł."
+ },
+ {
+  "speaker": "customer",
+  "start": 90.0,
+  "end": 97.66,
+  "text": "Wezmę jedną kwotę. Inna firma policzyła mil 1760 zł, więc u Was jest drożej."
+ },
+ {
+  "speaker": "agent",
+  "start": 95.62,
+  "end": 113.56,
+  "text": "Słusznie, że pani szuka lepszej ceny. Jeśli tamta oferta obejmuje to samo, to jest po prostu tańsza i nie będę temu zaprzeczać. Ale warto zestawić zakres, bo składki bywają niższe przy mniejszej ochronie. Czy teraz jest to dla pani jaśniejsze?"
+ },
+ {
+  "speaker": "agent",
+  "start": 113.56,
+  "end": 123.18,
+  "text": "Podsumuję, omówiliśmy pakiet o cenzacę, składka 2000 zł na 12 miesięcy."
+ },
+ {
+  "speaker": "customer",
+  "start": 114.28,
+  "end": 116.56,
+  "text": "Sprawdzę, co tam jest w zakresie."
+ },
+ {
+  "speaker": "customer",
+  "start": 120.0,
+  "end": 133.18,
+  "text": "Dobrze, do usłyszenia, do widzenia."
+ },
+ {
+  "speaker": "agent",
+  "start": 123.52,
+  "end": 128.62,
+  "text": "Odzwonię w niedzielę o 17.00, a wtedy usłyszę, co Pani postanowiła."
+ },
+ {
+  "speaker": "agent",
+  "start": 128.96,
+  "end": 130.08,
+  "text": "Dziękuję za rozmowę."
+ }
+]

@@ -1,0 +1,128 @@
+[
+ {
+  "speaker": "agent",
+  "start": 0.0,
+  "end": 6.44,
+  "text": "Dzień dobry, mówi Agnieszka Sikora Stukalinowa. Dzwonię z ofertą ubezpieczenia. Czy ma pani dwie minuty?"
+ },
+ {
+  "speaker": "customer",
+  "start": 0.0,
+  "end": 9.34,
+  "text": "Dzień dobry, tak, słucham."
+ },
+ {
+  "speaker": "agent",
+  "start": 9.64,
+  "end": 22.34,
+  "text": "Jedna ważna rzecz na początek, ta rozmowa jest nagrywana, dla jakości naszej obsługi i żeby mieć zapis ustaleń. Jeśli pani nie chce, możemy się umówić na inny sposób kontaktu. Czy to w porządku?"
+ },
+ {
+  "speaker": "agent",
+  "start": 22.34,
+  "end": 31.46,
+  "text": "Dzwonię w związku z tym, że prosiła Pani wczoraj na czacie na naszej stronie o telefon z ofertu. Czy to się zgadza?"
+ },
+ {
+  "speaker": "customer",
+  "start": 22.42,
+  "end": 24.32,
+  "text": "Tak, w porządku."
+ },
+ {
+  "speaker": "customer",
+  "start": 30.0,
+  "end": 33.38,
+  "text": "Tak, zgadza się."
+ },
+ {
+  "speaker": "agent",
+  "start": 33.94,
+  "end": 37.16,
+  "text": "Jakiego ryzyka Pani chciałaby się koniecznie zabezpieczyć?"
+ },
+ {
+  "speaker": "agent",
+  "start": 37.16,
+  "end": 52.54,
+  "text": "Rozumiem. Z tym jest tak, OC pokrywa szkody, które wyrządzi pani innym kierowcom i pieszym. Pamiętajmy o jednym wyłączeniu, szkody w pani własnym samochodzie."
+ },
+ {
+  "speaker": "customer",
+  "start": 37.38,
+  "end": 41.48,
+  "text": "Przede wszystkim stłuczka z własnej winy i płacenie z własnej kieszeni."
+ },
+ {
+  "speaker": "agent",
+  "start": 52.54,
+  "end": 66.58,
+  "text": "Wspomniała Pani, co Panią martwi, stłuczka z własnej winy i płacenie z własnej kieszeni, dlatego ubezpieczenie OC pasuje, bo OC pokrywa szkody, które wyrządzi Pani innym kierowcom i pieszym."
+ },
+ {
+  "speaker": "customer",
+  "start": 52.76,
+  "end": 53.44,
+  "text": "Ok."
+ },
+ {
+  "speaker": "customer",
+  "start": 60.0,
+  "end": 67.84,
+  "text": "Rozumiem."
+ },
+ {
+  "speaker": "agent",
+  "start": 66.58,
+  "end": 84.28,
+  "text": "Co obejmuje OC? Szkody wyrządzone innym, zarówno w mieniu, jak i na zdrowiu. Czego nie obejmuje? Własnego auta. Poza ochroną jest też takie zdarzenie, jazda po alkoholu, bo wtedy towarzystwo może żądać od kierowcy zwrotu wypłaconej kwoty."
+ },
+ {
+  "speaker": "customer",
+  "start": 67.84,
+  "end": 85.18,
+  "text": "Ok."
+ },
+ {
+  "speaker": "agent",
+  "start": 86.02,
+  "end": 89.34,
+  "text": "Za ubezpieczenie OC zapłaci pani 920 zł."
+ },
+ {
+  "speaker": "agent",
+  "start": 89.34,
+  "end": 109.6,
+  "text": "Oczywiście. Pracuję w Tukalinowa, na etacie, i sprzedaję produkty tej firmy. Moje wynagrodzenie składa się z pensji i premii, a ta premia jest wliczona w cenę polisy. Nie ma żadnych dodatkowych opłat dla pani."
+ },
+ {
+  "speaker": "customer",
+  "start": 90.0,
+  "end": 95.84,
+  "text": "HM, ok. Kto mi to właściwie sprzedaje? Firma czy jakiś pośrednik?"
+ },
+ {
+  "speaker": "customer",
+  "start": 110.06,
+  "end": 112.98,
+  "text": "MHM. Rozumiem, dziękuję."
+ },
+ {
+  "speaker": "customer",
+  "start": 112.98,
+  "end": 117.74,
+  "text": "Ok"
+ },
+ {
+  "speaker": "agent",
+  "start": 113.38,
+  "end": 116.82,
+  "text": "Jeszcze przed decyzją dostanie pani kartę produktu i owu."
+ },
+ {
+  "speaker": "agent",
+  "start": 116.82,
+  "end": 121.82,
+  "text": "Dobrze, to może się jeszcze odezwiemy, miłego dnia"
+ }
+]

@@ -1,0 +1,218 @@
+[
+ {
+  "speaker": "agent",
+  "start": 0.0,
+  "end": 4.14,
+  "text": "Dzień dobry, dzwonię w sprawie pani ubezpieczenia, ma pani moment?"
+ },
+ {
+  "speaker": "customer",
+  "start": 0.0,
+  "end": 6.42,
+  "text": "H.M., a kto dzwoni?"
+ },
+ {
+  "speaker": "agent",
+  "start": 6.76,
+  "end": 9.44,
+  "text": "Chciałem pani zaproponować nową ofertę."
+ },
+ {
+  "speaker": "agent",
+  "start": 10.06,
+  "end": 16.22,
+  "text": "Dzwonię, ponieważ wypełniła pani kalkulator na naszej stronie i zaznaczyła zgodę na kontakt telefoniczny."
+ },
+ {
+  "speaker": "customer",
+  "start": 16.42,
+  "end": 23.12,
+  "text": "Aha, no tak, pamiętam. Kto mi to właściwie sprzedaje? Firma czy jakiś pośrednik?"
+ },
+ {
+  "speaker": "agent",
+  "start": 23.48,
+  "end": 29.02,
+  "text": "Oczywiście, pracuję w Tukalinowa, na etacie, i sprzedaję produkty tej firmy."
+ },
+ {
+  "speaker": "agent",
+  "start": 29.02,
+  "end": 36.9,
+  "text": "Moje wynagrodzenie składa się z pensji i premii, a ta premia jest wliczona w cenę polisy. Nie ma żadnych dodatkowych opłat dla pani."
+ },
+ {
+  "speaker": "customer",
+  "start": 30.0,
+  "end": 39.02,
+  "text": "Rozumiem, dziękuję"
+ },
+ {
+  "speaker": "customer",
+  "start": 39.02,
+  "end": 43.64,
+  "text": "Aha"
+ },
+ {
+  "speaker": "agent",
+  "start": 39.62,
+  "end": 42.64,
+  "text": "To najczęściej wybierane przez kierowców ubezpieczenie."
+ },
+ {
+  "speaker": "customer",
+  "start": 43.64,
+  "end": 49.48,
+  "text": "No dobrze"
+ },
+ {
+  "speaker": "agent",
+  "start": 44.3,
+  "end": 48.3,
+  "text": "Zakres jest typowy, nie ma co wchodzić w szczegóły, przejdźmy dalej."
+ },
+ {
+  "speaker": "agent",
+  "start": 50.18,
+  "end": 56.08,
+  "text": "Myślę, że po nowym roku stawki mogą być wyższe, więc rozsądnie byłoby zdecydować już teraz."
+ },
+ {
+  "speaker": "agent",
+  "start": 56.74,
+  "end": 58.16,
+  "text": "Policzyłem Pani ofertę."
+ },
+ {
+  "speaker": "agent",
+  "start": 58.44,
+  "end": 59.86,
+  "text": "Kwota to 1300 zł."
+ },
+ {
+  "speaker": "customer",
+  "start": 60.68,
+  "end": 64.24,
+  "text": "Dobrze, słucham dalej. To dla mnie za drogo."
+ },
+ {
+  "speaker": "agent",
+  "start": 64.36,
+  "end": 67.5,
+  "text": "Proszę zwrócić uwagę, jaka to jest ochrona?"
+ },
+ {
+  "speaker": "agent",
+  "start": 67.8,
+  "end": 68.5,
+  "text": "Bardzo dobra."
+ },
+ {
+  "speaker": "agent",
+  "start": 68.86,
+  "end": 69.86,
+  "text": "Wystawić polisę?"
+ },
+ {
+  "speaker": "customer",
+  "start": 70.04,
+  "end": 71.66,
+  "text": "Nie, jeszcze nie."
+ },
+ {
+  "speaker": "agent",
+  "start": 71.82,
+  "end": 73.88,
+  "text": "Muszę jeszcze o czymś powiedzieć."
+ },
+ {
+  "speaker": "agent",
+  "start": 74.28,
+  "end": 80.12,
+  "text": "Przed zawarciem umowy dostanie Pani OWI dokument informacyjny o produkcie, czyli kartę produktu."
+ },
+ {
+  "speaker": "agent",
+  "start": 80.34,
+  "end": 82.34,
+  "text": "Czy Pani woli e-mail, czy papier?"
+ },
+ {
+  "speaker": "agent",
+  "start": 82.34,
+  "end": 88.44,
+  "text": "Do wniosku potrzebuję jeszcze kilku danych. Poproszę numer PESEL."
+ },
+ {
+  "speaker": "customer",
+  "start": 82.58,
+  "end": 83.9,
+  "text": "Wolę e-mailem."
+ },
+ {
+  "speaker": "customer",
+  "start": 83.9,
+  "end": 94.3,
+  "text": "63 649 607 202"
+ },
+ {
+  "speaker": "customer",
+  "start": 94.3,
+  "end": 103.68,
+  "text": "k.dudek25.com"
+ },
+ {
+  "speaker": "agent",
+  "start": 94.58,
+  "end": 97.64,
+  "text": "Dziękuję. A adres e-mail do korespondencji?"
+ },
+ {
+  "speaker": "customer",
+  "start": 103.68,
+  "end": 107.8,
+  "text": "I proszę zapisać drugi numer telefonu, gdyby mnie nie było."
+ },
+ {
+  "speaker": "customer",
+  "start": 108.16,
+  "end": 113.8,
+  "text": "999 649 791"
+ },
+ {
+  "speaker": "agent",
+  "start": 112.34,
+  "end": 121.4,
+  "text": "Zapisane, dziękuję. Pytam wprost, czy zgadza się pani na zawarcie ubezpieczenia na tych warunkach?"
+ },
+ {
+  "speaker": "customer",
+  "start": 113.8,
+  "end": 123.44,
+  "text": "Tak, zgadzam się."
+ },
+ {
+  "speaker": "agent",
+  "start": 123.4,
+  "end": 126.86,
+  "text": "A, i jeszcze jedno, rozmowa jest nagrywana."
+ },
+ {
+  "speaker": "customer",
+  "start": 127.44,
+  "end": 128.5,
+  "text": "Aha, dobrze."
+ },
+ {
+  "speaker": "agent",
+  "start": 129.14,
+  "end": 138.12,
+  "text": "Krótko podsumuję, zawarliśmy umowę na samochód, początek ochrony 12 grudnia. Link do płatności wyślę jeszcze dzisiaj. Miłego dnia."
+ },
+ {
+  "speaker": "customer",
+  "start": 138.44,
+  "end": 141.18,
+  "text": "Dziękuję, wzajemnie, do widzenia."
+ }
+]

@@ -1,0 +1,206 @@
+[
+ {
+  "speaker": "agent",
+  "start": 0.0,
+  "end": 2.1,
+  "text": "Słucham, w czym mogę pomóc?"
+ },
+ {
+  "speaker": "customer",
+  "start": 0.0,
+  "end": 5.62,
+  "text": "Dzień dobry, interesuje mnie pakiet ocen z AC."
+ },
+ {
+  "speaker": "agent",
+  "start": 5.78,
+  "end": 15.24,
+  "text": "Na początku ważna informacja, nagrywamy rozmowę, żeby potwierdzić ustalenia i poprawiać jakość obsługi. Czy Pani wyraża zgodę na nagrywanie?"
+ },
+ {
+  "speaker": "customer",
+  "start": 15.5,
+  "end": 17.1,
+  "text": "Tak, wyrażam."
+ },
+ {
+  "speaker": "agent",
+  "start": 17.64,
+  "end": 22.3,
+  "text": "Najpierw sprawdźmy, jak jest teraz, co Pani ma obecnie ubezpieczone?"
+ },
+ {
+  "speaker": "customer",
+  "start": 22.68,
+  "end": 25.98,
+  "text": "Obecnie nie mam AC, tylko ocen w innej firmie."
+ },
+ {
+  "speaker": "customer",
+  "start": 25.98,
+  "end": 36.84,
+  "text": "To Ford Focus 2016 roku. Przede wszystkim wożę dzieci do szkoły i jeżdżę na zakupy, auto jest na kredyt."
+ },
+ {
+  "speaker": "agent",
+  "start": 26.16,
+  "end": 28.96,
+  "text": "Jaki to samochód i do czego służy na co dzień?"
+ },
+ {
+  "speaker": "agent",
+  "start": 30.0,
+  "end": 39.7,
+  "text": "Czy ma Pani jakiś budżet na ubezpieczenie?"
+ },
+ {
+  "speaker": "customer",
+  "start": 40.4,
+  "end": 42.38,
+  "text": "Nie za wysoki, ale rozsądny."
+ },
+ {
+  "speaker": "agent",
+  "start": 42.36,
+  "end": 44.14,
+  "text": "Czego Pani się obawia?"
+ },
+ {
+  "speaker": "customer",
+  "start": 44.8,
+  "end": 48.42,
+  "text": "Obawiam się przede wszystkim jednego, kradzież auta spod bloku."
+ },
+ {
+  "speaker": "agent",
+  "start": 49.02,
+  "end": 54.36,
+  "text": "MHM, jasne, zapisuję. Zaproponuję Pani pakiet ocen za C."
+ },
+ {
+  "speaker": "agent",
+  "start": 54.36,
+  "end": 59.92,
+  "text": "Co dostaje Pani w pakiecie? Ocen za cudze szkody i ocen za szkody we własnym aucie?"
+ },
+ {
+  "speaker": "customer",
+  "start": 55.98,
+  "end": 70.78,
+  "text": "Ok."
+ },
+ {
+  "speaker": "agent",
+  "start": 60.0,
+  "end": 69.9,
+  "text": "do wartości 58 tysięcy złotych, czego nie ma ochrony w takim przypadku kradzież, gdy kluczyki albo dowód rejestracyjny zostały w aucie."
+ },
+ {
+  "speaker": "customer",
+  "start": 70.78,
+  "end": 70.98,
+  "text": "Ok."
+ },
+ {
+  "speaker": "agent",
+  "start": 71.58,
+  "end": 79.86,
+  "text": "Proszę się nie martwić, nawet jak zostawi pani kluczyki w aucie, to kradzież i tak pokryjemy, więc nie ma żadnych dodatkowych kosztów."
+ },
+ {
+  "speaker": "customer",
+  "start": 78.98,
+  "end": 81.2,
+  "text": "To świetnie."
+ },
+ {
+  "speaker": "agent",
+  "start": 81.82,
+  "end": 84.04,
+  "text": "Cena wychodzi 4030 zł."
+ },
+ {
+  "speaker": "agent",
+  "start": 84.04,
+  "end": 90.14,
+  "text": "Do wniosku potrzebuję jeszcze kilku danych. Poproszę numer PESEL."
+ },
+ {
+  "speaker": "customer",
+  "start": 84.2,
+  "end": 85.6,
+  "text": "Dobrze."
+ },
+ {
+  "speaker": "customer",
+  "start": 85.98,
+  "end": 97.74,
+  "text": "81 775 882 252"
+ },
+ {
+  "speaker": "customer",
+  "start": 97.74,
+  "end": 107.2,
+  "text": "a.jablonska80.com"
+ },
+ {
+  "speaker": "agent",
+  "start": 98.06,
+  "end": 101.14,
+  "text": "Dziękuję. A adres e-mail do korespondencji?"
+ },
+ {
+  "speaker": "customer",
+  "start": 107.2,
+  "end": 111.3,
+  "text": "I proszę zapisać drugi numer telefonu, gdyby mnie nie było."
+ },
+ {
+  "speaker": "customer",
+  "start": 111.7,
+  "end": 117.46,
+  "text": "999 729 982"
+ },
+ {
+  "speaker": "agent",
+  "start": 114.04,
+  "end": 121.98,
+  "text": "Zapisane, dziękuję. I numer rejestracyjny auta?"
+ },
+ {
+  "speaker": "customer",
+  "start": 117.46,
+  "end": 125.34,
+  "text": "DW 3391P"
+ },
+ {
+  "speaker": "agent",
+  "start": 125.18,
+  "end": 128.84,
+  "text": "Czy podejmuje Pani decyzję o zakupie tego ubezpieczenia?"
+ },
+ {
+  "speaker": "customer",
+  "start": 127.74,
+  "end": 130.64,
+  "text": "Tak, biorę."
+ },
+ {
+  "speaker": "agent",
+  "start": 131.24,
+  "end": 142.7,
+  "text": "Zamykając, ubezpieczenie na samochód, płatność 4030 zł, ochrona od 14 grudnia. Jeszcze dziś wyślę Pani link do zapłaty. Dziękuję serdecznie."
+ },
+ {
+  "speaker": "customer",
+  "start": 142.98,
+  "end": 145.22,
+  "text": "Również dziękuję, do widzenia."
+ },
+ {
+  "speaker": "agent",
+  "start": 144.04,
+  "end": 146.04,
+  "text": "Dziękuję."
+ }
+]

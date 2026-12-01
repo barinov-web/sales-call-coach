@@ -1,0 +1,146 @@
+[
+ {
+  "speaker": "agent",
+  "start": 0.0,
+  "end": 3.02,
+  "text": "Dzień dobry, tu Kalinowa. W czym mogę pomóc?"
+ },
+ {
+  "speaker": "customer",
+  "start": 0.0,
+  "end": 7.88,
+  "text": "Dzień dobry, szukam oferty, interesuje mnie pakiet o cenzację."
+ },
+ {
+  "speaker": "agent",
+  "start": 8.34,
+  "end": 12.38,
+  "text": "Dobrze, czyli ubezpieczamy samochód w pakiecie z AC, tak?"
+ },
+ {
+  "speaker": "customer",
+  "start": 12.46,
+  "end": 13.34,
+  "text": "Tak."
+ },
+ {
+  "speaker": "agent",
+  "start": 13.92,
+  "end": 17.54,
+  "text": "Jakie ryzyka są dla pana najważniejsze, jeśli chodzi o auto?"
+ },
+ {
+  "speaker": "customer",
+  "start": 17.96,
+  "end": 20.96,
+  "text": "Najbardziej martwi mnie kradziesz auta spod bloku."
+ },
+ {
+  "speaker": "agent",
+  "start": 21.54,
+  "end": 24.1,
+  "text": "Rozumiem, dziękuję. Idziemy dalej."
+ },
+ {
+  "speaker": "agent",
+  "start": 24.1,
+  "end": 34.0,
+  "text": "Wspomniał Pan, co Pana martwi, kradzież auta spod bloku, dlatego pakiet OC z LAC pasuje, bo kradzież auta jest w OC objęta ochronu"
+ },
+ {
+  "speaker": "customer",
+  "start": 30.0,
+  "end": 35.16,
+  "text": "Rozumiem."
+ },
+ {
+  "speaker": "agent",
+  "start": 34.0,
+  "end": 40.34,
+  "text": "W pakiecie z LAC chroni Pana nie tylko OC, ale też Pana własny pojazd"
+ },
+ {
+  "speaker": "customer",
+  "start": 39.16,
+  "end": 41.48,
+  "text": "Rozumiem."
+ },
+ {
+  "speaker": "agent",
+  "start": 41.72,
+  "end": 51.58,
+  "text": "Koszt to 2110 zł na 12 miesięcy, ma Pan do wyboru dwie formy płatności, jednorazowo albo cztery raty po 549 zł"
+ },
+ {
+  "speaker": "customer",
+  "start": 51.54,
+  "end": 53.74,
+  "text": "W takim razie ratę."
+ },
+ {
+  "speaker": "agent",
+  "start": 51.58,
+  "end": 68.28,
+  "text": "Rozumiem Pana, jeśli Pan woli, mogę przygotować ofertę, a umowę zawrze Pan sam online albo w ododziale. Dziś tylko przejdziemy przez warunki. Czy teraz jest to dla Pana jaśniejsze?"
+ },
+ {
+  "speaker": "customer",
+  "start": 54.34,
+  "end": 56.58,
+  "text": "Takie rzeczy załatwiam tylko osobiście."
+ },
+ {
+  "speaker": "customer",
+  "start": 60.0,
+  "end": 73.28,
+  "text": "Dobrze. To mi bardziej pasuje. Muszę to omówić z rodziną."
+ },
+ {
+  "speaker": "agent",
+  "start": 68.28,
+  "end": 81.66,
+  "text": "Proszę posłuchać, pakiet ocen za cen za 2110 zł, to naprawdę dobra cena, warto to zrobić od razu."
+ },
+ {
+  "speaker": "agent",
+  "start": 81.66,
+  "end": 100.3,
+  "text": "Odpowiem wprost, pracuję w Tukalinowa, to ona mi płaci. Część mojego wynagrodzenia zależy od sprzedaży, ale jest już wliczona w składce, więc pan nie dopłaca nic."
+ },
+ {
+  "speaker": "customer",
+  "start": 81.86,
+  "end": 88.66,
+  "text": "Ale ja chcę to przemyśleć. A czy ktoś zarabia na tym, że to kupię, ty tam, bo chcę wiedzieć."
+ },
+ {
+  "speaker": "customer",
+  "start": 90.0,
+  "end": 101.56,
+  "text": "Rozumiem."
+ },
+ {
+  "speaker": "agent",
+  "start": 100.3,
+  "end": 112.58,
+  "text": "Muszę jeszcze przekazać panu dwa dokumenty, kartę produktu, czyli IPIT i OWU. Dostanie pan je przed podpisaniem. Jak panu wygodniej? E-mailem czy pocztu?"
+ },
+ {
+  "speaker": "customer",
+  "start": 112.56,
+  "end": 114.4,
+  "text": "Niech będzie e-mailem."
+ },
+ {
+  "speaker": "agent",
+  "start": 114.72,
+  "end": 125.56,
+  "text": "Rozumiem pana. Zatem, dziś bez umowy, a ja prześlę podsumowanie oferty mailem jeszcze dziś. Decyzja zostaje po pana stronie. Nie będę dzwonić. Miłego dnia."
+ },
+ {
+  "speaker": "customer",
+  "start": 120.0,
+  "end": 128.6,
+  "text": "Dziękuję, wzajemnie, do widzenia."
+ }
+]

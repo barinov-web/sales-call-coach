@@ -1,0 +1,170 @@
+[
+ {
+  "speaker": "agent",
+  "start": 0.0,
+  "end": 6.32,
+  "text": "Dzień dobry, Łukasz Szulc z Tukalinowa, dzwonię w sprawie ubezpieczenia. Czy rozmawiam w dobrym momencie?"
+ },
+ {
+  "speaker": "customer",
+  "start": 0.0,
+  "end": 8.76,
+  "text": "W miarę tak."
+ },
+ {
+  "speaker": "agent",
+  "start": 9.1,
+  "end": 21.72,
+  "text": "Jedna ważna rzecz na początek, ta rozmowa jest nagrywana, dla jakości naszej obsługi i żeby mieć zapis ustaleń. Jeśli Pan nie chce, możemy się umówić na inny sposób kontaktu. Czy to w porządku?"
+ },
+ {
+  "speaker": "agent",
+  "start": 21.72,
+  "end": 34.6,
+  "text": "Jeśli pan się zastanawia, skąd ten telefon, prosił pan wczoraj na czacie na naszej stronie o telefon z ofertu, dlatego dzwonię teraz."
+ },
+ {
+  "speaker": "customer",
+  "start": 21.8,
+  "end": 23.64,
+  "text": "Tak, słucham."
+ },
+ {
+  "speaker": "customer",
+  "start": 24.22,
+  "end": 25.62,
+  "text": "Tak, w porządku."
+ },
+ {
+  "speaker": "customer",
+  "start": 30.0,
+  "end": 37.38,
+  "text": "A, w porządku, rozumiem"
+ },
+ {
+  "speaker": "customer",
+  "start": 37.38,
+  "end": 43.5,
+  "text": "Obawiam się przede wszystkim jednego, stłuczka z własnej winy"
+ },
+ {
+  "speaker": "agent",
+  "start": 38.0,
+  "end": 39.1,
+  "text": "Czego pan się obawia?"
+ },
+ {
+  "speaker": "agent",
+  "start": 39.1,
+  "end": 46.52,
+  "text": "MHM, jasne, zapisuje."
+ },
+ {
+  "speaker": "agent",
+  "start": 47.16,
+  "end": 55.86,
+  "text": "Wspomniał Pan, co Pana martwi, stłuczka z własnej winy, dlatego pakiet OC z AC pasuje, bo stłuczki z Pana winy pokrywa AC."
+ },
+ {
+  "speaker": "customer",
+  "start": 56.5,
+  "end": 57.14,
+  "text": "Rozumiem"
+ },
+ {
+  "speaker": "customer",
+  "start": 57.14,
+  "end": 66.38,
+  "text": "Dobrze"
+ },
+ {
+  "speaker": "agent",
+  "start": 57.32,
+  "end": 65.16,
+  "text": "AC pokrywa naprawę samochodu po kolizji, a także szkody po zdarzeniach losowych czy wandaliźmie, a OC pokrywa cudze szkody."
+ },
+ {
+  "speaker": "agent",
+  "start": 65.16,
+  "end": 70.72,
+  "text": "Składka za pakiet o cen za cen wynosi 2900 zł."
+ },
+ {
+  "speaker": "customer",
+  "start": 66.38,
+  "end": 72.34,
+  "text": "No dobrze"
+ },
+ {
+  "speaker": "customer",
+  "start": 72.34,
+  "end": 75.28,
+  "text": "Nie widzę potrzeby, żeby to kupować"
+ },
+ {
+  "speaker": "agent",
+  "start": 75.88,
+  "end": 91.72,
+  "text": "Rozumiem, że to wydatek, który trudno uzasadnić, dopóki nic się nie dzieje. Proszę pomyśleć o jednym zdarzeniu, które mogłoby kosztować więcej niż 2900 zł. Ochrona jest właśnie na takie sytuacje. Czy to odpowiada na Pana wątpliwość?"
+ },
+ {
+  "speaker": "customer",
+  "start": 87.14,
+  "end": 95.74,
+  "text": "No, jedna szkoda by mnie kosztowała więcej."
+ },
+ {
+  "speaker": "agent",
+  "start": 95.16,
+  "end": 107.08,
+  "text": "Przed podpisaniem umowy dostanie Pan dokument z informacjami o produkcie, czyli kartę produktu, oraz ogólne warunki ubezpieczenia, OWU, wysłać Panu je e-mailem czy pocztu."
+ },
+ {
+  "speaker": "customer",
+  "start": 106.94,
+  "end": 108.5,
+  "text": "Proszę poczto."
+ },
+ {
+  "speaker": "customer",
+  "start": 108.5,
+  "end": 119.9,
+  "text": "40 766 059 257"
+ },
+ {
+  "speaker": "agent",
+  "start": 109.14,
+  "end": 113.04,
+  "text": "Do wniosku potrzebuję jeszcze kilku danych. Poproszę numer PESEL."
+ },
+ {
+  "speaker": "customer",
+  "start": 119.9,
+  "end": 129.46,
+  "text": "m.wieczorek92.com"
+ },
+ {
+  "speaker": "agent",
+  "start": 120.22,
+  "end": 123.3,
+  "text": "Dziękuję. A adres e-mail do korespondencji?"
+ },
+ {
+  "speaker": "agent",
+  "start": 125.16,
+  "end": 133.1,
+  "text": "Czy mam rozumieć, że pan decyduje się na tę polisę?"
+ },
+ {
+  "speaker": "customer",
+  "start": 129.46,
+  "end": 135.4,
+  "text": "Tak, zdecydowałem się."
+ },
+ {
+  "speaker": "agent",
+  "start": 135.92,
+  "end": 138.3,
+  "text": "Dziękuję, to na tyle, do widzenia."
+ }
+]

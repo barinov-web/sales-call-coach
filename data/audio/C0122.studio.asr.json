@@ -1,0 +1,146 @@
+[
+ {
+  "speaker": "agent",
+  "start": 0.0,
+  "end": 7.78,
+  "text": "Tu Kalinowa, dzień dobry, mówi Natalia Górska. Chciałem przedstawić panu propozycję, pakiet o cenzację, czy mogę?"
+ },
+ {
+  "speaker": "customer",
+  "start": 0.0,
+  "end": 10.02,
+  "text": "No dobrze, słucham."
+ },
+ {
+  "speaker": "agent",
+  "start": 10.24,
+  "end": 19.28,
+  "text": "Zanim zaczniemy, informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi i udokumentowania oferty. Czy wyraża pan na to zgodę?"
+ },
+ {
+  "speaker": "customer",
+  "start": 19.4,
+  "end": 21.18,
+  "text": "Tak, może być."
+ },
+ {
+  "speaker": "customer",
+  "start": 21.18,
+  "end": 31.2,
+  "text": "Ach tak, rzeczywiście"
+ },
+ {
+  "speaker": "agent",
+  "start": 21.32,
+  "end": 29.02,
+  "text": "Powód mojego telefonu jest taki, zostawiał pan prośbę o kontakt w formularzu na naszej stronie. Na tej podstawie dzwonię."
+ },
+ {
+  "speaker": "agent",
+  "start": 30.0,
+  "end": 34.9,
+  "text": "Zacznijmy od samochodu, proszę o nim opowiedzieć."
+ },
+ {
+  "speaker": "customer",
+  "start": 31.2,
+  "end": 38.02,
+  "text": "Tokia CX 2020 roku"
+ },
+ {
+  "speaker": "agent",
+  "start": 38.18,
+  "end": 41.52,
+  "text": "Jak pan z niego korzysta, jak często igudzie?"
+ },
+ {
+  "speaker": "customer",
+  "start": 42.1,
+  "end": 46.38,
+  "text": "Generalnie wożę dzieci do szkoły i jeżdżę na zakupy, auto jest na kredyt"
+ },
+ {
+  "speaker": "customer",
+  "start": 46.38,
+  "end": 58.1,
+  "text": "Zależy mi, żeby było zabezpieczone, bo wożę dzieci do szkoły i jeżdżę na zakupy, auto jest na kredyt"
+ },
+ {
+  "speaker": "agent",
+  "start": 46.4,
+  "end": 51.1,
+  "text": "Co pana najbardziej interesuje, jeśli chodzi o ochronę własnego auta?"
+ },
+ {
+  "speaker": "agent",
+  "start": 51.1,
+  "end": 59.8,
+  "text": "Czego pan się obawia?"
+ },
+ {
+  "speaker": "customer",
+  "start": 60.24,
+  "end": 65.5,
+  "text": "Obawiam się przede wszystkim jednego, grat albo gałęzie przy parkowaniu pod drzewami"
+ },
+ {
+  "speaker": "agent",
+  "start": 65.94,
+  "end": 79.26,
+  "text": "MHM, jasne, zapisuje. Skoro najbardziej martwi pana grat albo gałęzie przy parkowaniu pod drzewami, proponuję pakiet o cenzace, bo szkody od gradu i spadających gałęzi są wace objęte."
+ },
+ {
+  "speaker": "customer",
+  "start": 76.38,
+  "end": 83.08,
+  "text": "To dobrze. Co dokładnie obejmuje ten pakiet?"
+ },
+ {
+  "speaker": "agent",
+  "start": 81.1,
+  "end": 91.78,
+  "text": "To nasz standardowy pakiet, wszystko jest opisane w umowie. Za pakiet OCZAC zapłaci pan 4050 zł."
+ },
+ {
+  "speaker": "customer",
+  "start": 92.42,
+  "end": 96.44,
+  "text": "HM, ok. Czy dostaje się od tego prowizję?"
+ },
+ {
+  "speaker": "agent",
+  "start": 97.02,
+  "end": 107.98,
+  "text": "Odpowiem wprost, pracuję w Tukalinowa, to ona mi płaci. Część mojego wynagrodzenia zależy od sprzedaży, ale jest już wliczona w składkę, więc pan nie dopłaca nic."
+ },
+ {
+  "speaker": "customer",
+  "start": 106.38,
+  "end": 109.26,
+  "text": "Rozumiem."
+ },
+ {
+  "speaker": "agent",
+  "start": 107.98,
+  "end": 119.82,
+  "text": "Muszę jeszcze o czymś powiedzieć. Przed zawarciem umowy dostanie pan owój dokument informacyjny o produkcie, czyli kartę produktu. Czy pan woli e-mail, czy papier?"
+ },
+ {
+  "speaker": "customer",
+  "start": 118.44,
+  "end": 121.38,
+  "text": "Wolę e-mailem."
+ },
+ {
+  "speaker": "agent",
+  "start": 121.92,
+  "end": 132.14,
+  "text": "Krótko, pakiet o cen za cen za 4050 zł, decyzja po pana stronie, a ja odezwę się w niedzielę o 12.00. Dziękuję za rozmowę."
+ },
+ {
+  "speaker": "customer",
+  "start": 131.38,
+  "end": 134.38,
+  "text": "Dziękuję, do usłyszenia."
+ }
+]

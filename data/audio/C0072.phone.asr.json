@@ -1,0 +1,230 @@
+[
+ {
+  "speaker": "agent",
+  "start": 0.0,
+  "end": 5.28,
+  "text": "Dzień dobry, mówi Kamil Wieczorek. Dwonię z krótką ankietą, zajmie dwie minuty."
+ },
+ {
+  "speaker": "customer",
+  "start": 0.0,
+  "end": 6.9,
+  "text": "No, dobrze."
+ },
+ {
+  "speaker": "agent",
+  "start": 7.54,
+  "end": 14.92,
+  "text": "Powód mojego telefonu jest taki, zostawiła pani prośbę o kontakt z formularzu na naszej stronie, na tej podstawie dzwonię."
+ },
+ {
+  "speaker": "customer",
+  "start": 14.9,
+  "end": 17.0,
+  "text": "Ach tak, rzeczywiście."
+ },
+ {
+  "speaker": "agent",
+  "start": 17.36,
+  "end": 22.92,
+  "text": "Żeby dobrze dobrać pakiet, zadam kilka pytań. Jakim samochodem pani jeździ?"
+ },
+ {
+  "speaker": "customer",
+  "start": 22.78,
+  "end": 26.9,
+  "text": "To Hyundai i30 z 2022 roku."
+ },
+ {
+  "speaker": "customer",
+  "start": 26.9,
+  "end": 33.26,
+  "text": "No, często jeżdżę w trasę, w wakacje za granicę."
+ },
+ {
+  "speaker": "agent",
+  "start": 26.94,
+  "end": 29.2,
+  "text": "Do czego głównie pani go używa?"
+ },
+ {
+  "speaker": "agent",
+  "start": 30.0,
+  "end": 36.56,
+  "text": "Jak wygląda Pani obecna ochrona tego auta?"
+ },
+ {
+  "speaker": "customer",
+  "start": 36.74,
+  "end": 40.3,
+  "text": "Teraz mam tylko OC, auto niedawno wyszło z livingu."
+ },
+ {
+  "speaker": "agent",
+  "start": 40.24,
+  "end": 43.38,
+  "text": "Jakiej kwoty za ubezpieczenie Pani oczekuje?"
+ },
+ {
+  "speaker": "customer",
+  "start": 44.16,
+  "end": 48.76,
+  "text": "Chciałabym, żeby nie było przesadnie drogo, ale konkretnego limitu nie mam."
+ },
+ {
+  "speaker": "agent",
+  "start": 48.84,
+  "end": 51.54,
+  "text": "Jakiego zdarzenia Pani się boi najbardziej?"
+ },
+ {
+  "speaker": "customer",
+  "start": 52.32,
+  "end": 55.72,
+  "text": "Z ryzyk liczy się dla mnie głównie, spółczka z własnej winy."
+ },
+ {
+  "speaker": "agent",
+  "start": 55.84,
+  "end": 59.96,
+  "text": "Dobrze, rozumiem. Polecam pakiet o sensację."
+ },
+ {
+  "speaker": "customer",
+  "start": 56.9,
+  "end": 64.84,
+  "text": "No dobrze."
+ },
+ {
+  "speaker": "agent",
+  "start": 60.0,
+  "end": 63.72,
+  "text": "bo to sprawdzone rozwiązanie, które wybiera wielu klientów."
+ },
+ {
+  "speaker": "agent",
+  "start": 65.48,
+  "end": 69.0,
+  "text": "Pakiet obejmuje odpowiedzialność wobec innych i szkody w pani samochodzie."
+ },
+ {
+  "speaker": "agent",
+  "start": 69.84,
+  "end": 74.28,
+  "text": "Udział własny wynosi 500 zł, czyli tyle pani pokrywa sama w szkodzie."
+ },
+ {
+  "speaker": "agent",
+  "start": 74.58,
+  "end": 79.96,
+  "text": "Poza ochroną jest też taka sytuacja, szkody, gdy kierowca był pod wpływem alkoholu."
+ },
+ {
+  "speaker": "customer",
+  "start": 79.84,
+  "end": 82.56,
+  "text": "Dobrze. Ile to kosztuje?"
+ },
+ {
+  "speaker": "agent",
+  "start": 83.22,
+  "end": 86.96,
+  "text": "Ceny są różne, wszystko zależy od indywidualnej kalkulacji."
+ },
+ {
+  "speaker": "customer",
+  "start": 86.9,
+  "end": 91.68,
+  "text": "Nigdy nic mi się nie stało, po co mi to?"
+ },
+ {
+  "speaker": "agent",
+  "start": 86.96,
+  "end": 88.68,
+  "text": "Zacznijmy od wniosku."
+ },
+ {
+  "speaker": "agent",
+  "start": 90.0,
+  "end": 96.6,
+  "text": "Proszę pamiętać, że jedna szkoda może kosztować więcej niż składka."
+ },
+ {
+  "speaker": "customer",
+  "start": 96.58,
+  "end": 97.74,
+  "text": "H.M."
+ },
+ {
+  "speaker": "agent",
+  "start": 98.38,
+  "end": 102.28,
+  "text": "Do wniosku potrzebuję jeszcze kilku danych. Poproszę numer PESEL."
+ },
+ {
+  "speaker": "customer",
+  "start": 102.62,
+  "end": 108.34,
+  "text": "55 miliardów 242 miliony 66 tysięcy 709"
+ },
+ {
+  "speaker": "customer",
+  "start": 108.34,
+  "end": 118.34,
+  "text": "B. Wieczorek45.com"
+ },
+ {
+  "speaker": "agent",
+  "start": 108.94,
+  "end": 112.04,
+  "text": "Dziękuję. A adres e-mail do korespondencji?"
+ },
+ {
+  "speaker": "agent",
+  "start": 112.04,
+  "end": 120.64,
+  "text": "i numer rejestracyjny auta."
+ },
+ {
+  "speaker": "customer",
+  "start": 118.34,
+  "end": 124.34,
+  "text": "DW9773P"
+ },
+ {
+  "speaker": "agent",
+  "start": 124.34,
+  "end": 127.62,
+  "text": "Dobrze, to zakładam ubezpieczenie, OK."
+ },
+ {
+  "speaker": "customer",
+  "start": 124.34,
+  "end": 129.56,
+  "text": "H. M. No"
+ },
+ {
+  "speaker": "agent",
+  "start": 129.72,
+  "end": 135.74,
+  "text": "Krótko podsumuję, zawarliśmy umowę na samochód, początek ochrony 16 grudnia."
+ },
+ {
+  "speaker": "agent",
+  "start": 136.08,
+  "end": 139.16,
+  "text": "Link do płatności wyślę jeszcze dzisiaj. Miłego dnia."
+ },
+ {
+  "speaker": "customer",
+  "start": 138.34,
+  "end": 142.22,
+  "text": "Dziękuję, wzajemnie, do widzenia."
+ },
+ {
+  "speaker": "agent",
+  "start": 142.04,
+  "end": 143.04,
+  "text": "Dziękuję."
+ }
+]
