@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, TU Kalinowa. Dzwonię w sprawie ubezpieczenia, ma pan chwilę?"
+      "quote": "Dzień dobry, tu Kamil Wieczorek. Mam dla pana propozycję ubezpieczenia. Można chwilę?"
      }
     ],
     "reason": "keyword rule"
@@ -24,7 +24,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Powód mojego telefonu jest taki: zostawił pan prośbę o kontakt w formularzu"
+      "quote": "Jeśli pan się zastanawia, skąd ten telefon: zostawił pan prośbę o kontakt"
      }
     ],
     "reason": "keyword rule"
@@ -34,8 +34,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 9,
-      "quote": "Jakie ryzyka są dla pana najważniejsze w mieszkaniu?"
+      "turn": 5,
+      "quote": "A to nieistotne, nagrywanie czy nie. Ważne, co pan ma z tej"
      }
     ],
     "reason": "keyword rule"
@@ -57,15 +57,20 @@
     "evidence": [
      {
       "turn": 12,
-      "quote": "Zapamiętałem, że mieszkanie jest na parterze w starej kamienicy. Dlatego proponuję ubezpieczenie"
+      "quote": "Skoro martwi pana zalanie przez sąsiada z góry, to ubezpieczenie mieszkania jest"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 7,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Skoro martwi pana zalanie przez sąsiada z góry, to ubezpieczenie mieszkania jest"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -73,8 +78,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 18,
-      "quote": "Składka wynosi 820 zł, polisa obowiązuje 12 miesięcy. Zapłata jest możliwa w"
+      "turn": 16,
+      "quote": "Przechodzę do ceny. ubezpieczenie mieszkania na okres 12 miesięcy kosztuje 640 zł."
      }
     ],
     "reason": "keyword rule"
@@ -84,8 +89,8 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 16,
-      "quote": "Muszę pana uprzedzić, że od stycznia i tak każdy musi mieć AC,"
+      "turn": 25,
+      "quote": "Ta cena jest ważna tylko dzisiaj, od jutra obowiązuje już wyższa."
      }
     ],
     "reason": "keyword rule"
@@ -101,19 +106,19 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 23,
-      "quote": "Jeszcze przed decyzją dostanie pan kartę produktu i OWU."
+      "turn": 27,
+      "quote": "Przed zawarciem umowy pan dostanie ogólne warunki ubezpieczenia, żeby je przejrzeć."
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 12,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 7,
-      "quote": "Dobre pytanie. Jestem pracownikiem TU Kalinowa i działam w jej imieniu. Mam"
+      "turn": 23,
+      "quote": "Odpowiem wprost. Pracuję w TU Kalinowa, to ona mi płaci. Część mojego"
      }
     ],
     "reason": "keyword rule"
@@ -130,7 +135,7 @@
     "evidence": [
      {
       "turn": 25,
-      "quote": "To będziemy w kontakcie, dziękuję."
+      "quote": "Ta cena jest ważna tylko dzisiaj, od jutra obowiązuje już wyższa."
      }
     ],
     "reason": "keyword rule"
@@ -139,14 +144,14 @@
   "objections": [
    {
     "type": "no_phone_sales",
-    "turn": 20,
-    "quote": "Wolę załatwić to w oddziale."
+    "turn": 19,
+    "quote": "Przez telefon nic nie podpiszę."
    }
   ],
   "crm": {
    "product": "home",
    "outcome": "lost",
-   "premium_pln": 820,
+   "premium_pln": 640,
    "policy_start": null,
    "callback_at": null,
    "document_channel": null,

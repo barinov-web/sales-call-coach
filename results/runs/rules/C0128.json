@@ -3,11 +3,11 @@
   "items": [
    {
     "id": 1,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, dzwoni Michał Kubiak z TU Kalinowa. Chodzi o ofertę ubezpieczenia:"
+      "quote": "Dzień dobry, Michał Kubiak z TU Kalinowa, dzwonię w sprawie ubezpieczenia. Czy"
      }
     ],
     "reason": "keyword rule"
@@ -17,8 +17,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Proszę pamiętać, że rozmowa jest nagrywana. Przejdźmy do tematu."
+      "turn": 30,
+      "quote": "Zapomniałem powiedzieć, że ta rozmowa jest nagrywana."
      }
     ],
     "reason": "keyword rule"
@@ -28,8 +28,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 4,
-      "quote": "Dostałem pani kontakt z naszego systemu, więc zadzwoniłem."
+      "turn": 2,
+      "quote": "Mamy pani numer w systemie."
      }
     ],
     "reason": "keyword rule"
@@ -39,38 +39,38 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 8,
-      "quote": "Jak pani z niego korzysta, jak często i gdzie?"
+      "turn": 4,
+      "quote": "Chciałem lepiej poznać pani sytuację. Co dokładnie będziemy ubezpieczać?"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 12,
-      "quote": "Przed czym chciałaby pani szczególnie ochronić samochód?"
+      "turn": 10,
+      "quote": "Czego pani się obawia?"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 6,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "To nasz najpopularniejszy pakiet."
+     }
+    ],
     "reason": "keyword rule"
    },
    {
     "id": 7,
-    "level": "2",
-    "evidence": [
-     {
-      "turn": 12,
-      "quote": "Przed czym chciałaby pani szczególnie ochronić samochód?"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -96,8 +96,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 31,
-      "quote": "Po zawarciu umowy wyślę pani wszystkie dokumenty."
+      "turn": 28,
+      "quote": "Dokumenty, w tym OWU, wyślę po zawarciu umowy."
      }
     ],
     "reason": "keyword rule"
@@ -124,12 +124,12 @@
   "objections": [
    {
     "type": "think_about_it",
-    "turn": 20,
-    "quote": "Nie podejmuję takich decyzji od razu."
+    "turn": 19,
+    "quote": "Muszę to jeszcze przemyśleć."
    }
   ],
   "crm": {
-   "product": "oc_ac",
+   "product": "oc",
    "outcome": "lost",
    "premium_pln": null,
    "policy_start": null,

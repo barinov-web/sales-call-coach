@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, mam ofertę ubezpieczenia dla pani, ma pani chwilę?"
+      "quote": "Halo, dzień dobry, dodzwoniłem się do właściwej osoby?"
      }
     ],
     "reason": "keyword rule"
@@ -23,8 +23,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Mamy pani dane w naszym systemie, dlatego dzwonię."
+      "turn": 3,
+      "quote": "Mamy pani numer w systemie."
      }
     ],
     "reason": "keyword rule"
@@ -34,8 +34,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 6,
-      "quote": "Co panią najbardziej niepokoi?"
+      "turn": 10,
+      "quote": "Jakie ryzyka są dla pani najważniejsze na drodze?"
      }
     ],
     "reason": "keyword rule"
@@ -45,22 +45,32 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 6,
-      "quote": "Co panią najbardziej niepokoi?"
+      "turn": 10,
+      "quote": "Jakie ryzyka są dla pani najważniejsze na drodze?"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 6,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Ta oferta, czyli ubezpieczenie OC, to w tej chwili nasza najlepsza propozycja."
+     }
+    ],
     "reason": "keyword rule"
    },
    {
     "id": 7,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "Rozumiem, to ważne, że ma pani już zabezpieczenie. Proszę powiedzieć, co obejmuje"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -74,8 +84,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 23,
-      "quote": "Ceny pewnie niedługo pójdą w górę, więc lepiej nie zwlekać z decyzją."
+      "turn": 25,
+      "quote": "Wie pani, im później, tym zwykle drożej, dlatego nie ma co zbyt"
      }
     ],
     "reason": "keyword rule"
@@ -91,8 +101,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 24,
-      "quote": "Muszę jeszcze przekazać pani dwa dokumenty: kartę produktu, czyli IPID, i OWU."
+      "turn": 27,
+      "quote": "Dokumenty trafią do pani jeszcze przed decyzją: karta produktu i ogólne warunki"
      }
     ],
     "reason": "keyword rule"
@@ -102,8 +112,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 21,
-      "quote": "Oczywiście. Pracuję w TU Kalinowa, na etacie, i sprzedaję produkty tej firmy."
+      "turn": 23,
+      "quote": "To uczciwe pytanie. Działam w imieniu TU Kalinowa jako jej agent. Moje"
      }
     ],
     "reason": "keyword rule"
@@ -119,7 +129,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 26,
+      "turn": 29,
       "quote": "W takim razie jeszcze zadzwonię, jak coś będzie. Miłego dnia."
      }
     ],
@@ -128,9 +138,14 @@
   ],
   "objections": [
    {
+    "type": "competitor_cheaper",
+    "turn": 17,
+    "quote": "Mam to załatwione, mam OC w innej firmie, kończy się"
+   },
+   {
     "type": "already_insured",
     "turn": 17,
-    "quote": "Mam już ubezpieczenie, nie szukam nowego."
+    "quote": "Mam to załatwione, mam OC w innej firmie, kończy się"
    }
   ],
   "crm": {
@@ -139,7 +154,7 @@
    "premium_pln": null,
    "policy_start": null,
    "callback_at": null,
-   "document_channel": "email",
+   "document_channel": "post",
    "next_step": ""
   },
   "summary": "Keyword baseline (no language model)."

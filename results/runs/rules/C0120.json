@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, dzwonię w sprawie pani ubezpieczenia, ma pani moment?"
+      "quote": "Dzień dobry, mam ofertę ubezpieczenia dla pani, ma pani chwilę?"
      }
     ],
     "reason": "keyword rule"
@@ -17,8 +17,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 30,
-      "quote": "Dla porządku dodam, że całość jest nagrywana."
+      "turn": 2,
+      "quote": "Na wstępie informuję, że ta rozmowa jest nagrywana."
      }
     ],
     "reason": "keyword rule"
@@ -28,7 +28,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 3,
+      "turn": 4,
       "quote": "Mamy pani numer w systemie."
      }
     ],
@@ -39,8 +39,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 5,
-      "quote": "Jaki to samochód?"
+      "turn": 8,
+      "quote": "Jakie ryzyka są dla pani najważniejsze, jeśli chodzi o auto?"
      }
     ],
     "reason": "keyword rule"
@@ -50,8 +50,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 7,
-      "quote": "Jakiego ryzyka pani chciałaby się koniecznie zabezpieczyć?"
+      "turn": 8,
+      "quote": "Jakie ryzyka są dla pani najważniejsze, jeśli chodzi o auto?"
      }
     ],
     "reason": "keyword rule"
@@ -61,8 +61,8 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Chciałem pani zaproponować nową ofertę."
+      "turn": 11,
+      "quote": "To ja pani zaproponuję pakiet OC z AC."
      }
     ],
     "reason": "keyword rule"
@@ -72,8 +72,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 18,
-      "quote": "Rozumiem panią. Różne firmy liczą inne ryzyko i inne warunki, więc same"
+      "turn": 13,
+      "quote": "AC pokrywa naprawę samochodu po kolizji, a także szkody po zdarzeniach losowych"
      }
     ],
     "reason": "keyword rule"
@@ -83,8 +83,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 14,
-      "quote": "Podam pani konkrety. Za 12 miesięcy ochrony zapłaci pani 2 610 zł."
+      "turn": 15,
+      "quote": "Składka wynosi 3 390 zł, polisa obowiązuje 12 miesięcy. Zapłata jest możliwa"
      }
     ],
     "reason": "keyword rule"
@@ -103,11 +103,11 @@
    },
    {
     "id": 11,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
       "turn": 20,
-      "quote": "Zanim cokolwiek zawrzemy, prześlę pani kartę produktu, czyli IPID, i OWU, czyli"
+      "quote": "Muszę jeszcze przekazać pani dwa dokumenty: kartę produktu, czyli IPID, i OWU."
      }
     ],
     "reason": "keyword rule"
@@ -131,8 +131,13 @@
    },
    {
     "id": 14,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 30,
+      "quote": "Super, polisa założona, jeszcze się odezwę w razie czego. Dziękuję."
+     }
+    ],
     "reason": "keyword rule"
    }
   ],
@@ -140,16 +145,16 @@
    {
     "type": "competitor_cheaper",
     "turn": 17,
-    "quote": "Znajomy ma ubezpieczenie za 2 120 zł, nie rozumiem, czemu"
+    "quote": "Znajomy ma ubezpieczenie za 2 710 zł, nie rozumiem, czemu"
    }
   ],
   "crm": {
    "product": "oc_ac",
    "outcome": "sold",
-   "premium_pln": 2610,
+   "premium_pln": 3390,
    "policy_start": null,
    "callback_at": null,
-   "document_channel": "post",
+   "document_channel": "email",
    "next_step": ""
   },
   "summary": "Keyword baseline (no language model)."

@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, czy ma pani chwilę? Dzwonię w sprawie ubezpieczenia."
+      "quote": "Dzień dobry, mam ofertę ubezpieczenia dla pani, ma pani chwilę?"
      }
     ],
     "reason": "keyword rule"
@@ -34,28 +34,43 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 0,
-      "quote": "Dzień dobry, czy ma pani chwilę? Dzwonię w sprawie ubezpieczenia."
+      "turn": 7,
+      "quote": "Najpierw sprawdźmy, jak jest teraz. Czy ma pani już jakieś ubezpieczenie?"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Czego pani się obawia?"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
     "id": 6,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "To nasza najlepsza propozycja w tej kategorii."
+     }
+    ],
     "reason": "keyword rule"
    },
    {
     "id": 7,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "Ta oferta, czyli ubezpieczenie mieszkania, pokrywa szkody po zdarzeniach losowych, takich jak"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -63,8 +78,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 24,
-      "quote": "Cena to 510 zł za 12 miesięcy. Płatność jest jednorazowa, a jeśli"
+      "turn": 21,
+      "quote": "Przechodzę do ceny. ubezpieczenie mieszkania na okres 12 miesięcy kosztuje 830 zł."
      }
     ],
     "reason": "keyword rule"
@@ -74,8 +89,8 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 22,
-      "quote": "Jeśli nie wykupi pani tego do końca dnia, to według przepisów grozi"
+      "turn": 27,
+      "quote": "Ta oferta wygasa dziś o północy, potem nie da się jej już"
      }
     ],
     "reason": "keyword rule"
@@ -114,8 +129,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 32,
-      "quote": "Podsumuję: omówiliśmy ubezpieczenie mieszkania, składka 510 zł na 12 miesięcy. Oddzwonię we"
+      "turn": 31,
+      "quote": "Krótko: ubezpieczenie mieszkania za 830 zł, decyzja po pani stronie, a ja"
      }
     ],
     "reason": "keyword rule"
@@ -124,16 +139,16 @@
   "objections": [
    {
     "type": "price",
-    "turn": 26,
+    "turn": 24,
     "quote": "Cena mi nie odpowiada, szczerze mówiąc."
    }
   ],
   "crm": {
    "product": "home",
-   "outcome": "follow_up",
-   "premium_pln": 510,
+   "outcome": "lost",
+   "premium_pln": 830,
    "policy_start": null,
-   "callback_at": "2026-12-01T09:30",
+   "callback_at": "2026-11-29T18:00",
    "document_channel": "email",
    "next_step": ""
   },

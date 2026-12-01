@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, mówi Łukasz Szulc, słucham?"
+      "quote": "Dzień dobry, TU Kalinowa. W czym mogę pomóc?"
      }
     ],
     "reason": "keyword rule"
@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Na początku ważna informacja: nagrywamy rozmowę, żeby potwierdzić ustalenia i poprawiać jakość"
+      "quote": "Chciałem uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
      }
     ],
     "reason": "keyword rule"
@@ -31,22 +31,22 @@
    },
    {
     "id": 4,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 4,
-      "quote": "Najpierw sprawdźmy, jak jest teraz. Co pan ma obecnie ubezpieczone?"
+      "turn": 6,
+      "quote": "Jak pan z niego korzysta, jak często i gdzie?"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
       "turn": 10,
-      "quote": "Czego pan najbardziej się obawia, jeśli chodzi o auto?"
+      "quote": "Czego pan się obawia?"
      }
     ],
     "reason": "keyword rule"
@@ -56,7 +56,7 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 14,
+      "turn": 13,
       "quote": "Biorąc pod uwagę, że jeździ pan często w trasy, także za granicę,"
      }
     ],
@@ -67,7 +67,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 14,
+      "turn": 13,
       "quote": "Biorąc pod uwagę, że jeździ pan często w trasy, także za granicę,"
      }
     ],
@@ -78,8 +78,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 18,
-      "quote": "Składka wynosi 4 160 zł, polisa obowiązuje 12 miesięcy. Zapłata jest możliwa"
+      "turn": 17,
+      "quote": "Składka wynosi 2 030 zł, polisa obowiązuje 12 miesięcy. Zapłata jest możliwa"
      }
     ],
     "reason": "keyword rule"
@@ -92,7 +92,7 @@
    },
    {
     "id": 10,
-    "level": "1",
+    "level": "2",
     "evidence": [],
     "reason": "keyword rule"
    },
@@ -101,8 +101,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 33,
-      "quote": "Jak tylko zawrzemy umowę, prześlę panu dokumenty na maila."
+      "turn": 2,
+      "quote": "Chciałem uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
      }
     ],
     "reason": "keyword rule"
@@ -118,45 +118,35 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 31,
-      "quote": "To zakładam polisę, dobrze?"
+      "turn": 29,
+      "quote": "Ok, to wystawiam, tak?"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 14,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 35,
-      "quote": "Super, polisa założona, jeszcze się odezwę w razie czego. Dziękuję."
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    }
   ],
   "objections": [
    {
-    "type": "competitor_cheaper",
-    "turn": 5,
-    "quote": "Obecnie nie mam AC, tylko OC w innej firmie."
-   },
-   {
     "type": "price",
-    "turn": 20,
+    "turn": 19,
     "quote": "To dla mnie za drogo."
    },
    {
     "type": "already_insured",
-    "turn": 24,
-    "quote": "Po co mi druga polisa, skoro już jest ubezpieczenie?"
+    "turn": 22,
+    "quote": "Mam już swoją polisę i jestem z niej zadowolony."
    }
   ],
   "crm": {
    "product": "oc_ac",
    "outcome": "sold",
-   "premium_pln": 4160,
+   "premium_pln": 2030,
    "policy_start": null,
    "callback_at": null,
    "document_channel": null,

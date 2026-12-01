@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Halo, dzień dobry, dodzwoniłem się do właściwej osoby?"
+      "quote": "Dzień dobry, czy ma pan chwilę? Dzwonię w sprawie ubezpieczenia."
      }
     ],
     "reason": "keyword rule"
@@ -17,8 +17,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 3,
-      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
+      "turn": 2,
+      "quote": "Na początku ważna informacja: nagrywamy rozmowę, żeby potwierdzić ustalenia i poprawiać jakość"
      }
     ],
     "reason": "keyword rule"
@@ -28,8 +28,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 5,
-      "quote": "Dzwonię, ponieważ prosił pan wczoraj na czacie na naszej stronie o telefon"
+      "turn": 4,
+      "quote": "Powód mojego telefonu jest taki: zostawił pan prośbę o kontakt w formularzu"
      }
     ],
     "reason": "keyword rule"
@@ -39,25 +39,30 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 3,
-      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
+      "turn": 0,
+      "quote": "Dzień dobry, czy ma pan chwilę? Dzwonię w sprawie ubezpieczenia."
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Co pana najbardziej niepokoi, jeśli chodzi o lokal?"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
     "id": 6,
-    "level": "2",
+    "level": "0",
     "evidence": [
      {
-      "turn": 5,
-      "quote": "Dzwonię, ponieważ prosił pan wczoraj na czacie na naszej stronie o telefon"
+      "turn": 9,
+      "quote": "Wspomniał pan, że martwi pana włamanie, kiedy mnie nie ma. Właśnie dlatego"
      }
     ],
     "reason": "keyword rule"
@@ -67,8 +72,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 12,
-      "quote": "Ochrona dotyczy lokalu i wyposażenia, na przykład gdy sąsiad zaleje mieszkanie albo"
+      "turn": 11,
+      "quote": "Ta oferta, czyli ubezpieczenie mieszkania, pokrywa szkody po zdarzeniach losowych, takich jak"
      }
     ],
     "reason": "keyword rule"
@@ -78,8 +83,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 15,
-      "quote": "Składka wynosi 300 zł, polisa obowiązuje 12 miesięcy. Zapłata jest możliwa w"
+      "turn": 14,
+      "quote": "Cena to 630 zł za 12 miesięcy. Płatność jest jednorazowa, a jeśli"
      }
     ],
     "reason": "keyword rule"
@@ -89,8 +94,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 14,
-      "quote": "Ceny pewnie niedługo pójdą w górę, więc lepiej nie zwlekać z decyzją."
+      "turn": 13,
+      "quote": "Takie stawki nie zawsze się utrzymują, radzę zdecydować się szybko."
      }
     ],
     "reason": "keyword rule"
@@ -106,8 +111,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 3,
-      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
+      "turn": 19,
+      "quote": "Dokumenty przekażę panu przed zawarciem umowy."
      }
     ],
     "reason": "keyword rule"
@@ -129,8 +134,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 22,
-      "quote": "No trudno, jakby pan zmienił zdanie, to jesteśmy. Dziękuję."
+      "turn": 21,
+      "quote": "Dobrze, to może się jeszcze odezwiemy. Miłego dnia."
      }
     ],
     "reason": "keyword rule"
@@ -139,14 +144,14 @@
   "objections": [
    {
     "type": "no_phone_sales",
-    "turn": 17,
-    "quote": "Wolę załatwić to w oddziale."
+    "turn": 16,
+    "quote": "Takie rzeczy załatwiam tylko osobiście."
    }
   ],
   "crm": {
    "product": "home",
    "outcome": "lost",
-   "premium_pln": 300,
+   "premium_pln": 630,
    "policy_start": null,
    "callback_at": null,
    "document_channel": null,

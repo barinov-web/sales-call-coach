@@ -7,18 +7,18 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, tu Paweł Wróbel. Mam dla pani propozycję ubezpieczenia. Można chwilę?"
+      "quote": "Dzień dobry, mówi Paweł Wróbel. Dzwonię z krótką ankietą, zajmie dwie minuty."
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 2,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
       "turn": 2,
-      "quote": "Chciałem uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
+      "quote": "Informuję, że rozmowa jest nagrywana, po to, żebyśmy mieli dokładny zapis tego,"
      }
     ],
     "reason": "keyword rule"
@@ -34,16 +34,21 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 7,
-      "quote": "Jaki to samochód?"
+      "turn": 2,
+      "quote": "Informuję, że rozmowa jest nagrywana, po to, żebyśmy mieli dokładny zapis tego,"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "Co panią najbardziej niepokoi?"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -54,13 +59,8 @@
    },
    {
     "id": 7,
-    "level": "2",
-    "evidence": [
-     {
-      "turn": 11,
-      "quote": "Jasne. W tym zakresie OC pokrywa szkody, które wyrządzi pani innym kierowcom"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -68,8 +68,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 17,
-      "quote": "Okres ubezpieczenia to 12 miesięcy, a składka to 830 zł. Płaci pani"
+      "turn": 18,
+      "quote": "Okres ubezpieczenia to 12 miesięcy, a składka to 1 100 zł. Płaci"
      }
     ],
     "reason": "keyword rule"
@@ -79,8 +79,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 19,
-      "quote": "Ceny pewnie niedługo pójdą w górę, więc lepiej nie zwlekać z decyzją."
+      "turn": 17,
+      "quote": "Takie stawki nie zawsze się utrzymują, radzę zdecydować się szybko."
      }
     ],
     "reason": "keyword rule"
@@ -96,8 +96,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Chciałem uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
+      "turn": 20,
+      "quote": "Dokumenty przekażę pani przed zawarciem umowy."
      }
     ],
     "reason": "keyword rule"
@@ -130,7 +130,7 @@
   "crm": {
    "product": "oc",
    "outcome": "lost",
-   "premium_pln": 830,
+   "premium_pln": 1100,
    "policy_start": null,
    "callback_at": null,
    "document_channel": null,

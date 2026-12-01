@@ -62,7 +62,7 @@
     "evidence": [
      {
       "turn": 9,
-      "quote": "Biorąc pod uwagę, że jeździ pan głównie po mieście, polecam ubezpieczenie OC."
+      "quote": "Skoro najbardziej martwi pana stłuczka z mojej winy i płacenie z własnej"
      }
     ],
     "reason": "keyword rule"
@@ -73,7 +73,7 @@
     "evidence": [
      {
       "turn": 9,
-      "quote": "Biorąc pod uwagę, że jeździ pan głównie po mieście, polecam ubezpieczenie OC."
+      "quote": "Skoro najbardziej martwi pana stłuczka z mojej winy i płacenie z własnej"
      }
     ],
     "reason": "keyword rule"
@@ -83,8 +83,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 14,
-      "quote": "Podam panu konkrety. Za 12 miesięcy ochrony zapłaci pan 1 390 zł."
+      "turn": 13,
+      "quote": "Składka wynosi 1 390 zł, polisa obowiązuje 12 miesięcy. Zapłata jest możliwa"
      }
     ],
     "reason": "keyword rule"
@@ -106,8 +106,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 23,
-      "quote": "Zanim cokolwiek zawrzemy, prześlę panu kartę produktu, czyli IPID, i OWU, czyli"
+      "turn": 21,
+      "quote": "Przed podpisaniem umowy dostanie pan dokument z informacjami o produkcie, czyli kartę"
      }
     ],
     "reason": "keyword rule"
@@ -129,7 +129,7 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 35,
+      "turn": 33,
       "quote": "Czyli mamy: ubezpieczenie OC, składka 1 390 zł, start 2 grudnia. Link"
      }
     ],
@@ -139,12 +139,12 @@
   "objections": [
    {
     "type": "price",
-    "turn": 17,
-    "quote": "Cena mi nie odpowiada, szczerze mówiąc."
+    "turn": 15,
+    "quote": "To dla mnie za drogo."
    },
    {
     "type": "already_insured",
-    "turn": 20,
+    "turn": 18,
     "quote": "Mam już swoją polisę i jestem z niej zadowolony."
    }
   ],

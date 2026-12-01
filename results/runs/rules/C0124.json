@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, dzwonię z TU Kalinowa, to taki telefon grzecznościowy, chciałam się"
+      "quote": "Dzień dobry, TU Kalinowa. Dzwonię w sprawie ubezpieczenia, ma pan chwilę?"
      }
     ],
     "reason": "keyword rule"
@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Chciałam uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
+      "quote": "Zanim zaczniemy, informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi"
      }
     ],
     "reason": "keyword rule"
@@ -29,14 +29,14 @@
     "evidence": [
      {
       "turn": 4,
-      "quote": "Jeśli pan się zastanawia, skąd ten telefon: prosił pan wczoraj na czacie"
+      "quote": "Dzwonię, ponieważ wypełnił pan kalkulator na naszej stronie i zaznaczył zgodę na"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 4,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
       "turn": 8,
@@ -47,30 +47,30 @@
    },
    {
     "id": 5,
-    "level": "2",
-    "evidence": [
-     {
-      "turn": 13,
-      "quote": "Czego pan najbardziej się obawia, jeśli chodzi o auto?"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
     "id": 6,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
-      "turn": 17,
-      "quote": "To nasz najpopularniejszy pakiet."
+      "turn": 4,
+      "quote": "Dzwonię, ponieważ wypełnił pan kalkulator na naszej stronie i zaznaczył zgodę na"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 7,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "AC pokrywa naprawę samochodu po kolizji, a także szkody po zdarzeniach losowych"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -81,13 +81,8 @@
    },
    {
     "id": 9,
-    "level": "0",
-    "evidence": [
-     {
-      "turn": 25,
-      "quote": "Dobrze, szanuję pana decyzję. Do końca dnia wyślę panu krótkie zestawienie warunków"
-     }
-    ],
+    "level": "2",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -102,7 +97,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Chciałam uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
+      "quote": "Zanim zaczniemy, informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi"
      }
     ],
     "reason": "keyword rule"
@@ -121,11 +116,11 @@
    },
    {
     "id": 14,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
-      "turn": 25,
-      "quote": "Dobrze, szanuję pana decyzję. Do końca dnia wyślę panu krótkie zestawienie warunków"
+      "turn": 23,
+      "quote": "Rozumiem pana. Zatem: dziś bez umowy, a ja prześlę podsumowanie oferty mailem"
      }
     ],
     "reason": "keyword rule"

@@ -1,0 +1,196 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Słucham, w czym mogę pomóc?"
+     }
+    ],
+    "reason": "Seller never gave own name or company name, and never stated the purpose of the call."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Informuję, że rozmowa jest nagrywana, po to, żebyśmy mieli dokładny zapis tego, co pan usłyszy w ofercie"
+     },
+     {
+      "turn": 2,
+      "quote": "Czy pan się zgadza?"
+     }
+    ],
+    "reason": "Recording notice at the start, with purpose, and the customer was asked for consent."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call."
+   },
+   {
+    "id": 4,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Jaki to metraż?"
+     },
+     {
+      "turn": 7,
+      "quote": "Są jakieś konkretne zdarzenia, które pana niepokoją?"
+     }
+    ],
+    "reason": "Only two questions (size, concerns). Nothing on current cover, budget or use of the flat."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "W tym zakresie pożar, także od zwarcia instalacji, jest objęty."
+     },
+     {
+      "turn": 9,
+      "quote": "Warto też wiedzieć o wyłączeniu: kradzież, gdy drzwi nie były zamknięte na zamek."
+     }
+    ],
+    "reason": "Asked about risks, confirmed the customer's fire risk is covered and named an exclusion."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 11,
+      "quote": "Proponuję ubezpieczenie mieszkania."
+     },
+     {
+      "turn": 16,
+      "quote": "wybierzemy najmniejszy zakres, który chroni przed najpoważniejszymi kosztami"
+     }
+    ],
+    "reason": "Recommendation is generic. It is not clearly tied to the customer's fire-from-old-wiring need."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Ochrona dotyczy lokalu i wyposażenia, w razie pożaru, zalania czy włamania."
+     },
+     {
+      "turn": 12,
+      "quote": "Trzeba jednak znać zastrzeżenie: kradzież, gdy drzwi nie były zamknięte na zamek."
+     }
+    ],
+    "reason": "Covered events described and one exclusion named."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "Składka wynosi 490 zł, polisa obowiązuje 12 miesięcy."
+     },
+     {
+      "turn": 19,
+      "quote": "Zapłata jest możliwa w jednej kwocie lub w ratach: 2 raty po 245 zł."
+     }
+    ],
+    "reason": "Premium, period and payment options all stated."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Takie stawki nie zawsze się utrzymują, radzę zdecydować się szybko."
+     }
+    ],
+    "reason": "Vague time pressure about rates, not clearly false and no fake deadline."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Rozumiem pana. Wielu klientów tak myśli, dopóki nie zdarzy się szkoda."
+     },
+     {
+      "turn": 16,
+      "quote": "Czy teraz jest to dla pana jaśniejsze?"
+     }
+    ],
+    "reason": "Acknowledged and checked, but the substance is thin: a generic argument plus a vague offer of a smaller scope."
+   },
+   {
+    "id": 11,
+    "level": "0",
+    "evidence": [],
+    "reason": "No mention of IPID or OWU. Only an offer summary by email was mentioned."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "ja prześlę podsumowanie oferty mailem jeszcze dziś"
+     }
+    ],
+    "reason": "Email summary promised today, but no agreed call-back and no real summary. Seller said they would not call."
+   }
+  ],
+  "objections": [
+   {
+    "type": "dont_need_it",
+    "turn": 15,
+    "quote": "To dla mnie zbędny wydatek."
+   }
+  ],
+  "crm": {
+   "product": "home",
+   "outcome": "follow_up",
+   "premium_pln": 490,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Seller emails the offer summary today; no call-back planned, and the decision is left to the customer."
+  },
+  "summary": "Inbound home insurance call. Recording consent and exclusions were handled well, but there was no introduction and no IPID/OWU mention. Vague time pressure was used. The call ended without a sale, with an emailed offer."
+ },
+ "usage": {
+  "input_tokens": 5726,
+  "output_tokens": 3027,
+  "cost_usd": 0.038116000000000004,
+  "latency_s": 18.794871207966935,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

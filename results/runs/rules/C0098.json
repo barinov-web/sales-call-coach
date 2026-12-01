@@ -31,11 +31,11 @@
    },
    {
     "id": 4,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
-      "turn": 6,
-      "quote": "W jaki sposób pani z niego korzysta, jak często tam pani bywa?"
+      "turn": 4,
+      "quote": "Zadam kilka pytań, żeby dopasować ofertę. Co pani chce ubezpieczyć?"
      }
     ],
     "reason": "keyword rule"
@@ -51,8 +51,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 14,
-      "quote": "To nasza najlepsza propozycja w tej kategorii."
+      "turn": 18,
+      "quote": "To nasz najpopularniejszy produkt dla właścicieli mieszkań."
      }
     ],
     "reason": "keyword rule"
@@ -68,8 +68,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 18,
-      "quote": "Cena wychodzi 330 zł."
+      "turn": 22,
+      "quote": "Za ubezpieczenie mieszkania zapłaci pani 530 zł."
      }
     ],
     "reason": "keyword rule"
@@ -79,8 +79,8 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 26,
-      "quote": "Jeśli nie wykupi pani tego do końca dnia, to według przepisów grozi"
+      "turn": 28,
+      "quote": "Do tego rower z piwnicy i rzeczy z balkonu są objęte bez"
      }
     ],
     "reason": "keyword rule"
@@ -96,8 +96,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 28,
-      "quote": "Przed złożeniem podpisu pani zapozna się z kartą produktu i z OWU,"
+      "turn": 30,
+      "quote": "Muszę jeszcze o czymś powiedzieć. Przed zawarciem umowy dostanie pani OWU i"
      }
     ],
     "reason": "keyword rule"
@@ -107,8 +107,8 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 24,
-      "quote": "Proszę się tym nie przejmować, wróćmy do oferty."
+      "turn": 13,
+      "quote": "To nie ma znaczenia, ważne, że oferta jest dobra."
      }
     ],
     "reason": "keyword rule"
@@ -124,8 +124,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 33,
-      "quote": "Czyli mamy: ubezpieczenie mieszkania, składka 330 zł, start 7 grudnia. Link do"
+      "turn": 38,
+      "quote": "Podsumuję: ubezpieczenie mieszkania, składka 530 zł, ochrona od 7 grudnia. Link do"
      }
     ],
     "reason": "keyword rule"
@@ -134,14 +134,14 @@
   "objections": [
    {
     "type": "competitor_cheaper",
-    "turn": 20,
-    "quote": "W poprzednim towarzystwie płaciłam mniej, 260 zł."
+    "turn": 24,
+    "quote": "W poprzednim towarzystwie płaciłam mniej, 460 zł."
    }
   ],
   "crm": {
    "product": "home",
    "outcome": "sold",
-   "premium_pln": 330,
+   "premium_pln": 530,
    "policy_start": "2026-12-07",
    "callback_at": null,
    "document_channel": "email",

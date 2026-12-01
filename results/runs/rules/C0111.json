@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, Tomasz Pawlak przy telefonie. W czym mogę pomóc?"
+      "quote": "Dzień dobry, TU Kalinowa. W czym mogę pomóc?"
      }
     ],
     "reason": "keyword rule"
@@ -26,17 +26,22 @@
    },
    {
     "id": 4,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 3,
+      "quote": "A to nieistotne, nagrywanie czy nie. Ważne, co pani ma z tej"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 4,
-      "quote": "Czego pani najbardziej się obawia, jeśli chodzi o lokal?"
+      "turn": 10,
+      "quote": "Skoro martwi panią pożar od starej instalacji, to ubezpieczenie mieszkania jest dobrym"
      }
     ],
     "reason": "keyword rule"
@@ -46,8 +51,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 8,
-      "quote": "Skoro chce pani chronić też wyposażenie, nie tylko mury pod kredyt, to"
+      "turn": 10,
+      "quote": "Skoro martwi panią pożar od starej instalacji, to ubezpieczenie mieszkania jest dobrym"
      }
     ],
     "reason": "keyword rule"
@@ -57,8 +62,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 8,
-      "quote": "Skoro chce pani chronić też wyposażenie, nie tylko mury pod kredyt, to"
+      "turn": 10,
+      "quote": "Skoro martwi panią pożar od starej instalacji, to ubezpieczenie mieszkania jest dobrym"
      }
     ],
     "reason": "keyword rule"
@@ -68,8 +73,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 14,
-      "quote": "Cena wychodzi 850 zł."
+      "turn": 16,
+      "quote": "To ubezpieczenie kosztuje 710 zł."
      }
     ],
     "reason": "keyword rule"
@@ -79,8 +84,8 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 12,
-      "quote": "Proszę się nie martwić, każda szkoda od wilgoci i grzyba też jest"
+      "turn": 14,
+      "quote": "Nigdzie indziej nie dostanie pani takiej ochrony, inne firmy nie chcą takich"
      }
     ],
     "reason": "keyword rule"
@@ -108,8 +113,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 20,
-      "quote": "Dobrze, to zakładam ubezpieczenie, okej?"
+      "turn": 5,
+      "quote": "Rozumiem, że interesuje panią ubezpieczenie mieszkania, dobrze?"
      }
     ],
     "reason": "keyword rule"
@@ -125,7 +130,7 @@
   "crm": {
    "product": "home",
    "outcome": "sold",
-   "premium_pln": 850,
+   "premium_pln": 710,
    "policy_start": null,
    "callback_at": null,
    "document_channel": null,

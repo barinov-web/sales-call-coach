@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, w TU Kalinowa mówi Michał Kubiak, dział sprzedaży ubezpieczeń. W"
+      "quote": "Dzień dobry, TU Kalinowa, infolinia ubezpieczeń, mówi Michał Kubiak. W czym mogę"
      }
     ],
     "reason": "keyword rule"
@@ -26,19 +26,24 @@
    },
    {
     "id": 4,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
-      "turn": 16,
-      "quote": "To zrozumiałe. Mogę zadzwonić w dogodnym dla pani terminie, żeby odpowiedzieć na"
+      "turn": 2,
+      "quote": "Jaki to samochód?"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Co panią najbardziej niepokoi?"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -46,16 +51,21 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 11,
-      "quote": "Ponieważ dojeżdża pani codziennie do pracy, taka polisa daje pani spokój, że"
+      "turn": 7,
+      "quote": "Skoro najbardziej martwi panią uszkodzenie cudzego auta na parkingu, to ubezpieczenie OC"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 7,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 7,
+      "quote": "Skoro najbardziej martwi panią uszkodzenie cudzego auta na parkingu, to ubezpieczenie OC"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -63,8 +73,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 18,
-      "quote": "Okres ubezpieczenia to 12 miesięcy, a składka to 750 zł. Płaci pani"
+      "turn": 14,
+      "quote": "Przechodzę do ceny. ubezpieczenie OC na okres 12 miesięcy kosztuje 610 zł."
      }
     ],
     "reason": "keyword rule"
@@ -77,7 +87,7 @@
    },
    {
     "id": 10,
-    "level": "1",
+    "level": "2",
     "evidence": [],
     "reason": "keyword rule"
    },
@@ -86,7 +96,7 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 23,
+      "turn": 20,
       "quote": "Muszę jeszcze przekazać pani dwa dokumenty: kartę produktu, czyli IPID, i OWU."
      }
     ],
@@ -97,8 +107,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 21,
-      "quote": "Jestem od TU Kalinowa. Zarobki są normalne, jak wszędzie."
+      "turn": 18,
+      "quote": "Pracuję w TU Kalinowa, ale to szczegóły. Nie musi pani się tym"
      }
     ],
     "reason": "keyword rule"
@@ -114,8 +124,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 31,
-      "quote": "Podsumuję: ubezpieczenie OC, składka 750 zł, ochrona od 6 grudnia. Link do"
+      "turn": 28,
+      "quote": "Podsumuję: ubezpieczenie OC, składka 610 zł, ochrona od 13 grudnia. Link do"
      }
     ],
     "reason": "keyword rule"
@@ -124,17 +134,17 @@
   "objections": [
    {
     "type": "think_about_it",
-    "turn": 15,
-    "quote": "Muszę to omówić z rodziną."
+    "turn": 11,
+    "quote": "Potrzebuję trochę czasu, nie zdecyduję teraz."
    }
   ],
   "crm": {
    "product": "oc",
    "outcome": "lost",
-   "premium_pln": 750,
-   "policy_start": "2026-12-06",
+   "premium_pln": 610,
+   "policy_start": "2026-12-13",
    "callback_at": null,
-   "document_channel": "post",
+   "document_channel": "email",
    "next_step": ""
   },
   "summary": "Keyword baseline (no language model)."

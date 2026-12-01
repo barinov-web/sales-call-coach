@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, dzwonię z TU Kalinowa, to taki telefon grzecznościowy, chciałem się"
+      "quote": "Dzień dobry, mówi Michał Kubiak. Dzwonię z krótką ankietą, zajmie dwie minuty."
      }
     ],
     "reason": "keyword rule"
@@ -17,8 +17,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 24,
-      "quote": "A, i jeszcze jedno, rozmowa jest nagrywana."
+      "turn": 2,
+      "quote": "Tylko dla porządku: rozmowa jest nagrywana."
      }
     ],
     "reason": "keyword rule"
@@ -28,8 +28,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Pan figuruje w naszym systemie, więc dzwonię z ofertą."
+      "turn": 4,
+      "quote": "Numer pana jest w naszej bazie, stąd ten telefon."
      }
     ],
     "reason": "keyword rule"
@@ -45,19 +45,19 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 6,
-      "quote": "Przed czym chciałby pan szczególnie ochronić samochód?"
+      "turn": 8,
+      "quote": "Czego pan najbardziej się obawia, jeśli chodzi o auto?"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 6,
-    "level": "2",
+    "level": "0",
     "evidence": [
      {
-      "turn": 10,
-      "quote": "Biorąc pod uwagę, że dojeżdża pan codziennie i parkuje pod blokiem, polecam"
+      "turn": 12,
+      "quote": "Wspomniał pan, że martwi pana uszkodzenie auta przez grad albo gałęzie, bo"
      }
     ],
     "reason": "keyword rule"
@@ -67,8 +67,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 6,
-      "quote": "Przed czym chciałby pan szczególnie ochronić samochód?"
+      "turn": 14,
+      "quote": "AC chroni pana samochód, na przykład przy kolizji lub kradzieży, a OC"
      }
     ],
     "reason": "keyword rule"
@@ -78,8 +78,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 12,
-      "quote": "W pakiecie mamy OC, które pokrywa szkody wyrządzone innym, oraz AC, które"
+      "turn": 16,
+      "quote": "Okres ubezpieczenia to 12 miesięcy, a składka to 3 180 zł. Płaci"
      }
     ],
     "reason": "keyword rule"
@@ -101,7 +101,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 22,
+      "turn": 25,
       "quote": "Dokumenty przekażę panu przed zawarciem umowy."
      }
     ],
@@ -124,8 +124,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 26,
-      "quote": "Dobrze. Podsumowując, omówiliśmy pakiet OC z AC za 2 160 zł, a"
+      "turn": 27,
+      "quote": "Dobrze. Podsumowując, omówiliśmy pakiet OC z AC za 3 180 zł, a"
      }
     ],
     "reason": "keyword rule"
@@ -134,21 +134,21 @@
   "objections": [
    {
     "type": "think_about_it",
-    "turn": 16,
-    "quote": "Muszę to omówić z rodziną."
+    "turn": 18,
+    "quote": "Nie podejmuję takich decyzji od razu."
    },
    {
     "type": "price",
-    "turn": 19,
-    "quote": "Hmm, 2 160 zł? To sporo."
+    "turn": 22,
+    "quote": "Hmm, 3 180 zł? To sporo."
    }
   ],
   "crm": {
    "product": "oc_ac",
    "outcome": "lost",
-   "premium_pln": 70000,
+   "premium_pln": 3180,
    "policy_start": null,
-   "callback_at": "2026-11-29T12:00",
+   "callback_at": "2026-11-26T09:30",
    "document_channel": null,
    "next_step": ""
   },

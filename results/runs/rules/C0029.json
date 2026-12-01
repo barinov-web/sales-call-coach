@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Słucham, w czym mogę pomóc?"
+      "quote": "Tak, słucham?"
      }
     ],
     "reason": "keyword rule"
@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Uprzedzam, że nagrywamy rozmowę, a teraz do rzeczy."
+      "quote": "Na wstępie informuję, że ta rozmowa jest nagrywana."
      }
     ],
     "reason": "keyword rule"
@@ -31,11 +31,11 @@
    },
    {
     "id": 4,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
       "turn": 6,
-      "quote": "A do czego głównie pan go używa?"
+      "quote": "W jaki sposób pan z niego korzysta, jak często i na jakich"
      }
     ],
     "reason": "keyword rule"
@@ -51,8 +51,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 12,
-      "quote": "Biorąc pod uwagę, że robi pan duże przebiegi służbowo, polecam ubezpieczenie OC."
+      "turn": 11,
+      "quote": "Zapamiętałem, że jeździ pan głównie po mieście. Dlatego proponuję ubezpieczenie OC, bo"
      }
     ],
     "reason": "keyword rule"
@@ -62,8 +62,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 12,
-      "quote": "Biorąc pod uwagę, że robi pan duże przebiegi służbowo, polecam ubezpieczenie OC."
+      "turn": 13,
+      "quote": "Co obejmuje OC? Szkody wyrządzone innym, zarówno w mieniu, jak i na"
      }
     ],
     "reason": "keyword rule"
@@ -82,7 +82,7 @@
    },
    {
     "id": 10,
-    "level": "1",
+    "level": "na",
     "evidence": [],
     "reason": "keyword rule"
    },
@@ -91,7 +91,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 20,
+      "turn": 19,
       "quote": "Dostanie pan ode mnie dokument z informacjami o produkcie przed zawarciem umowy."
      }
     ],
@@ -114,26 +114,20 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 22,
-      "quote": "Dobrze, czyli jesteśmy umówieni: w czwartek o 18:00 dzwonię z odpowiedzią na"
+      "turn": 21,
+      "quote": "Dobrze, czyli jesteśmy umówieni: w piątek o 18:00 dzwonię z odpowiedzią na"
      }
     ],
     "reason": "keyword rule"
    }
   ],
-  "objections": [
-   {
-    "type": "competitor_cheaper",
-    "turn": 9,
-    "quote": "Teraz mam OC w innej firmie, kończy się w grudniu."
-   }
-  ],
+  "objections": [],
   "crm": {
    "product": "oc",
    "outcome": "follow_up",
    "premium_pln": null,
    "policy_start": null,
-   "callback_at": "2026-11-26T18:00",
+   "callback_at": "2026-11-27T18:00",
    "document_channel": null,
    "next_step": ""
   },

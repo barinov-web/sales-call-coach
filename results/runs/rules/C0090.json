@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, tu Joanna Baran. Mam dla pani propozycję ubezpieczenia. Można chwilę?"
+      "quote": "Dzień dobry, mówi Joanna Baran. Dzwonię z krótką ankietą, zajmie dwie minuty."
      }
     ],
     "reason": "keyword rule"
@@ -28,8 +28,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 4,
-      "quote": "Dzwonię, ponieważ prosiła pani wczoraj na czacie na naszej stronie o telefon"
+      "turn": 5,
+      "quote": "Mam pani kontakt, bo zostawiła pani prośbę o kontakt w formularzu na"
      }
     ],
     "reason": "keyword rule"
@@ -39,8 +39,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 6,
-      "quote": "Zadam kilka pytań, żeby dopasować ofertę. Co pani chce ubezpieczyć?"
+      "turn": 7,
+      "quote": "Żeby dobrze dobrać ochronę, zadam kilka pytań. Co dokładnie pani chce ubezpieczyć?"
      }
     ],
     "reason": "keyword rule"
@@ -50,8 +50,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 14,
-      "quote": "Co panią najbardziej niepokoi, jeśli chodzi o lokal?"
+      "turn": 15,
+      "quote": "Czego pani się obawia?"
      }
     ],
     "reason": "keyword rule"
@@ -61,8 +61,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 4,
-      "quote": "Dzwonię, ponieważ prosiła pani wczoraj na czacie na naszej stronie o telefon"
+      "turn": 18,
+      "quote": "Z tego, co pani powiedziała, wynika, że mieszka pani na parterze w"
      }
     ],
     "reason": "keyword rule"
@@ -72,8 +72,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 17,
-      "quote": "Skoro chce pani chronić też wyposażenie, nie tylko mury pod kredyt, to"
+      "turn": 20,
+      "quote": "Ta oferta, czyli ubezpieczenie mieszkania, obejmuje pożar, zalanie, kradzież z włamaniem i"
      }
     ],
     "reason": "keyword rule"
@@ -83,8 +83,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 23,
-      "quote": "Cena to 320 zł za 12 miesięcy. Płatność jest jednorazowa, a jeśli"
+      "turn": 22,
+      "quote": "Składka za ubezpieczenie mieszkania na 12 miesięcy wynosi 480 zł. Może pani"
      }
     ],
     "reason": "keyword rule"
@@ -94,8 +94,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 21,
-      "quote": "Ta stawka może się niedługo zmienić, tak to zwykle bywa, więc nie"
+      "turn": 30,
+      "quote": "Takie stawki nie zawsze się utrzymują, radzę zdecydować się szybko."
      }
     ],
     "reason": "keyword rule"
@@ -111,8 +111,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 32,
-      "quote": "Dostanie pani ode mnie dokument z informacjami o produkcie przed zawarciem umowy."
+      "turn": 18,
+      "quote": "Z tego, co pani powiedziała, wynika, że mieszka pani na parterze w"
      }
     ],
     "reason": "keyword rule"
@@ -125,13 +125,8 @@
    },
    {
     "id": 13,
-    "level": "2",
-    "evidence": [
-     {
-      "turn": 38,
-      "quote": "Czy decyduje się pani na zawarcie tej umowy?"
-     }
-    ],
+    "level": "na",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -144,19 +139,19 @@
   "objections": [
    {
     "type": "competitor_cheaper",
-    "turn": 25,
-    "quote": "W innej firmie dostałam ofertę za 270 zł."
+    "turn": 24,
+    "quote": "Znajomy ma ubezpieczenie za 370 zł, nie rozumiem, czemu wy"
    },
    {
     "type": "price",
-    "turn": 29,
-    "quote": "Dużo to wychodzi, za dużo jak na mój budżet."
+    "turn": 27,
+    "quote": "Dużo to kosztuje, może być taniej?"
    }
   ],
   "crm": {
    "product": "home",
-   "outcome": "sold",
-   "premium_pln": 320,
+   "outcome": "lost",
+   "premium_pln": 480,
    "policy_start": null,
    "callback_at": null,
    "document_channel": null,

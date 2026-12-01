@@ -3,11 +3,11 @@
   "items": [
    {
     "id": 1,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry. Nazywam się Paweł Wróbel i dzwonię z TU Kalinowa. Mam"
+      "quote": "Dzień dobry, dzwoni Paweł Wróbel z TU Kalinowa. Chodzi o ofertę ubezpieczenia:"
      }
     ],
     "reason": "keyword rule"
@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Uprzedzam, że nagrywamy rozmowę, a teraz do rzeczy."
+      "quote": "Na wstępie informuję, że ta rozmowa jest nagrywana."
      }
     ],
     "reason": "keyword rule"
@@ -29,18 +29,18 @@
     "evidence": [
      {
       "turn": 4,
-      "quote": "Dzwonię w związku z tym, że zostawiła pani prośbę o kontakt w"
+      "quote": "Mam pani kontakt, bo prosiła pani wczoraj na czacie na naszej stronie"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 4,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 6,
-      "quote": "Najpierw sprawdźmy, jak jest teraz. Jak wygląda pani obecna ochrona?"
+      "turn": 10,
+      "quote": "Co pani ma teraz, jeśli chodzi o ubezpieczenie?"
      }
     ],
     "reason": "keyword rule"
@@ -56,16 +56,21 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 15,
-      "quote": "Ponieważ jeździ pani głównie po mieście, taka polisa daje pani spokój, że"
+      "turn": 14,
+      "quote": "Z tego, co pani powiedziała, wynika, że dojeżdża pani codziennie do pracy."
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 7,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Z tego, co pani powiedziała, wynika, że dojeżdża pani codziennie do pracy."
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -73,8 +78,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 19,
-      "quote": "Okres ubezpieczenia to 12 miesięcy, a składka to 930 zł. Płaci pani"
+      "turn": 18,
+      "quote": "Okres ubezpieczenia to 12 miesięcy, a składka to 1 260 zł. Płaci"
      }
     ],
     "reason": "keyword rule"
@@ -87,7 +92,7 @@
    },
    {
     "id": 10,
-    "level": "1",
+    "level": "na",
     "evidence": [],
     "reason": "keyword rule"
    },
@@ -102,8 +107,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 13,
-      "quote": "Reprezentuję TU Kalinowa. Jakaś prowizja jest, ale nic konkretnego nie powiem."
+      "turn": 21,
+      "quote": "Firma mi płaci, jak każdemu pracownikowi, ale nie wiem dokładnie, jak to"
      }
     ],
     "reason": "keyword rule"
@@ -119,26 +124,20 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 21,
-      "quote": "Podsumuję: omówiliśmy ubezpieczenie OC, składka 930 zł na 12 miesięcy. Oddzwonię jutro"
+      "turn": 23,
+      "quote": "Krótko: ubezpieczenie OC za 1 260 zł, decyzja po pani stronie, a"
      }
     ],
     "reason": "keyword rule"
    }
   ],
-  "objections": [
-   {
-    "type": "competitor_cheaper",
-    "turn": 7,
-    "quote": "Obecnie mam OC w innej firmie, kończy się w grudniu."
-   }
-  ],
+  "objections": [],
   "crm": {
    "product": "oc",
-   "outcome": "follow_up",
-   "premium_pln": 930,
+   "outcome": "lost",
+   "premium_pln": 1260,
    "policy_start": null,
-   "callback_at": "2026-11-27T12:00",
+   "callback_at": "2026-12-01T18:00",
    "document_channel": null,
    "next_step": ""
   },

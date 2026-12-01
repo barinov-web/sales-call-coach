@@ -1,0 +1,182 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Dzień dobry, mam ofertę ubezpieczenia dla pana, ma pan chwilę?"
+     }
+    ],
+    "reason": "Says it is an insurance offer but gives no name; company named only later (turn 24)."
+   },
+   {
+    "id": 2,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 5,
+      "quote": "A to nieistotne, nagrywanie czy nie."
+     }
+    ],
+    "reason": "Seller never says the call is recorded and brushes off the customer's direct question."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "wypełnił pan kalkulator na naszej stronie i zaznaczył zgodę na kontakt telefoniczny"
+     }
+    ],
+    "reason": "States source (online calculator) and basis (phone contact consent)."
+   },
+   {
+    "id": 4,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 7,
+      "quote": "Na jakich zdarzeniach zależy panu najbardziej?"
+     }
+    ],
+    "reason": "Only one narrow question on risks; nothing on vehicle, usage, current cover or budget."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "Pamiętajmy jednak o wyłączeniu: jazda po alkoholu, bo wtedy towarzystwo może żądać od kierowcy zwrotu"
+     }
+    ],
+    "reason": "Asked about key risk, confirmed it is covered and named an exclusion."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "ubezpieczenie OC to bardzo solidny produkt i wiele osób go wybiera"
+     }
+    ],
+    "reason": "The OC recommendation was only loosely tied to the parking-damage concern; later reason is generic."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "pokrywa koszty szkód wyrządzonych innym uczestnikom ruchu drogowego"
+     }
+    ],
+    "reason": "Describes cover and names the alcohol exclusion (turn 9)."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Za 12 miesięcy ochrony zapłaci pan 640 zł."
+     },
+     {
+      "turn": 16,
+      "quote": "12 rat po 56 zł, albo jedna płatność"
+     }
+    ],
+    "reason": "Premium, 12-month period and payment options given. Instalments (12×56=672) differ from 640, but it is stated."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency or false claims noted."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "Przejdźmy dalej."
+     }
+    ],
+    "reason": "Price objection ignored and pitch repeated (0). Think-about-it handled acknowledged but check weak; choosing lower overall."
+   },
+   {
+    "id": 11,
+    "level": "0",
+    "evidence": [],
+    "reason": "No mention of IPID, OWU or documents."
+   },
+   {
+    "id": 12,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 24,
+      "quote": "Pracuję w TU Kalinowa, na etacie, i sprzedaję produkty tej firmy."
+     }
+    ],
+    "reason": "Clear: employee, whose products, pay from salary plus bonus included in premium."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "Mogę zadzwonić w dogodnym dla pana terminie"
+     }
+    ],
+    "reason": "Vague callback offer with no date or time; no summary; customer didn't agree."
+   }
+  ],
+  "objections": [
+   {
+    "type": "price",
+    "turn": 17,
+    "quote": "Dużo to wychodzi, za dużo jak na mój budżet."
+   },
+   {
+    "type": "think_about_it",
+    "turn": 20,
+    "quote": "Potrzebuję trochę czasu, nie zdecyduję teraz."
+   }
+  ],
+  "crm": {
+   "product": "oc",
+   "outcome": "follow_up",
+   "premium_pln": 640,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Seller may call back at a convenient time; no date was agreed."
+  },
+  "summary": "Outbound OC call from an online calculator lead. Seller brushed off the recording question, ignored the price objection and never mentioned documents. Customer wants time; no callback set."
+ },
+ "usage": {
+  "input_tokens": 5971,
+  "output_tokens": 1542,
+  "cost_usd": 0.024246000000000004,
+  "latency_s": 9.97110529098427,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

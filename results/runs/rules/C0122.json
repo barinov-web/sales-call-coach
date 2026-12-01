@@ -7,18 +7,18 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, nazywam się Natalia Górska, jestem konsultantem w TU Kalinowa. Dzwonię"
+      "quote": "TU Kalinowa, dzień dobry, mówi Natalia Górska. Chciałam przedstawić panu propozycję: pakiet"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 2,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
       "turn": 2,
-      "quote": "Informuję, że rozmowa jest nagrywana, po to, żebyśmy mieli dokładny zapis tego,"
+      "quote": "Chciałam uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
      }
     ],
     "reason": "keyword rule"
@@ -29,7 +29,7 @@
     "evidence": [
      {
       "turn": 4,
-      "quote": "Dzwonię, ponieważ prosił pan wczoraj na czacie na naszej stronie o telefon"
+      "quote": "Powód mojego telefonu jest taki: zostawił pan prośbę o kontakt w formularzu"
      }
     ],
     "reason": "keyword rule"
@@ -39,19 +39,19 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Informuję, że rozmowa jest nagrywana, po to, żebyśmy mieli dokładny zapis tego,"
+      "turn": 6,
+      "quote": "Najpierw sprawdźmy, jak jest teraz. Co pan ma obecnie ubezpieczone?"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
       "turn": 16,
-      "quote": "Skoro martwi pana stłuczka z mojej winy, to warto wziąć pakiet z"
+      "quote": "Czego pan się obawia?"
      }
     ],
     "reason": "keyword rule"
@@ -61,19 +61,19 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 4,
-      "quote": "Dzwonię, ponieważ prosił pan wczoraj na czacie na naszej stronie o telefon"
+      "turn": 19,
+      "quote": "Biorąc pod uwagę, że dojeżdża pan codziennie i parkuje pod blokiem, polecam"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 7,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 14,
-      "quote": "Dziękuję. W tym zakresie stłuczki z pana winy pokrywa AC. Warto też"
+      "turn": 19,
+      "quote": "Biorąc pod uwagę, że dojeżdża pan codziennie i parkuje pod blokiem, polecam"
      }
     ],
     "reason": "keyword rule"
@@ -83,8 +83,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 20,
-      "quote": "Cena wychodzi 3 010 zł."
+      "turn": 23,
+      "quote": "Policzyłam panu ofertę. Kwota to 3 040 zł."
      }
     ],
     "reason": "keyword rule"
@@ -97,7 +97,7 @@
    },
    {
     "id": 10,
-    "level": "na",
+    "level": "1",
     "evidence": [],
     "reason": "keyword rule"
    },
@@ -106,8 +106,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 25,
-      "quote": "Przed podpisaniem umowy dostanie pan dokument z informacjami o produkcie, czyli kartę"
+      "turn": 2,
+      "quote": "Chciałam uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
      }
     ],
     "reason": "keyword rule"
@@ -117,8 +117,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 23,
-      "quote": "Chętnie wyjaśnię. Występuję jako agent i działam w imieniu TU Kalinowa. Dostaję"
+      "turn": 14,
+      "quote": "Dobre pytanie. Jestem pracownikiem TU Kalinowa i działam w jej imieniu. Mam"
      }
     ],
     "reason": "keyword rule"
@@ -135,20 +135,26 @@
     "evidence": [
      {
       "turn": 27,
-      "quote": "Dobrze, czyli jesteśmy umówieni: w niedzielę o 9:30 dzwonię z odpowiedzią na"
+      "quote": "Zatem ustalmy: przemyśli pan ofertę, a ja zadzwonię w poniedziałek o 9:30."
      }
     ],
     "reason": "keyword rule"
    }
   ],
-  "objections": [],
+  "objections": [
+   {
+    "type": "competitor_cheaper",
+    "turn": 7,
+    "quote": "Obecnie nie mam AC, tylko OC w innej firmie."
+   }
+  ],
   "crm": {
    "product": "oc_ac",
    "outcome": "follow_up",
-   "premium_pln": 3010,
+   "premium_pln": 3040,
    "policy_start": null,
-   "callback_at": "2026-11-29T09:30",
-   "document_channel": "email",
+   "callback_at": "2026-11-30T09:30",
+   "document_channel": "post",
    "next_step": ""
   },
   "summary": "Keyword baseline (no language model)."

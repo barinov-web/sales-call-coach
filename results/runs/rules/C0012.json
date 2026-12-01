@@ -62,7 +62,7 @@
     "evidence": [
      {
       "turn": 17,
-      "quote": "Ponieważ jeździ pan rzadko, taka polisa daje panu spokój, że ewentualna kolizja"
+      "quote": "Ponieważ dojeżdża pan codziennie do pracy, taka polisa daje panu spokój, że"
      }
     ],
     "reason": "keyword rule"
@@ -73,7 +73,7 @@
     "evidence": [
      {
       "turn": 15,
-      "quote": "Rozumiem. Z tym jest tak: OC pokrywa szkody, które wyrządzi pan innym"
+      "quote": "Rozumiem. Z tym jest tak: szkody w cudzym aucie, także na parkingu,"
      }
     ],
     "reason": "keyword rule"

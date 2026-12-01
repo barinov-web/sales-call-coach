@@ -17,8 +17,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 26,
-      "quote": "A, i jeszcze, rozmowa jest nagrywana, tak na marginesie."
+      "turn": 2,
+      "quote": "Informuję, że nagrywamy tę rozmowę."
      }
     ],
     "reason": "keyword rule"
@@ -28,21 +28,16 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 3,
-      "quote": "Pozwolę sobie wyjaśnić, skąd mam pani kontakt: wypełniła pani kalkulator na naszej"
+      "turn": 4,
+      "quote": "Pozwolę sobie wyjaśnić, skąd mam pani kontakt: zostawiła pani prośbę o kontakt"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 4,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 5,
-      "quote": "Jaki to samochód?"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -53,13 +48,8 @@
    },
    {
     "id": 6,
-    "level": "2",
-    "evidence": [
-     {
-      "turn": 7,
-      "quote": "Z tego, co pani powiedziała, wynika, że dojeżdża pani codziennie do pracy."
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -67,8 +57,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 7,
-      "quote": "Z tego, co pani powiedziała, wynika, że dojeżdża pani codziennie do pracy."
+      "turn": 10,
+      "quote": "Ta oferta, czyli ubezpieczenie OC, pokrywa koszty szkód wyrządzonych innym uczestnikom ruchu"
      }
     ],
     "reason": "keyword rule"
@@ -78,8 +68,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 11,
-      "quote": "Koszt to 1 250 zł na 12 miesięcy. Ma pani do wyboru"
+      "turn": 12,
+      "quote": "Cena to 850 zł za 12 miesięcy. Płatność jest jednorazowa, a jeśli"
      }
     ],
     "reason": "keyword rule"
@@ -101,8 +91,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 16,
-      "quote": "Przed złożeniem podpisu pani zapozna się z kartą produktu i z OWU,"
+      "turn": 17,
+      "quote": "Zanim cokolwiek zawrzemy, prześlę pani kartę produktu, czyli IPID, i OWU, czyli"
      }
     ],
     "reason": "keyword rule"
@@ -129,17 +119,17 @@
   "objections": [
    {
     "type": "competitor_cheaper",
-    "turn": 13,
-    "quote": "Inna firma policzyła mi 1 110 zł, więc u was"
+    "turn": 14,
+    "quote": "Inna firma policzyła mi 730 zł, więc u was jest"
    }
   ],
   "crm": {
    "product": "oc",
    "outcome": "lost",
-   "premium_pln": 1250,
+   "premium_pln": 850,
    "policy_start": null,
    "callback_at": null,
-   "document_channel": "post",
+   "document_channel": "email",
    "next_step": ""
   },
   "summary": "Keyword baseline (no language model)."

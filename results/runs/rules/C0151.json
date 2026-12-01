@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, dzwonię w sprawie pana ubezpieczenia, ma pan moment?"
+      "quote": "Halo, dzień dobry, dodzwoniłam się do właściwej osoby?"
      }
     ],
     "reason": "keyword rule"
@@ -24,7 +24,7 @@
     "evidence": [
      {
       "turn": 3,
-      "quote": "Pan figuruje w naszym systemie, więc dzwonię z ofertą."
+      "quote": "Numer pana jest w naszej bazie, stąd ten telefon."
      }
     ],
     "reason": "keyword rule"
@@ -34,36 +34,41 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 10,
-      "quote": "Jak wygląda korzystanie z tego miejsca na co dzień?"
+      "turn": 6,
+      "quote": "A to nieistotne, nagrywanie czy nie. Ważne, co pan ma z tej"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Jakie ryzyka są dla pana najważniejsze w mieszkaniu?"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
     "id": 6,
-    "level": "0",
+    "level": "1",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Chciałam panu zaproponować nową ofertę."
+      "turn": 17,
+      "quote": "To nasza najlepsza propozycja w tej kategorii."
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 7,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 20,
-      "quote": "Ochrona dotyczy lokalu i wyposażenia, na przykład gdy sąsiad zaleje mieszkanie albo"
+      "turn": 19,
+      "quote": "Ta oferta, czyli ubezpieczenie mieszkania, obejmuje pożar, zalanie, kradzież z włamaniem i"
      }
     ],
     "reason": "keyword rule"
@@ -103,28 +108,23 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 33,
-      "quote": "Czyli robimy to dzisiaj, zgoda?"
+      "turn": 30,
+      "quote": "To ja już zakładam, dobrze?"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 14,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 33,
-      "quote": "Czyli robimy to dzisiaj, zgoda?"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    }
   ],
   "objections": [
    {
     "type": "no_phone_sales",
-    "turn": 26,
+    "turn": 23,
     "quote": "Przez telefon to się nie robi, to poważna sprawa."
    }
   ],

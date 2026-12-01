@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "TU Kalinowa, dzień dobry, mówi Tomasz Pawlak. Chciałem przedstawić pani propozycję: ubezpieczenie"
+      "quote": "Dzień dobry, dzwoni Tomasz Pawlak z TU Kalinowa. Chodzi o ofertę ubezpieczenia:"
      }
     ],
     "reason": "keyword rule"
@@ -24,7 +24,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Pozwolę sobie wyjaśnić, skąd mam pani kontakt: zostawiła pani prośbę o kontakt"
+      "quote": "Jeśli pani się zastanawia, skąd ten telefon: wypełniła pani kalkulator na naszej"
      }
     ],
     "reason": "keyword rule"
@@ -34,7 +34,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 4,
+      "turn": 7,
       "quote": "Jakie ryzyka są dla pani najważniejsze na drodze?"
      }
     ],
@@ -45,7 +45,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 4,
+      "turn": 7,
       "quote": "Jakie ryzyka są dla pani najważniejsze na drodze?"
      }
     ],
@@ -56,7 +56,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 8,
+      "turn": 10,
       "quote": "Ta oferta, czyli ubezpieczenie OC, to w tej chwili nasza najlepsza propozycja."
      }
     ],
@@ -73,8 +73,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 12,
-      "quote": "Podam pani konkrety. Za 12 miesięcy ochrony zapłaci pani 890 zł."
+      "turn": 14,
+      "quote": "Składka wynosi 1 070 zł, polisa obowiązuje 12 miesięcy. Zapłata jest możliwa"
      }
     ],
     "reason": "keyword rule"
@@ -114,8 +114,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 18,
-      "quote": "Dobrze, czyli jesteśmy umówieni: jutro o 15:30 dzwonię z odpowiedzią na pytania"
+      "turn": 19,
+      "quote": "Dobrze, czyli jesteśmy umówieni: w środę o 12:00 dzwonię z odpowiedzią na"
      }
     ],
     "reason": "keyword rule"
@@ -124,16 +124,16 @@
   "objections": [
    {
     "type": "competitor_cheaper",
-    "turn": 15,
-    "quote": "Gdzie indziej mam taniej, wychodzi 720 zł."
+    "turn": 16,
+    "quote": "W poprzednim towarzystwie płaciłam mniej, 850 zł."
    }
   ],
   "crm": {
    "product": "oc",
    "outcome": "follow_up",
-   "premium_pln": 890,
+   "premium_pln": 1070,
    "policy_start": null,
-   "callback_at": "2026-11-28T15:30",
+   "callback_at": "2026-12-02T12:00",
    "document_channel": null,
    "next_step": ""
   },

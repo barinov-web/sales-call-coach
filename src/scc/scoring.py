@@ -14,7 +14,7 @@ from .pii import mask_call
 from .scorecard import NA, load_scorecard, red_flags, total_score
 from .synth import OBJECTION_TYPES
 
-PROMPT_VERSION = "score-v1"
+PROMPT_VERSION = "score-v2"
 WEEKDAYS_EN = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
 
 SCHEMA = {

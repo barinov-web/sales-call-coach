@@ -28,7 +28,7 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 5,
+      "turn": 4,
       "quote": "Jeśli pan się zastanawia, skąd ten telefon: prosił pan wczoraj na czacie"
      }
     ],
@@ -42,11 +42,11 @@
    },
    {
     "id": 5,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 7,
-      "quote": "Czego pan najbardziej się obawia, jeśli chodzi o auto?"
+      "turn": 6,
+      "quote": "Czego pan się obawia?"
      }
     ],
     "reason": "keyword rule"
@@ -56,7 +56,7 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 11,
+      "turn": 9,
       "quote": "Skoro martwi pana stłuczka z mojej winy, to warto wziąć pakiet z"
      }
     ],
@@ -67,8 +67,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 9,
-      "quote": "Dobrze. Co do tego: stłuczki z pana winy pokrywa AC. Natomiast ochrona"
+      "turn": 12,
+      "quote": "Ta oferta, czyli pakiet OC z AC, obejmuje szkody wyrządzone innym oraz"
      }
     ],
     "reason": "keyword rule"
@@ -79,7 +79,7 @@
     "evidence": [
      {
       "turn": 15,
-      "quote": "Składka za pakiet OC z AC wynosi 2 900 zł."
+      "quote": "Rozumiem, że to wydatek, który trudno uzasadnić, dopóki nic się nie dzieje."
      }
     ],
     "reason": "keyword rule"
@@ -98,11 +98,11 @@
    },
    {
     "id": 11,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
-      "turn": 20,
-      "quote": "Przed podpisaniem umowy dostanie pan dokument z informacjami o produkcie, czyli kartę"
+      "turn": 19,
+      "quote": "Dokumenty trafią do pana jeszcze przed decyzją: karta produktu i ogólne warunki"
      }
     ],
     "reason": "keyword rule"
@@ -129,14 +129,14 @@
   "objections": [
    {
     "type": "dont_need_it",
-    "turn": 17,
-    "quote": "Nie widzę potrzeby, żeby to kupować."
+    "turn": 14,
+    "quote": "Ubezpieczenia to pieniądze wyrzucone w błoto."
    }
   ],
   "crm": {
    "product": "oc_ac",
    "outcome": "lost",
-   "premium_pln": 2900,
+   "premium_pln": 2240,
    "policy_start": null,
    "callback_at": null,
    "document_channel": "post",

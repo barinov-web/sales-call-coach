@@ -17,8 +17,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 24,
-      "quote": "Dla porządku dodam, że całość jest nagrywana."
+      "turn": 2,
+      "quote": "Na wstępie informuję, że ta rozmowa jest nagrywana."
      }
     ],
     "reason": "keyword rule"
@@ -34,16 +34,21 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 4,
-      "quote": "Do czego głównie pan go używa?"
+      "turn": 8,
+      "quote": "Co pan ma teraz, jeśli chodzi o ubezpieczenie?"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "0",
-    "evidence": [],
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Czego pan najbardziej się obawia, jeśli chodzi o auto?"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -51,7 +56,7 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 14,
+      "turn": 16,
       "quote": "To ja panu zaproponuję pakiet OC z AC."
      }
     ],
@@ -62,8 +67,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 15,
-      "quote": "W pakiecie mamy OC, które pokrywa szkody wyrządzone innym, oraz AC, które"
+      "turn": 17,
+      "quote": "Ta oferta, czyli pakiet OC z AC, obejmuje szkody komunikacyjne, kradzież oraz"
      }
     ],
     "reason": "keyword rule"
@@ -73,8 +78,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 15,
-      "quote": "W pakiecie mamy OC, które pokrywa szkody wyrządzone innym, oraz AC, które"
+      "turn": 17,
+      "quote": "Ta oferta, czyli pakiet OC z AC, obejmuje szkody komunikacyjne, kradzież oraz"
      }
     ],
     "reason": "keyword rule"
@@ -87,7 +92,7 @@
    },
    {
     "id": 10,
-    "level": "1",
+    "level": "2",
     "evidence": [],
     "reason": "keyword rule"
    },
@@ -96,8 +101,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 22,
-      "quote": "Zanim cokolwiek zawrzemy, prześlę panu kartę produktu, czyli IPID, i OWU, czyli"
+      "turn": 24,
+      "quote": "Muszę jeszcze o czymś powiedzieć. Przed zawarciem umowy dostanie pan OWU i"
      }
     ],
     "reason": "keyword rule"
@@ -120,7 +125,7 @@
     "evidence": [
      {
       "turn": 26,
-      "quote": "W takim razie jeszcze zadzwonię, jak coś będzie. Miłego dnia."
+      "quote": "To będziemy w kontakcie, dziękuję."
      }
     ],
     "reason": "keyword rule"
@@ -129,14 +134,14 @@
   "objections": [
    {
     "type": "competitor_cheaper",
-    "turn": 7,
-    "quote": "Teraz nie mam AC, tylko OC w innej firmie."
+    "turn": 21,
+    "quote": "W porównywarce wyszło mi 3 290 zł, to taniej."
    }
   ],
   "crm": {
    "product": "oc_ac",
-   "outcome": "follow_up",
-   "premium_pln": 55000,
+   "outcome": "lost",
+   "premium_pln": 96000,
    "policy_start": null,
    "callback_at": null,
    "document_channel": "post",

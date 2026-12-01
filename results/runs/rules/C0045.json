@@ -26,14 +26,24 @@
    },
    {
     "id": 4,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Co panią najbardziej niepokoi, jeśli chodzi o lokal?"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Co panią najbardziej niepokoi, jeśli chodzi o lokal?"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -41,8 +51,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 10,
-      "quote": "Biorąc pod uwagę, że chce pani chronić też wyposażenie, nie tylko mury"
+      "turn": 7,
+      "quote": "Skoro martwi panią włamanie, kiedy mnie nie ma, to ubezpieczenie mieszkania jest"
      }
     ],
     "reason": "keyword rule"
@@ -52,8 +62,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 10,
-      "quote": "Biorąc pod uwagę, że chce pani chronić też wyposażenie, nie tylko mury"
+      "turn": 7,
+      "quote": "Skoro martwi panią włamanie, kiedy mnie nie ma, to ubezpieczenie mieszkania jest"
      }
     ],
     "reason": "keyword rule"
@@ -63,8 +73,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 16,
-      "quote": "Koszt to 640 zł na 12 miesięcy. Ma pani do wyboru dwie"
+      "turn": 12,
+      "quote": "Cena to 350 zł za 12 miesięcy. Płatność jest jednorazowa, a jeśli"
      }
     ],
     "reason": "keyword rule"
@@ -74,8 +84,8 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 14,
-      "quote": "Ta cena jest ważna tylko dzisiaj, od jutra obowiązuje już wyższa."
+      "turn": 18,
+      "quote": "Proszę się nie martwić, rower z piwnicy i rzeczy z balkonu są"
      }
     ],
     "reason": "keyword rule"
@@ -91,8 +101,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 22,
-      "quote": "Dokumenty przekażę pani przed zawarciem umowy."
+      "turn": 20,
+      "quote": "Dostanie pani ode mnie dokument z informacjami o produkcie przed zawarciem umowy."
      }
     ],
     "reason": "keyword rule"
@@ -119,14 +129,14 @@
   "objections": [
    {
     "type": "think_about_it",
-    "turn": 18,
-    "quote": "Nie podejmuję takich decyzji od razu."
+    "turn": 14,
+    "quote": "Potrzebuję trochę czasu, nie zdecyduję teraz."
    }
   ],
   "crm": {
    "product": "home",
    "outcome": "lost",
-   "premium_pln": 640,
+   "premium_pln": 350,
    "policy_start": null,
    "callback_at": null,
    "document_channel": null,

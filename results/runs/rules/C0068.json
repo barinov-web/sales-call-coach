@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, nazywam się Agnieszka Sikora, jestem konsultantem w TU Kalinowa. Dzwonię"
+      "quote": "Dzień dobry, mówi Agnieszka Sikora z TU Kalinowa. Dzwonię z ofertą ubezpieczenia."
      }
     ],
     "reason": "keyword rule"
@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Chciałam uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
+      "quote": "Jedna ważna rzecz na początek: ta rozmowa jest nagrywana, dla jakości naszej"
      }
     ],
     "reason": "keyword rule"
@@ -29,15 +29,20 @@
     "evidence": [
      {
       "turn": 4,
-      "quote": "Pozwolę sobie wyjaśnić, skąd mam pani kontakt: wypełniła pani kalkulator na naszej"
+      "quote": "Dzwonię w związku z tym, że prosiła pani wczoraj na czacie na"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 4,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Dzień dobry, mówi Agnieszka Sikora z TU Kalinowa. Dzwonię z ofertą ubezpieczenia."
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -45,7 +50,7 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 9,
+      "turn": 6,
       "quote": "Jakiego ryzyka pani chciałaby się koniecznie zabezpieczyć?"
      }
     ],
@@ -56,8 +61,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 13,
-      "quote": "Zapamiętałam, że jeździ pani rzadko. Dlatego proponuję ubezpieczenie OC, bo odpowiada za"
+      "turn": 10,
+      "quote": "Skoro najbardziej martwi panią stłuczka z mojej winy i płacenie z własnej"
      }
     ],
     "reason": "keyword rule"
@@ -67,8 +72,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 11,
-      "quote": "Rozumiem. Z tym jest tak: szkody w cudzym aucie, także na parkingu,"
+      "turn": 8,
+      "quote": "Rozumiem. Z tym jest tak: OC pokrywa szkody, które wyrządzi pani innym"
      }
     ],
     "reason": "keyword rule"
@@ -78,8 +83,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 18,
-      "quote": "Policzyłam pani ofertę. Kwota to 840 zł."
+      "turn": 14,
+      "quote": "Za ubezpieczenie OC zapłaci pani 920 zł."
      }
     ],
     "reason": "keyword rule"
@@ -101,8 +106,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Chciałam uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
+      "turn": 20,
+      "quote": "Jeszcze przed decyzją dostanie pani kartę produktu i OWU."
      }
     ],
     "reason": "keyword rule"
@@ -112,8 +117,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 7,
-      "quote": "Jasne. Reprezentuję TU Kalinowa, jestem jej pracownikiem. Wynagrodzenie dostaję od firmy, a"
+      "turn": 17,
+      "quote": "Oczywiście. Pracuję w TU Kalinowa, na etacie, i sprzedaję produkty tej firmy."
      }
     ],
     "reason": "keyword rule"
@@ -130,7 +135,7 @@
     "evidence": [
      {
       "turn": 22,
-      "quote": "No trudno, jakby pani zmieniła zdanie, to jesteśmy. Dziękuję."
+      "quote": "Dobrze, to może się jeszcze odezwiemy. Miłego dnia."
      }
     ],
     "reason": "keyword rule"
@@ -140,7 +145,7 @@
   "crm": {
    "product": "oc",
    "outcome": "lost",
-   "premium_pln": 840,
+   "premium_pln": 920,
    "policy_start": null,
    "callback_at": null,
    "document_channel": null,

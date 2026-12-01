@@ -47,11 +47,11 @@
    },
    {
     "id": 5,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
       "turn": 17,
-      "quote": "Jakiego ryzyka pan chciałby się koniecznie zabezpieczyć?"
+      "quote": "Czego pan się obawia?"
      }
     ],
     "reason": "keyword rule"
@@ -61,18 +61,18 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 21,
-      "quote": "Zapamiętałam, że mieszkanie jest świeżo po remoncie. Dlatego proponuję ubezpieczenie mieszkania, bo"
+      "turn": 20,
+      "quote": "Biorąc pod uwagę, że mieszkanie jest świeżo po remoncie i mieszka tam"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 7,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 30,
+      "turn": 29,
       "quote": "Rozumiem pana. Wielu klientów tak myśli, dopóki nie zdarzy się szkoda. Jeśli"
      }
     ],
@@ -89,7 +89,7 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 32,
+      "turn": 31,
       "quote": "Ta cena jest ważna tylko dzisiaj, od jutra obowiązuje już wyższa."
      }
     ],
@@ -106,7 +106,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 34,
+      "turn": 33,
       "quote": "Muszę jeszcze o czymś powiedzieć. Przed zawarciem umowy dostanie pan OWU i"
      }
     ],
@@ -139,7 +139,7 @@
   "objections": [
    {
     "type": "dont_need_it",
-    "turn": 29,
+    "turn": 28,
     "quote": "Nie widzę potrzeby, żeby to kupować."
    }
   ],

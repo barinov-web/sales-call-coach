@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Tak, słucham?"
+      "quote": "Słucham, w czym mogę pomóc?"
      }
     ],
     "reason": "keyword rule"
@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Chciałam uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
+      "quote": "Jedna ważna rzecz na początek: ta rozmowa jest nagrywana, dla jakości naszej"
      }
     ],
     "reason": "keyword rule"
@@ -31,22 +31,22 @@
    },
    {
     "id": 4,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
-      "turn": 6,
-      "quote": "W jaki sposób pani z niego korzysta, jak często tam pani bywa?"
+      "turn": 4,
+      "quote": "Żeby dobrze dobrać ochronę, zadam kilka pytań. Co dokładnie pani chce ubezpieczyć?"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 13,
-      "quote": "Jakiego ryzyka pani chciałaby się koniecznie zabezpieczyć?"
+      "turn": 12,
+      "quote": "Jakie ryzyka są dla pani najważniejsze w mieszkaniu?"
      }
     ],
     "reason": "keyword rule"
@@ -56,21 +56,16 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 17,
-      "quote": "Z tego, co pani powiedziała, wynika, że chce pani chronić też wyposażenie,"
+      "turn": 15,
+      "quote": "Z tego, co pani powiedziała, wynika, że pracuje pani z domu i"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 7,
-    "level": "2",
-    "evidence": [
-     {
-      "turn": 17,
-      "quote": "Z tego, co pani powiedziała, wynika, że chce pani chronić też wyposażenie,"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -78,8 +73,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 21,
-      "quote": "Cena to 800 zł za 12 miesięcy. Płatność jest jednorazowa, a jeśli"
+      "turn": 19,
+      "quote": "Koszt to 500 zł na 12 miesięcy. Ma pani do wyboru dwie"
      }
     ],
     "reason": "keyword rule"
@@ -101,8 +96,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Chciałam uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
+      "turn": 15,
+      "quote": "Z tego, co pani powiedziała, wynika, że pracuje pani z domu i"
      }
     ],
     "reason": "keyword rule"
@@ -112,7 +107,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 11,
+      "turn": 25,
       "quote": "Odpowiem wprost. Pracuję w TU Kalinowa, to ona mi płaci. Część mojego"
      }
     ],
@@ -120,13 +115,8 @@
    },
    {
     "id": 13,
-    "level": "2",
-    "evidence": [
-     {
-      "turn": 32,
-      "quote": "Czy chce pani zawrzeć tę umowę na przedstawionych warunkach?"
-     }
-    ],
+    "level": "na",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -134,8 +124,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 34,
-      "quote": "Krótko podsumuję: zawarliśmy umowę na mieszkanie, początek ochrony 13 grudnia. Link do"
+      "turn": 37,
+      "quote": "Zamykając: ubezpieczenie na mieszkanie, płatność 500 zł, ochrona od 6 grudnia. Jeszcze"
      }
     ],
     "reason": "keyword rule"
@@ -144,15 +134,15 @@
   "objections": [
    {
     "type": "competitor_cheaper",
-    "turn": 23,
-    "quote": "Gdzie indziej mam taniej, wychodzi 630 zł."
+    "turn": 21,
+    "quote": "W poprzednim towarzystwie płaciłam mniej, 400 zł."
    }
   ],
   "crm": {
    "product": "home",
-   "outcome": "sold",
-   "premium_pln": 800,
-   "policy_start": "2026-12-13",
+   "outcome": "lost",
+   "premium_pln": 500,
+   "policy_start": "2026-12-06",
    "callback_at": null,
    "document_channel": "email",
    "next_step": ""

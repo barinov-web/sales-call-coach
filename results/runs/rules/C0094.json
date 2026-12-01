@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "TU Kalinowa, dzień dobry, z tej strony Natalia Górska. W czym mogę"
+      "quote": "TU Kalinowa, dzień dobry, nazywam się Natalia Górska. Słucham, w jakiej sprawie"
      }
     ],
     "reason": "keyword rule"
@@ -31,30 +31,30 @@
    },
    {
     "id": 4,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 4,
-      "quote": "Najpierw sprawdźmy, jak jest teraz. Jak wygląda pana obecna ochrona?"
+      "turn": 6,
+      "quote": "A do czego głównie pan go używa?"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "0",
-    "evidence": [],
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Jakiego ryzyka pan chciałby się koniecznie zabezpieczyć?"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
     "id": 6,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 14,
-      "quote": "Ta oferta, czyli ubezpieczenie OC, to w tej chwili nasza najlepsza propozycja."
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -62,8 +62,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 12,
-      "quote": "Rozumiem. W tym zakresie szkody w cudzym aucie, także na parkingu, pokrywa"
+      "turn": 14,
+      "quote": "Rozumiem. Z tym jest tak: szkody w cudzym aucie, także na parkingu,"
      }
     ],
     "reason": "keyword rule"
@@ -73,8 +73,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 21,
-      "quote": "Składka wynosi 930 zł, polisa obowiązuje 12 miesięcy. Zapłata jest możliwa w"
+      "turn": 20,
+      "quote": "Podam panu konkrety. Za 12 miesięcy ochrony zapłaci pan 610 zł."
      }
     ],
     "reason": "keyword rule"
@@ -87,17 +87,17 @@
    },
    {
     "id": 10,
-    "level": "1",
+    "level": "2",
     "evidence": [],
     "reason": "keyword rule"
    },
    {
     "id": 11,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 23,
-      "quote": "Muszę jeszcze przekazać panu dwa dokumenty: kartę produktu, czyli IPID, i OWU."
+      "turn": 27,
+      "quote": "Zanim cokolwiek zawrzemy, prześlę panu kartę produktu, czyli IPID, i OWU, czyli"
      }
     ],
     "reason": "keyword rule"
@@ -119,7 +119,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 25,
+      "turn": 29,
       "quote": "Okej, to ja się jeszcze odezwę. Dziękuję i do widzenia."
      }
     ],
@@ -128,23 +128,18 @@
   ],
   "objections": [
    {
-    "type": "competitor_cheaper",
-    "turn": 5,
-    "quote": "Obecnie mam OC w innej firmie, kończy się w grudniu."
-   },
-   {
     "type": "already_insured",
-    "turn": 18,
-    "quote": "Mam już ubezpieczenie, nie szukam nowego."
+    "turn": 23,
+    "quote": "Mam już swoją polisę i jestem z niej zadowolony."
    }
   ],
   "crm": {
    "product": "oc",
    "outcome": "lost",
-   "premium_pln": 930,
+   "premium_pln": 610,
    "policy_start": null,
    "callback_at": null,
-   "document_channel": "email",
+   "document_channel": "post",
    "next_step": ""
   },
   "summary": "Keyword baseline (no language model)."

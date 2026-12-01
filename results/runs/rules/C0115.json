@@ -3,11 +3,11 @@
   "items": [
    {
     "id": 1,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
       "turn": 0,
-      "quote": "TU Kalinowa, dzień dobry, mówi Natalia Górska. Chciałam przedstawić pani propozycję: ubezpieczenie"
+      "quote": "Dzień dobry, Natalia Górska z TU Kalinowa, dzwonię w sprawie ubezpieczenia. Czy"
      }
     ],
     "reason": "keyword rule"
@@ -29,7 +29,7 @@
     "evidence": [
      {
       "turn": 4,
-      "quote": "Jeśli pani się zastanawia, skąd ten telefon: wypełniła pani kalkulator na naszej"
+      "quote": "Pozwolę sobie wyjaśnić, skąd mam pani kontakt: wypełniła pani kalkulator na naszej"
      }
     ],
     "reason": "keyword rule"
@@ -47,13 +47,8 @@
    },
    {
     "id": 5,
-    "level": "2",
-    "evidence": [
-     {
-      "turn": 12,
-      "quote": "Czego pani się obawia?"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -61,21 +56,16 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 15,
-      "quote": "Biorąc pod uwagę, że chce pani chronić też wyposażenie, nie tylko mury"
+      "turn": 17,
+      "quote": "Skoro pracuje pani z domu i ma tam sporo sprzętu, to ubezpieczenie"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 7,
-    "level": "2",
-    "evidence": [
-     {
-      "turn": 15,
-      "quote": "Biorąc pod uwagę, że chce pani chronić też wyposażenie, nie tylko mury"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -83,7 +73,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 17,
+      "turn": 19,
       "quote": "Co dostaje pani? Ochronę przed pożarem, zalaniem i kradzieżą z włamaniem. Udział"
      }
     ],
@@ -129,8 +119,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 29,
-      "quote": "Dobrze, czyli jesteśmy umówieni: w niedzielę o 18:00 dzwonię z odpowiedzią na"
+      "turn": 33,
+      "quote": "Dobrze, czyli jesteśmy umówieni: jutro o 17:00 dzwonię z odpowiedzią na pytania"
      }
     ],
     "reason": "keyword rule"
@@ -139,13 +129,13 @@
   "objections": [
    {
     "type": "competitor_cheaper",
-    "turn": 21,
-    "quote": "W porównywarce wyszło mi 480 zł, to taniej."
+    "turn": 23,
+    "quote": "W poprzednim towarzystwie płaciłam mniej, 720 zł."
    },
    {
     "type": "price",
-    "turn": 24,
-    "quote": "Nie mam teraz tyle pieniędzy na takie ubezpieczenie."
+    "turn": 27,
+    "quote": "Dużo to kosztuje, może być taniej?"
    }
   ],
   "crm": {
@@ -153,8 +143,8 @@
    "outcome": "follow_up",
    "premium_pln": 200,
    "policy_start": null,
-   "callback_at": "2026-11-29T18:00",
-   "document_channel": "email",
+   "callback_at": "2026-11-27T17:00",
+   "document_channel": "post",
    "next_step": ""
   },
   "summary": "Keyword baseline (no language model)."

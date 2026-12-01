@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, mówi Joanna Baran z TU Kalinowa. Dzwonię z ofertą ubezpieczenia."
+      "quote": "Dzień dobry, nazywam się Joanna Baran, jestem konsultantem w TU Kalinowa. Dzwonię"
      }
     ],
     "reason": "keyword rule"
@@ -29,7 +29,7 @@
     "evidence": [
      {
       "turn": 4,
-      "quote": "Mam pani kontakt, bo prosiła pani wczoraj na czacie na naszej stronie"
+      "quote": "Pozwolę sobie wyjaśnić, skąd mam pani kontakt: wypełniła pani kalkulator na naszej"
      }
     ],
     "reason": "keyword rule"
@@ -39,21 +39,16 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 0,
-      "quote": "Dzień dobry, mówi Joanna Baran z TU Kalinowa. Dzwonię z ofertą ubezpieczenia."
+      "turn": 6,
+      "quote": "Żeby dobrze dobrać ochronę, zadam kilka pytań. Co dokładnie pani chce ubezpieczyć?"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "2",
-    "evidence": [
-     {
-      "turn": 12,
-      "quote": "Skoro martwi panią pożar od starej instalacji, to ubezpieczenie mieszkania jest dobrym"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -61,8 +56,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 12,
-      "quote": "Skoro martwi panią pożar od starej instalacji, to ubezpieczenie mieszkania jest dobrym"
+      "turn": 14,
+      "quote": "Zapamiętałam, że pracuje pani z domu i ma tam sporo sprzętu. Dlatego"
      }
     ],
     "reason": "keyword rule"
@@ -72,8 +67,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 12,
-      "quote": "Skoro martwi panią pożar od starej instalacji, to ubezpieczenie mieszkania jest dobrym"
+      "turn": 16,
+      "quote": "Ochrona dotyczy lokalu i wyposażenia, w razie pożaru, zalania czy włamania. Trzeba"
      }
     ],
     "reason": "keyword rule"
@@ -83,8 +78,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 16,
-      "quote": "Koszt to 490 zł na 12 miesięcy. Ma pani do wyboru dwie"
+      "turn": 18,
+      "quote": "Składka wynosi 510 zł, polisa obowiązuje 12 miesięcy. Zapłata jest możliwa w"
      }
     ],
     "reason": "keyword rule"
@@ -106,8 +101,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 21,
-      "quote": "Muszę jeszcze o czymś powiedzieć. Przed zawarciem umowy dostanie pani OWU i"
+      "turn": 23,
+      "quote": "Zanim cokolwiek zawrzemy, prześlę pani kartę produktu, czyli IPID, i OWU, czyli"
      }
     ],
     "reason": "keyword rule"
@@ -129,8 +124,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 23,
-      "quote": "Dobrze, czyli jesteśmy umówieni: jutro o 18:00 dzwonię z odpowiedzią na pytania"
+      "turn": 25,
+      "quote": "Dobrze. Podsumowując, omówiliśmy ubezpieczenie mieszkania za 510 zł, a rozmowę kontynuujemy w"
      }
     ],
     "reason": "keyword rule"
@@ -139,17 +134,17 @@
   "objections": [
    {
     "type": "price",
-    "turn": 18,
-    "quote": "Dużo to kosztuje, może być taniej?"
+    "turn": 20,
+    "quote": "Hmm, 510 zł? To sporo."
    }
   ],
   "crm": {
    "product": "home",
-   "outcome": "follow_up",
-   "premium_pln": 490,
+   "outcome": "lost",
+   "premium_pln": 510,
    "policy_start": null,
-   "callback_at": "2026-11-28T18:00",
-   "document_channel": "email",
+   "callback_at": "2026-11-30T18:00",
+   "document_channel": "post",
    "next_step": ""
   },
   "summary": "Keyword baseline (no language model)."

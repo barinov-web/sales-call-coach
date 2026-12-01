@@ -1,0 +1,197 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "tu Agnieszka Sikora z TU Kalinowa, infolinia ubezpieczeniowa"
+     }
+    ],
+    "reason": "Gives name and company on an insurance hotline; the customer called about insurance."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "rozmowa jest nagrywana w celu poprawy jakości obsługi i udokumentowania oferty. Czy wyraża pan na to zgodę?"
+     }
+    ],
+    "reason": "Recording notice at the start, with purpose and a chance to object."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Proszę opowiedzieć o lokalu."
+     },
+     {
+      "turn": 6,
+      "quote": "W jaki sposób pan z niego korzysta, jak często tam pan bywa?"
+     },
+     {
+      "turn": 8,
+      "quote": "Co pan ma teraz, jeśli chodzi o ubezpieczenie?"
+     }
+    ],
+    "reason": "Several open questions on object, use, current cover and risks before the offer; customer answered."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "Jakiego ryzyka pan chciałby się koniecznie zabezpieczyć?"
+     },
+     {
+      "turn": 12,
+      "quote": "Pamiętajmy o jednym wyłączeniu: kradzież, gdy drzwi nie były zamknięte na zamek."
+     }
+    ],
+    "reason": "Asked about key risk, then checked burglary against cover and an exclusion."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Biorąc pod uwagę, że mieszkanie często stoi puste, gdy pan wyjeżdża, polecam ubezpieczenie mieszkania."
+     }
+    ],
+    "reason": "Links the empty-home need to the product but names no specific feature; reasoning is fairly generic."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Suma ubezpieczenia to 300 000 zł, a w szkodzie obowiązuje udział własny: 200 zł."
+     }
+    ],
+    "reason": "Describes cover and gives sum insured and deductible, plus an exclusion earlier."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "na okres 12 miesięcy kosztuje 510 zł"
+     },
+     {
+      "turn": 20,
+      "quote": "Albo całość od razu, albo 12 rat po 45 zł."
+     }
+    ],
+    "reason": "Premium, 12-month period and payment options all stated."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency, false cover claims or false legal claims found."
+   },
+   {
+    "id": 10,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "Już coś mam: polisa kończy mi się za miesiąc i chcę porównać oferty."
+     },
+     {
+      "turn": 22,
+      "quote": "Proszę pomyśleć o porównaniu."
+     }
+    ],
+    "reason": "Objection acknowledged only; no substantive answer, no check, then moved on to documents."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 24,
+      "quote": "kartę produktu, czyli IPID, i OWU. Dostanie pan je przed podpisaniem. Jak panu wygodniej, e-mailem czy pocztą?"
+     }
+    ],
+    "reason": "Names IPID and OWU, before signing, and asks for the medium."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 30,
+      "quote": "Czyli robimy to dzisiaj, zgoda?"
+     },
+     {
+      "turn": 31,
+      "quote": "No, chyba tak."
+     }
+    ],
+    "reason": "Customer's agreement is hesitant ('chyba tak'), not a clear yes."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 32,
+      "quote": "zawarliśmy umowę na dom, początek ochrony 5 grudnia. Link do płatności wyślę jeszcze dzisiaj."
+     }
+    ],
+    "reason": "Short summary and a concrete next step: payment link sent today."
+   }
+  ],
+  "objections": [
+   {
+    "type": "already_insured",
+    "turn": 21,
+    "quote": "Już coś mam: polisa kończy mi się za miesiąc i chcę porównać oferty."
+   }
+  ],
+  "crm": {
+   "product": "home",
+   "outcome": "sold",
+   "premium_pln": 510,
+   "policy_start": "2026-12-05",
+   "callback_at": null,
+   "document_channel": "email",
+   "next_step": "Seller sends the payment link today; IPID and OWU go to the customer by email."
+  },
+  "summary": "Inbound home insurance call. Good needs analysis, exclusions and price. The objection was not handled, and the customer's agreement was hesitant. The policy was sold, starting 5 December."
+ },
+ "usage": {
+  "input_tokens": 6238,
+  "output_tokens": 3249,
+  "cost_usd": 0.042384,
+  "latency_s": 20.521687791042496,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

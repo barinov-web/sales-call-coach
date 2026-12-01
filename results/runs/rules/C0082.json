@@ -3,11 +3,11 @@
   "items": [
    {
     "id": 1,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry. Nazywam się Łukasz Szulc i dzwonię z TU Kalinowa. Mam"
+      "quote": "Dzień dobry, mówi Łukasz Szulc z TU Kalinowa. Dzwonię z ofertą ubezpieczenia."
      }
     ],
     "reason": "keyword rule"
@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Chciałem uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
+      "quote": "Na początku ważna informacja: nagrywamy rozmowę, żeby potwierdzić ustalenia i poprawiać jakość"
      }
     ],
     "reason": "keyword rule"
@@ -28,8 +28,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 5,
-      "quote": "Dzwonię w związku z tym, że zostawił pan prośbę o kontakt w"
+      "turn": 4,
+      "quote": "Dzwonię, ponieważ zostawił pan prośbę o kontakt w formularzu na naszej stronie."
      }
     ],
     "reason": "keyword rule"
@@ -39,38 +39,38 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 9,
-      "quote": "Jakie sytuacje na drodze budzą w panu największy niepokój?"
+      "turn": 0,
+      "quote": "Dzień dobry, mówi Łukasz Szulc z TU Kalinowa. Dzwonię z ofertą ubezpieczenia."
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 11,
+      "quote": "Czego pan się obawia w związku z jazdą?"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
     "id": 6,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
-      "turn": 13,
-      "quote": "Ta oferta, czyli ubezpieczenie OC, to w tej chwili nasza najlepsza propozycja."
+      "turn": 4,
+      "quote": "Dzwonię, ponieważ zostawił pan prośbę o kontakt w formularzu na naszej stronie."
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 7,
-    "level": "2",
-    "evidence": [
-     {
-      "turn": 11,
-      "quote": "Jasne. W tym zakresie szkody w cudzym aucie, także na parkingu, pokrywa"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -78,8 +78,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 17,
-      "quote": "Składka za ubezpieczenie OC na 12 miesięcy wynosi 1 380 zł. Może"
+      "turn": 18,
+      "quote": "Składka wynosi 1 400 zł, polisa obowiązuje 12 miesięcy. Zapłata jest możliwa"
      }
     ],
     "reason": "keyword rule"
@@ -101,8 +101,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Chciałem uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
+      "turn": 20,
+      "quote": "Muszę jeszcze o czymś powiedzieć. Przed zawarciem umowy dostanie pan OWU i"
      }
     ],
     "reason": "keyword rule"
@@ -112,8 +112,8 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 20,
-      "quote": "To nie ma znaczenia, ważne, że oferta jest dobra."
+      "turn": 9,
+      "quote": "Proszę się tym nie przejmować, wróćmy do oferty."
      }
     ],
     "reason": "keyword rule"
@@ -135,10 +135,10 @@
   "crm": {
    "product": "oc",
    "outcome": "lost",
-   "premium_pln": 1380,
+   "premium_pln": 1400,
    "policy_start": null,
    "callback_at": null,
-   "document_channel": "email",
+   "document_channel": "post",
    "next_step": ""
   },
   "summary": "Keyword baseline (no language model)."

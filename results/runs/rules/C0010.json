@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Chciałam uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
+      "quote": "Jedna ważna rzecz na początek: ta rozmowa jest nagrywana, dla jakości naszej"
      }
     ],
     "reason": "keyword rule"
@@ -29,7 +29,7 @@
     "evidence": [
      {
       "turn": 4,
-      "quote": "Powód mojego telefonu jest taki: wypełniła pani kalkulator na naszej stronie i"
+      "quote": "Powód mojego telefonu jest taki: prosiła pani wczoraj na czacie na naszej"
      }
     ],
     "reason": "keyword rule"
@@ -39,16 +39,21 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 8,
-      "quote": "W jaki sposób pani z niego korzysta, jak często tam pani bywa?"
+      "turn": 6,
+      "quote": "Najpierw sprawdźmy, jak jest teraz. Czy ma pani już jakieś ubezpieczenie?"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "0",
-    "evidence": [],
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "Przed czym chciałaby pani szczególnie zabezpieczyć mieszkanie?"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -56,8 +61,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 16,
-      "quote": "Zapamiętałam, że mieszkanie często stoi puste, gdy pani wyjeżdża. Dlatego proponuję ubezpieczenie"
+      "turn": 19,
+      "quote": "Skoro martwi panią pożar od starej instalacji, to ubezpieczenie mieszkania jest dobrym"
      }
     ],
     "reason": "keyword rule"
@@ -67,8 +72,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 18,
-      "quote": "Pokrywamy szkody takie jak zalanie, pożar czy wandalizm, do sumy 240 000"
+      "turn": 19,
+      "quote": "Skoro martwi panią pożar od starej instalacji, to ubezpieczenie mieszkania jest dobrym"
      }
     ],
     "reason": "keyword rule"
@@ -78,8 +83,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 18,
-      "quote": "Pokrywamy szkody takie jak zalanie, pożar czy wandalizm, do sumy 240 000"
+      "turn": 21,
+      "quote": "Ta oferta, czyli ubezpieczenie mieszkania, chroni mienie i lokal przed typowymi zdarzeniami"
      }
     ],
     "reason": "keyword rule"
@@ -89,7 +94,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 26,
+      "turn": 23,
       "quote": "Ceny pewnie niedługo pójdą w górę, więc lepiej nie zwlekać z decyzją."
      }
     ],
@@ -106,8 +111,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Chciałam uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
+      "turn": 26,
+      "quote": "Muszę jeszcze o czymś powiedzieć. Przed zawarciem umowy dostanie pani OWU i"
      }
     ],
     "reason": "keyword rule"
@@ -117,8 +122,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 24,
-      "quote": "Chętnie wyjaśnię. Występuję jako agent i działam w imieniu TU Kalinowa. Dostaję"
+      "turn": 13,
+      "quote": "To uczciwe pytanie. Działam w imieniu TU Kalinowa jako jej agent. Moje"
      }
     ],
     "reason": "keyword rule"
@@ -134,8 +139,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 29,
-      "quote": "Zatem ustalmy: przemyśli pani ofertę, a ja zadzwonię w czwartek o 9:30."
+      "turn": 28,
+      "quote": "Podsumuję: omówiliśmy ubezpieczenie mieszkania, składka 500 zł na 12 miesięcy. Oddzwonię w"
      }
     ],
     "reason": "keyword rule"
@@ -145,9 +150,9 @@
   "crm": {
    "product": "home",
    "outcome": "follow_up",
-   "premium_pln": 240000,
+   "premium_pln": 440000,
    "policy_start": null,
-   "callback_at": "2026-11-26T09:30",
+   "callback_at": "2026-11-27T10:00",
    "document_channel": "email",
    "next_step": ""
   },

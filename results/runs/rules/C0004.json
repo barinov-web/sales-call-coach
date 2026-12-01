@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, mówi Karolina Mazur z TU Kalinowa. Dzwonię z ofertą ubezpieczenia."
+      "quote": "TU Kalinowa, dzień dobry, mówi Karolina Mazur. Chciałam przedstawić pani propozycję: ubezpieczenie"
      }
     ],
     "reason": "keyword rule"
@@ -29,7 +29,7 @@
     "evidence": [
      {
       "turn": 4,
-      "quote": "Mamy pani numer w systemie."
+      "quote": "Numer pani jest w naszej bazie, stąd ten telefon."
      }
     ],
     "reason": "keyword rule"
@@ -39,8 +39,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 0,
-      "quote": "Dzień dobry, mówi Karolina Mazur z TU Kalinowa. Dzwonię z ofertą ubezpieczenia."
+      "turn": 2,
+      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
      }
     ],
     "reason": "keyword rule"
@@ -51,7 +51,7 @@
     "evidence": [
      {
       "turn": 12,
-      "quote": "Czego pani się obawia?"
+      "quote": "Co panią najbardziej niepokoi, jeśli chodzi o lokal?"
      }
     ],
     "reason": "keyword rule"
@@ -62,7 +62,7 @@
     "evidence": [
      {
       "turn": 15,
-      "quote": "Skoro chce pani chronić też wyposażenie, nie tylko mury pod kredyt, to"
+      "quote": "Skoro mieszkanie jest świeżo po remoncie i mieszka tam pani na stałe,"
      }
     ],
     "reason": "keyword rule"
@@ -72,8 +72,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 15,
-      "quote": "Skoro chce pani chronić też wyposażenie, nie tylko mury pod kredyt, to"
+      "turn": 17,
+      "quote": "Pokrywamy szkody takie jak zalanie, pożar czy wandalizm, do sumy 390 000"
      }
     ],
     "reason": "keyword rule"
@@ -83,8 +83,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 19,
-      "quote": "To ubezpieczenie kosztuje 760 zł."
+      "turn": 17,
+      "quote": "Pokrywamy szkody takie jak zalanie, pożar czy wandalizm, do sumy 390 000"
      }
     ],
     "reason": "keyword rule"
@@ -94,8 +94,8 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 27,
-      "quote": "Jeśli nie wykupi pani tego do końca dnia, to według przepisów grozi"
+      "turn": 29,
+      "quote": "Nigdzie indziej nie dostanie pani takiej ochrony, inne firmy nie chcą takich"
      }
     ],
     "reason": "keyword rule"
@@ -128,8 +128,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 35,
-      "quote": "To ja już zakładam, dobrze?"
+      "turn": 39,
+      "quote": "Ok, to wystawiam, tak?"
      }
     ],
     "reason": "keyword rule"
@@ -139,8 +139,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 37,
-      "quote": "Podsumuję: ubezpieczenie mieszkania, składka 760 zł, ochrona od 11 grudnia. Link do"
+      "turn": 41,
+      "quote": "Krótko podsumuję: zawarliśmy umowę na mieszkanie, początek ochrony 8 grudnia. Link do"
      }
     ],
     "reason": "keyword rule"
@@ -149,22 +149,22 @@
   "objections": [
    {
     "type": "already_insured",
-    "turn": 21,
-    "quote": "Mam już swoją polisę i jestem z niej zadowolona."
+    "turn": 19,
+    "quote": "Nie potrzebuję, bo jestem ubezpieczona."
    },
    {
     "type": "no_phone_sales",
-    "turn": 24,
-    "quote": "Takie rzeczy załatwiam tylko osobiście."
+    "turn": 25,
+    "quote": "Wolę załatwić to w oddziale."
    }
   ],
   "crm": {
    "product": "home",
    "outcome": "sold",
-   "premium_pln": 760,
-   "policy_start": "2026-12-11",
+   "premium_pln": 390000,
+   "policy_start": "2026-12-08",
    "callback_at": null,
-   "document_channel": "post",
+   "document_channel": "email",
    "next_step": ""
   },
   "summary": "Keyword baseline (no language model)."

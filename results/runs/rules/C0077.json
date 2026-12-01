@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, mam ofertę ubezpieczenia dla pana, ma pan chwilę?"
+      "quote": "Halo, dzień dobry, dodzwoniłem się do właściwej osoby?"
      }
     ],
     "reason": "keyword rule"
@@ -17,8 +17,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Proszę pamiętać, że rozmowa jest nagrywana. Przejdźmy do tematu."
+      "turn": 28,
+      "quote": "A, i jeszcze jedno, rozmowa jest nagrywana."
      }
     ],
     "reason": "keyword rule"
@@ -37,41 +37,31 @@
    },
    {
     "id": 5,
-    "level": "2",
-    "evidence": [
-     {
-      "turn": 6,
-      "quote": "Czego pan się obawia?"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
     "id": 6,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 9,
-      "quote": "To nasza najlepsza propozycja dla kierowców."
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
     "id": 7,
-    "level": "2",
-    "evidence": [
-     {
-      "turn": 11,
-      "quote": "AC chroni pana samochód, na przykład przy kolizji lub kradzieży, a OC"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
     "id": 8,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 11,
+      "quote": "Co dostaje pan w pakiecie? OC za cudze szkody i AC za"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -80,7 +70,7 @@
     "evidence": [
      {
       "turn": 13,
-      "quote": "Ta oferta wygasa dziś o północy, potem nie da się jej już"
+      "quote": "Jeśli nie wykupi pan tego do końca dnia, to według przepisów grozi"
      }
     ],
     "reason": "keyword rule"
@@ -96,8 +86,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 23,
-      "quote": "Po zawarciu umowy wyślę panu wszystkie dokumenty."
+      "turn": 26,
+      "quote": "Dokumenty, w tym OWU, wyślę po zawarciu umowy."
      }
     ],
     "reason": "keyword rule"
@@ -125,8 +115,8 @@
   "crm": {
    "product": "oc_ac",
    "outcome": "sold",
-   "premium_pln": null,
-   "policy_start": "2026-12-10",
+   "premium_pln": 58000,
+   "policy_start": "2026-12-19",
    "callback_at": null,
    "document_channel": null,
    "next_step": ""

@@ -17,8 +17,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 27,
-      "quote": "A, i jeszcze jedno, rozmowa jest nagrywana."
+      "turn": 30,
+      "quote": "Dla porządku dodam, że całość jest nagrywana."
      }
     ],
     "reason": "keyword rule"
@@ -29,18 +29,18 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Pani figuruje w naszym systemie, więc dzwonię z ofertą."
+      "quote": "Dostałam pani kontakt z naszego systemu, więc zadzwoniłam."
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 4,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 4,
-      "quote": "Chciałam lepiej poznać pani sytuację. Co dokładnie będziemy ubezpieczać?"
+      "turn": 7,
+      "quote": "Do czego głównie pani go używa?"
      }
     ],
     "reason": "keyword rule"
@@ -50,8 +50,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 10,
-      "quote": "Jakiego ryzyka pani chciałaby się koniecznie zabezpieczyć?"
+      "turn": 13,
+      "quote": "Przed czym chciałaby pani szczególnie ochronić samochód?"
      }
     ],
     "reason": "keyword rule"
@@ -61,8 +61,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 14,
-      "quote": "Zapamiętałam, że jeździ pani często w trasy, także za granicę. Dlatego proponuję"
+      "turn": 17,
+      "quote": "Skoro auto stoi w nocy na ulicy, to pakiet z AC ma"
      }
     ],
     "reason": "keyword rule"
@@ -72,8 +72,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 16,
-      "quote": "Ta oferta, czyli pakiet OC z AC, obejmuje szkody komunikacyjne, kradzież oraz"
+      "turn": 13,
+      "quote": "Przed czym chciałaby pani szczególnie ochronić samochód?"
      }
     ],
     "reason": "keyword rule"
@@ -83,7 +83,7 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 16,
+      "turn": 19,
       "quote": "Ta oferta, czyli pakiet OC z AC, obejmuje szkody komunikacyjne, kradzież oraz"
      }
     ],
@@ -106,8 +106,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 25,
-      "quote": "Muszę jeszcze o czymś powiedzieć. Przed zawarciem umowy dostanie pani OWU i"
+      "turn": 28,
+      "quote": "Zanim cokolwiek zawrzemy, prześlę pani kartę produktu, czyli IPID, i OWU, czyli"
      }
     ],
     "reason": "keyword rule"
@@ -134,19 +134,19 @@
   "objections": [
    {
     "type": "competitor_cheaper",
-    "turn": 9,
+    "turn": 10,
     "quote": "Teraz nie mam AC, tylko OC w innej firmie."
    },
    {
     "type": "already_insured",
-    "turn": 21,
-    "quote": "Już coś mam: nie mam AC, tylko OC w innej"
+    "turn": 24,
+    "quote": "Po co mi druga polisa, skoro już jest ubezpieczenie?"
    }
   ],
   "crm": {
    "product": "oc_ac",
    "outcome": "lost",
-   "premium_pln": 68000,
+   "premium_pln": 36000,
    "policy_start": null,
    "callback_at": null,
    "document_channel": "email",

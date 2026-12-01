@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, mówi Damian Rutkowski. Dzwonię z krótką ankietą, zajmie dwie minuty."
+      "quote": "Dzień dobry, Damian Rutkowski z TU Kalinowa. Dzwonię z krótkim badaniem opinii,"
      }
     ],
     "reason": "keyword rule"
@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Na wstępie informuję, że ta rozmowa jest nagrywana."
+      "quote": "Uprzedzam, że nagrywamy rozmowę, a teraz do rzeczy."
      }
     ],
     "reason": "keyword rule"
@@ -29,7 +29,7 @@
     "evidence": [
      {
       "turn": 4,
-      "quote": "Mamy pani numer w systemie."
+      "quote": "Dostałem pani kontakt z naszego systemu, więc zadzwoniłem."
      }
     ],
     "reason": "keyword rule"
@@ -39,8 +39,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 8,
-      "quote": "Jak pani z niego korzysta, jak często i gdzie?"
+      "turn": 6,
+      "quote": "Chciałem lepiej poznać pani sytuację. Co dokładnie będziemy ubezpieczać?"
      }
     ],
     "reason": "keyword rule"
@@ -51,7 +51,7 @@
     "evidence": [
      {
       "turn": 12,
-      "quote": "Czego pani się obawia?"
+      "quote": "Co panią najbardziej niepokoi w związku z samochodem?"
      }
     ],
     "reason": "keyword rule"
@@ -62,7 +62,7 @@
     "evidence": [
      {
       "turn": 15,
-      "quote": "Skoro jeździ pani często w trasy, także za granicę, to pakiet z"
+      "quote": "Skoro auto stoi w nocy na ulicy, to pakiet z AC ma"
      }
     ],
     "reason": "keyword rule"
@@ -73,7 +73,7 @@
     "evidence": [
      {
       "turn": 15,
-      "quote": "Skoro jeździ pani często w trasy, także za granicę, to pakiet z"
+      "quote": "Skoro auto stoi w nocy na ulicy, to pakiet z AC ma"
      }
     ],
     "reason": "keyword rule"
@@ -83,8 +83,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 23,
-      "quote": "Składka za pakiet OC z AC wynosi 4 000 zł."
+      "turn": 22,
+      "quote": "Składka za pakiet OC z AC wynosi 4 090 zł."
      }
     ],
     "reason": "keyword rule"
@@ -94,7 +94,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 19,
+      "turn": 27,
       "quote": "Myślę, że po nowym roku stawki mogą być wyższe, więc rozsądnie byłoby"
      }
     ],
@@ -130,7 +130,7 @@
     "evidence": [
      {
       "turn": 28,
-      "quote": "Rozumiem panią. Kiedyś jeszcze się odezwę. Do widzenia."
+      "quote": "Rozumiem, szkoda. W razie czego proszę do nas dzwonić. Dziękuję."
      }
     ],
     "reason": "keyword rule"
@@ -139,19 +139,19 @@
   "objections": [
    {
     "type": "think_about_it",
-    "turn": 20,
+    "turn": 19,
     "quote": "Muszę to jeszcze przemyśleć."
    },
    {
     "type": "price",
-    "turn": 25,
-    "quote": "Nie mam teraz tyle pieniędzy na takie ubezpieczenie."
+    "turn": 24,
+    "quote": "Hmm, 4 090 zł? To sporo."
    }
   ],
   "crm": {
    "product": "oc_ac",
    "outcome": "lost",
-   "premium_pln": 4000,
+   "premium_pln": 4090,
    "policy_start": null,
    "callback_at": null,
    "document_channel": null,

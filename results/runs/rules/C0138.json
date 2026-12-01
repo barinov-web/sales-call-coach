@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, TU Kalinowa, infolinia ubezpieczeń, mówi Joanna Baran. W czym mogę"
+      "quote": "TU Kalinowa, dzień dobry, z tej strony Joanna Baran. W czym mogę"
      }
     ],
     "reason": "keyword rule"
@@ -17,8 +17,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Na początku ważna informacja: nagrywamy rozmowę, żeby potwierdzić ustalenia i poprawiać jakość"
+      "turn": 3,
+      "quote": "Jedna ważna rzecz na początek: ta rozmowa jest nagrywana, dla jakości naszej"
      }
     ],
     "reason": "keyword rule"
@@ -31,11 +31,11 @@
    },
    {
     "id": 4,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
       "turn": 6,
-      "quote": "A do czego głównie pani go używa?"
+      "quote": "Najpierw sprawdźmy, jak jest teraz. Jak wygląda pani obecna ochrona?"
      }
     ],
     "reason": "keyword rule"
@@ -45,8 +45,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 12,
-      "quote": "Są jakieś konkretne ryzyka, które panią niepokoją?"
+      "turn": 16,
+      "quote": "Skoro robi pani duże przebiegi służbowo, to ubezpieczenie OC będzie dobrym wyborem,"
      }
     ],
     "reason": "keyword rule"
@@ -57,7 +57,7 @@
     "evidence": [
      {
       "turn": 16,
-      "quote": "Skoro dojeżdża pani codziennie do pracy, to ubezpieczenie OC będzie dobrym wyborem,"
+      "quote": "Skoro robi pani duże przebiegi służbowo, to ubezpieczenie OC będzie dobrym wyborem,"
      }
     ],
     "reason": "keyword rule"
@@ -68,7 +68,7 @@
     "evidence": [
      {
       "turn": 14,
-      "quote": "Dziękuję. W tym zakresie OC pokrywa szkody, które wyrządzi pani innym kierowcom"
+      "quote": "Rozumiem. W tym zakresie OC pokrywa szkody, które wyrządzi pani innym kierowcom"
      }
     ],
     "reason": "keyword rule"
@@ -78,8 +78,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 20,
-      "quote": "Składka wynosi 1 330 zł, polisa obowiązuje 12 miesięcy. Zapłata jest możliwa"
+      "turn": 21,
+      "quote": "Proszę posłuchać, nasza oferta jest bardzo dobra, a cena to 1 370"
      }
     ],
     "reason": "keyword rule"
@@ -102,7 +102,7 @@
     "evidence": [
      {
       "turn": 31,
-      "quote": "Muszę jeszcze o czymś powiedzieć. Przed zawarciem umowy dostanie pani OWU i"
+      "quote": "Przed złożeniem podpisu pani zapozna się z kartą produktu i z OWU,"
      }
     ],
     "reason": "keyword rule"
@@ -120,7 +120,7 @@
    },
    {
     "id": 13,
-    "level": "na",
+    "level": "0",
     "evidence": [],
     "reason": "keyword rule"
    },
@@ -130,7 +130,7 @@
     "evidence": [
      {
       "turn": 33,
-      "quote": "Rozumiem. Podsumowując: nie zawieramy dziś umowy, a ja wyślę pani jeszcze dzisiaj"
+      "quote": "Rozumiem panią. Zatem: dziś bez umowy, a ja prześlę podsumowanie oferty mailem"
      }
     ],
     "reason": "keyword rule"
@@ -139,24 +139,24 @@
   "objections": [
    {
     "type": "competitor_cheaper",
-    "turn": 9,
-    "quote": "Teraz mam OC w innej firmie, kończy się w grudniu."
+    "turn": 7,
+    "quote": "Obecnie mam OC w innej firmie, kończy się w grudniu."
    },
    {
     "type": "already_insured",
-    "turn": 22,
+    "turn": 20,
     "quote": "Mam to załatwione, mam OC w innej firmie, kończy się"
    },
    {
     "type": "dont_need_it",
     "turn": 25,
-    "quote": "Nie widzę potrzeby, żeby to kupować."
+    "quote": "Dawałam sobie radę bez tego do tej pory."
    }
   ],
   "crm": {
    "product": "oc",
-   "outcome": "lost",
-   "premium_pln": 1330,
+   "outcome": "sold",
+   "premium_pln": 1370,
    "policy_start": null,
    "callback_at": null,
    "document_channel": "post",

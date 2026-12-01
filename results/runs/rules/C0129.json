@@ -3,11 +3,11 @@
   "items": [
    {
     "id": 1,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry. Nazywam się Natalia Górska i dzwonię z TU Kalinowa. Mam"
+      "quote": "Dzień dobry, dzwoni Natalia Górska z TU Kalinowa. Chodzi o ofertę ubezpieczenia:"
      }
     ],
     "reason": "keyword rule"
@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
+      "quote": "Jedna ważna rzecz na początek: ta rozmowa jest nagrywana, dla jakości naszej"
      }
     ],
     "reason": "keyword rule"
@@ -29,18 +29,18 @@
     "evidence": [
      {
       "turn": 4,
-      "quote": "Dzwonię w związku z tym, że wypełnił pan kalkulator na naszej stronie"
+      "quote": "Powód mojego telefonu jest taki: zostawił pan prośbę o kontakt w formularzu"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 4,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
+      "turn": 10,
+      "quote": "Co pan ma teraz, jeśli chodzi o ubezpieczenie?"
      }
     ],
     "reason": "keyword rule"
@@ -50,7 +50,7 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 14,
+      "turn": 17,
       "quote": "Jakiego ryzyka pan chciałby się koniecznie zabezpieczyć?"
      }
     ],
@@ -61,8 +61,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 18,
-      "quote": "Skoro jeździ pan rzadko, to ubezpieczenie OC będzie dobrym wyborem, bo pokrywa"
+      "turn": 21,
+      "quote": "Skoro najbardziej martwi pana stłuczka z mojej winy i płacenie z własnej"
      }
     ],
     "reason": "keyword rule"
@@ -72,7 +72,7 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 16,
+      "turn": 19,
       "quote": "Rozumiem. Z tym jest tak: OC pokrywa szkody, które wyrządzi pan innym"
      }
     ],
@@ -83,8 +83,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 23,
-      "quote": "Koszt to 1 430 zł na 12 miesięcy. Ma pan do wyboru"
+      "turn": 25,
+      "quote": "Składka wynosi 710 zł, polisa obowiązuje 12 miesięcy. Zapłata jest możliwa w"
      }
     ],
     "reason": "keyword rule"
@@ -97,7 +97,7 @@
    },
    {
     "id": 10,
-    "level": "na",
+    "level": "1",
     "evidence": [],
     "reason": "keyword rule"
    },
@@ -106,47 +106,58 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
+      "turn": 27,
+      "quote": "Przed podpisaniem umowy dostanie pan dokument z informacjami o produkcie, czyli kartę"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 12,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 26,
-      "quote": "Dobre pytanie. Jestem pracownikiem TU Kalinowa i działam w jej imieniu. Mam"
+      "turn": 15,
+      "quote": "Odpowiem wprost. Pracuję w TU Kalinowa, to ona mi płaci. Część mojego"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 13,
-    "level": "na",
-    "evidence": [],
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 35,
+      "quote": "Czy decyduje się pan na zawarcie tej umowy?"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
     "id": 14,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
-      "turn": 36,
-      "quote": "Zatem ustaliliśmy: ubezpieczenie OC na 12 miesięcy za 1 430 zł, ochrona"
+      "turn": 37,
+      "quote": "Krótko podsumuję: zawarliśmy umowę na samochód, początek ochrony 16 grudnia. Link do"
      }
     ],
     "reason": "keyword rule"
    }
   ],
-  "objections": [],
+  "objections": [
+   {
+    "type": "competitor_cheaper",
+    "turn": 11,
+    "quote": "Teraz mam OC w innej firmie, kończy się w grudniu."
+   }
+  ],
   "crm": {
    "product": "oc",
-   "outcome": "lost",
-   "premium_pln": 1430,
-   "policy_start": "2026-12-15",
+   "outcome": "sold",
+   "premium_pln": 710,
+   "policy_start": "2026-12-16",
    "callback_at": null,
    "document_channel": "email",
    "next_step": ""

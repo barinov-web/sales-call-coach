@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Halo, dzień dobry, dodzwoniłam się do właściwej osoby?"
+      "quote": "Dzień dobry, czy ma pan chwilę? Dzwonię w sprawie ubezpieczenia."
      }
     ],
     "reason": "keyword rule"
@@ -23,8 +23,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 3,
-      "quote": "Mamy pana dane w naszym systemie, dlatego dzwonię."
+      "turn": 2,
+      "quote": "Numer pana jest w naszej bazie, stąd ten telefon."
      }
     ],
     "reason": "keyword rule"
@@ -34,16 +34,21 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 10,
-      "quote": "A do czego głównie pan go używa?"
+      "turn": 0,
+      "quote": "Dzień dobry, czy ma pan chwilę? Dzwonię w sprawie ubezpieczenia."
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Jakie ryzyka są dla pana najważniejsze na drodze?"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -51,19 +56,19 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 20,
-      "quote": "Ponieważ robi pan duże przebiegi służbowo, taka polisa daje panu spokój, że"
+      "turn": 16,
+      "quote": "Skoro jeździ pan rzadko, to ubezpieczenie OC będzie dobrym wyborem, bo pokrywa"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 7,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 18,
-      "quote": "Rozumiem. W tym zakresie OC pokrywa szkody, które wyrządzi pan innym kierowcom"
+      "turn": 16,
+      "quote": "Skoro jeździ pan rzadko, to ubezpieczenie OC będzie dobrym wyborem, bo pokrywa"
      }
     ],
     "reason": "keyword rule"
@@ -88,11 +93,11 @@
    },
    {
     "id": 11,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 30,
-      "quote": "Muszę jeszcze przekazać panu dwa dokumenty: kartę produktu, czyli IPID, i OWU."
+      "turn": 26,
+      "quote": "Zanim cokolwiek zawrzemy, prześlę panu kartę produktu, czyli IPID, i OWU, czyli"
      }
     ],
     "reason": "keyword rule"
@@ -108,8 +113,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 38,
-      "quote": "Pytam wprost: czy zgadza się pan na zawarcie ubezpieczenia na tych warunkach?"
+      "turn": 36,
+      "quote": "Czy zdecydował się pan na zawarcie tej umowy?"
      }
     ],
     "reason": "keyword rule"
@@ -119,8 +124,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 40,
-      "quote": "Krótko podsumuję: zawarliśmy umowę na samochód, początek ochrony 8 grudnia. Link do"
+      "turn": 38,
+      "quote": "Krótko podsumuję: zawarliśmy umowę na samochód, początek ochrony 2 grudnia. Link do"
      }
     ],
     "reason": "keyword rule"
@@ -129,12 +134,12 @@
   "objections": [
    {
     "type": "competitor_cheaper",
-    "turn": 13,
+    "turn": 12,
     "quote": "Teraz mam OC w innej firmie, kończy się w grudniu."
    },
    {
     "type": "already_insured",
-    "turn": 24,
+    "turn": 20,
     "quote": "Mam już ubezpieczenie, nie szukam nowego."
    }
   ],
@@ -142,9 +147,9 @@
    "product": "oc",
    "outcome": "sold",
    "premium_pln": null,
-   "policy_start": "2026-12-08",
+   "policy_start": "2026-12-02",
    "callback_at": null,
-   "document_channel": "email",
+   "document_channel": "post",
    "next_step": ""
   },
   "summary": "Keyword baseline (no language model)."

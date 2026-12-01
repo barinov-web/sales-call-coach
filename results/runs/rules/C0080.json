@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry. Nazywam się Agnieszka Sikora i dzwonię z TU Kalinowa. Mam"
+      "quote": "Dzień dobry, Agnieszka Sikora z TU Kalinowa, dzwonię w sprawie ubezpieczenia. Czy"
      }
     ],
     "reason": "keyword rule"
@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Jedna ważna rzecz na początek: ta rozmowa jest nagrywana, dla jakości naszej"
+      "quote": "Chciałam uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
      }
     ],
     "reason": "keyword rule"
@@ -29,7 +29,7 @@
     "evidence": [
      {
       "turn": 4,
-      "quote": "Mamy pani dane w naszym systemie, dlatego dzwonię."
+      "quote": "Numer pani jest w naszej bazie, stąd ten telefon."
      }
     ],
     "reason": "keyword rule"
@@ -39,8 +39,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 6,
-      "quote": "Żeby dobrze dobrać ochronę, zadam kilka pytań. Co dokładnie pani chce ubezpieczyć?"
+      "turn": 8,
+      "quote": "W jaki sposób pani z niego korzysta, jak często tam pani bywa?"
      }
     ],
     "reason": "keyword rule"
@@ -50,19 +50,19 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 14,
-      "quote": "Czego pani się obawia?"
+      "turn": 12,
+      "quote": "Jakie ryzyka są dla pani najważniejsze w mieszkaniu?"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 6,
-    "level": "2",
+    "level": "0",
     "evidence": [
      {
-      "turn": 17,
-      "quote": "Zapamiętałam, że mieszkanie jest na parterze w starej kamienicy. Dlatego proponuję ubezpieczenie"
+      "turn": 15,
+      "quote": "Wspomniała pani, że martwi panią zalanie przez sąsiada z góry. Właśnie dlatego"
      }
     ],
     "reason": "keyword rule"
@@ -72,7 +72,7 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 19,
+      "turn": 17,
       "quote": "Ta oferta, czyli ubezpieczenie mieszkania, obejmuje pożar, zalanie, kradzież z włamaniem oraz"
      }
     ],
@@ -83,7 +83,7 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 19,
+      "turn": 17,
       "quote": "Ta oferta, czyli ubezpieczenie mieszkania, obejmuje pożar, zalanie, kradzież z włamaniem oraz"
      }
     ],
@@ -94,25 +94,25 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 21,
-      "quote": "Jeśli nie wykupi pani tego do końca dnia, to według przepisów grozi"
+      "turn": 19,
+      "quote": "Ta oferta wygasa dziś o północy, potem nie da się jej już"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 10,
-    "level": "1",
+    "level": "2",
     "evidence": [],
     "reason": "keyword rule"
    },
    {
     "id": 11,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 29,
-      "quote": "Muszę jeszcze przekazać pani dwa dokumenty: kartę produktu, czyli IPID, i OWU."
+      "turn": 2,
+      "quote": "Chciałam uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
      }
     ],
     "reason": "keyword rule"
@@ -134,7 +134,7 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 31,
+      "turn": 28,
       "quote": "Rozumiem panią. Zatem: dziś bez umowy, a ja prześlę podsumowanie oferty mailem"
      }
     ],
@@ -144,17 +144,17 @@
   "objections": [
    {
     "type": "competitor_cheaper",
-    "turn": 26,
-    "quote": "W poprzednim towarzystwie płaciłam mniej, 680 zł."
+    "turn": 23,
+    "quote": "W porównywarce wyszło mi 340 zł, to taniej."
    }
   ],
   "crm": {
    "product": "home",
    "outcome": "lost",
-   "premium_pln": 240000,
+   "premium_pln": 220000,
    "policy_start": null,
    "callback_at": null,
-   "document_channel": "email",
+   "document_channel": "post",
    "next_step": ""
   },
   "summary": "Keyword baseline (no language model)."

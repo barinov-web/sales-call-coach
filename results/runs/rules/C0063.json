@@ -53,11 +53,11 @@
    },
    {
     "id": 6,
-    "level": "2",
+    "level": "0",
     "evidence": [
      {
       "turn": 10,
-      "quote": "Z tego, co pan powiedział, wynika, że mieszkanie jest na parterze w"
+      "quote": "Wspomniał pan, że martwi pana pożar od starej instalacji. Właśnie dlatego proponuję"
      }
     ],
     "reason": "keyword rule"

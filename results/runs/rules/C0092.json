@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, Kamil [NAME] z TU Kalinowa. Dzwonię z krótkim badaniem opinii,"
+      "quote": "Dzień dobry, dzwonię z TU Kalinowa, to taki telefon grzecznościowy, chciałem się"
      }
     ],
     "reason": "keyword rule"
@@ -24,20 +24,15 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Mamy pana dane w naszym systemie, dlatego dzwonię."
+      "quote": "Dostałem pana kontakt z naszego systemu, więc zadzwoniłem."
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 4,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 5,
-      "quote": "A to nieistotne, nagrywanie czy nie. Ważne, co pan ma z tej"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -45,7 +40,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 8,
+      "turn": 5,
       "quote": "Pracuję w TU Kalinowa, ale to szczegóły. Nie musi pan się tym"
      }
     ],
@@ -53,8 +48,13 @@
    },
    {
     "id": 6,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 7,
+      "quote": "To nasza najlepsza propozycja w tej kategorii."
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -68,8 +68,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 16,
-      "quote": "Policzyłem panu ofertę. Kwota to 690 zł."
+      "turn": 11,
+      "quote": "Cena wychodzi 860 zł."
      }
     ],
     "reason": "keyword rule"
@@ -79,8 +79,8 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 14,
-      "quote": "Nigdzie indziej nie dostanie pan takiej ochrony, inne firmy nie chcą takich"
+      "turn": 13,
+      "quote": "Jeśli nie wykupi pan tego do końca dnia, to według przepisów grozi"
      }
     ],
     "reason": "keyword rule"
@@ -93,11 +93,11 @@
    },
    {
     "id": 11,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
-      "turn": 18,
-      "quote": "Przed podpisaniem umowy dostanie pan dokument z informacjami o produkcie, czyli kartę"
+      "turn": 15,
+      "quote": "Muszę jeszcze przekazać panu dwa dokumenty: kartę produktu, czyli IPID, i OWU."
      }
     ],
     "reason": "keyword rule"
@@ -107,7 +107,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 8,
+      "turn": 5,
       "quote": "Pracuję w TU Kalinowa, ale to szczegóły. Nie musi pan się tym"
      }
     ],
@@ -124,8 +124,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 20,
-      "quote": "Okej, to ja się jeszcze odezwę. Dziękuję i do widzenia."
+      "turn": 13,
+      "quote": "Jeśli nie wykupi pan tego do końca dnia, to według przepisów grozi"
      }
     ],
     "reason": "keyword rule"
@@ -133,12 +133,12 @@
   ],
   "objections": [],
   "crm": {
-   "product": "home",
+   "product": "oc",
    "outcome": "lost",
-   "premium_pln": 690,
+   "premium_pln": 860,
    "policy_start": null,
    "callback_at": null,
-   "document_channel": "post",
+   "document_channel": "email",
    "next_step": ""
   },
   "summary": "Keyword baseline (no language model)."

@@ -7,18 +7,18 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, mówi Marta Zielińska. Dzwonię z krótką ankietą, zajmie dwie minuty."
+      "quote": "Dzień dobry, tu Marta Zielińska. Mam dla pani propozycję ubezpieczenia. Można chwilę?"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 2,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
       "turn": 2,
-      "quote": "Zanim zaczniemy, informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi"
+      "quote": "Informuję, że rozmowa jest nagrywana, po to, żebyśmy mieli dokładny zapis tego,"
      }
     ],
     "reason": "keyword rule"
@@ -29,7 +29,7 @@
     "evidence": [
      {
       "turn": 4,
-      "quote": "Powód mojego telefonu jest taki: zostawiła pani prośbę o kontakt w formularzu"
+      "quote": "Mam pani kontakt, bo zostawiła pani prośbę o kontakt w formularzu na"
      }
     ],
     "reason": "keyword rule"
@@ -39,16 +39,21 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 6,
-      "quote": "Najpierw sprawdźmy, jak jest teraz. Co pani ma obecnie ubezpieczone?"
+      "turn": 2,
+      "quote": "Informuję, że rozmowa jest nagrywana, po to, żebyśmy mieli dokładny zapis tego,"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "0",
-    "evidence": [],
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 25,
+      "quote": "Rozumiem, nikt nie planuje szkody. Dlatego ubezpieczenie jest po to, żeby jedna"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -57,7 +62,7 @@
     "evidence": [
      {
       "turn": 16,
-      "quote": "Zapamiętałam, że auto jest na kredyt i ma być dobrze zabezpieczone. Dlatego"
+      "quote": "Zapamiętałam, że dojeżdża pani codziennie i parkuje pod blokiem. Dlatego proponuję pakiet"
      }
     ],
     "reason": "keyword rule"
@@ -68,7 +73,7 @@
     "evidence": [
      {
       "turn": 18,
-      "quote": "Pakiet obejmuje odpowiedzialność wobec innych i szkody w pani samochodzie. Udział własny"
+      "quote": "AC chroni pani samochód, na przykład przy kolizji lub kradzieży, a OC"
      }
     ],
     "reason": "keyword rule"
@@ -78,8 +83,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 18,
-      "quote": "Pakiet obejmuje odpowiedzialność wobec innych i szkody w pani samochodzie. Udział własny"
+      "turn": 22,
+      "quote": "Cena to 3 750 zł za 12 miesięcy. Płatność jest jednorazowa, a"
      }
     ],
     "reason": "keyword rule"
@@ -89,8 +94,8 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 28,
-      "quote": "Nigdzie indziej nie dostanie pani takiej ochrony, inne firmy nie chcą takich"
+      "turn": 20,
+      "quote": "Jeśli nie wykupi pani tego do końca dnia, to według przepisów grozi"
      }
     ],
     "reason": "keyword rule"
@@ -106,8 +111,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Zanim zaczniemy, informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi"
+      "turn": 30,
+      "quote": "Zanim cokolwiek zawrzemy, prześlę pani kartę produktu, czyli IPID, i OWU, czyli"
      }
     ],
     "reason": "keyword rule"
@@ -130,7 +135,7 @@
     "evidence": [
      {
       "turn": 32,
-      "quote": "Rozumiem panią. Kiedyś jeszcze się odezwę. Do widzenia."
+      "quote": "Rozumiem, szkoda. W razie czego proszę do nas dzwonić. Dziękuję."
      }
     ],
     "reason": "keyword rule"
@@ -139,19 +144,19 @@
   "objections": [
    {
     "type": "competitor_cheaper",
-    "turn": 7,
-    "quote": "Obecnie nie mam AC, tylko OC w innej firmie."
+    "turn": 11,
+    "quote": "Teraz nie mam AC, tylko OC w innej firmie."
    },
    {
     "type": "dont_need_it",
-    "turn": 22,
+    "turn": 24,
     "quote": "Ubezpieczenia to pieniądze wyrzucone w błoto."
    }
   ],
   "crm": {
    "product": "oc_ac",
    "outcome": "lost",
-   "premium_pln": 500,
+   "premium_pln": 3750,
    "policy_start": null,
    "callback_at": null,
    "document_channel": "post",

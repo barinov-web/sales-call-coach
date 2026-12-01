@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "TU Kalinowa, dzień dobry, mówi Joanna Baran. Chciałam przedstawić pani propozycję: ubezpieczenie"
+      "quote": "Dzień dobry, dzwoni Joanna Baran z TU Kalinowa. Chodzi o ofertę ubezpieczenia:"
      }
     ],
     "reason": "keyword rule"
@@ -29,7 +29,7 @@
     "evidence": [
      {
       "turn": 5,
-      "quote": "Pani figuruje w naszym systemie, więc dzwonię z ofertą."
+      "quote": "Mamy pani dane w naszym systemie, dlatego dzwonię."
      }
     ],
     "reason": "keyword rule"
@@ -56,8 +56,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 19,
-      "quote": "To nasza najlepsza propozycja w tej kategorii."
+      "turn": 21,
+      "quote": "To nasz najpopularniejszy produkt dla właścicieli mieszkań."
      }
     ],
     "reason": "keyword rule"
@@ -67,8 +67,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 21,
-      "quote": "Ochrona dotyczy lokalu i wyposażenia, na przykład gdy sąsiad zaleje mieszkanie albo"
+      "turn": 23,
+      "quote": "Ta oferta, czyli ubezpieczenie mieszkania, pokrywa szkody po zdarzeniach losowych, takich jak"
      }
     ],
     "reason": "keyword rule"
@@ -78,8 +78,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 23,
-      "quote": "To ubezpieczenie kosztuje 540 zł."
+      "turn": 25,
+      "quote": "Składka za ubezpieczenie mieszkania wynosi 320 zł."
      }
     ],
     "reason": "keyword rule"
@@ -101,7 +101,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 28,
+      "turn": 27,
       "quote": "Przed zawarciem umowy pani dostanie ogólne warunki ubezpieczenia, żeby je przejrzeć."
      }
     ],
@@ -112,8 +112,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 26,
-      "quote": "Dobre pytanie. Jestem pracownikiem TU Kalinowa i działam w jej imieniu. Mam"
+      "turn": 16,
+      "quote": "Jasne. Reprezentuję TU Kalinowa, jestem jej pracownikiem. Wynagrodzenie dostaję od firmy, a"
      }
     ],
     "reason": "keyword rule"
@@ -129,8 +129,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 30,
-      "quote": "Dobrze, czyli jesteśmy umówieni: w środę o 18:00 dzwonię z odpowiedzią na"
+      "turn": 29,
+      "quote": "Dobrze. Podsumowując, omówiliśmy ubezpieczenie mieszkania za 320 zł, a rozmowę kontynuujemy w"
      }
     ],
     "reason": "keyword rule"
@@ -139,10 +139,10 @@
   "objections": [],
   "crm": {
    "product": "home",
-   "outcome": "follow_up",
-   "premium_pln": 540,
+   "outcome": "lost",
+   "premium_pln": 320,
    "policy_start": null,
-   "callback_at": "2026-11-25T18:00",
+   "callback_at": "2026-11-25T17:00",
    "document_channel": null,
    "next_step": ""
   },

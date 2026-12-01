@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, Damian Rutkowski przy telefonie. W czym mogę pomóc?"
+      "quote": "TU Kalinowa, dzień dobry, słucham."
      }
     ],
     "reason": "keyword rule"
@@ -17,7 +17,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 30,
+      "turn": 28,
       "quote": "Zapomniałem powiedzieć, że ta rozmowa jest nagrywana."
      }
     ],
@@ -34,8 +34,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 7,
-      "quote": "Jakie ryzyka są dla pani najważniejsze na drodze?"
+      "turn": 4,
+      "quote": "Co panią najbardziej niepokoi?"
      }
     ],
     "reason": "keyword rule"
@@ -45,8 +45,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 7,
-      "quote": "Jakie ryzyka są dla pani najważniejsze na drodze?"
+      "turn": 4,
+      "quote": "Co panią najbardziej niepokoi?"
      }
     ],
     "reason": "keyword rule"
@@ -56,8 +56,8 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 10,
-      "quote": "Zaproponuję pani ubezpieczenie OC."
+      "turn": 7,
+      "quote": "Proponuję ubezpieczenie OC."
      }
     ],
     "reason": "keyword rule"
@@ -73,8 +73,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 13,
-      "quote": "Składka za ubezpieczenie OC wynosi 1 170 zł."
+      "turn": 10,
+      "quote": "Cena wychodzi 980 zł."
      }
     ],
     "reason": "keyword rule"
@@ -97,7 +97,7 @@
     "evidence": [
      {
       "turn": 18,
-      "quote": "Przed złożeniem podpisu pani zapozna się z kartą produktu i z OWU,"
+      "quote": "Przed podpisaniem umowy dostanie pani dokument z informacjami o produkcie, czyli kartę"
      }
     ],
     "reason": "keyword rule"
@@ -107,7 +107,7 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 5,
+      "turn": 16,
       "quote": "Proszę się tym nie przejmować, wróćmy do oferty."
      }
     ],
@@ -118,7 +118,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 28,
+      "turn": 26,
       "quote": "To zakładam polisę, dobrze?"
      }
     ],
@@ -134,17 +134,17 @@
   "objections": [
    {
     "type": "no_phone_sales",
-    "turn": 15,
-    "quote": "Nie ufam takim rozmowom przez telefon."
+    "turn": 12,
+    "quote": "Przez telefon to się nie robi, to poważna sprawa."
    }
   ],
   "crm": {
    "product": "oc",
    "outcome": "sold",
-   "premium_pln": 1170,
+   "premium_pln": 980,
    "policy_start": null,
    "callback_at": null,
-   "document_channel": "email",
+   "document_channel": "post",
    "next_step": ""
   },
   "summary": "Keyword baseline (no language model)."

@@ -7,18 +7,18 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "TU Kalinowa, dzień dobry, nazywam się Agnieszka Sikora. Słucham, w jakiej sprawie"
+      "quote": "Dzień dobry, w TU Kalinowa mówi Agnieszka Sikora, dział sprzedaży ubezpieczeń. W"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 2,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
       "turn": 2,
-      "quote": "Informuję, że rozmowa jest nagrywana, po to, żebyśmy mieli dokładny zapis tego,"
+      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
      }
     ],
     "reason": "keyword rule"
@@ -35,20 +35,15 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Informuję, że rozmowa jest nagrywana, po to, żebyśmy mieli dokładny zapis tego,"
+      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "2",
-    "evidence": [
-     {
-      "turn": 12,
-      "quote": "Są jakieś konkretne ryzyka, które panią niepokoją?"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -57,7 +52,7 @@
     "evidence": [
      {
       "turn": 16,
-      "quote": "Ponieważ robi pani duże przebiegi służbowo, taka polisa daje pani spokój, że"
+      "quote": "Zapamiętałam, że jeździ pani głównie po mieście. Dlatego proponuję ubezpieczenie OC, bo"
      }
     ],
     "reason": "keyword rule"
@@ -68,7 +63,7 @@
     "evidence": [
      {
       "turn": 14,
-      "quote": "Dziękuję. W tym zakresie OC pokrywa szkody, które wyrządzi pani innym kierowcom"
+      "quote": "Rozumiem. W tym zakresie OC pokrywa szkody, które wyrządzi pani innym kierowcom"
      }
     ],
     "reason": "keyword rule"
@@ -78,8 +73,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 20,
-      "quote": "Cena to 1 110 zł za 12 miesięcy. Płatność jest jednorazowa, a"
+      "turn": 21,
+      "quote": "Cena to 900 zł za 12 miesięcy. Płatność jest jednorazowa, a jeśli"
      }
     ],
     "reason": "keyword rule"
@@ -89,8 +84,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 25,
-      "quote": "Słyszałam, że od nowego roku składki mają rosnąć, więc lepiej nie odkładać"
+      "turn": 20,
+      "quote": "Ceny pewnie niedługo pójdą w górę, więc lepiej nie zwlekać z decyzją."
      }
     ],
     "reason": "keyword rule"
@@ -106,8 +101,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 27,
-      "quote": "Przed podpisaniem dostanie pani dokumenty do wglądu."
+      "turn": 2,
+      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
      }
     ],
     "reason": "keyword rule"
@@ -129,8 +124,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 29,
-      "quote": "Rozumiem, szkoda. W razie czego proszę do nas dzwonić. Dziękuję."
+      "turn": 28,
+      "quote": "Rozumiem panią. Kiedyś jeszcze się odezwę. Do widzenia."
      }
     ],
     "reason": "keyword rule"
@@ -139,14 +134,14 @@
   "objections": [
    {
     "type": "competitor_cheaper",
-    "turn": 22,
-    "quote": "Inna firma policzyła mi 930 zł, więc u was jest"
+    "turn": 23,
+    "quote": "Gdzie indziej mam taniej, wychodzi 750 zł."
    }
   ],
   "crm": {
    "product": "oc",
    "outcome": "lost",
-   "premium_pln": 1110,
+   "premium_pln": 900,
    "policy_start": null,
    "callback_at": null,
    "document_channel": null,

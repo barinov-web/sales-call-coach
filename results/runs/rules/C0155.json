@@ -3,11 +3,11 @@
   "items": [
    {
     "id": 1,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry. Nazywam się Ewelina Kaczmarek i dzwonię z TU Kalinowa. Mam"
+      "quote": "TU Kalinowa, dzień dobry, mówi Ewelina Kaczmarek. Chciałam przedstawić pani propozycję: pakiet"
      }
     ],
     "reason": "keyword rule"
@@ -17,8 +17,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 23,
-      "quote": "Aha, jeszcze informacja, że nagrywamy tę rozmowę."
+      "turn": 22,
+      "quote": "A, i jeszcze, rozmowa jest nagrywana, tak na marginesie."
      }
     ],
     "reason": "keyword rule"
@@ -29,43 +29,48 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Mam pani kontakt, bo zostawiła pani prośbę o kontakt w formularzu na"
+      "quote": "Dzwonię, ponieważ wypełniła pani kalkulator na naszej stronie i zaznaczyła zgodę na"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 4,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Co panią najbardziej niepokoi w związku z samochodem?"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
       "turn": 6,
-      "quote": "Przed czym chciałaby pani szczególnie ochronić samochód?"
+      "quote": "Co panią najbardziej niepokoi w związku z samochodem?"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 6,
-    "level": "0",
-    "evidence": [],
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Dzwonię, ponieważ wypełniła pani kalkulator na naszej stronie i zaznaczyła zgodę na"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
     "id": 7,
-    "level": "2",
-    "evidence": [
-     {
-      "turn": 6,
-      "quote": "Przed czym chciałaby pani szczególnie ochronić samochód?"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -73,8 +78,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 14,
-      "quote": "Składka za pakiet OC z AC wynosi 2 180 zł."
+      "turn": 15,
+      "quote": "Cena wychodzi 3 320 zł."
      }
     ],
     "reason": "keyword rule"
@@ -84,8 +89,8 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 19,
-      "quote": "Jeśli nie wykupi pani tego do końca dnia, to według przepisów grozi"
+      "turn": 13,
+      "quote": "Ta cena jest ważna tylko dzisiaj, od jutra obowiązuje już wyższa."
      }
     ],
     "reason": "keyword rule"
@@ -98,11 +103,11 @@
    },
    {
     "id": 11,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 21,
-      "quote": "Dokumenty trafią do pani jeszcze przed decyzją: karta produktu i ogólne warunki"
+      "turn": 20,
+      "quote": "Zanim cokolwiek zawrzemy, prześlę pani kartę produktu, czyli IPID, i OWU, czyli"
      }
     ],
     "reason": "keyword rule"
@@ -124,8 +129,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 25,
-      "quote": "Rozumiem panią. Kiedyś jeszcze się odezwę. Do widzenia."
+      "turn": 24,
+      "quote": "Dobrze, to może się jeszcze odezwiemy. Miłego dnia."
      }
     ],
     "reason": "keyword rule"
@@ -134,17 +139,17 @@
   "objections": [
    {
     "type": "no_phone_sales",
-    "turn": 16,
-    "quote": "Wolę załatwić to w oddziale."
+    "turn": 17,
+    "quote": "Takie rzeczy załatwiam tylko osobiście."
    }
   ],
   "crm": {
    "product": "oc_ac",
    "outcome": "lost",
-   "premium_pln": 2180,
+   "premium_pln": 3320,
    "policy_start": null,
    "callback_at": null,
-   "document_channel": "post",
+   "document_channel": "email",
    "next_step": ""
   },
   "summary": "Keyword baseline (no language model)."

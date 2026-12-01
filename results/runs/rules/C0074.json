@@ -3,11 +3,11 @@
   "items": [
    {
     "id": 1,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, nazywam się Tomasz Pawlak, jestem konsultantem w TU Kalinowa. Dzwonię"
+      "quote": "Dzień dobry, Tomasz Pawlak z TU Kalinowa, dzwonię w sprawie ubezpieczenia. Czy"
      }
     ],
     "reason": "keyword rule"
@@ -17,8 +17,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 20,
-      "quote": "A, i jeszcze, rozmowa jest nagrywana, tak na marginesie."
+      "turn": 19,
+      "quote": "Aha, jeszcze informacja, że nagrywamy tę rozmowę."
      }
     ],
     "reason": "keyword rule"
@@ -42,11 +42,11 @@
    },
    {
     "id": 5,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
       "turn": 6,
-      "quote": "Czego pan najbardziej się obawia w związku z jazdą?"
+      "quote": "Czego pan się obawia w związku z jazdą?"
      }
     ],
     "reason": "keyword rule"
@@ -56,7 +56,7 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 10,
+      "turn": 9,
       "quote": "To ja panu zaproponuję ubezpieczenie OC."
      }
     ],
@@ -67,8 +67,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 8,
-      "quote": "Dobrze. Co do tego: OC pokrywa szkody, które wyrządzi pan innym kierowcom"
+      "turn": 21,
+      "quote": "Podsumuję: nie decyduje się pan dzisiaj na ubezpieczenie OC, zostaje pan przy"
      }
     ],
     "reason": "keyword rule"
@@ -78,8 +78,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 13,
-      "quote": "Za ubezpieczenie OC zapłaci pan 900 zł."
+      "turn": 14,
+      "quote": "Policzyłem panu ofertę. Kwota to 940 zł."
      }
     ],
     "reason": "keyword rule"
@@ -89,8 +89,8 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 18,
-      "quote": "Nigdzie indziej nie dostanie pan takiej ochrony, inne firmy nie chcą takich"
+      "turn": 12,
+      "quote": "Muszę pana uprzedzić, że od stycznia i tak każdy musi mieć AC,"
      }
     ],
     "reason": "keyword rule"
@@ -103,13 +103,8 @@
    },
    {
     "id": 11,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 22,
-      "quote": "Rozumiem. Podsumowując: nie zawieramy dziś umowy, a ja wyślę panu jeszcze dzisiaj"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -129,8 +124,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 22,
-      "quote": "Rozumiem. Podsumowując: nie zawieramy dziś umowy, a ja wyślę panu jeszcze dzisiaj"
+      "turn": 21,
+      "quote": "Podsumuję: nie decyduje się pan dzisiaj na ubezpieczenie OC, zostaje pan przy"
      }
     ],
     "reason": "keyword rule"
@@ -139,14 +134,14 @@
   "objections": [
    {
     "type": "competitor_cheaper",
-    "turn": 15,
-    "quote": "Znajomy ma ubezpieczenie za 720 zł, nie rozumiem, czemu wy"
+    "turn": 16,
+    "quote": "W porównywarce wyszło mi 790 zł, to taniej."
    }
   ],
   "crm": {
-   "product": "oc",
+   "product": "oc_ac",
    "outcome": "lost",
-   "premium_pln": 900,
+   "premium_pln": 940,
    "policy_start": null,
    "callback_at": null,
    "document_channel": null,

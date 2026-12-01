@@ -1,0 +1,181 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "tu Natalia Górska z TU Kalinowa, infolinia ubezpieczeniowa"
+     }
+    ],
+    "reason": "Gave name, company and insurance hotline context on an inbound call."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "ta rozmowa jest nagrywana dla jakości obsługi i jako dokumentacja oferty. Jeżeli pani nie wyraża zgody, proszę dać znać."
+     }
+    ],
+    "reason": "Recording, purpose and chance to object, early in the call."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Proszę o nim opowiedzieć."
+     },
+     {
+      "turn": 8,
+      "quote": "Co pani najbardziej interesuje, jeśli chodzi o ochronę własnego auta?"
+     },
+     {
+      "turn": 10,
+      "quote": "Jakiego ryzyka pani chciałaby się koniecznie zabezpieczyć?"
+     }
+    ],
+    "reason": "Several open questions on car, protection and risks before the offer, all answered. Budget not asked."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "stłuczki z pani winy pokrywa AC. Pamiętajmy o jednym wyłączeniu: kradzież, gdy kluczyki albo dowód rejestracyjny zostały w aucie."
+     }
+    ],
+    "reason": "Asked about risks and checked the named risk against covered and excluded situations."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "proponuję pakiet OC z AC, bo gdy coś się stanie z autem, naprawa nie obciąży wtedy tylko pani."
+     }
+    ],
+    "reason": "Links the customer's financed car and wish for protection to AC cover."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "OC za cudze szkody i AC za szkody we własnym aucie, do wartości 33 000 zł."
+     }
+    ],
+    "reason": "Describes cover, a sum limit and the keys/registration-document theft exclusion."
+   },
+   {
+    "id": 8,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "To się liczy indywidualnie. Proszę o jeszcze kilka danych i zobaczymy, co wyjdzie."
+     }
+    ],
+    "reason": "Customer asked for the premium and got no figure, period or payment terms."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency, false claims or promised cover beyond the terms."
+   },
+   {
+    "id": 10,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "Mogę tylko sprawdzić, czy nie płaci pani za dużo albo czy czegoś nie brakuje w obecnej polisie, bez zobowiązań."
+     }
+    ],
+    "reason": "Acknowledged 'already insured', offered a concrete comparison and checked that it was clearer."
+   },
+   {
+    "id": 11,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 27,
+      "quote": "Dostanie pani ode mnie dokument z informacjami o produkcie przed zawarciem umowy."
+     }
+    ],
+    "reason": "Only the product information document is mentioned, with no OWU and no question about the medium."
+   },
+   {
+    "id": 12,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 25,
+      "quote": "Występuję jako agent i działam w imieniu TU Kalinowa. Dostaję prowizję od zawartych umów, która jest częścią składki"
+     }
+    ],
+    "reason": "States agent status, principal and commission included in the premium."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 29,
+      "quote": "w środę o 12:00 dzwonię z odpowiedzią na pytania i z ostateczną ofertą."
+     }
+    ],
+    "reason": "Concrete call-back time, but no summary of what was agreed."
+   }
+  ],
+  "objections": [
+   {
+    "type": "already_insured",
+    "turn": 20,
+    "quote": "Mam już swoją polisę i jestem z niej zadowolona."
+   }
+  ],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "follow_up",
+   "premium_pln": null,
+   "policy_start": null,
+   "callback_at": "2026-11-25T12:00",
+   "document_channel": null,
+   "next_step": "Seller will call back Wednesday 25 Nov at 12:00 with answers and a final offer."
+  },
+  "summary": "Inbound OC+AC enquiry. Good recording notice, needs analysis, exclusions and commission answer. No price given, documents only vaguely mentioned. Call-back set for Wednesday 12:00."
+ },
+ "usage": {
+  "input_tokens": 6210,
+  "output_tokens": 2512,
+  "cost_usd": 0.034902,
+  "latency_s": 16.18175283301389,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

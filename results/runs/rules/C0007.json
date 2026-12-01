@@ -7,18 +7,18 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Słucham, w czym mogę pomóc?"
+      "quote": "Tak, słucham?"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 2,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
       "turn": 2,
-      "quote": "Informuję, że rozmowa jest nagrywana, po to, żebyśmy mieli dokładny zapis tego,"
+      "quote": "Zanim zaczniemy, informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi"
      }
     ],
     "reason": "keyword rule"
@@ -34,8 +34,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Informuję, że rozmowa jest nagrywana, po to, żebyśmy mieli dokładny zapis tego,"
+      "turn": 6,
+      "quote": "Jakie sytuacje w domu budzą w panu największy niepokój?"
      }
     ],
     "reason": "keyword rule"
@@ -51,8 +51,8 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 11,
-      "quote": "Proponuję ubezpieczenie mieszkania."
+      "turn": 10,
+      "quote": "Zaproponuję panu ubezpieczenie mieszkania."
      }
     ],
     "reason": "keyword rule"
@@ -62,7 +62,7 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 12,
+      "turn": 11,
       "quote": "Ochrona dotyczy lokalu i wyposażenia, w razie pożaru, zalania czy włamania. Trzeba"
      }
     ],
@@ -73,8 +73,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 19,
-      "quote": "Składka wynosi 490 zł, polisa obowiązuje 12 miesięcy. Zapłata jest możliwa w"
+      "turn": 13,
+      "quote": "Okres ubezpieczenia to 12 miesięcy, a składka to 510 zł. Płaci pan"
      }
     ],
     "reason": "keyword rule"
@@ -84,8 +84,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 14,
-      "quote": "Takie stawki nie zawsze się utrzymują, radzę zdecydować się szybko."
+      "turn": 18,
+      "quote": "Ceny pewnie niedługo pójdą w górę, więc lepiej nie zwlekać z decyzją."
      }
     ],
     "reason": "keyword rule"
@@ -98,8 +98,13 @@
    },
    {
     "id": 11,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Zanim zaczniemy, informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -119,8 +124,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 21,
-      "quote": "Rozumiem pana. Zatem: dziś bez umowy, a ja prześlę podsumowanie oferty mailem"
+      "turn": 19,
+      "quote": "Podsumuję: nie decyduje się pan dzisiaj na ubezpieczenie mieszkania, zostaje pan przy"
      }
     ],
     "reason": "keyword rule"
@@ -130,13 +135,13 @@
    {
     "type": "dont_need_it",
     "turn": 15,
-    "quote": "To dla mnie zbędny wydatek."
+    "quote": "Nigdy nic mi się nie stało, po co mi to?"
    }
   ],
   "crm": {
    "product": "home",
    "outcome": "lost",
-   "premium_pln": 490,
+   "premium_pln": 510,
    "policy_start": null,
    "callback_at": null,
    "document_channel": null,

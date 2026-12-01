@@ -3,11 +3,11 @@
   "items": [
    {
     "id": 1,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, Karolina Mazur z TU Kalinowa, dzwonię w sprawie ubezpieczenia. Czy"
+      "quote": "Dzień dobry, nazywam się Karolina Mazur, jestem konsultantem w TU Kalinowa. Dzwonię"
      }
     ],
     "reason": "keyword rule"
@@ -17,8 +17,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 30,
-      "quote": "Dla porządku dodam, że całość jest nagrywana."
+      "turn": 29,
+      "quote": "A, i jeszcze jedno, rozmowa jest nagrywana."
      }
     ],
     "reason": "keyword rule"
@@ -29,26 +29,31 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Jeśli pan się zastanawia, skąd ten telefon: wypełnił pan kalkulator na naszej"
+      "quote": "Mam pana kontakt, bo wypełnił pan kalkulator na naszej stronie i zaznaczył"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 4,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
-      "turn": 6,
-      "quote": "A do czego głównie pan go używa?"
+      "turn": 4,
+      "quote": "Najpierw sprawdźmy, jak jest teraz. Jak wygląda pana obecna ochrona?"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "0",
-    "evidence": [],
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Skoro najbardziej martwi pana uszkodzenie cudzego auta na parkingu, to ubezpieczenie OC"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -56,8 +61,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 15,
-      "quote": "Biorąc pod uwagę, że jeździ pan rzadko, polecam ubezpieczenie OC. Chroni pana"
+      "turn": 13,
+      "quote": "Skoro najbardziej martwi pana uszkodzenie cudzego auta na parkingu, to ubezpieczenie OC"
      }
     ],
     "reason": "keyword rule"
@@ -67,8 +72,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 15,
-      "quote": "Biorąc pod uwagę, że jeździ pan rzadko, polecam ubezpieczenie OC. Chroni pana"
+      "turn": 13,
+      "quote": "Skoro najbardziej martwi pana uszkodzenie cudzego auta na parkingu, to ubezpieczenie OC"
      }
     ],
     "reason": "keyword rule"
@@ -78,8 +83,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 19,
-      "quote": "Podam panu konkrety. Za 12 miesięcy ochrony zapłaci pan 1 050 zł."
+      "turn": 21,
+      "quote": "Cena to 1 340 zł za 12 miesięcy. Płatność jest jednorazowa, a"
      }
     ],
     "reason": "keyword rule"
@@ -101,7 +106,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 28,
+      "turn": 27,
       "quote": "Dostanie pan ode mnie dokument z informacjami o produkcie przed zawarciem umowy."
      }
     ],
@@ -124,8 +129,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 32,
-      "quote": "Zatem ustalmy: przemyśli pan ofertę, a ja zadzwonię jutro o 15:30. Wtedy"
+      "turn": 31,
+      "quote": "Dobrze, czyli jesteśmy umówieni: w niedzielę o 15:30 dzwonię z odpowiedzią na"
      }
     ],
     "reason": "keyword rule"
@@ -134,21 +139,21 @@
   "objections": [
    {
     "type": "no_phone_sales",
-    "turn": 22,
-    "quote": "Przez telefon to się nie robi, to poważna sprawa."
+    "turn": 17,
+    "quote": "Ja nie kupuję ubezpieczeń przez telefon."
    },
    {
     "type": "price",
-    "turn": 25,
-    "quote": "Hmm, 1 050 zł? To sporo."
+    "turn": 23,
+    "quote": "Nie mam teraz tyle pieniędzy na takie ubezpieczenie."
    }
   ],
   "crm": {
    "product": "oc",
    "outcome": "follow_up",
-   "premium_pln": 1050,
+   "premium_pln": 1340,
    "policy_start": null,
-   "callback_at": "2026-11-27T15:30",
+   "callback_at": "2026-11-29T15:30",
    "document_channel": null,
    "next_step": ""
   },

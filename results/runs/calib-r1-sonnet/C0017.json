@@ -1,0 +1,183 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Dzwonię z krótką ankietą, zajmie dwie minuty."
+     }
+    ],
+    "reason": "Gives name but no company, and blurs the sales purpose as a survey."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "ta rozmowa jest nagrywana dla jakości obsługi i jako dokumentacja oferty"
+     }
+    ],
+    "reason": "Recording, purpose and chance to object given near the start; customer agreed."
+   },
+   {
+    "id": 3,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Dostałam pana kontakt z naszego systemu, więc zadzwoniłam."
+     }
+    ],
+    "reason": "Vague source ('our system') with no basis or consent."
+   },
+   {
+    "id": 4,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Czy samochód jest zarejestrowany na pana?"
+     }
+    ],
+    "reason": "Only one narrow question about registration, plus a worry question; fewer than three open needs questions."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "Co pana najbardziej niepokoi?"
+     }
+    ],
+    "reason": "Asked about risks but never checked them against exclusions."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 11,
+      "quote": "Dlatego proponuję ubezpieczenie OC, bo odpowiada za szkody, które pan może wyrządzić innym"
+     }
+    ],
+    "reason": "Gives a reason, but it ignores the stated worry about own fault. Generic and weakly linked."
+   },
+   {
+    "id": 7,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "To standardowe OC, szczegóły są w umowie, nie będę pana zanudzać."
+     }
+    ],
+    "reason": "Refused to describe cover when asked; no real product information."
+   },
+   {
+    "id": 8,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "Kwota to 1 070 zł."
+     }
+    ],
+    "reason": "Premium only; no period or payment method."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency or false claims found, though cover was not described."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "Różne firmy liczą inne ryzyko i inne warunki, więc same liczby nie wystarczą."
+     }
+    ],
+    "reason": "Handled two objections with acknowledgement and check, but the answers lacked substance."
+   },
+   {
+    "id": 11,
+    "level": "0",
+    "evidence": [],
+    "reason": "No mention of IPID, OWU or documents."
+   },
+   {
+    "id": 12,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 25,
+      "quote": "Jestem pracownikiem TU Kalinowa i działam w jej imieniu."
+     }
+    ],
+    "reason": "States employee status, on whose behalf, and commission included in the premium."
+   },
+   {
+    "id": 13,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 34,
+      "quote": "czy zgadza się pan na zawarcie ubezpieczenia na tych warunkach?"
+     }
+    ],
+    "reason": "Direct question and a clear yes from the customer."
+   },
+   {
+    "id": 14,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 36,
+      "quote": "No to polisa jest zrobiona, reszta niedługo. Dziękuję."
+     }
+    ],
+    "reason": "No summary and no concrete next step."
+   }
+  ],
+  "objections": [
+   {
+    "type": "competitor_cheaper",
+    "turn": 17,
+    "quote": "Znajomy ma ubezpieczenie za 890 zł, nie rozumiem, czemu wy bierzecie więcej."
+   },
+   {
+    "type": "already_insured",
+    "turn": 20,
+    "quote": "Mam już ubezpieczenie, nie szukam nowego."
+   }
+  ],
+  "crm": {
+   "product": "oc",
+   "outcome": "sold",
+   "premium_pln": 1070,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Policy was set up; the seller said the rest would follow soon, with no date."
+  },
+  "summary": "Outbound OC sale at 1,070 PLN. Recording notice was good, and seller status was answered well. Cover was not explained, no documents were mentioned, the intro was blurred as a survey, and there was no next step."
+ },
+ "usage": {
+  "input_tokens": 6297,
+  "output_tokens": 1491,
+  "cost_usd": 0.02504,
+  "latency_s": 9.660278375027701,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

@@ -29,7 +29,7 @@
     "evidence": [
      {
       "turn": 5,
-      "quote": "Pozwolę sobie wyjaśnić, skąd mam pana kontakt: zostawił pan prośbę o kontakt"
+      "quote": "Powód mojego telefonu jest taki: prosił pan wczoraj na czacie na naszej"
      }
     ],
     "reason": "keyword rule"
@@ -56,8 +56,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 17,
-      "quote": "Z tego, co pan powiedział, wynika, że mieszkanie jest świeżo po remoncie."
+      "turn": 19,
+      "quote": "Biorąc pod uwagę, że mieszkanie często stoi puste, gdy pan wyjeżdża, polecam"
      }
     ],
     "reason": "keyword rule"
@@ -67,8 +67,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 19,
-      "quote": "Pokrywamy szkody takie jak zalanie, pożar czy wandalizm, do sumy 430 000"
+      "turn": 21,
+      "quote": "Ta oferta, czyli ubezpieczenie mieszkania, chroni mienie i lokal przed typowymi zdarzeniami"
      }
     ],
     "reason": "keyword rule"
@@ -78,8 +78,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 19,
-      "quote": "Pokrywamy szkody takie jak zalanie, pożar czy wandalizm, do sumy 430 000"
+      "turn": 21,
+      "quote": "Ta oferta, czyli ubezpieczenie mieszkania, chroni mienie i lokal przed typowymi zdarzeniami"
      }
     ],
     "reason": "keyword rule"
@@ -101,8 +101,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 17,
-      "quote": "Z tego, co pan powiedział, wynika, że mieszkanie jest świeżo po remoncie."
+      "turn": 28,
+      "quote": "Przed złożeniem podpisu pan zapozna się z kartą produktu i z OWU,"
      }
     ],
     "reason": "keyword rule"
@@ -124,8 +124,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 29,
-      "quote": "Dobrze, to może się jeszcze odezwiemy. Miłego dnia."
+      "turn": 30,
+      "quote": "Rozumiem pana. Kiedyś jeszcze się odezwę. Do widzenia."
      }
     ],
     "reason": "keyword rule"
@@ -134,17 +134,17 @@
   "objections": [
    {
     "type": "price",
-    "turn": 24,
-    "quote": "To dla mnie za drogo."
+    "turn": 25,
+    "quote": "Hmm, 800 zł? To sporo."
    }
   ],
   "crm": {
    "product": "home",
    "outcome": "lost",
-   "premium_pln": 430000,
+   "premium_pln": 330000,
    "policy_start": null,
    "callback_at": null,
-   "document_channel": "email",
+   "document_channel": "post",
    "next_step": ""
   },
   "summary": "Keyword baseline (no language model)."

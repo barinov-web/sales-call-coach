@@ -14,11 +14,11 @@
    },
    {
     "id": 2,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
       "turn": 2,
-      "quote": "Informuję, że rozmowa jest nagrywana, po to, żebyśmy mieli dokładny zapis tego,"
+      "quote": "Na początku ważna informacja: nagrywamy rozmowę, żeby potwierdzić ustalenia i poprawiać jakość"
      }
     ],
     "reason": "keyword rule"
@@ -29,7 +29,7 @@
     "evidence": [
      {
       "turn": 4,
-      "quote": "Dzwonię w związku z tym, że wypełnił pan kalkulator na naszej stronie"
+      "quote": "Pozwolę sobie wyjaśnić, skąd mam pana kontakt: wypełnił pan kalkulator na naszej"
      }
     ],
     "reason": "keyword rule"
@@ -39,16 +39,21 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Informuję, że rozmowa jest nagrywana, po to, żebyśmy mieli dokładny zapis tego,"
+      "turn": 6,
+      "quote": "Zadam kilka pytań, żeby dopasować ofertę. Co pan chce ubezpieczyć?"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "0",
-    "evidence": [],
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Jakiego ryzyka pan chciałby się koniecznie zabezpieczyć?"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -57,7 +62,7 @@
     "evidence": [
      {
       "turn": 18,
-      "quote": "Polecam ubezpieczenie mieszkania, bo to sprawdzone rozwiązanie, które wybiera wielu klientów."
+      "quote": "To nasza najlepsza propozycja w tej kategorii."
      }
     ],
     "reason": "keyword rule"
@@ -68,7 +73,7 @@
     "evidence": [
      {
       "turn": 20,
-      "quote": "Ochrona dotyczy lokalu i wyposażenia, w razie pożaru, zalania czy włamania. Trzeba"
+      "quote": "Ta oferta, czyli ubezpieczenie mieszkania, chroni mienie i lokal przed typowymi zdarzeniami"
      }
     ],
     "reason": "keyword rule"
@@ -78,21 +83,16 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 22,
-      "quote": "Składka wynosi 610 zł, polisa obowiązuje 12 miesięcy. Zapłata jest możliwa w"
+      "turn": 20,
+      "quote": "Ta oferta, czyli ubezpieczenie mieszkania, chroni mienie i lokal przed typowymi zdarzeniami"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 9,
-    "level": "0",
-    "evidence": [
-     {
-      "turn": 30,
-      "quote": "Dobrze, szanuję pana decyzję. Do końca dnia wyślę panu krótkie zestawienie warunków"
-     }
-    ],
+    "level": "2",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -103,8 +103,13 @@
    },
    {
     "id": 11,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 30,
+      "quote": "Rozumiem. Podsumowując: nie zawieramy dziś umowy, a ja wyślę panu jeszcze dzisiaj"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -115,17 +120,17 @@
    },
    {
     "id": 13,
-    "level": "na",
+    "level": "0",
     "evidence": [],
     "reason": "keyword rule"
    },
    {
     "id": 14,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
       "turn": 30,
-      "quote": "Dobrze, szanuję pana decyzję. Do końca dnia wyślę panu krótkie zestawienie warunków"
+      "quote": "Rozumiem. Podsumowując: nie zawieramy dziś umowy, a ja wyślę panu jeszcze dzisiaj"
      }
     ],
     "reason": "keyword rule"
@@ -135,18 +140,18 @@
    {
     "type": "no_phone_sales",
     "turn": 24,
-    "quote": "Przez telefon to się nie robi, to poważna sprawa."
+    "quote": "Wolę załatwić to w oddziale."
    },
    {
     "type": "price",
     "turn": 27,
-    "quote": "Hmm, 610 zł? To sporo."
+    "quote": "Dużo to kosztuje, może być taniej?"
    }
   ],
   "crm": {
    "product": "home",
-   "outcome": "lost",
-   "premium_pln": 610,
+   "outcome": "sold",
+   "premium_pln": 390000,
    "policy_start": null,
    "callback_at": null,
    "document_channel": null,

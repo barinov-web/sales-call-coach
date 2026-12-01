@@ -1,0 +1,200 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "nazywam się Joanna Baran, jestem konsultantem w TU Kalinowa. Dzwonię w sprawie ubezpieczenia."
+     }
+    ],
+    "reason": "Gives name, company and says the call is about insurance."
+   },
+   {
+    "id": 2,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Tylko dla porządku: rozmowa jest nagrywana."
+     }
+    ],
+    "reason": "Recording mentioned, but no purpose and no chance to object."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "zostawił pan prośbę o kontakt w formularzu na naszej stronie. Na tej podstawie dzwonię."
+     }
+    ],
+    "reason": "States source and basis: customer's web form request."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "Co pan ma teraz, jeśli chodzi o ubezpieczenie?"
+     },
+     {
+      "turn": 12,
+      "quote": "A jakie ma pan oczekiwania co do kosztów?"
+     }
+    ],
+    "reason": "Asked about object, use, current cover and budget before the offer; customer answered."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "Jakiego ryzyka pan chciałby się koniecznie zabezpieczyć?"
+     },
+     {
+      "turn": 19,
+      "quote": "kradzież z włamaniem jest objęta ochroną. Pamiętajmy o jednym wyłączeniu"
+     }
+    ],
+    "reason": "Asked about risks and checked burglary against covered and excluded items."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "ochrona działa także wtedy, gdy pana nie ma w lokalu"
+     }
+    ],
+    "reason": "Links the customer's absence and burglary concern to the cover."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "To ochrona przed skutkami pożaru, zalania i włamania, w lokalu i w jego wyposażeniu."
+     },
+     {
+      "turn": 19,
+      "quote": "szkody powstające stopniowo, na przykład od wilgoci albo grzyba"
+     }
+    ],
+    "reason": "Describes cover and names an exclusion."
+   },
+   {
+    "id": 8,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 28,
+      "quote": "Zależy od kalkulacji, za chwilę dojdziemy do tego etapu."
+     }
+    ],
+    "reason": "Customer asked twice; no premium, period or payment ever stated."
+   },
+   {
+    "id": 9,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 32,
+      "quote": "Ta cena jest ważna tylko dzisiaj, od jutra obowiązuje już wyższa."
+     }
+    ],
+    "reason": "Fake deadline, and no price was ever given."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 30,
+      "quote": "Wielu klientów tak myśli, dopóki nie zdarzy się szkoda."
+     }
+    ],
+    "reason": "Acknowledges and answers, and checks the answer helped. But the answer is weak, with little substance."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 34,
+      "quote": "Przed zawarciem umowy dostanie pan OWU i dokument informacyjny o produkcie"
+     }
+    ],
+    "reason": "Names IPID and OWU before signing and asks for e-mail or paper."
+   },
+   {
+    "id": 12,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "Jestem pracownikiem TU Kalinowa i działam w jej imieniu."
+     }
+    ],
+    "reason": "Says employee, on whose behalf, and commission included in the premium."
+   },
+   {
+    "id": 13,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 42,
+      "quote": "Dobrze, zakładam polisę, ochrona zaczyna się 15 grudnia."
+     }
+    ],
+    "reason": "Policy set up with no direct question about the decision."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 44,
+      "quote": "resztę wyślę niebawem"
+     }
+    ],
+    "reason": "No summary and the next step is vague, with no date."
+   }
+  ],
+  "objections": [
+   {
+    "type": "dont_need_it",
+    "turn": 29,
+    "quote": "Nie widzę potrzeby, żeby to kupować."
+   }
+  ],
+  "crm": {
+   "product": "home",
+   "outcome": "sold",
+   "premium_pln": null,
+   "policy_start": "2026-12-15",
+   "callback_at": null,
+   "document_channel": "email",
+   "next_step": "Seller will send the remaining documents by e-mail soon; no date given."
+  },
+  "summary": "Home policy set up without a stated price. The seller used a false 'price valid only today' deadline and never asked for the customer's decision. The customer chose e-mail for documents."
+ },
+ "usage": {
+  "input_tokens": 6678,
+  "output_tokens": 1662,
+  "cost_usd": 0.028274,
+  "latency_s": 10.004066333989613,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

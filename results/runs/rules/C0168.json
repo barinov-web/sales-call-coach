@@ -7,18 +7,18 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry. Nazywam się Kamil Wieczorek i dzwonię z TU Kalinowa. Mam"
+      "quote": "Dzień dobry, Kamil Wieczorek z TU Kalinowa, dzwonię w sprawie ubezpieczenia. Czy"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 2,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
       "turn": 2,
-      "quote": "Informuję, że rozmowa jest nagrywana, po to, żebyśmy mieli dokładny zapis tego,"
+      "quote": "Zanim zaczniemy, informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi"
      }
     ],
     "reason": "keyword rule"
@@ -29,7 +29,7 @@
     "evidence": [
      {
       "turn": 4,
-      "quote": "Dostałem pani kontakt z naszego systemu, więc zadzwoniłem."
+      "quote": "Numer pani jest w naszej bazie, stąd ten telefon."
      }
     ],
     "reason": "keyword rule"
@@ -39,8 +39,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Informuję, że rozmowa jest nagrywana, po to, żebyśmy mieli dokładny zapis tego,"
+      "turn": 6,
+      "quote": "Zadam kilka pytań, żeby dopasować ofertę. Co pani chce ubezpieczyć?"
      }
     ],
     "reason": "keyword rule"
@@ -57,20 +57,15 @@
     "evidence": [
      {
       "turn": 14,
-      "quote": "Polecam ubezpieczenie mieszkania, bo to sprawdzone rozwiązanie, które wybiera wielu klientów."
+      "quote": "To nasz najpopularniejszy produkt dla właścicieli mieszkań."
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 7,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 16,
-      "quote": "Ta oferta, czyli ubezpieczenie mieszkania, pokrywa szkody po zdarzeniach losowych, takich jak"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -78,8 +73,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 19,
-      "quote": "Proszę posłuchać, ubezpieczenie mieszkania za 760 zł to bardzo dobra oferta, szkoda"
+      "turn": 18,
+      "quote": "Podam pani konkrety. Za 12 miesięcy ochrony zapłaci pani 910 zł."
      }
     ],
     "reason": "keyword rule"
@@ -89,8 +84,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 23,
-      "quote": "Myślę, że po nowym roku stawki mogą być wyższe, więc rozsądnie byłoby"
+      "turn": 24,
+      "quote": "Słyszałem, że od nowego roku składki mają rosnąć, więc lepiej nie odkładać"
      }
     ],
     "reason": "keyword rule"
@@ -106,8 +101,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 24,
-      "quote": "Przed podpisaniem dostanie pani dokumenty do wglądu."
+      "turn": 2,
+      "quote": "Zanim zaczniemy, informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi"
      }
     ],
     "reason": "keyword rule"
@@ -134,14 +129,14 @@
   "objections": [
    {
     "type": "no_phone_sales",
-    "turn": 18,
-    "quote": "Wolę załatwić to w oddziale."
+    "turn": 21,
+    "quote": "Przez telefon to się nie robi, to poważna sprawa."
    }
   ],
   "crm": {
    "product": "home",
    "outcome": "lost",
-   "premium_pln": 760,
+   "premium_pln": 910,
    "policy_start": null,
    "callback_at": null,
    "document_channel": null,

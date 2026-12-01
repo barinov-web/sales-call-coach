@@ -1823,6 +1823,16 @@
       "s": "C",
       "t": "Okej, to ma sens."
      }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Skoro najbardziej martwi {pana} {risk_1}, to {product} jest tu podstawą, bo właśnie takie szkody wobec innych pokrywa."
+     },
+     {
+      "s": "C",
+      "t": "No tak."
+     }
     ]
    ],
    "1": [
@@ -1939,6 +1949,16 @@
       "s": "C",
       "t": "Okej, to ma sens."
      }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Wspomniał{a} {pan}, że martwi {pana} {risk_1}. Samo OC tego nie pokryje, dlatego proponuję {product}."
+     },
+     {
+      "s": "C",
+      "t": "Rozumiem."
+     }
     ]
    ],
    "1": [
@@ -2054,6 +2074,16 @@
      {
       "s": "C",
       "t": "Okej, to ma sens."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Wspomniał{a} {pan}, że martwi {pana} {risk_1}. Właśnie dlatego proponuję {product}, bo to ryzyko jest w zakresie."
+     },
+     {
+      "s": "C",
+      "t": "To dobrze."
      }
     ]
    ],
@@ -3138,11 +3168,11 @@
      [
       {
        "s": "A",
-       "t": "Rozumiem, ale może od razu coś ustalimy? Co jest do przemyślenia?"
+       "t": "Rozumiem. To prześlę {panu} ofertę mailem."
       },
       {
        "s": "C",
-       "t": "Hm, nie wiem."
+       "t": "Dobrze."
       }
      ],
      [

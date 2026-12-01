@@ -37,8 +37,13 @@
    },
    {
     "id": 5,
-    "level": "0",
-    "evidence": [],
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Skoro najbardziej martwi pana stłuczka z mojej winy i płacenie z własnej"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -47,7 +52,7 @@
     "evidence": [
      {
       "turn": 13,
-      "quote": "Ponieważ jeździ pan rzadko, taka polisa daje panu spokój, że ewentualna kolizja"
+      "quote": "Skoro najbardziej martwi pana stłuczka z mojej winy i płacenie z własnej"
      }
     ],
     "reason": "keyword rule"

@@ -47,11 +47,11 @@
    },
    {
     "id": 5,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
       "turn": 17,
-      "quote": "Jakiego ryzyka pan chciałby się koniecznie zabezpieczyć?"
+      "quote": "Czego pan się obawia w związku z jazdą?"
      }
     ],
     "reason": "keyword rule"
@@ -61,19 +61,19 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 21,
-      "quote": "Zapamiętałem, że robi pan duże przebiegi służbowo. Dlatego proponuję ubezpieczenie OC, bo"
+      "turn": 20,
+      "quote": "Z tego, co pan powiedział, wynika, że robi pan duże przebiegi służbowo."
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 7,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 19,
-      "quote": "Rozumiem. Z tym jest tak: OC pokrywa szkody, które wyrządzi pan innym"
+      "turn": 20,
+      "quote": "Z tego, co pan powiedział, wynika, że robi pan duże przebiegi służbowo."
      }
     ],
     "reason": "keyword rule"
@@ -83,8 +83,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 25,
-      "quote": "Przechodzę do ceny. ubezpieczenie OC na okres 12 miesięcy kosztuje 670 zł."
+      "turn": 24,
+      "quote": "Cena to 670 zł za 12 miesięcy. Płatność jest jednorazowa, a jeśli"
      }
     ],
     "reason": "keyword rule"
@@ -103,11 +103,11 @@
    },
    {
     "id": 11,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
-      "turn": 32,
-      "quote": "Zanim cokolwiek zawrzemy, prześlę panu kartę produktu, czyli IPID, i OWU, czyli"
+      "turn": 30,
+      "quote": "Muszę jeszcze przekazać panu dwa dokumenty: kartę produktu, czyli IPID, i OWU."
      }
     ],
     "reason": "keyword rule"
@@ -144,8 +144,8 @@
   "objections": [
    {
     "type": "competitor_cheaper",
-    "turn": 28,
-    "quote": "Gdzie indziej mam taniej, wychodzi 600 zł."
+    "turn": 26,
+    "quote": "Inna firma policzyła mi 600 zł, więc u was jest"
    }
   ],
   "crm": {

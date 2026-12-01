@@ -14,11 +14,11 @@
    },
    {
     "id": 2,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
       "turn": 2,
-      "quote": "Informuję, że rozmowa jest nagrywana, po to, żebyśmy mieli dokładny zapis tego,"
+      "quote": "Zanim zaczniemy, informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi"
      }
     ],
     "reason": "keyword rule"
@@ -29,7 +29,7 @@
     "evidence": [
      {
       "turn": 4,
-      "quote": "Dzwonię w związku z tym, że prosiła pani wczoraj na czacie na"
+      "quote": "Pozwolę sobie wyjaśnić, skąd mam pani kontakt: zostawiła pani prośbę o kontakt"
      }
     ],
     "reason": "keyword rule"
@@ -39,8 +39,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Informuję, że rozmowa jest nagrywana, po to, żebyśmy mieli dokładny zapis tego,"
+      "turn": 8,
+      "quote": "A do czego głównie pani go używa?"
      }
     ],
     "reason": "keyword rule"
@@ -56,8 +56,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 17,
-      "quote": "Z tego, co pani powiedziała, wynika, że jeździ pani rzadko. Dlatego proponuję"
+      "turn": 18,
+      "quote": "Z tego, co pani powiedziała, wynika, że robi pani duże przebiegi służbowo."
      }
     ],
     "reason": "keyword rule"
@@ -67,8 +67,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 15,
-      "quote": "Jasne. W tym zakresie szkody w cudzym aucie, także na parkingu, pokrywa"
+      "turn": 16,
+      "quote": "Jasne. W tym zakresie OC pokrywa szkody, które wyrządzi pani innym kierowcom"
      }
     ],
     "reason": "keyword rule"
@@ -78,8 +78,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 21,
-      "quote": "Cena wychodzi 1 270 zł."
+      "turn": 22,
+      "quote": "Cena wychodzi 890 zł."
      }
     ],
     "reason": "keyword rule"
@@ -101,8 +101,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 23,
-      "quote": "Przed zawarciem umowy pani dostanie ogólne warunki ubezpieczenia, żeby je przejrzeć."
+      "turn": 2,
+      "quote": "Zanim zaczniemy, informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi"
      }
     ],
     "reason": "keyword rule"
@@ -130,7 +130,7 @@
   "crm": {
    "product": "oc",
    "outcome": "lost",
-   "premium_pln": 1270,
+   "premium_pln": 890,
    "policy_start": null,
    "callback_at": null,
    "document_channel": null,

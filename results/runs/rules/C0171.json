@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, nazywam się Joanna Baran, jestem konsultantem w TU Kalinowa. Dzwonię"
+      "quote": "Dzień dobry, dzwoni Joanna Baran z TU Kalinowa. Chodzi o ofertę ubezpieczenia:"
      }
     ],
     "reason": "keyword rule"
@@ -31,19 +31,19 @@
    },
    {
     "id": 4,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 13,
-      "quote": "Co obejmuje OC? Szkody wyrządzone innym, zarówno w mieniu, jak i na"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "0",
-    "evidence": [],
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 11,
+      "quote": "Skoro najbardziej martwi panią stłuczka z mojej winy i płacenie z własnej"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -52,7 +52,7 @@
     "evidence": [
      {
       "turn": 11,
-      "quote": "Z tego, co pani powiedziała, wynika, że robi pani duże przebiegi służbowo."
+      "quote": "Skoro najbardziej martwi panią stłuczka z mojej winy i płacenie z własnej"
      }
     ],
     "reason": "keyword rule"
@@ -63,7 +63,7 @@
     "evidence": [
      {
       "turn": 9,
-      "quote": "Rozumiem. W tym zakresie szkody w cudzym aucie, także na parkingu, pokrywa"
+      "quote": "Rozumiem. W tym zakresie OC pokrywa szkody, które wyrządzi pani innym kierowcom"
      }
     ],
     "reason": "keyword rule"
@@ -73,8 +73,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 19,
-      "quote": "To ubezpieczenie kosztuje 1 240 zł."
+      "turn": 20,
+      "quote": "Składka za ubezpieczenie OC wynosi 1 410 zł."
      }
     ],
     "reason": "keyword rule"
@@ -85,7 +85,7 @@
     "evidence": [
      {
       "turn": 15,
-      "quote": "Ceny pewnie niedługo pójdą w górę, więc lepiej nie zwlekać z decyzją."
+      "quote": "Ta stawka może się niedługo zmienić, tak to zwykle bywa, więc nie"
      }
     ],
     "reason": "keyword rule"
@@ -101,7 +101,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 24,
+      "turn": 25,
       "quote": "Dostanie pani ode mnie dokument z informacjami o produkcie przed zawarciem umowy."
      }
     ],
@@ -124,8 +124,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 26,
-      "quote": "Podsumuję: nie decyduje się pani dzisiaj na ubezpieczenie OC, zostaje pani przy"
+      "turn": 27,
+      "quote": "Rozumiem. Podsumowując: nie zawieramy dziś umowy, a ja wyślę pani jeszcze dzisiaj"
      }
     ],
     "reason": "keyword rule"
@@ -134,19 +134,19 @@
   "objections": [
    {
     "type": "dont_need_it",
-    "turn": 16,
-    "quote": "Ubezpieczenia to pieniądze wyrzucone w błoto."
+    "turn": 17,
+    "quote": "Dawałam sobie radę bez tego do tej pory."
    },
    {
     "type": "competitor_cheaper",
-    "turn": 21,
-    "quote": "Inna firma policzyła mi 1 060 zł, więc u was"
+    "turn": 22,
+    "quote": "W poprzednim towarzystwie płaciłam mniej, 1 150 zł."
    }
   ],
   "crm": {
    "product": "oc",
    "outcome": "lost",
-   "premium_pln": 1240,
+   "premium_pln": 1410,
    "policy_start": null,
    "callback_at": null,
    "document_channel": null,

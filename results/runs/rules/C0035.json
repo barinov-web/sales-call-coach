@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Chciałam uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
+      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
      }
     ],
     "reason": "keyword rule"
@@ -29,7 +29,7 @@
     "evidence": [
      {
       "turn": 4,
-      "quote": "Pan figuruje w naszym systemie, więc dzwonię z ofertą."
+      "quote": "Numer pana jest w naszej bazie, stąd ten telefon."
      }
     ],
     "reason": "keyword rule"
@@ -50,8 +50,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 12,
-      "quote": "Jakiego ryzyka pan chciałby się koniecznie zabezpieczyć?"
+      "turn": 16,
+      "quote": "Skoro martwi pana zalanie przez sąsiada z góry, to ubezpieczenie mieszkania jest"
      }
     ],
     "reason": "keyword rule"
@@ -62,7 +62,7 @@
     "evidence": [
      {
       "turn": 16,
-      "quote": "Skoro mieszkanie jest na parterze w starej kamienicy, to ubezpieczenie mieszkania będzie"
+      "quote": "Skoro martwi pana zalanie przez sąsiada z góry, to ubezpieczenie mieszkania jest"
      }
     ],
     "reason": "keyword rule"
@@ -72,8 +72,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 18,
-      "quote": "Pokrywamy szkody takie jak zalanie, pożar czy wandalizm, do sumy 310 000"
+      "turn": 16,
+      "quote": "Skoro martwi pana zalanie przez sąsiada z góry, to ubezpieczenie mieszkania jest"
      }
     ],
     "reason": "keyword rule"
@@ -84,7 +84,7 @@
     "evidence": [
      {
       "turn": 18,
-      "quote": "Pokrywamy szkody takie jak zalanie, pożar czy wandalizm, do sumy 310 000"
+      "quote": "Ta oferta, czyli ubezpieczenie mieszkania, chroni mienie i lokal przed typowymi zdarzeniami"
      }
     ],
     "reason": "keyword rule"
@@ -107,7 +107,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Chciałam uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
+      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
      }
     ],
     "reason": "keyword rule"
@@ -118,15 +118,20 @@
     "evidence": [
      {
       "turn": 23,
-      "quote": "Chętnie wyjaśnię. Występuję jako agent i działam w imieniu TU Kalinowa. Dostaję"
+      "quote": "To uczciwe pytanie. Działam w imieniu TU Kalinowa jako jej agent. Moje"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 13,
-    "level": "na",
-    "evidence": [],
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 31,
+      "quote": "Czy zdecydował się pan na zawarcie tej umowy?"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -135,7 +140,7 @@
     "evidence": [
      {
       "turn": 33,
-      "quote": "Podsumuję: ubezpieczenie mieszkania, składka 280 zł, ochrona od 12 grudnia. Link do"
+      "quote": "Krótko podsumuję: zawarliśmy umowę na mieszkanie, początek ochrony 29 listopada. Link do"
      }
     ],
     "reason": "keyword rule"
@@ -144,11 +149,11 @@
   "objections": [],
   "crm": {
    "product": "home",
-   "outcome": "lost",
-   "premium_pln": 310000,
-   "policy_start": "2026-12-12",
+   "outcome": "sold",
+   "premium_pln": 490000,
+   "policy_start": "2026-11-29",
    "callback_at": null,
-   "document_channel": "email",
+   "document_channel": "post",
    "next_step": ""
   },
   "summary": "Keyword baseline (no language model)."

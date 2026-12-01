@@ -69,13 +69,8 @@
    },
    {
     "id": 7,
-    "level": "2",
-    "evidence": [
-     {
-      "turn": 16,
-      "quote": "Biorąc pod uwagę, że chce pan chronić też wyposażenie, nie tylko mury"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {

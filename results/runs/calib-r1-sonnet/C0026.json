@@ -1,0 +1,166 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "nazywam się Łukasz Szulc, jestem konsultantem w TU Kalinowa. Dzwonię w sprawie ubezpieczenia."
+     }
+    ],
+    "reason": "Gave name, company and said the call is about insurance."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "rozmowa jest nagrywana, po to, żebyśmy mieli dokładny zapis tego, co pani usłyszy w ofercie"
+     }
+    ],
+    "reason": "Recording, purpose and a chance to agree or object, near the start."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "prosiła pani wczoraj na czacie na naszej stronie o telefon z ofertą"
+     }
+    ],
+    "reason": "States source and basis: customer's chat request for a call."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "W jaki sposób pani z niego korzysta, jak często i na jakich trasach?"
+     }
+    ],
+    "reason": "Asked about the car, usage, current OC and worries before the offer; customer answered."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Jakie sytuacje na drodze budzą w pani największy niepokój?"
+     },
+     {
+      "turn": 15,
+      "quote": "szkody w cudzym aucie, także na parkingu, pokrywa pani OC. Uwaga na wyłączenie"
+     }
+    ],
+    "reason": "Asked about risks and checked the named risk against cover and an exclusion."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "jeździ pani rzadko. Dlatego proponuję ubezpieczenie OC, bo pokrywa cudze szkody"
+     }
+    ],
+    "reason": "Links the customer's rare use and concern to the OC features."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "Czego nie obejmuje? Własnego auta."
+     }
+    ],
+    "reason": "Described cover and named exclusions (own car, drunk driving)."
+   },
+   {
+    "id": 8,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "Cena wychodzi 1 270 zł."
+     }
+    ],
+    "reason": "Premium only; no policy period or payment method."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency or misleading claims found."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "The customer raised no objection."
+   },
+   {
+    "id": 11,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "Przed zawarciem umowy pani dostanie ogólne warunki ubezpieczenia, żeby je przejrzeć."
+     }
+    ],
+    "reason": "Only the OWU was mentioned, with no IPID and no question about the medium."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "The customer did not ask about the seller's status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy was sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 25,
+      "quote": "No dobrze, w takim razie koniec. Do widzenia."
+     }
+    ],
+    "reason": "The call ended with no summary and no next step."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "oc",
+   "outcome": "follow_up",
+   "premium_pln": 1270,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "No clear next step agreed; customer will receive OWU before signing, and the current policy ends in two weeks."
+  },
+  "summary": "Good needs analysis, risk check and exclusions for OC. The seller gave only the price, with no period or payment method. He mentioned OWU only, not IPID, and gave no next step."
+ },
+ "usage": {
+  "input_tokens": 5884,
+  "output_tokens": 1374,
+  "cost_usd": 0.022218,
+  "latency_s": 8.685228125017602,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

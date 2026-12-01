@@ -24,20 +24,15 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Mamy pana dane w naszym systemie, dlatego dzwonię."
+      "quote": "Dostałem pana kontakt z naszego systemu, więc zadzwoniłem."
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 4,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 20,
-      "quote": "To uczciwa uwaga. Sprawdźmy razem, jakie ryzyko pana faktycznie dotyczy, i jeśli"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -45,27 +40,32 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 8,
-      "quote": "Pracuję w TU Kalinowa, ale to szczegóły. Nie musi pan się tym"
+      "turn": 9,
+      "quote": "Czego pan się obawia?"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 6,
-    "level": "2",
+    "level": "0",
     "evidence": [
      {
-      "turn": 13,
-      "quote": "Biorąc pod uwagę, że mieszkanie jest świeżo po remoncie, polecam ubezpieczenie mieszkania."
+      "turn": 12,
+      "quote": "Wspomniał pan, że martwi pana zalanie przez sąsiada z góry. Właśnie dlatego"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 7,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Ochrona dotyczy lokalu i wyposażenia, na przykład gdy sąsiad zaleje mieszkanie albo"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -79,8 +79,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 22,
-      "quote": "Takie stawki nie zawsze się utrzymują, radzę zdecydować się szybko."
+      "turn": 16,
+      "quote": "Wie pan, im później, tym zwykle drożej, dlatego nie ma co zbyt"
      }
     ],
     "reason": "keyword rule"
@@ -102,8 +102,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 8,
-      "quote": "Pracuję w TU Kalinowa, ale to szczegóły. Nie musi pan się tym"
+      "turn": 25,
+      "quote": "Firma mi płaci, jak każdemu pracownikowi, ale nie wiem dokładnie, jak to"
      }
     ],
     "reason": "keyword rule"
@@ -119,8 +119,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 23,
-      "quote": "W takim razie jeszcze zadzwonię, jak coś będzie. Miłego dnia."
+      "turn": 27,
+      "quote": "Dobrze, to się odezwę. Dziękuję."
      }
     ],
     "reason": "keyword rule"
@@ -129,13 +129,13 @@
   "objections": [
    {
     "type": "dont_need_it",
-    "turn": 19,
-    "quote": "Dawałem sobie radę bez tego do tej pory."
+    "turn": 20,
+    "quote": "Nigdy nic mi się nie stało, po co mi to?"
    }
   ],
   "crm": {
    "product": "home",
-   "outcome": "follow_up",
+   "outcome": "lost",
    "premium_pln": null,
    "policy_start": null,
    "callback_at": null,

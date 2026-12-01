@@ -24,6 +24,7 @@ class Item:
     applies: str
     levels: dict
     inverse: bool = False
+    note: str = ""
 
     @property
     def can_be_na(self) -> bool:
@@ -55,6 +56,8 @@ class Scorecard:
                 lines.append(f"   Applies: {it.applies}.")
             for lvl in ("2", "1", "0"):
                 lines.append(f"   {lvl} = {it.levels[lvl]}")
+            if it.note:
+                lines.append(f"   Note: {it.note}")
         return "\n".join(lines)
 
 
@@ -73,6 +76,7 @@ def load_scorecard(path: str | None = None) -> Scorecard:
             applies=i["applies"],
             levels=i["levels"],
             inverse=i.get("inverse", False),
+            note=i.get("note", ""),
         )
         for i in raw["items"]
     )

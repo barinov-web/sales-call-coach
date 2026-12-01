@@ -1,0 +1,195 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "TU Kalinowa, dzień dobry, słucham."
+     }
+    ],
+    "reason": "Gives company name only, no seller name; purpose is stated by the customer on an inbound call."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 3,
+      "quote": "rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty. Czy ma pani coś przeciwko?"
+     }
+    ],
+    "reason": "Recording notice early, with purposes and a chance to object."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call."
+   },
+   {
+    "id": 4,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 5,
+      "quote": "Jakie sytuacje na drodze budzą w pani największy niepokój?"
+     }
+    ],
+    "reason": "Only one narrow question about risks; nothing on the vehicle, its use, current cover or budget."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 7,
+      "quote": "OC pokrywa szkody, które wyrządzi pani innym kierowcom i pieszym."
+     },
+     {
+      "turn": 11,
+      "quote": "Nie obejmuje szkód we własnym samochodzie, to ważne ograniczenie."
+     }
+    ],
+    "reason": "Asked about risks, then checked the at-fault collision concern against coverage and exclusions."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "To nasz podstawowy produkt, klienci są z niego zadowoleni."
+     }
+    ],
+    "reason": "Generic reason for the product, not tied to the named need."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 11,
+      "quote": "Nie obejmuje szkód we własnym samochodzie, to ważne ograniczenie."
+     }
+    ],
+    "reason": "Describes coverage and names limits and an exclusion."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Koszt to 1 340 zł na 12 miesięcy."
+     }
+    ],
+    "reason": "States premium, period and payment options."
+   },
+   {
+    "id": 9,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "Jeśli nie wykupi pani tego do końca dnia, to według przepisów grozi pani kara, a cena będzie wyższa."
+     }
+    ],
+    "reason": "False legal penalty claim and fake deadline pressure."
+   },
+   {
+    "id": 10,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Słusznie, ostrożność nie zaszkodzi."
+     },
+     {
+      "turn": 16,
+      "quote": "Czy to odpowiada na pani wątpliwość?"
+     }
+    ],
+    "reason": "Acknowledged the distrust objection, answered it, and checked that the answer helped."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "Przed zawarciem umowy dostanie pani OWU i dokument informacyjny o produkcie"
+     }
+    ],
+    "reason": "Both documents named before signing, and the seller asked for the medium."
+   },
+   {
+    "id": 12,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "Proszę się tym nie przejmować, wróćmy do oferty."
+     }
+    ],
+    "reason": "The customer asked about seller status; the seller avoided the question twice."
+   },
+   {
+    "id": 13,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 33,
+      "quote": "Czy podejmuje pani decyzję o zakupie tego ubezpieczenia?"
+     },
+     {
+      "turn": 34,
+      "quote": "Tak, biorę."
+     }
+    ],
+    "reason": "Direct decision question and a clear yes."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 35,
+      "quote": "Link do płatności wyślę dziś SMS-em."
+     }
+    ],
+    "reason": "Summary of product, premium and start date, with a concrete next step today."
+   }
+  ],
+  "objections": [
+   {
+    "type": "no_phone_sales",
+    "turn": 15,
+    "quote": "Nie ufam takim rozmowom przez telefon."
+   }
+  ],
+  "crm": {
+   "product": "oc",
+   "outcome": "sold",
+   "premium_pln": 1340,
+   "policy_start": "2026-12-13",
+   "callback_at": null,
+   "document_channel": "post",
+   "next_step": "Seller sends the payment link by SMS today; documents go by post."
+  },
+  "summary": "Inbound OC call, sold at 1,340 PLN in instalments. Good recording notice and documents. Seller invented a legal penalty and deadline, and dodged the status question."
+ },
+ "usage": {
+  "input_tokens": 6332,
+  "output_tokens": 2507,
+  "cost_usd": 0.03534,
+  "latency_s": 16.059813708008733,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

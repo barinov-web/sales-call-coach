@@ -107,6 +107,68 @@ def cmd_eval(a):
     return 0
 
 
+def cmd_voice(a):
+    import os
+    from .asr import AUDIO_DIR, select_audio_calls, voice_call
+    from .synth import read_jsonl
+    key = os.environ.get("ELEVENLABS_API_KEY")
+    if a.backend == "elevenlabs" and not key:
+        print("ELEVENLABS_API_KEY is not set (see .env.example)")
+        return 1
+    calls = {c["call_id"]: c for c in _load_calls()}
+    truths = {t["call_id"]: t for t in read_jsonl(TRUTH)}
+    ids = a.only.split(",") if a.only else select_audio_calls(list(calls.values()), truths, a.k)
+    total = 0
+    for cid in ids:
+        meta = voice_call(calls[cid], key, backend=a.backend)
+        total += meta["chars"]
+        print(f"{cid}: {meta['duration_s']}s audio, {meta['chars']} characters", flush=True)
+    (AUDIO_DIR / "selection.json").write_text(json.dumps(sorted(ids)), encoding="utf-8")
+    print(f"voiced {len(ids)} calls, {total} characters")
+    return 0
+
+
+def cmd_asr(a):
+    import platform
+    import shutil
+    from .asr import AUDIO_DIR, speaker_text, transcribe_channels, wer
+    ids = json.loads((AUDIO_DIR / "selection.json").read_text(encoding="utf-8"))
+    tmp = AUDIO_DIR / "_tmp"
+    rows = []
+    for cid in ids:
+        meta = json.loads((AUDIO_DIR / f"{cid}.timeline.json").read_text(encoding="utf-8"))
+        ref = meta["timeline"]
+        for variant, path in (("studio", AUDIO_DIR / f"{cid}.wav"), ("phone", AUDIO_DIR / f"{cid}.phone.wav")):
+            segs, secs = transcribe_channels(path, a.model, tmp)
+            row = {"call_id": cid, "variant": variant, "audio_s": meta["duration_s"], "asr_s": round(secs, 1),
+                   "rtf": round(secs / meta["duration_s"], 3)}
+            errs = n = 0
+            for spk in ("agent", "customer"):
+                e, k = wer(speaker_text(ref, spk), speaker_text(segs, spk))
+                errs += e
+                n += k
+            row["errors"], row["words"], row["wer"] = errs, n, round(100 * errs / n, 1)
+            rows.append(row)
+            (AUDIO_DIR / f"{cid}.{variant}.asr.json").write_text(
+                json.dumps(segs, ensure_ascii=False, indent=1), encoding="utf-8")
+            print(row, flush=True)
+    shutil.rmtree(tmp, ignore_errors=True)
+    summary = {}
+    for variant in ("studio", "phone"):
+        vr = [r for r in rows if r["variant"] == variant]
+        summary[variant] = {
+            "wer": round(100 * sum(r["errors"] for r in vr) / sum(r["words"] for r in vr), 1),
+            "rtf": round(sum(r["asr_s"] for r in vr) / sum(r["audio_s"] for r in vr), 3),
+            "audio_minutes": round(sum(r["audio_s"] for r in vr) / 60, 1),
+        }
+    out = {"model": a.model, "machine": f"{platform.machine()} {platform.mac_ver()[0] or platform.system()}",
+           "calls": ids, "rows": rows, "summary": summary}
+    (RESULTS_DIR / "evals").mkdir(parents=True, exist_ok=True)
+    (RESULTS_DIR / "evals" / "asr.json").write_text(json.dumps(out, indent=1), encoding="utf-8")
+    print(json.dumps(summary))
+    return 0
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(prog="scc", description="sales-call-coach command line")
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -128,6 +190,14 @@ def main(argv=None):
     e.add_argument("--run", required=True)
     e.add_argument("--min-kappa", type=float, default=None)
     e.set_defaults(fn=cmd_eval)
+    v = sub.add_parser("voice", help="voice selected calls with ElevenLabs TTS (needs ELEVENLABS_API_KEY)")
+    v.add_argument("--k", type=int, default=10)
+    v.add_argument("--only", default="")
+    v.add_argument("--backend", default="say", choices=["say", "elevenlabs"])
+    v.set_defaults(fn=cmd_voice)
+    r = sub.add_parser("asr", help="transcribe voiced calls with Whisper and measure WER")
+    r.add_argument("--model", default="mlx-community/whisper-large-v3-turbo")
+    r.set_defaults(fn=cmd_asr)
     a = ap.parse_args(argv)
     return a.fn(a) or 0
 

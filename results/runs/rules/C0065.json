@@ -42,11 +42,11 @@
    },
    {
     "id": 5,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
       "turn": 10,
-      "quote": "Czego pani najbardziej się obawia, jeśli chodzi o auto?"
+      "quote": "Czego pani się obawia?"
      }
     ],
     "reason": "keyword rule"
@@ -56,7 +56,7 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 14,
+      "turn": 13,
       "quote": "Zapamiętałam, że jeździ pani często w trasy, także za granicę. Dlatego proponuję"
      }
     ],
@@ -67,8 +67,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 12,
-      "quote": "Dobrze. Co do tego: stłuczki z pani winy pokrywa AC. Natomiast ochrona"
+      "turn": 15,
+      "quote": "Ta oferta, czyli pakiet OC z AC, obejmuje szkody wyrządzone innym oraz"
      }
     ],
     "reason": "keyword rule"
@@ -78,7 +78,7 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 18,
+      "turn": 17,
       "quote": "Składka wynosi 2 000 zł, polisa obowiązuje 12 miesięcy. Zapłata jest możliwa"
      }
     ],
@@ -124,7 +124,7 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 23,
+      "turn": 22,
       "quote": "Podsumuję: omówiliśmy pakiet OC z AC, składka 2 000 zł na 12"
      }
     ],

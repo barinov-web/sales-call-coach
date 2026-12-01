@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, Paweł Wróbel z TU Kalinowa. Dzwonię z krótkim badaniem opinii,"
+      "quote": "Dzień dobry, tu Paweł Wróbel. Mam dla pana propozycję ubezpieczenia. Można chwilę?"
      }
     ],
     "reason": "keyword rule"
@@ -17,8 +17,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 23,
-      "quote": "Aha, jeszcze informacja, że nagrywamy tę rozmowę."
+      "turn": 2,
+      "quote": "Proszę pamiętać, że rozmowa jest nagrywana. Przejdźmy do tematu."
      }
     ],
     "reason": "keyword rule"
@@ -28,32 +28,22 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Jeśli pan się zastanawia, skąd ten telefon: wypełnił pan kalkulator na naszej"
+      "turn": 4,
+      "quote": "Pozwolę sobie wyjaśnić, skąd mam pana kontakt: prosił pan wczoraj na czacie"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 4,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 6,
-      "quote": "Jakie ryzyka są dla pana najważniejsze, jeśli chodzi o auto?"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 6,
-      "quote": "Jakie ryzyka są dla pana najważniejsze, jeśli chodzi o auto?"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -61,8 +51,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 9,
-      "quote": "Polecam pakiet OC z AC, bo to sprawdzone rozwiązanie, które wybiera wielu"
+      "turn": 11,
+      "quote": "To nasza najlepsza propozycja dla kierowców."
      }
     ],
     "reason": "keyword rule"
@@ -72,8 +62,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 11,
-      "quote": "Ta oferta, czyli pakiet OC z AC, obejmuje szkody wyrządzone innym oraz"
+      "turn": 13,
+      "quote": "AC pokrywa naprawę samochodu po kolizji, a także szkody po zdarzeniach losowych"
      }
     ],
     "reason": "keyword rule"
@@ -84,7 +74,7 @@
     "evidence": [
      {
       "turn": 15,
-      "quote": "Okres ubezpieczenia to 12 miesięcy, a składka to 3 110 zł. Płaci"
+      "quote": "Przechodzę do ceny. pakiet OC z AC na okres 12 miesięcy kosztuje"
      }
     ],
     "reason": "keyword rule"
@@ -94,8 +84,8 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 13,
-      "quote": "Nigdzie indziej nie dostanie pan takiej ochrony, inne firmy nie chcą takich"
+      "turn": 24,
+      "quote": "Jeśli nie wykupi pan tego do końca dnia, to według przepisów grozi"
      }
     ],
     "reason": "keyword rule"
@@ -120,13 +110,8 @@
    },
    {
     "id": 13,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 4,
-      "quote": "Czyli chodzi o pakiet OC z AC, tak?"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -134,8 +119,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 25,
-      "quote": "Krótko: pakiet OC z AC za 3 110 zł, decyzja po pana"
+      "turn": 26,
+      "quote": "Podsumuję: omówiliśmy pakiet OC z AC, składka 2 440 zł na 12"
      }
     ],
     "reason": "keyword rule"
@@ -144,21 +129,21 @@
   "objections": [
    {
     "type": "competitor_cheaper",
-    "turn": 17,
-    "quote": "Inna firma policzyła mi 2 520 zł, więc u was"
+    "turn": 18,
+    "quote": "Inna firma policzyła mi 2 010 zł, więc u was"
    },
    {
     "type": "dont_need_it",
-    "turn": 20,
-    "quote": "Nie potrzebuję tego."
+    "turn": 21,
+    "quote": "To dla mnie zbędny wydatek."
    }
   ],
   "crm": {
    "product": "oc_ac",
    "outcome": "sold",
-   "premium_pln": 3110,
+   "premium_pln": 2440,
    "policy_start": null,
-   "callback_at": "2026-11-29T12:00",
+   "callback_at": "2026-11-25T17:00",
    "document_channel": null,
    "next_step": ""
   },

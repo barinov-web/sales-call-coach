@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 3,
-      "quote": "Uprzedzam, że nagrywamy rozmowę, a teraz do rzeczy."
+      "quote": "Na wstępie informuję, że ta rozmowa jest nagrywana."
      }
     ],
     "reason": "keyword rule"
@@ -29,7 +29,7 @@
     "evidence": [
      {
       "turn": 5,
-      "quote": "Dzwonię, ponieważ zostawiła pani prośbę o kontakt w formularzu na naszej stronie."
+      "quote": "Pozwolę sobie wyjaśnić, skąd mam pani kontakt: prosiła pani wczoraj na czacie"
      }
     ],
     "reason": "keyword rule"
@@ -48,11 +48,11 @@
    },
    {
     "id": 6,
-    "level": "2",
+    "level": "0",
     "evidence": [
      {
-      "turn": 5,
-      "quote": "Dzwonię, ponieważ zostawiła pani prośbę o kontakt w formularzu na naszej stronie."
+      "turn": 2,
+      "quote": "Chciałam pani zaproponować nową ofertę."
      }
     ],
     "reason": "keyword rule"
@@ -68,8 +68,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 14,
-      "quote": "Składka za ubezpieczenie OC wynosi 1 280 zł."
+      "turn": 13,
+      "quote": "To ubezpieczenie kosztuje 680 zł."
      }
     ],
     "reason": "keyword rule"
@@ -79,8 +79,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 19,
-      "quote": "Takie stawki nie zawsze się utrzymują, radzę zdecydować się szybko."
+      "turn": 11,
+      "quote": "Ta stawka może się niedługo zmienić, tak to zwykle bywa, więc nie"
      }
     ],
     "reason": "keyword rule"
@@ -96,7 +96,7 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 20,
+      "turn": 21,
       "quote": "Dokumenty trafią do pani jeszcze przed decyzją: karta produktu i ogólne warunki"
      }
     ],
@@ -104,11 +104,11 @@
    },
    {
     "id": 12,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 8,
-      "quote": "To uczciwe pytanie. Działam w imieniu TU Kalinowa jako jej agent. Moje"
+      "turn": 19,
+      "quote": "Odpowiem wprost. Pracuję w TU Kalinowa, to ona mi płaci. Część mojego"
      }
     ],
     "reason": "keyword rule"
@@ -124,8 +124,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 30,
-      "quote": "Czyli mamy: ubezpieczenie OC, składka 1 280 zł, start 14 grudnia. Link"
+      "turn": 31,
+      "quote": "Czyli mamy: ubezpieczenie OC, składka 680 zł, start 3 grudnia. Link do"
      }
     ],
     "reason": "keyword rule"
@@ -134,17 +134,17 @@
   "objections": [
    {
     "type": "price",
-    "turn": 16,
+    "turn": 15,
     "quote": "Nie mam teraz tyle pieniędzy na takie ubezpieczenie."
    }
   ],
   "crm": {
    "product": "oc",
    "outcome": "lost",
-   "premium_pln": 1280,
-   "policy_start": "2026-12-14",
+   "premium_pln": 680,
+   "policy_start": "2026-12-03",
    "callback_at": null,
-   "document_channel": "post",
+   "document_channel": "email",
    "next_step": ""
   },
   "summary": "Keyword baseline (no language model)."

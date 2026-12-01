@@ -1,0 +1,171 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "mam ofertę ubezpieczenia dla pana"
+     }
+    ],
+    "reason": "Seller gave neither own name nor company name; only said it is an insurance offer."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 3,
+      "quote": "rozmowa jest nagrywana w celu poprawy jakości obsługi i udokumentowania oferty. Czy wyraża pan na to zgodę?"
+     }
+    ],
+    "reason": "Recording notice early, with purpose and a chance to object."
+   },
+   {
+    "id": 3,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 5,
+      "quote": "Dostałem pana kontakt z naszego systemu, więc zadzwoniłem."
+     }
+    ],
+    "reason": "Vague source ('our system') with no basis or consent given."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 7,
+      "quote": "Proszę opowiedzieć o lokalu."
+     },
+     {
+      "turn": 11,
+      "quote": "Co pan ma teraz, jeśli chodzi o ubezpieczenie?"
+     }
+    ],
+    "reason": "Several open questions on property, use, current cover and risks before offer; customer answered."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Jakiego zdarzenia pan się boi najbardziej?"
+     }
+    ],
+    "reason": "Asked about risks but never checked them against exclusions."
+   },
+   {
+    "id": 6,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Proponuję ubezpieczenie mieszkania."
+     }
+    ],
+    "reason": "No reason given linking the customer's flooding concern to the product; unsure, so lower level."
+   },
+   {
+    "id": 7,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "obejmuje pożar, zalanie, kradzież z włamaniem i inne zdarzenia losowe"
+     }
+    ],
+    "reason": "Describes cover but names no exclusions, limits or sum insured."
+   },
+   {
+    "id": 8,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "To ubezpieczenie kosztuje 830 zł."
+     }
+    ],
+    "reason": "Premium only; no policy period or payment method."
+   },
+   {
+    "id": 9,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "każda szkoda od wilgoci i grzyba też jest pokryta, więc nie ma żadnych dodatkowych kosztów"
+     }
+    ],
+    "reason": "Blanket claim that all damp and mould damage is covered, with no basis in the terms; misleading."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer raised no objection; wanting to compare offers is not an objection."
+   },
+   {
+    "id": 11,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "Przed zawarciem umowy pan dostanie ogólne warunki ubezpieczenia, żeby je przejrzeć."
+     }
+    ],
+    "reason": "Only OWU mentioned; no IPID and no question about e-mail or paper."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 25,
+      "quote": "Okej, to ja się jeszcze odezwę."
+     }
+    ],
+    "reason": "Vague next step with no date or time and no summary."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "home",
+   "outcome": "follow_up",
+   "premium_pln": 830,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Seller will contact the customer again at an unspecified time; customer is comparing offers as current policy ends in a month."
+  },
+  "summary": "Outbound home insurance call. Seller skipped name and company, gave a vague contact source and falsely said all damp and mould damage is covered. Price stated, no firm next step."
+ },
+ "usage": {
+  "input_tokens": 5623,
+  "output_tokens": 2051,
+  "cost_usd": 0.027944000000000004,
+  "latency_s": 13.439496584003791,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

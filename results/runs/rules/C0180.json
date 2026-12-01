@@ -7,18 +7,18 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Słucham, w czym mogę pomóc?"
+      "quote": "Tak, słucham?"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 2,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
       "turn": 2,
-      "quote": "Zanim zaczniemy, informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi"
+      "quote": "Informuję, że rozmowa jest nagrywana, po to, żebyśmy mieli dokładny zapis tego,"
      }
     ],
     "reason": "keyword rule"
@@ -31,8 +31,13 @@
    },
    {
     "id": 4,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Informuję, że rozmowa jest nagrywana, po to, żebyśmy mieli dokładny zapis tego,"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -40,16 +45,21 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 6,
-      "quote": "Są jakieś konkretne ryzyka, które pana niepokoją?"
+      "turn": 17,
+      "quote": "Rozumiem pana. Różne firmy liczą inne ryzyko i inne warunki, więc same"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 6,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "Polecam ubezpieczenie OC, bo to sprawdzone i popularne rozwiązanie."
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -58,7 +68,7 @@
     "evidence": [
      {
       "turn": 8,
-      "quote": "Dziękuję. W tym zakresie szkody w cudzym aucie, także na parkingu, pokrywa"
+      "quote": "Jasne. W tym zakresie OC pokrywa szkody, które wyrządzi pan innym kierowcom"
      }
     ],
     "reason": "keyword rule"
@@ -69,7 +79,7 @@
     "evidence": [
      {
       "turn": 14,
-      "quote": "Składka za ubezpieczenie OC na 12 miesięcy wynosi 1 240 zł. Może"
+      "quote": "Koszt to 1 300 zł na 12 miesięcy. Ma pan do wyboru"
      }
     ],
     "reason": "keyword rule"
@@ -88,13 +98,8 @@
    },
    {
     "id": 11,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 2,
-      "quote": "Zanim zaczniemy, informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -120,13 +125,13 @@
    {
     "type": "competitor_cheaper",
     "turn": 16,
-    "quote": "W porównywarce wyszło mi 960 zł, to taniej."
+    "quote": "W poprzednim towarzystwie płaciłem mniej, 1 020 zł."
    }
   ],
   "crm": {
    "product": "oc",
    "outcome": "lost",
-   "premium_pln": 1240,
+   "premium_pln": 1300,
    "policy_start": null,
    "callback_at": null,
    "document_channel": null,

@@ -26,17 +26,22 @@
    },
    {
     "id": 4,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "Jakie ryzyka są dla pani najważniejsze w mieszkaniu?"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
       "turn": 8,
-      "quote": "Przed czym chciałaby pani szczególnie zabezpieczyć mieszkanie?"
+      "quote": "Jakie ryzyka są dla pani najważniejsze w mieszkaniu?"
      }
     ],
     "reason": "keyword rule"
@@ -46,19 +51,19 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 12,
-      "quote": "Zapamiętałam, że chce pani chronić też wyposażenie, nie tylko mury pod kredyt."
+      "turn": 11,
+      "quote": "Skoro martwi panią pożar od starej instalacji, to ubezpieczenie mieszkania jest dobrym"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 7,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 12,
-      "quote": "Zapamiętałam, że chce pani chronić też wyposażenie, nie tylko mury pod kredyt."
+      "turn": 11,
+      "quote": "Skoro martwi panią pożar od starej instalacji, to ubezpieczenie mieszkania jest dobrym"
      }
     ],
     "reason": "keyword rule"
@@ -68,7 +73,7 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 17,
+      "turn": 16,
       "quote": "Proszę posłuchać, ubezpieczenie mieszkania za 650 zł, to naprawdę dobra cena. Warto"
      }
     ],
@@ -79,7 +84,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 22,
+      "turn": 21,
       "quote": "Słyszałam, że od nowego roku składki mają rosnąć, więc lepiej nie odkładać"
      }
     ],
@@ -96,7 +101,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 30,
+      "turn": 29,
       "quote": "Po zawarciu umowy wyślę pani wszystkie dokumenty."
      }
     ],
@@ -129,7 +134,7 @@
   "objections": [
    {
     "type": "think_about_it",
-    "turn": 16,
+    "turn": 15,
     "quote": "Muszę to omówić z rodziną."
    }
   ],

@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, TU Kalinowa. W czym mogę pomóc?"
+      "quote": "TU Kalinowa, dzień dobry, słucham."
      }
     ],
     "reason": "keyword rule"
@@ -17,8 +17,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 3,
-      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
+      "turn": 2,
+      "quote": "Na początku ważna informacja: nagrywamy rozmowę, żeby potwierdzić ustalenia i poprawiać jakość"
      }
     ],
     "reason": "keyword rule"
@@ -34,8 +34,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 3,
-      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
+      "turn": 4,
+      "quote": "Chciałem lepiej poznać pani sytuację. Co dokładnie będziemy ubezpieczać?"
      }
     ],
     "reason": "keyword rule"
@@ -45,21 +45,16 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 13,
-      "quote": "Czego pani się obawia w związku z jazdą?"
+      "turn": 10,
+      "quote": "Co panią najbardziej niepokoi?"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 6,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 16,
-      "quote": "Polecam ubezpieczenie OC, bo to sprawdzone i popularne rozwiązanie."
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -67,7 +62,7 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 18,
+      "turn": 15,
       "quote": "To ubezpieczenie pokrywa koszty szkód, które pani spowoduje cudzemu pojazdowi lub zdrowiu"
      }
     ],
@@ -78,8 +73,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 23,
-      "quote": "Cena wychodzi 850 zł."
+      "turn": 22,
+      "quote": "Policzyłem pani ofertę. Kwota to 1 280 zł."
      }
     ],
     "reason": "keyword rule"
@@ -89,7 +84,7 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 28,
+      "turn": 17,
       "quote": "Jeśli nie wykupi pani tego do końca dnia, to według przepisów grozi"
      }
     ],
@@ -103,13 +98,8 @@
    },
    {
     "id": 11,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 3,
-      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -117,8 +107,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 26,
-      "quote": "Pracuję w TU Kalinowa, ale to szczegóły. Nie musi pani się tym"
+      "turn": 25,
+      "quote": "Firma mi płaci, jak każdemu pracownikowi, ale nie wiem dokładnie, jak to"
      }
     ],
     "reason": "keyword rule"
@@ -134,8 +124,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 28,
-      "quote": "Jeśli nie wykupi pani tego do końca dnia, to według przepisów grozi"
+      "turn": 27,
+      "quote": "Rozumiem panią. Kiedyś jeszcze się odezwę. Do widzenia."
      }
     ],
     "reason": "keyword rule"
@@ -144,14 +134,14 @@
   "objections": [
    {
     "type": "no_phone_sales",
-    "turn": 20,
-    "quote": "Wolę załatwić to w oddziale."
+    "turn": 19,
+    "quote": "Takie rzeczy załatwiam tylko osobiście."
    }
   ],
   "crm": {
    "product": "oc",
    "outcome": "lost",
-   "premium_pln": 850,
+   "premium_pln": 1280,
    "policy_start": null,
    "callback_at": null,
    "document_channel": null,

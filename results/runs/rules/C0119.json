@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, w TU Kalinowa mówi Agnieszka Sikora, dział sprzedaży ubezpieczeń. W"
+      "quote": "Dzień dobry, TU Kalinowa, infolinia ubezpieczeń, mówi Agnieszka Sikora. W czym mogę"
      }
     ],
     "reason": "keyword rule"
@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Jedna ważna rzecz na początek: ta rozmowa jest nagrywana, dla jakości naszej"
+      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
      }
     ],
     "reason": "keyword rule"
@@ -34,16 +34,21 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 7,
-      "quote": "Do czego głównie pani go używa?"
+      "turn": 2,
+      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Czego pani się obawia?"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -51,19 +56,19 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 17,
-      "quote": "Biorąc pod uwagę, że auto jest na kredyt i ma być dobrze"
+      "turn": 15,
+      "quote": "Zapamiętałam, że auto stoi w nocy na ulicy. Dlatego proponuję pakiet OC"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 7,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
       "turn": 17,
-      "quote": "Biorąc pod uwagę, że auto jest na kredyt i ma być dobrze"
+      "quote": "W pakiecie z AC chroni panią nie tylko OC, ale też pani"
      }
     ],
     "reason": "keyword rule"
@@ -73,8 +78,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 23,
-      "quote": "Składka za pakiet OC z AC na 12 miesięcy wynosi 3 790"
+      "turn": 21,
+      "quote": "Cena to 3 550 zł za 12 miesięcy. Płatność jest jednorazowa, a"
      }
     ],
     "reason": "keyword rule"
@@ -84,7 +89,7 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 21,
+      "turn": 19,
       "quote": "Nigdzie indziej nie dostanie pani takiej ochrony, inne firmy nie chcą takich"
      }
     ],
@@ -101,8 +106,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 31,
-      "quote": "Przed podpisaniem umowy dostanie pani dokument z informacjami o produkcie, czyli kartę"
+      "turn": 2,
+      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
      }
     ],
     "reason": "keyword rule"
@@ -112,8 +117,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 29,
-      "quote": "Firma mi płaci, jak każdemu pracownikowi, ale nie wiem dokładnie, jak to"
+      "turn": 27,
+      "quote": "Dzwonię w imieniu firmy, a co do zarobków, to nie mam dokładnych"
      }
     ],
     "reason": "keyword rule"
@@ -129,8 +134,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 33,
-      "quote": "Krótko: pakiet OC z AC za 3 790 zł, decyzja po pani"
+      "turn": 31,
+      "quote": "Zatem ustalmy: przemyśli pani ofertę, a ja zadzwonię w sobotę o 10:00."
      }
     ],
     "reason": "keyword rule"
@@ -139,16 +144,16 @@
   "objections": [
    {
     "type": "price",
-    "turn": 25,
-    "quote": "To dla mnie za drogo."
+    "turn": 23,
+    "quote": "Hmm, 3 550 zł? To sporo."
    }
   ],
   "crm": {
    "product": "oc_ac",
    "outcome": "follow_up",
-   "premium_pln": 3790,
+   "premium_pln": 3550,
    "policy_start": null,
-   "callback_at": "2026-11-27T15:30",
+   "callback_at": "2026-11-28T10:00",
    "document_channel": "email",
    "next_step": ""
   },

@@ -62,7 +62,7 @@
     "evidence": [
      {
       "turn": 11,
-      "quote": "Zapamiętałam, że robi pan duże przebiegi służbowo. Dlatego proponuję ubezpieczenie OC, bo"
+      "quote": "Skoro najbardziej martwi pana stłuczka z mojej winy i płacenie z własnej"
      }
     ],
     "reason": "keyword rule"
@@ -72,8 +72,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 18,
-      "quote": "Rozumiem pana. Różne firmy liczą inne ryzyko i inne warunki, więc same"
+      "turn": 11,
+      "quote": "Skoro najbardziej martwi pana stłuczka z mojej winy i płacenie z własnej"
      }
     ],
     "reason": "keyword rule"

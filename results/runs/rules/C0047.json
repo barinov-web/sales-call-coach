@@ -58,11 +58,11 @@
    },
    {
     "id": 6,
-    "level": "2",
+    "level": "0",
     "evidence": [
      {
       "turn": 13,
-      "quote": "Z tego, co pan powiedział, wynika, że mieszkanie jest na parterze w"
+      "quote": "Wspomniał pan, że martwi pana zalanie przez sąsiada z góry. Właśnie dlatego"
      }
     ],
     "reason": "keyword rule"
@@ -111,8 +111,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 13,
-      "quote": "Z tego, co pan powiedział, wynika, że mieszkanie jest na parterze w"
+      "turn": 19,
+      "quote": "Przed podpisaniem umowy dostanie pan dokument z informacjami o produkcie, czyli kartę"
      }
     ],
     "reason": "keyword rule"

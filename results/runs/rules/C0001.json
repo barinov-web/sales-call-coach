@@ -43,11 +43,11 @@
    },
    {
     "id": 6,
-    "level": "2",
+    "level": "0",
     "evidence": [
      {
       "turn": 8,
-      "quote": "Z tego, co pani powiedziała, wynika, że dojeżdża pani codziennie i parkuje"
+      "quote": "Wspomniała pani, że martwi panią uszkodzenie auta przez grad albo gałęzie, bo"
      }
     ],
     "reason": "keyword rule"

@@ -42,8 +42,13 @@
    },
    {
     "id": 5,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 7,
+      "quote": "Jakie ryzyka są dla pana najważniejsze na drodze?"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -51,7 +56,7 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 11,
+      "turn": 10,
       "quote": "Zaproponuję panu ubezpieczenie OC."
      }
     ],
@@ -59,11 +64,11 @@
    },
    {
     "id": 7,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 9,
-      "quote": "Rozumiem. W tym zakresie szkody w cudzym aucie, także na parkingu, pokrywa"
+      "turn": 11,
+      "quote": "Ta oferta, czyli ubezpieczenie OC, pokrywa koszty szkód wyrządzonych innym uczestnikom ruchu"
      }
     ],
     "reason": "keyword rule"
@@ -73,7 +78,7 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 14,
+      "turn": 13,
       "quote": "Podam panu konkrety. Za 12 miesięcy ochrony zapłaci pan 640 zł."
      }
     ],
@@ -102,7 +107,7 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 24,
+      "turn": 23,
       "quote": "Oczywiście. Pracuję w TU Kalinowa, na etacie, i sprzedaję produkty tej firmy."
      }
     ],
@@ -119,7 +124,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 21,
+      "turn": 20,
       "quote": "To zrozumiałe. Mogę zadzwonić w dogodnym dla pana terminie, żeby odpowiedzieć na"
      }
     ],
@@ -129,12 +134,12 @@
   "objections": [
    {
     "type": "price",
-    "turn": 17,
+    "turn": 16,
     "quote": "Dużo to wychodzi, za dużo jak na mój budżet."
    },
    {
     "type": "think_about_it",
-    "turn": 20,
+    "turn": 19,
     "quote": "Potrzebuję trochę czasu, nie zdecyduję teraz."
    }
   ],

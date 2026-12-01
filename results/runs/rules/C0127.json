@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, w TU Kalinowa mówi Michał Kubiak, dział sprzedaży ubezpieczeń. W"
+      "quote": "TU Kalinowa, dzień dobry, nazywam się Michał Kubiak. Słucham, w jakiej sprawie"
      }
     ],
     "reason": "keyword rule"
@@ -31,11 +31,11 @@
    },
    {
     "id": 4,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
-      "turn": 9,
-      "quote": "Co pani ma teraz, jeśli chodzi o ubezpieczenie?"
+      "turn": 5,
+      "quote": "Najpierw sprawdźmy, jak jest teraz. Co pani ma obecnie ubezpieczone?"
      }
     ],
     "reason": "keyword rule"
@@ -48,13 +48,8 @@
    },
    {
     "id": 6,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 14,
-      "quote": "To nasza najlepsza propozycja dla kierowców."
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -63,7 +58,7 @@
     "evidence": [
      {
       "turn": 16,
-      "quote": "Pakiet obejmuje odpowiedzialność wobec innych i szkody w pani samochodzie. Udział własny"
+      "quote": "W pakiecie mamy OC, które pokrywa szkody wyrządzone innym, oraz AC, które"
      }
     ],
     "reason": "keyword rule"
@@ -74,7 +69,7 @@
     "evidence": [
      {
       "turn": 16,
-      "quote": "Pakiet obejmuje odpowiedzialność wobec innych i szkody w pani samochodzie. Udział własny"
+      "quote": "W pakiecie mamy OC, które pokrywa szkody wyrządzone innym, oraz AC, które"
      }
     ],
     "reason": "keyword rule"
@@ -87,7 +82,7 @@
    },
    {
     "id": 10,
-    "level": "2",
+    "level": "1",
     "evidence": [],
     "reason": "keyword rule"
    },
@@ -96,8 +91,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 27,
-      "quote": "Zanim cokolwiek zawrzemy, prześlę pani kartę produktu, czyli IPID, i OWU, czyli"
+      "turn": 24,
+      "quote": "Przed złożeniem podpisu pani zapozna się z kartą produktu i z OWU,"
      }
     ],
     "reason": "keyword rule"
@@ -107,8 +102,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 25,
-      "quote": "Reprezentuję TU Kalinowa. Jakaś prowizja jest, ale nic konkretnego nie powiem."
+      "turn": 12,
+      "quote": "Firma mi płaci, jak każdemu pracownikowi, ale nie wiem dokładnie, jak to"
      }
     ],
     "reason": "keyword rule"
@@ -128,15 +123,20 @@
   ],
   "objections": [
    {
+    "type": "competitor_cheaper",
+    "turn": 6,
+    "quote": "Obecnie nie mam AC, tylko OC w innej firmie."
+   },
+   {
     "type": "no_phone_sales",
-    "turn": 18,
-    "quote": "Przez telefon to się nie robi, to poważna sprawa."
+    "turn": 20,
+    "quote": "Takie rzeczy załatwiam tylko osobiście."
    }
   ],
   "crm": {
    "product": "oc_ac",
    "outcome": "lost",
-   "premium_pln": 500,
+   "premium_pln": 96000,
    "policy_start": null,
    "callback_at": null,
    "document_channel": "email",

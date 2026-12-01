@@ -1,0 +1,181 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Nazywam się Łukasz Szulc i dzwonię z TU Kalinowa. Mam ofertę ubezpieczeniową"
+     }
+    ],
+    "reason": "Gave name, company and said it is an insurance offer."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "ta rozmowa jest nagrywana dla jakości obsługi i jako dokumentacja oferty. Jeżeli pani nie wyraża zgody, proszę dać znać."
+     }
+    ],
+    "reason": "Recording, purpose and chance to object given early."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "zostawiła pani prośbę o kontakt w formularzu na naszej stronie"
+     }
+    ],
+    "reason": "States source: customer's web form contact request."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Jakim autem pani jeździ?"
+     },
+     {
+      "turn": 8,
+      "quote": "Proszę powiedzieć, jak pani z niego korzysta."
+     },
+     {
+      "turn": 10,
+      "quote": "Co pani ma teraz, jeśli chodzi o ubezpieczenie?"
+     }
+    ],
+    "reason": "Asked vehicle, usage, current cover and budget before offer; customer answered."
+   },
+   {
+    "id": 5,
+    "level": "0",
+    "evidence": [],
+    "reason": "Never asked which risks matter to the customer; only mentioned an exclusion."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "jeździ pani rzadko. Dlatego proponuję ubezpieczenie OC, bo pokrywa cudze szkody"
+     }
+    ],
+    "reason": "Links the customer's rare driving to OC and the reason it covers third-party damage."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "w granicach sum gwarancyjnych z ustawy. Uwaga na wyłączenie: jazda po alkoholu"
+     }
+    ],
+    "reason": "Describes cover, sum limit and an exclusion."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Składka za ubezpieczenie OC na 12 miesięcy wynosi 1 310 zł."
+     }
+    ],
+    "reason": "Premium, 12-month period and payment options stated."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency or misleading claims found."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "Słusznie, nie ma sensu dublować ochrony."
+     }
+    ],
+    "reason": "Acknowledged already_insured and checked. Think_about_it answered only with 'think calmly', no substance."
+   },
+   {
+    "id": 11,
+    "level": "0",
+    "evidence": [],
+    "reason": "No mention of IPID, OWU or documents."
+   },
+   {
+    "id": 12,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 28,
+      "quote": "Pracuję w TU Kalinowa, to ona mi płaci. Część mojego wynagrodzenia zależy od sprzedaży"
+     }
+    ],
+    "reason": "Says employer, pay depends partly on sales, included in premium."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 30,
+      "quote": "W takim razie jeszcze zadzwonię, jak coś będzie."
+     }
+    ],
+    "reason": "Vague next step, no summary or date."
+   }
+  ],
+  "objections": [
+   {
+    "type": "already_insured",
+    "turn": 18,
+    "quote": "Mam to załatwione, teraz mam OC w innym towarzystwie, polisa kończy się za dwa tygodnie."
+   },
+   {
+    "type": "think_about_it",
+    "turn": 24,
+    "quote": "Nie podejmuję takich decyzji od razu."
+   }
+  ],
+  "crm": {
+   "product": "oc",
+   "outcome": "follow_up",
+   "premium_pln": 1310,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Seller will call the customer again later; no date agreed."
+  },
+  "summary": "Outbound OC call after web form. Good intro, recording notice, needs analysis and price. No documents, no risk check, vague next step; customer wants time."
+ },
+ "usage": {
+  "input_tokens": 6214,
+  "output_tokens": 1514,
+  "cost_usd": 0.024938,
+  "latency_s": 9.28346991701983,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

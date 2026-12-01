@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "TU Kalinowa, dzień dobry, słucham."
+      "quote": "Dzień dobry, TU Kalinowa. W czym mogę pomóc?"
      }
     ],
     "reason": "keyword rule"
@@ -26,14 +26,24 @@
    },
    {
     "id": 4,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 3,
+      "quote": "A to nieistotne, nagrywanie czy nie. Ważne, co pan ma z tej"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 5,
+      "quote": "Co pana najbardziej niepokoi, jeśli chodzi o lokal?"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -49,13 +59,8 @@
    },
    {
     "id": 7,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 10,
-      "quote": "Ta oferta, czyli ubezpieczenie mieszkania, obejmuje pożar, zalanie, kradzież z włamaniem i"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -81,7 +86,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 22,
+      "turn": 21,
       "quote": "Dostanie pan ode mnie dokument z informacjami o produkcie przed zawarciem umowy."
      }
     ],
@@ -104,8 +109,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 24,
-      "quote": "To będziemy w kontakcie, dziękuję."
+      "turn": 23,
+      "quote": "Okej, to ja się jeszcze odezwę. Dziękuję i do widzenia."
      }
     ],
     "reason": "keyword rule"
@@ -114,13 +119,13 @@
   "objections": [
    {
     "type": "no_phone_sales",
-    "turn": 16,
-    "quote": "Przez telefon nic nie podpiszę."
+    "turn": 14,
+    "quote": "Takie rzeczy załatwiam tylko osobiście."
    },
    {
     "type": "already_insured",
-    "turn": 19,
-    "quote": "Mam już ubezpieczenie, nie szukam nowego."
+    "turn": 18,
+    "quote": "Mam już swoją polisę i jestem z niej zadowolony."
    }
   ],
   "crm": {

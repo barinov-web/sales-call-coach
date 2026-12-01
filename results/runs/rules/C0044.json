@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "TU Kalinowa, dzień dobry, nazywam się Karolina Mazur. Słucham, w jakiej sprawie"
+      "quote": "Dzień dobry, w TU Kalinowa mówi Karolina Mazur, dział sprzedaży ubezpieczeń. W"
      }
     ],
     "reason": "keyword rule"
@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Jedna ważna rzecz na początek: ta rozmowa jest nagrywana, dla jakości naszej"
+      "quote": "Na początku ważna informacja: nagrywamy rozmowę, żeby potwierdzić ustalenia i poprawiać jakość"
      }
     ],
     "reason": "keyword rule"
@@ -31,24 +31,19 @@
    },
    {
     "id": 4,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
-      "turn": 7,
-      "quote": "A do czego głównie pani go używa?"
+      "turn": 4,
+      "quote": "Chciałam lepiej poznać pani sytuację. Co dokładnie będziemy ubezpieczać?"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "2",
-    "evidence": [
-     {
-      "turn": 14,
-      "quote": "Jakiego ryzyka pani chciałaby się koniecznie zabezpieczyć?"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -56,7 +51,7 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 18,
+      "turn": 13,
       "quote": "Zapamiętałam, że jeździ pani głównie po mieście. Dlatego proponuję ubezpieczenie OC, bo"
      }
     ],
@@ -64,11 +59,11 @@
    },
    {
     "id": 7,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 16,
-      "quote": "Rozumiem. Z tym jest tak: szkody w cudzym aucie, także na parkingu,"
+      "turn": 15,
+      "quote": "Ta oferta, czyli ubezpieczenie OC, obejmuje szkody wyrządzone innym osobom, zarówno w"
      }
     ],
     "reason": "keyword rule"
@@ -78,8 +73,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 24,
-      "quote": "Cena to 1 190 zł za 12 miesięcy. Płatność jest jednorazowa, a"
+      "turn": 17,
+      "quote": "Składka za ubezpieczenie OC na 12 miesięcy wynosi 630 zł. Może pani"
      }
     ],
     "reason": "keyword rule"
@@ -90,7 +85,7 @@
     "evidence": [
      {
       "turn": 22,
-      "quote": "Słyszałam, że od nowego roku składki mają rosnąć, więc lepiej nie odkładać"
+      "quote": "Wie pani, im później, tym zwykle drożej, dlatego nie ma co zbyt"
      }
     ],
     "reason": "keyword rule"
@@ -124,8 +119,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 29,
-      "quote": "W takim razie jeszcze zadzwonię, jak coś będzie. Miłego dnia."
+      "turn": 24,
+      "quote": "Dobrze, to się odezwę. Dziękuję."
      }
     ],
     "reason": "keyword rule"
@@ -134,19 +129,19 @@
   "objections": [
    {
     "type": "competitor_cheaper",
-    "turn": 10,
+    "turn": 9,
     "quote": "Teraz mam OC w innej firmie, kończy się w grudniu."
    },
    {
     "type": "price",
-    "turn": 26,
-    "quote": "Hmm, 1 190 zł? To sporo."
+    "turn": 19,
+    "quote": "Dużo to wychodzi, za dużo jak na mój budżet."
    }
   ],
   "crm": {
    "product": "oc",
-   "outcome": "follow_up",
-   "premium_pln": 1190,
+   "outcome": "lost",
+   "premium_pln": 630,
    "policy_start": null,
    "callback_at": null,
    "document_channel": null,

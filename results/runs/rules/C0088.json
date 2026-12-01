@@ -3,11 +3,11 @@
   "items": [
    {
     "id": 1,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, mówi Karolina Mazur z TU Kalinowa. Dzwonię z ofertą ubezpieczenia."
+      "quote": "Dzień dobry. Nazywam się Karolina Mazur i dzwonię z TU Kalinowa. Mam"
      }
     ],
     "reason": "keyword rule"
@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
+      "quote": "Na początku ważna informacja: nagrywamy rozmowę, żeby potwierdzić ustalenia i poprawiać jakość"
      }
     ],
     "reason": "keyword rule"
@@ -29,7 +29,7 @@
     "evidence": [
      {
       "turn": 4,
-      "quote": "Powód mojego telefonu jest taki: wypełniła pani kalkulator na naszej stronie i"
+      "quote": "Dzwonię, ponieważ zostawiła pani prośbę o kontakt w formularzu na naszej stronie."
      }
     ],
     "reason": "keyword rule"
@@ -39,30 +39,25 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 0,
-      "quote": "Dzień dobry, mówi Karolina Mazur z TU Kalinowa. Dzwonię z ofertą ubezpieczenia."
+      "turn": 6,
+      "quote": "Najpierw sprawdźmy, jak jest teraz. Jak wygląda pani obecna ochrona?"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "2",
-    "evidence": [
-     {
-      "turn": 12,
-      "quote": "Są jakieś konkretne ryzyka, które panią niepokoją?"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
     "id": 6,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
-      "turn": 16,
-      "quote": "Polecam ubezpieczenie OC, bo to sprawdzone i popularne rozwiązanie."
+      "turn": 4,
+      "quote": "Dzwonię, ponieważ zostawiła pani prośbę o kontakt w formularzu na naszej stronie."
      }
     ],
     "reason": "keyword rule"
@@ -73,7 +68,7 @@
     "evidence": [
      {
       "turn": 14,
-      "quote": "Dziękuję. W tym zakresie OC pokrywa szkody, które wyrządzi pani innym kierowcom"
+      "quote": "Jasne. W tym zakresie szkody w cudzym aucie, także na parkingu, pokrywa"
      }
     ],
     "reason": "keyword rule"
@@ -84,7 +79,7 @@
     "evidence": [
      {
       "turn": 20,
-      "quote": "Policzyłam pani ofertę. Kwota to 1 260 zł."
+      "quote": "Za ubezpieczenie OC zapłaci pani 1 290 zł."
      }
     ],
     "reason": "keyword rule"
@@ -97,7 +92,7 @@
    },
    {
     "id": 10,
-    "level": "1",
+    "level": "2",
     "evidence": [],
     "reason": "keyword rule"
    },
@@ -106,8 +101,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
+      "turn": 25,
+      "quote": "Zanim cokolwiek zawrzemy, prześlę pani kartę produktu, czyli IPID, i OWU, czyli"
      }
     ],
     "reason": "keyword rule"
@@ -130,18 +125,13 @@
     "evidence": [
      {
       "turn": 33,
-      "quote": "Zamykając: ubezpieczenie na samochód, płatność 1 260 zł, ochrona od 3 grudnia."
+      "quote": "Podsumuję: ubezpieczenie OC, składka 1 290 zł, ochrona od 6 grudnia. Link"
      }
     ],
     "reason": "keyword rule"
    }
   ],
   "objections": [
-   {
-    "type": "competitor_cheaper",
-    "turn": 11,
-    "quote": "Teraz mam OC w innej firmie, kończy się w grudniu."
-   },
    {
     "type": "dont_need_it",
     "turn": 22,
@@ -151,10 +141,10 @@
   "crm": {
    "product": "oc",
    "outcome": "lost",
-   "premium_pln": 1260,
-   "policy_start": "2026-12-03",
+   "premium_pln": 1290,
+   "policy_start": "2026-12-06",
    "callback_at": null,
-   "document_channel": "email",
+   "document_channel": "post",
    "next_step": ""
   },
   "summary": "Keyword baseline (no language model)."

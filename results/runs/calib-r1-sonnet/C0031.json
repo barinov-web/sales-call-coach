@@ -1,0 +1,189 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "tu Karolina Mazur z TU Kalinowa, infolinia ubezpieczeniowa"
+     }
+    ],
+    "reason": "Gave name, company and insurance hotline context; the customer stated the purpose on an inbound call."
+   },
+   {
+    "id": 2,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 3,
+      "quote": "Nie wiem, może system coś nagrywa, ale to nie ma znaczenia dla pani."
+     }
+    ],
+    "reason": "Customer asked about recording; seller brushed it off, gave no purpose or chance to object."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 7,
+      "quote": "Jak wygląda korzystanie z tego miejsca na co dzień?"
+     },
+     {
+      "turn": 9,
+      "quote": "Jak wygląda obecna ochrona?"
+     }
+    ],
+    "reason": "Several open questions on object, use, current cover and concerns before the offer; customer answered."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 11,
+      "quote": "Czego pani najbardziej się obawia, jeśli chodzi o lokal?"
+     },
+     {
+      "turn": 13,
+      "quote": "zalanie przez sąsiada jest objęte ochroną."
+     }
+    ],
+    "reason": "Asked about risk and checked flooding against cover and exclusions (gradual damage)."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "Dlatego proponuję ubezpieczenie mieszkania, bo ochrona działa także wtedy, gdy pani nie ma w lokalu."
+     }
+    ],
+    "reason": "Reason is fairly generic and weakly tied to the renovation. Unsure, so lower level."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "Ochrona dotyczy lokalu i wyposażenia, w razie pożaru, zalania czy włamania."
+     },
+     {
+      "turn": 17,
+      "quote": "kradzież, gdy drzwi nie były zamknięte na zamek."
+     }
+    ],
+    "reason": "Described cover and named exclusions."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Składka wynosi 940 zł, polisa obowiązuje 12 miesięcy."
+     }
+    ],
+    "reason": "Premium, period and payment options (one-off or instalments) all given."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false deadline or false cover. 'Nikt tego nie żałuje' is puffery, not a clear falsehood."
+   },
+   {
+    "id": 10,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "ubezpieczenie mieszkania za 940 zł to naprawdę dobra rzecz. Nikt tego nie żałuje."
+     }
+    ],
+    "reason": "Seller ignored the 'don't need it' objection and only repeated the pitch."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 24,
+      "quote": "Dostanie pani je przed podpisaniem. Jak pani wygodniej, e-mailem czy pocztą?"
+     }
+    ],
+    "reason": "IPID and OWU named, promised before signing, medium asked."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 32,
+      "quote": "Czy podejmuje pani decyzję o zakupie tego ubezpieczenia?"
+     },
+     {
+      "turn": 33,
+      "quote": "Tak, biorę."
+     }
+    ],
+    "reason": "Direct decision question and a clear yes."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 34,
+      "quote": "Dziś jeszcze dostanie pani SMS z linkiem do płatności."
+     }
+    ],
+    "reason": "Summary of terms and a concrete next step (payment link SMS today)."
+   }
+  ],
+  "objections": [
+   {
+    "type": "dont_need_it",
+    "turn": 19,
+    "quote": "Nigdy nic mi się nie stało, po co mi to?"
+   }
+  ],
+  "crm": {
+   "product": "home",
+   "outcome": "sold",
+   "premium_pln": 940,
+   "policy_start": "2026-12-12",
+   "callback_at": null,
+   "document_channel": "post",
+   "next_step": "Customer receives an SMS with a payment link today; IPID and OWU are sent by post."
+  },
+  "summary": "Inbound home insurance call, sold at 940 PLN for 12 months. The seller brushed off the recording question and ignored the 'don't need it' objection. Otherwise the process was solid."
+ },
+ "usage": {
+  "input_tokens": 6271,
+  "output_tokens": 2625,
+  "cost_usd": 0.036276,
+  "latency_s": 16.42465291597182,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

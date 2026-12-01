@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, dzwonię w sprawie pana ubezpieczenia, ma pan moment?"
+      "quote": "Halo, dzień dobry, dodzwoniłem się do właściwej osoby?"
      }
     ],
     "reason": "keyword rule"
@@ -24,48 +24,43 @@
     "evidence": [
      {
       "turn": 3,
-      "quote": "Dostałem pana kontakt z naszego systemu, więc zadzwoniłem."
+      "quote": "Numer pana jest w naszej bazie, stąd ten telefon."
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 4,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
-      "turn": 10,
-      "quote": "W jaki sposób pan z niego korzysta, jak często i na jakich"
+      "turn": 8,
+      "quote": "Najpierw sprawdźmy, jak jest teraz. Jak wygląda pana obecna ochrona?"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Co pana najbardziej niepokoi?"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
     "id": 6,
     "level": "0",
-    "evidence": [
-     {
-      "turn": 2,
-      "quote": "Chciałem panu zaproponować nową ofertę."
-     }
-    ],
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
     "id": 7,
-    "level": "2",
-    "evidence": [
-     {
-      "turn": 16,
-      "quote": "Rozumiem. W tym zakresie OC pokrywa szkody, które wyrządzi pan innym kierowcom"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -73,8 +68,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 24,
-      "quote": "Cena wychodzi 1 090 zł."
+      "turn": 26,
+      "quote": "To ubezpieczenie kosztuje 1 290 zł."
      }
     ],
     "reason": "keyword rule"
@@ -84,8 +79,8 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 22,
-      "quote": "Ta oferta wygasa dziś o północy, potem nie da się jej już"
+      "turn": 21,
+      "quote": "Jeśli nie wykupi pan tego do końca dnia, to według przepisów grozi"
      }
     ],
     "reason": "keyword rule"
@@ -107,8 +102,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 30,
-      "quote": "Chętnie wyjaśnię. Występuję jako agent i działam w imieniu TU Kalinowa. Dostaję"
+      "turn": 29,
+      "quote": "Oczywiście. Pracuję w TU Kalinowa, na etacie, i sprzedaję produkty tej firmy."
      }
     ],
     "reason": "keyword rule"
@@ -124,8 +119,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 32,
-      "quote": "To będziemy w kontakcie, dziękuję."
+      "turn": 31,
+      "quote": "W takim razie jeszcze zadzwonię, jak coś będzie. Miłego dnia."
      }
     ],
     "reason": "keyword rule"
@@ -134,14 +129,14 @@
   "objections": [
    {
     "type": "already_insured",
-    "turn": 26,
-    "quote": "Mam już swoją polisę i jestem z niej zadowolony."
+    "turn": 23,
+    "quote": "Mam już ubezpieczenie, nie szukam nowego."
    }
   ],
   "crm": {
    "product": "oc",
-   "outcome": "lost",
-   "premium_pln": 1090,
+   "outcome": "follow_up",
+   "premium_pln": 1290,
    "policy_start": null,
    "callback_at": null,
    "document_channel": null,

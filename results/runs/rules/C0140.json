@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, Ewelina Kaczmarek przy telefonie. W czym mogę pomóc?"
+      "quote": "TU Kalinowa, dzień dobry, słucham."
      }
     ],
     "reason": "keyword rule"
@@ -29,8 +29,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Chciałam lepiej poznać pani sytuację. Co dokładnie będziemy ubezpieczać?"
+      "turn": 3,
+      "quote": "A to nieistotne, nagrywanie czy nie. Ważne, co pani ma z tej"
      }
     ],
     "reason": "keyword rule"
@@ -46,7 +46,7 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 8,
+      "turn": 13,
       "quote": "To ja pani zaproponuję pakiet OC z AC."
      }
     ],
@@ -57,8 +57,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 9,
-      "quote": "Ta oferta, czyli pakiet OC z AC, obejmuje szkody komunikacyjne, kradzież oraz"
+      "turn": 14,
+      "quote": "Pakiet obejmuje odpowiedzialność wobec innych i szkody w pani samochodzie. Udział własny"
      }
     ],
     "reason": "keyword rule"
@@ -68,8 +68,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 9,
-      "quote": "Ta oferta, czyli pakiet OC z AC, obejmuje szkody komunikacyjne, kradzież oraz"
+      "turn": 14,
+      "quote": "Pakiet obejmuje odpowiedzialność wobec innych i szkody w pani samochodzie. Udział własny"
      }
     ],
     "reason": "keyword rule"
@@ -79,15 +79,15 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 13,
-      "quote": "Ta cena jest ważna tylko dzisiaj, od jutra obowiązuje już wyższa."
+      "turn": 18,
+      "quote": "Jeśli nie wykupi pani tego do końca dnia, to według przepisów grozi"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 10,
-    "level": "1",
+    "level": "na",
     "evidence": [],
     "reason": "keyword rule"
    },
@@ -96,8 +96,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 15,
-      "quote": "Zanim cokolwiek zawrzemy, prześlę pani kartę produktu, czyli IPID, i OWU, czyli"
+      "turn": 20,
+      "quote": "Przed podpisaniem umowy dostanie pani dokument z informacjami o produkcie, czyli kartę"
      }
     ],
     "reason": "keyword rule"
@@ -121,18 +121,12 @@
     "reason": "keyword rule"
    }
   ],
-  "objections": [
-   {
-    "type": "competitor_cheaper",
-    "turn": 7,
-    "quote": "Teraz nie mam AC, tylko OC w innej firmie."
-   }
-  ],
+  "objections": [],
   "crm": {
    "product": "oc_ac",
    "outcome": "sold",
-   "premium_pln": 32000,
-   "policy_start": "2026-12-10",
+   "premium_pln": 500,
+   "policy_start": "2026-12-20",
    "callback_at": null,
    "document_channel": "email",
    "next_step": ""

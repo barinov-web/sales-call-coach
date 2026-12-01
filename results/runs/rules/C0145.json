@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Na początku ważna informacja: nagrywamy rozmowę, żeby potwierdzić ustalenia i poprawiać jakość"
+      "quote": "Jedna ważna rzecz na początek: ta rozmowa jest nagrywana, dla jakości naszej"
      }
     ],
     "reason": "keyword rule"
@@ -31,19 +31,19 @@
    },
    {
     "id": 4,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "To zrozumiałe. Mogę zadzwonić w dogodnym dla pana terminie, żeby odpowiedzieć na"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "2",
-    "evidence": [
-     {
-      "turn": 11,
-      "quote": "Czego pan się obawia?"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -51,8 +51,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 14,
-      "quote": "To nasz najpopularniejszy pakiet."
+      "turn": 10,
+      "quote": "Polecam pakiet OC z AC, bo to sprawdzone rozwiązanie, które wybiera wielu"
      }
     ],
     "reason": "keyword rule"
@@ -62,8 +62,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 16,
-      "quote": "Pakiet obejmuje odpowiedzialność wobec innych i szkody w pana samochodzie. Udział własny"
+      "turn": 12,
+      "quote": "AC chroni pana samochód, na przykład przy kolizji lub kradzieży, a OC"
      }
     ],
     "reason": "keyword rule"
@@ -73,8 +73,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 16,
-      "quote": "Pakiet obejmuje odpowiedzialność wobec innych i szkody w pana samochodzie. Udział własny"
+      "turn": 18,
+      "quote": "Okres ubezpieczenia to 12 miesięcy, a składka to 2 950 zł. Płaci"
      }
     ],
     "reason": "keyword rule"
@@ -87,17 +87,17 @@
    },
    {
     "id": 10,
-    "level": "2",
+    "level": "1",
     "evidence": [],
     "reason": "keyword rule"
    },
    {
     "id": 11,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 23,
-      "quote": "Dokumenty trafią do pana jeszcze przed decyzją: karta produktu i ogólne warunki"
+      "turn": 20,
+      "quote": "Przed złożeniem podpisu pan zapozna się z kartą produktu i z OWU,"
      }
     ],
     "reason": "keyword rule"
@@ -107,8 +107,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 9,
-      "quote": "Jestem od TU Kalinowa. Zarobki są normalne, jak wszędzie."
+      "turn": 5,
+      "quote": "Firma mi płaci, jak każdemu pracownikowi, ale nie wiem dokładnie, jak to"
      }
     ],
     "reason": "keyword rule"
@@ -118,7 +118,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 31,
+      "turn": 30,
       "quote": "Dobrze, to zakładam ubezpieczenie, okej?"
      }
     ],
@@ -134,14 +134,14 @@
   "objections": [
    {
     "type": "think_about_it",
-    "turn": 18,
-    "quote": "Muszę to omówić z rodziną."
+    "turn": 14,
+    "quote": "Dam znać, jak się zastanowię."
    }
   ],
   "crm": {
-   "product": "oc",
+   "product": "oc_ac",
    "outcome": "sold",
-   "premium_pln": 500,
+   "premium_pln": 2950,
    "policy_start": null,
    "callback_at": null,
    "document_channel": "email",

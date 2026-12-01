@@ -1,0 +1,195 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "TU Kalinowa, dzień dobry, słucham."
+     }
+    ],
+    "reason": "Gives only the company name, no seller name; purpose was stated by the customer."
+   },
+   {
+    "id": 2,
+    "level": "0",
+    "evidence": [],
+    "reason": "The seller never mentions that the call is recorded."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call."
+   },
+   {
+    "id": 4,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "Przed czym chciałaby pani szczególnie zabezpieczyć mieszkanie?"
+     }
+    ],
+    "reason": "Only one narrow question about risks, plus a confirmation. No questions on the object, its use, current cover or budget."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "Pamiętajmy jednak o wyłączeniu: kradzież, gdy drzwi nie były zamknięte na zamek."
+     }
+    ],
+    "reason": "Asks about risks and checks fire, but the exclusion given is unrelated to the customer's stated worry. Choosing the lower level."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "bo ochrona działa także wtedy, gdy pani nie ma w lokalu."
+     }
+    ],
+    "reason": "The reason is generic. It also cites a mortgage and equipment need the customer never stated."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "To ochrona przed skutkami pożaru, zalania i włamania, w lokalu i w jego wyposażeniu."
+     },
+     {
+      "turn": 10,
+      "quote": "Pamiętajmy jednak o wyłączeniu: kradzież, gdy drzwi nie były zamknięte na zamek."
+     }
+    ],
+    "reason": "Describes the cover and names one exclusion. No sum insured was stated, but the exclusion meets the bar."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "2 raty po 325 zł, albo jedna płatność, jeśli pani woli."
+     },
+     {
+      "turn": 19,
+      "quote": "Za 12 miesięcy ochrony zapłaci pani 650 zł."
+     }
+    ],
+    "reason": "States the premium, the 12-month period and the payment options."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Słyszałam, że od nowego roku składki mają rosnąć, więc lepiej nie odkładać tego za długo."
+     }
+    ],
+    "reason": "Vague time pressure about price rises, not clearly false. Also 'Warto to zrobić od razu' at turn 17."
+   },
+   {
+    "id": 10,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "Warto to zrobić od razu."
+     }
+    ],
+    "reason": "Customer twice said she needs to think or consult family. The seller repeated the pitch and pushed for an immediate decision."
+   },
+   {
+    "id": 11,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 30,
+      "quote": "Po zawarciu umowy wyślę pani wszystkie dokumenty."
+     }
+    ],
+    "reason": "Documents mentioned only after the contract. IPID/OWU not named and no question about the medium."
+   },
+   {
+    "id": 12,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "To nie ma znaczenia, ważne, że oferta jest dobra."
+     }
+    ],
+    "reason": "Customer asked who sells and the seller brushed it off."
+   },
+   {
+    "id": 13,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 28,
+      "quote": "Czy mam rozumieć, że pani decyduje się na tę polisę?"
+     },
+     {
+      "turn": 29,
+      "quote": "Tak, zdecydowałam się."
+     }
+    ],
+    "reason": "Direct decision question and a clear yes from the customer."
+   },
+   {
+    "id": 14,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 32,
+      "quote": "Dobrze, dziękuję, do widzenia."
+     }
+    ],
+    "reason": "No summary and no concrete next step with a date or time."
+   }
+  ],
+  "objections": [
+   {
+    "type": "think_about_it",
+    "turn": 16,
+    "quote": "Muszę to omówić z rodziną."
+   },
+   {
+    "type": "think_about_it",
+    "turn": 18,
+    "quote": "Ale ja chcę to przemyśleć."
+   }
+  ],
+  "crm": {
+   "product": "home",
+   "outcome": "sold",
+   "premium_pln": 650,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Seller will send the documents to the customer after the contract is concluded."
+  },
+  "summary": "Inbound home insurance call. The seller skipped the recording notice, dodged the status question and pressured a hesitant customer, who then agreed. Documents were promised only after the contract."
+ },
+ "usage": {
+  "input_tokens": 5938,
+  "output_tokens": 1651,
+  "cost_usd": 0.025204000000000004,
+  "latency_s": 10.782716750050895,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

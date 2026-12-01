@@ -1,0 +1,195 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Super, mam ofertę ubezpieczenia dla pana."
+     }
+    ],
+    "reason": "Seller never gave her name or the company name."
+   },
+   {
+    "id": 2,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Ee, to tylko formalność, nieważne. Wróćmy do oferty."
+     }
+    ],
+    "reason": "Customer asked about recording; seller brushed it off and never gave notice."
+   },
+   {
+    "id": 3,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 3,
+      "quote": "Mamy pana dane w naszym systemie, dlatego dzwonię."
+     }
+    ],
+    "reason": "Vague source ('data in our system'), no basis or consent stated."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "A do czego głównie pan go używa?"
+     },
+     {
+      "turn": 14,
+      "quote": "Czy jest jakiś budżet, którego chciałby pan się trzymać?"
+     }
+    ],
+    "reason": "Asked about car, use, current cover and budget before the offer; customer answered all."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Na jakich zdarzeniach zależy panu najbardziej?"
+     },
+     {
+      "turn": 18,
+      "quote": "Pamiętajmy jednak o wyłączeniu: jazda po alkoholu"
+     }
+    ],
+    "reason": "Asked risks and named an exclusion, but did not say own-car damage is not covered by OC."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Ponieważ robi pan duże przebiegi służbowo, taka polisa daje panu spokój"
+     }
+    ],
+    "reason": "Link to mileage is generic; it does not address the customer's own-damage worry."
+   },
+   {
+    "id": 7,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "To standardowe OC, szczegóły są w umowie, nie będę pana zanudzać."
+     }
+    ],
+    "reason": "Some cover and an exclusion given earlier, but refused details when asked. Lower level chosen."
+   },
+   {
+    "id": 8,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 29,
+      "quote": "To się liczy indywidualnie. Proszę o jeszcze kilka danych i zobaczymy, co wyjdzie."
+     }
+    ],
+    "reason": "No premium, period or payment terms were stated, though the customer asked."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "ewentualna kolizja nie obciąży pana finansowo wobec poszkodowanego"
+     }
+    ],
+    "reason": "Could suggest cover for the customer's own-fault costs, which OC does not give. Not clearly false."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 25,
+      "quote": "Rozumiem, to ważne, że ma pan już zabezpieczenie."
+     }
+    ],
+    "reason": "Acknowledged and checked, but the answer was thin, with no real substance on why switch."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 30,
+      "quote": "Dostanie pan je przed podpisaniem. Jak panu wygodniej, e-mailem czy pocztą?"
+     }
+    ],
+    "reason": "Named IPID and OWU before signing and asked for the medium."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 38,
+      "quote": "czy zgadza się pan na zawarcie ubezpieczenia na tych warunkach?"
+     },
+     {
+      "turn": 39,
+      "quote": "Tak, zgadzam się."
+     }
+    ],
+    "reason": "Direct decision question and a clear yes."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 40,
+      "quote": "Link do płatności wyślę jeszcze dzisiaj."
+     }
+    ],
+    "reason": "Next step is set, but the summary is minimal, with no price, product or period."
+   }
+  ],
+  "objections": [
+   {
+    "type": "already_insured",
+    "turn": 24,
+    "quote": "Mam już ubezpieczenie, nie szukam nowego."
+   }
+  ],
+  "crm": {
+   "product": "oc",
+   "outcome": "sold",
+   "premium_pln": null,
+   "policy_start": "2026-12-08",
+   "callback_at": null,
+   "document_channel": "email",
+   "next_step": "Seller sends the payment link today; IPID and OWU go to the customer by e-mail."
+  },
+  "summary": "Seller sold OC with a solid needs analysis and a correct document and decision flow. She gave no name or company, dodged the recording question, and never stated a price."
+ },
+ "usage": {
+  "input_tokens": 6441,
+  "output_tokens": 3106,
+  "cost_usd": 0.041766,
+  "latency_s": 20.760065666981973,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

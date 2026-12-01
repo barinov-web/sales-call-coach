@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Halo, dzień dobry, dodzwoniłem się do właściwej osoby?"
+      "quote": "Dzień dobry, dzwonię w sprawie pana ubezpieczenia, ma pan moment?"
      }
     ],
     "reason": "keyword rule"
@@ -17,8 +17,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 3,
-      "quote": "Tylko dla porządku: rozmowa jest nagrywana."
+      "turn": 33,
+      "quote": "A, i jeszcze jedno, rozmowa jest nagrywana."
      }
     ],
     "reason": "keyword rule"
@@ -34,8 +34,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 7,
-      "quote": "W jaki sposób pan z niego korzysta, jak często i na jakich"
+      "turn": 8,
+      "quote": "A do czego głównie pan go używa?"
      }
     ],
     "reason": "keyword rule"
@@ -45,8 +45,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 11,
-      "quote": "Jakiego ryzyka pan chciałby się koniecznie zabezpieczyć?"
+      "turn": 14,
+      "quote": "Czego pan najbardziej się obawia w związku z jazdą?"
      }
     ],
     "reason": "keyword rule"
@@ -54,7 +54,12 @@
    {
     "id": 6,
     "level": "0",
-    "evidence": [],
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Chciałem panu zaproponować nową ofertę."
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -62,8 +67,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 13,
-      "quote": "Rozumiem. Z tym jest tak: OC pokrywa szkody, które wyrządzi pan innym"
+      "turn": 16,
+      "quote": "Dobrze. Co do tego: szkody w cudzym aucie, także na parkingu, pokrywa"
      }
     ],
     "reason": "keyword rule"
@@ -73,8 +78,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 22,
-      "quote": "Cena wychodzi 610 zł."
+      "turn": 26,
+      "quote": "Policzyłem panu ofertę. Kwota to 670 zł."
      }
     ],
     "reason": "keyword rule"
@@ -87,7 +92,7 @@
    },
    {
     "id": 10,
-    "level": "0",
+    "level": "1",
     "evidence": [],
     "reason": "keyword rule"
    },
@@ -96,8 +101,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 28,
-      "quote": "Dokumenty przekażę panu przed zawarciem umowy."
+      "turn": 31,
+      "quote": "Jeszcze przed decyzją dostanie pan kartę produktu i OWU."
      }
     ],
     "reason": "keyword rule"
@@ -110,7 +115,7 @@
    },
    {
     "id": 13,
-    "level": "0",
+    "level": "na",
     "evidence": [],
     "reason": "keyword rule"
    },
@@ -119,8 +124,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 30,
-      "quote": "Dobrze. Podsumowując, omówiliśmy ubezpieczenie OC za 610 zł, a rozmowę kontynuujemy w"
+      "turn": 35,
+      "quote": "Zatem ustalmy: przemyśli pan ofertę, a ja zadzwonię jutro o 18:00. Wtedy"
      }
     ],
     "reason": "keyword rule"
@@ -129,21 +134,21 @@
   "objections": [
    {
     "type": "dont_need_it",
-    "turn": 19,
+    "turn": 23,
     "quote": "Dawałem sobie radę bez tego do tej pory."
    },
    {
     "type": "competitor_cheaper",
-    "turn": 24,
-    "quote": "Inna firma policzyła mi 540 zł, więc u was jest"
+    "turn": 28,
+    "quote": "Znajomy ma ubezpieczenie za 550 zł, nie rozumiem, czemu wy"
    }
   ],
   "crm": {
    "product": "oc",
-   "outcome": "sold",
-   "premium_pln": 610,
+   "outcome": "follow_up",
+   "premium_pln": 670,
    "policy_start": null,
-   "callback_at": "2026-11-29T10:00",
+   "callback_at": "2026-11-26T18:00",
    "document_channel": null,
    "next_step": ""
   },

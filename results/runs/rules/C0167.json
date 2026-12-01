@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Zanim zaczniemy, informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi"
+      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
      }
     ],
     "reason": "keyword rule"
@@ -29,7 +29,7 @@
     "evidence": [
      {
       "turn": 4,
-      "quote": "Dzwonię, ponieważ wypełnił pan kalkulator na naszej stronie i zaznaczył zgodę na"
+      "quote": "Mam pana kontakt, bo zostawił pan prośbę o kontakt w formularzu na"
      }
     ],
     "reason": "keyword rule"
@@ -39,8 +39,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 6,
-      "quote": "Zadam kilka pytań, żeby dopasować ofertę. Co pan chce ubezpieczyć?"
+      "turn": 2,
+      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
      }
     ],
     "reason": "keyword rule"
@@ -51,7 +51,7 @@
     "evidence": [
      {
       "turn": 14,
-      "quote": "Przed czym chciałby pan szczególnie zabezpieczyć mieszkanie?"
+      "quote": "Jakiego ryzyka pan chciałby się koniecznie zabezpieczyć?"
      }
     ],
     "reason": "keyword rule"
@@ -61,8 +61,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 4,
-      "quote": "Dzwonię, ponieważ wypełnił pan kalkulator na naszej stronie i zaznaczył zgodę na"
+      "turn": 18,
+      "quote": "Z tego, co pan powiedział, wynika, że mieszkanie jest świeżo po remoncie"
      }
     ],
     "reason": "keyword rule"
@@ -72,8 +72,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 18,
-      "quote": "Skoro martwi pana zalanie przez sąsiada z góry, to ubezpieczenie mieszkania jest"
+      "turn": 20,
+      "quote": "Ta oferta, czyli ubezpieczenie mieszkania, obejmuje pożar, zalanie, kradzież z włamaniem oraz"
      }
     ],
     "reason": "keyword rule"
@@ -84,7 +84,7 @@
     "evidence": [
      {
       "turn": 20,
-      "quote": "Ta oferta, czyli ubezpieczenie mieszkania, chroni mienie i lokal przed typowymi zdarzeniami"
+      "quote": "Ta oferta, czyli ubezpieczenie mieszkania, obejmuje pożar, zalanie, kradzież z włamaniem oraz"
      }
     ],
     "reason": "keyword rule"
@@ -107,7 +107,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Zanim zaczniemy, informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi"
+      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
      }
     ],
     "reason": "keyword rule"
@@ -130,7 +130,7 @@
     "evidence": [
      {
       "turn": 29,
-      "quote": "Podsumuję: nie decyduje się pan dzisiaj na ubezpieczenie mieszkania, zostaje pan przy"
+      "quote": "Rozumiem pana. Zatem: dziś bez umowy, a ja prześlę podsumowanie oferty mailem"
      }
     ],
     "reason": "keyword rule"
@@ -139,14 +139,14 @@
   "objections": [
    {
     "type": "no_phone_sales",
-    "turn": 24,
+    "turn": 22,
     "quote": "Ja nie kupuję ubezpieczeń przez telefon."
    }
   ],
   "crm": {
    "product": "home",
    "outcome": "lost",
-   "premium_pln": 320000,
+   "premium_pln": 290000,
    "policy_start": null,
    "callback_at": null,
    "document_channel": "email",

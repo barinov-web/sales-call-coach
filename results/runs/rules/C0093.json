@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 19,
-      "quote": "Dla porządku dodam, że całość jest nagrywana."
+      "quote": "A, i jeszcze jedno, rozmowa jest nagrywana."
      }
     ],
     "reason": "keyword rule"
@@ -42,13 +42,8 @@
    },
    {
     "id": 5,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 6,
-      "quote": "Pracuję w TU Kalinowa, ale to szczegóły. Nie musi pan się tym"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -56,8 +51,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 11,
-      "quote": "To nasza najlepsza propozycja w tej kategorii."
+      "turn": 7,
+      "quote": "Polecam ubezpieczenie mieszkania, bo to sprawdzone rozwiązanie, które wybiera wielu klientów."
      }
     ],
     "reason": "keyword rule"
@@ -67,7 +62,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 13,
+      "turn": 9,
       "quote": "Ta oferta, czyli ubezpieczenie mieszkania, obejmuje pożar, zalanie, kradzież z włamaniem i"
      }
     ],
@@ -84,8 +79,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 15,
-      "quote": "Wie pan, im później, tym zwykle drożej, dlatego nie ma co zbyt"
+      "turn": 11,
+      "quote": "Ceny pewnie niedługo pójdą w górę, więc lepiej nie zwlekać z decyzją."
      }
     ],
     "reason": "keyword rule"
@@ -107,8 +102,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 6,
-      "quote": "Pracuję w TU Kalinowa, ale to szczegóły. Nie musi pan się tym"
+      "turn": 17,
+      "quote": "Dzwonię w imieniu firmy, a co do zarobków, to nie mam dokładnych"
      }
     ],
     "reason": "keyword rule"
@@ -125,7 +120,7 @@
     "evidence": [
      {
       "turn": 21,
-      "quote": "Dobrze, czyli jesteśmy umówieni: w piątek o 17:00 dzwonię z odpowiedzią na"
+      "quote": "Zatem ustalmy: przemyśli pan ofertę, a ja zadzwonię w sobotę o 18:00."
      }
     ],
     "reason": "keyword rule"
@@ -137,7 +132,7 @@
    "outcome": "follow_up",
    "premium_pln": null,
    "policy_start": null,
-   "callback_at": "2026-11-27T17:00",
+   "callback_at": "2026-11-28T18:00",
    "document_channel": null,
    "next_step": ""
   },

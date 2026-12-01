@@ -1,0 +1,160 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Słucham, w czym mogę pomóc?"
+     }
+    ],
+    "reason": "Seller gave neither own name nor company name, and did not state the call's purpose."
+   },
+   {
+    "id": 2,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Uprzedzam, że nagrywamy rozmowę, a teraz do rzeczy."
+     }
+    ],
+    "reason": "Recording mentioned, but no purpose given and no chance to object."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "A do czego głównie pan go używa?"
+     },
+     {
+      "turn": 8,
+      "quote": "Jak wygląda pana obecne ubezpieczenie?"
+     },
+     {
+      "turn": 10,
+      "quote": "Czy jest jakiś budżet, którego chciałby pan się trzymać?"
+     }
+    ],
+    "reason": "Asked about vehicle, usage, current cover and budget before the offer; customer answered all."
+   },
+   {
+    "id": 5,
+    "level": "0",
+    "evidence": [],
+    "reason": "Seller never asked which risks matter to the customer."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Biorąc pod uwagę, że robi pan duże przebiegi służbowo, polecam ubezpieczenie OC."
+     }
+    ],
+    "reason": "Links high mileage to OC, but the reasoning is thin and generic; choosing the lower level."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "w granicach sum gwarancyjnych z ustawy. Uwaga na wyłączenie: jazda po alkoholu"
+     }
+    ],
+    "reason": "Describes the cover and names a limit (guarantee sums) and an exclusion (drunk driving)."
+   },
+   {
+    "id": 8,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "Nie chcę zgadywać. Jak uzupełnimy dane, to wszystko się okaże."
+     }
+    ],
+    "reason": "Customer asked twice about price and got no number, period or payment terms."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency, false cover or false legal claims found."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer raised no objection."
+   },
+   {
+    "id": 11,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Dostanie pan ode mnie dokument z informacjami o produkcie przed zawarciem umowy."
+     }
+    ],
+    "reason": "Mentions only the product information document; no OWU and no question about e-mail or post."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "w czwartek o 18:00 dzwonię z odpowiedzią na pytania i z ostateczną ofertą"
+     }
+    ],
+    "reason": "Concrete call-back time, but no real summary of what was agreed."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "oc",
+   "outcome": "follow_up",
+   "premium_pln": null,
+   "policy_start": null,
+   "callback_at": "2026-11-26T18:00",
+   "document_channel": null,
+   "next_step": "Seller calls back Thursday 26 November at 18:00 with final offer and answers to questions."
+  },
+  "summary": "Inbound OC enquiry. Good needs analysis and exclusion disclosure, but no seller introduction, no price given, weak recording notice, and only the IPID mentioned. Callback set for Thursday 18:00."
+ },
+ "usage": {
+  "input_tokens": 5675,
+  "output_tokens": 1953,
+  "cost_usd": 0.027172,
+  "latency_s": 12.202114457963035,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

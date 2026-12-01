@@ -1,5 +1,5 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "scale": {
     "2": "Met: fully done, clearly and in the right order",
     "1": "Partly met: done, but incomplete, vague or in the wrong order",
@@ -61,7 +61,8 @@
         "2": "Asks at least three open questions about the insured object, how it is used, current cover or budget BEFORE presenting an offer, and the customer answers.",
         "1": "Only confirms what the customer already said ('so you want OC, right?') or asks one narrow question. UKNF: confirming the wish to buy is not a needs analysis.",
         "0": "Goes straight to a product and price with no questions about needs."
-      }
+      },
+      "note": "Questions about worries and risks belong to item 5, not here."
     },
     {
       "id": 5,
@@ -86,10 +87,11 @@
       "group": "offer",
       "applies": "always",
       "levels": {
-        "2": "Explains why this product or option answers the needs the customer named, linking at least one need to one feature.",
+        "2": "Explains why this product or option answers a need or risk the customer actually named earlier in the call, linking at least one need to one feature.",
         "1": "Recommends a product with a generic reason ('our most popular package').",
         "0": "Recommends a product with no reason at all."
-      }
+      },
+      "note": "Referring to a need the customer never said is not a link: score it 1 at most."
     },
     {
       "id": 7,
@@ -147,7 +149,8 @@
         "2": "Acknowledges the objection, answers it with substance, and checks that the answer helped.",
         "1": "Answers, but skips the acknowledgement or the check, or answers only part of it.",
         "0": "Ignores the objection, argues, or just repeats the pitch."
-      }
+      },
+      "note": "With several objections, the item gets the level of the worst-handled one."
     },
     {
       "id": 11,
@@ -200,10 +203,11 @@
       "group": "closing",
       "applies": "always",
       "levels": {
-        "2": "Sums up what was agreed and sets a concrete next step with a date or time.",
+        "2": "At the end of the call, recaps the outcome (what was decided or what the customer will consider) and sets a concrete next step with its timing: a day or time, or 'today' for sending a link or an offer.",
         "1": "Next step is vague ('I'll get back to you') or there is no summary.",
         "0": "Call ends with no next step."
-      }
+      },
+      "note": "Judge how the call ends. A next step offered earlier, e.g. while handling an objection, does not count."
     }
   ]
 }

@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "TU Kalinowa, dzień dobry, mówi Damian Rutkowski. Chciałem przedstawić pani propozycję: ubezpieczenie"
+      "quote": "Dzień dobry, mówi Damian Rutkowski z TU Kalinowa. Dzwonię z ofertą ubezpieczenia."
      }
     ],
     "reason": "keyword rule"
@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Chciałem uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
+      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
      }
     ],
     "reason": "keyword rule"
@@ -29,18 +29,18 @@
     "evidence": [
      {
       "turn": 4,
-      "quote": "Dzwonię w związku z tym, że wypełniła pani kalkulator na naszej stronie"
+      "quote": "Pozwolę sobie wyjaśnić, skąd mam pani kontakt: wypełniła pani kalkulator na naszej"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 4,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
-      "turn": 8,
-      "quote": "Jakie ryzyka są dla pani najważniejsze na drodze?"
+      "turn": 0,
+      "quote": "Dzień dobry, mówi Damian Rutkowski z TU Kalinowa. Dzwonię z ofertą ubezpieczenia."
      }
     ],
     "reason": "keyword rule"
@@ -51,21 +51,31 @@
     "evidence": [
      {
       "turn": 8,
-      "quote": "Jakie ryzyka są dla pani najważniejsze na drodze?"
+      "quote": "Co panią najbardziej niepokoi?"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 6,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 11,
+      "quote": "Polecam ubezpieczenie OC, bo to sprawdzone i popularne rozwiązanie."
+     }
+    ],
     "reason": "keyword rule"
    },
    {
     "id": 7,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Ta oferta, czyli ubezpieczenie OC, obejmuje szkody wyrządzone innym osobom, zarówno w"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -73,8 +83,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 15,
-      "quote": "Koszt to 1 120 zł na 12 miesięcy. Ma pani do wyboru"
+      "turn": 18,
+      "quote": "Koszt to 1 430 zł na 12 miesięcy. Ma pani do wyboru"
      }
     ],
     "reason": "keyword rule"
@@ -97,7 +107,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Chciałem uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
+      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
      }
     ],
     "reason": "keyword rule"
@@ -110,28 +120,38 @@
    },
    {
     "id": 13,
-    "level": "na",
-    "evidence": [],
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 24,
+      "quote": "Czy zdecydowała się pani na zawarcie tej umowy?"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
     "id": 14,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 28,
+      "quote": "Super, polisa założona, jeszcze się odezwę w razie czego. Dziękuję."
+     }
+    ],
     "reason": "keyword rule"
    }
   ],
   "objections": [
    {
     "type": "no_phone_sales",
-    "turn": 17,
-    "quote": "Nie ufam takim rozmowom przez telefon."
+    "turn": 15,
+    "quote": "Przez telefon nic nie podpiszę."
    }
   ],
   "crm": {
    "product": "oc",
-   "outcome": "lost",
-   "premium_pln": 1120,
+   "outcome": "sold",
+   "premium_pln": 1430,
    "policy_start": null,
    "callback_at": null,
    "document_channel": null,

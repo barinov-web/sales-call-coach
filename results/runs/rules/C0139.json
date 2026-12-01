@@ -3,11 +3,11 @@
   "items": [
    {
     "id": 1,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry. Nazywam się Kamil Wieczorek i dzwonię z TU Kalinowa. Mam"
+      "quote": "Dzień dobry, nazywam się Kamil Wieczorek, jestem konsultantem w TU Kalinowa. Dzwonię"
      }
     ],
     "reason": "keyword rule"
@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Chciałem uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
+      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
      }
     ],
     "reason": "keyword rule"
@@ -29,15 +29,20 @@
     "evidence": [
      {
       "turn": 4,
-      "quote": "Mam pani kontakt, bo prosiła pani wczoraj na czacie na naszej stronie"
+      "quote": "Dzwonię w związku z tym, że wypełniła pani kalkulator na naszej stronie"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 4,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -63,8 +68,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 15,
-      "quote": "Okres ubezpieczenia to 12 miesięcy, a składka to 1 300 zł. Płaci"
+      "turn": 12,
+      "quote": "Koszt to 1 180 zł na 12 miesięcy. Ma pani do wyboru"
      }
     ],
     "reason": "keyword rule"
@@ -87,7 +92,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Chciałem uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
+      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
      }
     ],
     "reason": "keyword rule"
@@ -110,7 +115,7 @@
     "evidence": [
      {
       "turn": 19,
-      "quote": "Dobrze, to się odezwę. Dziękuję."
+      "quote": "W takim razie jeszcze zadzwonię, jak coś będzie. Miłego dnia."
      }
     ],
     "reason": "keyword rule"
@@ -119,14 +124,14 @@
   "objections": [
    {
     "type": "already_insured",
-    "turn": 12,
-    "quote": "Mam to załatwione, teraz mam OC w innym towarzystwie, polisa"
+    "turn": 14,
+    "quote": "Nie potrzebuję, bo jestem ubezpieczona."
    }
   ],
   "crm": {
    "product": "oc",
-   "outcome": "lost",
-   "premium_pln": 1300,
+   "outcome": "follow_up",
+   "premium_pln": 1180,
    "policy_start": null,
    "callback_at": null,
    "document_channel": null,

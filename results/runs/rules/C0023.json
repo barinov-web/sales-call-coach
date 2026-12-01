@@ -31,7 +31,7 @@
    },
    {
     "id": 4,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
       "turn": 6,
@@ -42,28 +42,33 @@
    },
    {
     "id": 5,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Co pana najbardziej niepokoi w związku z samochodem?"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
     "id": 6,
-    "level": "2",
+    "level": "0",
     "evidence": [
      {
-      "turn": 16,
-      "quote": "Biorąc pod uwagę, że auto jest prawie nowe, polecam pakiet OC z"
+      "turn": 15,
+      "quote": "Wspomniał pan, że martwi pana stłuczka z mojej winy. Samo OC tego"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 7,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 14,
-      "quote": "Dziękuję. W tym zakresie stłuczki z pana winy pokrywa AC. Warto też"
+      "turn": 17,
+      "quote": "Ta oferta, czyli pakiet OC z AC, obejmuje szkody wyrządzone innym oraz"
      }
     ],
     "reason": "keyword rule"
@@ -73,7 +78,7 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 20,
+      "turn": 19,
       "quote": "Okres ubezpieczenia to 12 miesięcy, a składka to 3 480 zł. Płaci"
      }
     ],
@@ -119,7 +124,7 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 28,
+      "turn": 27,
       "quote": "Dobrze, czyli jesteśmy umówieni: w środę o 18:00 dzwonię z odpowiedzią na"
      }
     ],
@@ -129,7 +134,7 @@
   "objections": [
    {
     "type": "no_phone_sales",
-    "turn": 22,
+    "turn": 21,
     "quote": "Takie rzeczy załatwiam tylko osobiście."
    }
   ],

@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Halo, dzień dobry, dodzwoniłem się do właściwej osoby?"
+      "quote": "Dzień dobry, mam ofertę ubezpieczenia dla pana, ma pan chwilę?"
      }
     ],
     "reason": "keyword rule"
@@ -17,7 +17,7 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 3,
+      "turn": 2,
       "quote": "Na początku ważna informacja: nagrywamy rozmowę, żeby potwierdzić ustalenia i poprawiać jakość"
      }
     ],
@@ -28,21 +28,16 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 5,
-      "quote": "Numer pana jest w naszej bazie, stąd ten telefon."
+      "turn": 4,
+      "quote": "Dostałem pana kontakt z naszego systemu, więc zadzwoniłem."
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 4,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 10,
-      "quote": "Jakie sytuacje związane z autem budzą w panu największy niepokój?"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -50,8 +45,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 8,
-      "quote": "Pracuję w TU Kalinowa, ale to szczegóły. Nie musi pan się tym"
+      "turn": 6,
+      "quote": "Czego pan najbardziej się obawia, jeśli chodzi o auto?"
      }
     ],
     "reason": "keyword rule"
@@ -61,8 +56,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 14,
-      "quote": "Z tego, co pan powiedział, wynika, że auto jest prawie nowe. Dlatego"
+      "turn": 10,
+      "quote": "Skoro martwi pana kradzież auta spod bloku, to warto wziąć pakiet z"
      }
     ],
     "reason": "keyword rule"
@@ -72,7 +67,7 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 16,
+      "turn": 12,
       "quote": "Pakiet obejmuje odpowiedzialność wobec innych i szkody w pana samochodzie. Udział własny"
      }
     ],
@@ -83,7 +78,7 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 16,
+      "turn": 12,
       "quote": "Pakiet obejmuje odpowiedzialność wobec innych i szkody w pana samochodzie. Udział własny"
      }
     ],
@@ -94,7 +89,7 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 18,
+      "turn": 14,
       "quote": "Ta oferta wygasa dziś o północy, potem nie da się jej już"
      }
     ],
@@ -102,7 +97,7 @@
    },
    {
     "id": 10,
-    "level": "2",
+    "level": "1",
     "evidence": [],
     "reason": "keyword rule"
    },
@@ -111,8 +106,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 25,
-      "quote": "Dokumenty przekażę panu przed zawarciem umowy."
+      "turn": 24,
+      "quote": "Dostanie pan ode mnie dokument z informacjami o produkcie przed zawarciem umowy."
      }
     ],
     "reason": "keyword rule"
@@ -122,8 +117,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 8,
-      "quote": "Pracuję w TU Kalinowa, ale to szczegóły. Nie musi pan się tym"
+      "turn": 22,
+      "quote": "Jestem od TU Kalinowa. Zarobki są normalne, jak wszędzie."
      }
     ],
     "reason": "keyword rule"
@@ -139,7 +134,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 27,
+      "turn": 26,
       "quote": "Okej, to ja się jeszcze odezwę. Dziękuję i do widzenia."
      }
     ],
@@ -149,8 +144,8 @@
   "objections": [
    {
     "type": "think_about_it",
-    "turn": 20,
-    "quote": "Potrzebuję trochę czasu, nie zdecyduję teraz."
+    "turn": 16,
+    "quote": "Nie podejmuję takich decyzji od razu."
    }
   ],
   "crm": {

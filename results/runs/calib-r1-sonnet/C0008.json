@@ -1,0 +1,191 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "mam ofertę ubezpieczenia dla pana"
+     },
+     {
+      "turn": 8,
+      "quote": "Pracuję w TU Kalinowa"
+     }
+    ],
+    "reason": "Seller never gave own name; company named only later when asked. Purpose (insurance offer) stated."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 3,
+      "quote": "nagrywamy rozmowę, żeby potwierdzić ustalenia i poprawiać jakość obsługi. Czy pan wyraża zgodę na nagrywanie?"
+     }
+    ],
+    "reason": "Recording announced early with purpose and customer asked for consent."
+   },
+   {
+    "id": 3,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 5,
+      "quote": "Numer pana jest w naszej bazie, stąd ten telefon."
+     }
+    ],
+    "reason": "Vague source ('in our database') with no basis or consent."
+   },
+   {
+    "id": 4,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "Jakie sytuacje związane z autem budzą w panu największy niepokój?"
+     }
+    ],
+    "reason": "Only one question, about worries; nothing on usage, current cover or budget."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "Jakie sytuacje związane z autem budzą w panu największy niepokój?"
+     },
+     {
+      "turn": 12,
+      "quote": "kradzież auta jest w AC objęta ochroną. Uwaga na wyłączenie"
+     }
+    ],
+    "reason": "Asked about risks, confirmed theft is covered, and named the alcohol exclusion."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "auto jest prawie nowe. Dlatego proponuję pakiet OC z AC, bo łączy odpowiedzialność wobec innych z ochroną pana auta."
+     }
+    ],
+    "reason": "Links the near-new car to the OC+AC package with a reason. The customer never said the car is new, which is a minor flaw."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Udział własny wynosi 500 zł, czyli tyle pan pokrywa sam w szkodzie."
+     }
+    ],
+    "reason": "Describes the cover and gives a deductible and an exclusion."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "Składka wynosi 3 470 zł, polisa obowiązuje 12 miesięcy."
+     }
+    ],
+    "reason": "States the premium, the period and payment options."
+   },
+   {
+    "id": 9,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "Ta oferta wygasa dziś o północy, potem nie da się jej już przedłużyć."
+     }
+    ],
+    "reason": "Fake deadline creating false urgency."
+   },
+   {
+    "id": 10,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "Rozumiem, ale może od razu coś ustalimy? Co jest do przemyślenia?"
+     }
+    ],
+    "reason": "The seller pushes ahead and gives no substantive answer. They then give the price and give up."
+   },
+   {
+    "id": 11,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 25,
+      "quote": "Dokumenty przekażę panu przed zawarciem umowy."
+     }
+    ],
+    "reason": "Says documents come before signing, but doesn't name IPID or OWU and doesn't ask for the medium."
+   },
+   {
+    "id": 12,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "Pracuję w TU Kalinowa, ale to szczegóły. Nie musi pan się tym martwić."
+     }
+    ],
+    "reason": "The customer asked who sells it. The seller brushed it off with no status or pay information."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy was sold."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 27,
+      "quote": "Okej, to ja się jeszcze odezwę."
+     }
+    ],
+    "reason": "Vague next step with no date or summary."
+   }
+  ],
+  "objections": [
+   {
+    "type": "think_about_it",
+    "turn": 20,
+    "quote": "Potrzebuję trochę czasu, nie zdecyduję teraz."
+   }
+  ],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "follow_up",
+   "premium_pln": 3470,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Seller will contact the customer again at an unspecified time; the customer needs time to decide."
+  },
+  "summary": "Outbound OC+AC offer. The seller used a fake deadline, brushed off the question about seller status, and gave a vague source for the contact. The customer asked for time and the callback is undated."
+ },
+ "usage": {
+  "input_tokens": 5821,
+  "output_tokens": 1639,
+  "cost_usd": 0.024616000000000002,
+  "latency_s": 10.089410832966678,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

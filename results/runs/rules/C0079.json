@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Słucham, w czym mogę pomóc?"
+      "quote": "Tak, słucham?"
      }
     ],
     "reason": "keyword rule"
@@ -17,8 +17,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 19,
-      "quote": "A, i jeszcze jedno, rozmowa jest nagrywana."
+      "turn": 23,
+      "quote": "Zapomniałem powiedzieć, że ta rozmowa jest nagrywana."
      }
     ],
     "reason": "keyword rule"
@@ -34,8 +34,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Chciałem lepiej poznać pani sytuację. Co dokładnie będziemy ubezpieczać?"
+      "turn": 4,
+      "quote": "A do czego głównie pani go używa?"
      }
     ],
     "reason": "keyword rule"
@@ -45,8 +45,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 8,
-      "quote": "Czego pani się obawia w związku z jazdą?"
+      "turn": 10,
+      "quote": "Jakie ryzyka są dla pani najważniejsze na drodze?"
      }
     ],
     "reason": "keyword rule"
@@ -56,8 +56,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 11,
-      "quote": "Ta oferta, czyli ubezpieczenie OC, to w tej chwili nasza najlepsza propozycja."
+      "turn": 13,
+      "quote": "Polecam ubezpieczenie OC, bo to sprawdzone i popularne rozwiązanie."
      }
     ],
     "reason": "keyword rule"
@@ -76,18 +76,13 @@
    },
    {
     "id": 9,
-    "level": "0",
-    "evidence": [
-     {
-      "turn": 21,
-      "quote": "Dobrze, szanuję pani decyzję. Do końca dnia wyślę pani krótkie zestawienie warunków"
-     }
-    ],
+    "level": "2",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
     "id": 10,
-    "level": "1",
+    "level": "na",
     "evidence": [],
     "reason": "keyword rule"
    },
@@ -96,8 +91,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 17,
-      "quote": "Przed podpisaniem dostanie pani dokumenty do wglądu."
+      "turn": 21,
+      "quote": "Przed zawarciem umowy pani dostanie ogólne warunki ubezpieczenia, żeby je przejrzeć."
      }
     ],
     "reason": "keyword rule"
@@ -116,23 +111,17 @@
    },
    {
     "id": 14,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
-      "turn": 21,
-      "quote": "Dobrze, szanuję pani decyzję. Do końca dnia wyślę pani krótkie zestawienie warunków"
+      "turn": 25,
+      "quote": "Rozumiem. Podsumowując: nie zawieramy dziś umowy, a ja wyślę pani jeszcze dzisiaj"
      }
     ],
     "reason": "keyword rule"
    }
   ],
-  "objections": [
-   {
-    "type": "competitor_cheaper",
-    "turn": 7,
-    "quote": "Teraz mam OC w innej firmie, kończy się w grudniu."
-   }
-  ],
+  "objections": [],
   "crm": {
    "product": "oc",
    "outcome": "lost",

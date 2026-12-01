@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
+      "quote": "Chciałem uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
      }
     ],
     "reason": "keyword rule"
@@ -36,22 +36,17 @@
    },
    {
     "id": 4,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 2,
-      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
-      "turn": 9,
-      "quote": "Co panią najbardziej niepokoi w związku z samochodem?"
+      "turn": 11,
+      "quote": "Skoro martwi panią stłuczka z mojej winy, to warto wziąć pakiet z"
      }
     ],
     "reason": "keyword rule"
@@ -61,8 +56,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 12,
-      "quote": "Biorąc pod uwagę, że jeździ pani często w trasy, także za granicę,"
+      "turn": 11,
+      "quote": "Skoro martwi panią stłuczka z mojej winy, to warto wziąć pakiet z"
      }
     ],
     "reason": "keyword rule"
@@ -72,8 +67,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 12,
-      "quote": "Biorąc pod uwagę, że jeździ pani często w trasy, także za granicę,"
+      "turn": 13,
+      "quote": "Pakiet obejmuje odpowiedzialność wobec innych i szkody w pani samochodzie. Udział własny"
      }
     ],
     "reason": "keyword rule"
@@ -83,8 +78,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 14,
-      "quote": "W pakiecie mamy OC, które pokrywa szkody wyrządzone innym, oraz AC, które"
+      "turn": 13,
+      "quote": "Pakiet obejmuje odpowiedzialność wobec innych i szkody w pani samochodzie. Udział własny"
      }
     ],
     "reason": "keyword rule"
@@ -97,7 +92,7 @@
    },
    {
     "id": 10,
-    "level": "1",
+    "level": "2",
     "evidence": [],
     "reason": "keyword rule"
    },
@@ -107,7 +102,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
+      "quote": "Chciałem uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
      }
     ],
     "reason": "keyword rule"
@@ -129,7 +124,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 23,
+      "turn": 20,
       "quote": "Czyli dziękuje pani za ofertę, zostaje pani przy obecnym rozwiązaniu. Zostawiam pani"
      }
     ],
@@ -139,14 +134,14 @@
   "objections": [
    {
     "type": "dont_need_it",
-    "turn": 20,
-    "quote": "Nie widzę potrzeby, żeby to kupować."
+    "turn": 17,
+    "quote": "Ubezpieczenia to pieniądze wyrzucone w błoto."
    }
   ],
   "crm": {
    "product": "oc_ac",
    "outcome": "lost",
-   "premium_pln": 43000,
+   "premium_pln": 500,
    "policy_start": null,
    "callback_at": null,
    "document_channel": null,

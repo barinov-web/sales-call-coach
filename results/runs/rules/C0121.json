@@ -3,11 +3,11 @@
   "items": [
    {
     "id": 1,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, dzwoni Marta Zielińska z TU Kalinowa. Chodzi o ofertę ubezpieczenia:"
+      "quote": "Dzień dobry. Nazywam się Marta Zielińska i dzwonię z TU Kalinowa. Mam"
      }
     ],
     "reason": "keyword rule"
@@ -29,7 +29,7 @@
     "evidence": [
      {
       "turn": 4,
-      "quote": "Mam pani kontakt, bo wypełniła pani kalkulator na naszej stronie i zaznaczyła"
+      "quote": "Dzwonię w związku z tym, że prosiła pani wczoraj na czacie na"
      }
     ],
     "reason": "keyword rule"
@@ -50,7 +50,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 12,
+      "turn": 15,
       "quote": "Co panią najbardziej niepokoi, jeśli chodzi o lokal?"
      }
     ],
@@ -61,8 +61,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 15,
-      "quote": "Zapamiętałam, że mieszkanie często stoi puste, gdy pani wyjeżdża. Dlatego proponuję ubezpieczenie"
+      "turn": 18,
+      "quote": "Biorąc pod uwagę, że mieszkanie często stoi puste, gdy pani wyjeżdża, polecam"
      }
     ],
     "reason": "keyword rule"
@@ -72,8 +72,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 17,
-      "quote": "Ta oferta, czyli ubezpieczenie mieszkania, obejmuje pożar, zalanie, kradzież z włamaniem i"
+      "turn": 20,
+      "quote": "Ochrona dotyczy lokalu i wyposażenia, na przykład gdy sąsiad zaleje mieszkanie albo"
      }
     ],
     "reason": "keyword rule"
@@ -83,8 +83,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 22,
-      "quote": "Składka za ubezpieczenie mieszkania na 12 miesięcy wynosi 840 zł. Może pani"
+      "turn": 25,
+      "quote": "Składka za ubezpieczenie mieszkania na 12 miesięcy wynosi 820 zł. Może pani"
      }
     ],
     "reason": "keyword rule"
@@ -126,11 +126,11 @@
    },
    {
     "id": 14,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 26,
-      "quote": "Rozumiem. Podsumowując: nie zawieramy dziś umowy, a ja wyślę pani jeszcze dzisiaj"
+      "turn": 29,
+      "quote": "Czyli dziękuje pani za ofertę, zostaje pani przy obecnym rozwiązaniu. Zostawiam pani"
      }
     ],
     "reason": "keyword rule"
@@ -139,14 +139,14 @@
   "objections": [
    {
     "type": "no_phone_sales",
-    "turn": 19,
-    "quote": "Takie rzeczy załatwiam tylko osobiście."
+    "turn": 22,
+    "quote": "Przez telefon nic nie podpiszę."
    }
   ],
   "crm": {
    "product": "home",
    "outcome": "lost",
-   "premium_pln": 840,
+   "premium_pln": 820,
    "policy_start": null,
    "callback_at": null,
    "document_channel": "email",

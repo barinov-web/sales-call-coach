@@ -1,0 +1,9 @@
+{
+ "run": "calib-r1-sonnet",
+ "brain": "claude-code-cli",
+ "model": "claude-sonnet-5-5",
+ "n": 40,
+ "data_version": "v1 (before generator fixes)",
+ "prompt_version": "score-v1",
+ "scorecard_version": "1.0"
+}

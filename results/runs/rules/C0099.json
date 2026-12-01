@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, tu Damian Rutkowski z TU Kalinowa, infolinia ubezpieczeniowa. Słucham pana."
+      "quote": "Dzień dobry, w TU Kalinowa mówi Damian Rutkowski, dział sprzedaży ubezpieczeń. W"
      }
     ],
     "reason": "keyword rule"
@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Chciałem uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
+      "quote": "Jedna ważna rzecz na początek: ta rozmowa jest nagrywana, dla jakości naszej"
      }
     ],
     "reason": "keyword rule"
@@ -31,30 +31,30 @@
    },
    {
     "id": 4,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
-      "turn": 6,
-      "quote": "A do czego głównie pan go używa?"
+      "turn": 4,
+      "quote": "Najpierw sprawdźmy, jak jest teraz. Jak wygląda pana obecna ochrona?"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "2",
-    "evidence": [
-     {
-      "turn": 12,
-      "quote": "Czego pan się obawia w związku z jazdą?"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
     "id": 6,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Ta oferta, czyli ubezpieczenie OC, to w tej chwili nasza najlepsza propozycja."
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -62,8 +62,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 17,
-      "quote": "Ta oferta, czyli ubezpieczenie OC, pokrywa szkody, które wyrządzi pan innym w"
+      "turn": 15,
+      "quote": "Ta ochrona obejmuje szkody na osobie i w mieniu wyrządzone innym osobom."
      }
     ],
     "reason": "keyword rule"
@@ -73,8 +73,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 24,
-      "quote": "Przechodzę do ceny. ubezpieczenie OC na okres 12 miesięcy kosztuje 670 zł."
+      "turn": 18,
+      "quote": "Koszt to 600 zł na 12 miesięcy. Ma pan do wyboru dwie"
      }
     ],
     "reason": "keyword rule"
@@ -84,7 +84,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 19,
+      "turn": 23,
       "quote": "Ta stawka może się niedługo zmienić, tak to zwykle bywa, więc nie"
      }
     ],
@@ -92,7 +92,7 @@
    },
    {
     "id": 10,
-    "level": "1",
+    "level": "2",
     "evidence": [],
     "reason": "keyword rule"
    },
@@ -101,8 +101,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Chciałem uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
+      "turn": 33,
+      "quote": "Po zawarciu umowy wyślę panu wszystkie dokumenty."
      }
     ],
     "reason": "keyword rule"
@@ -118,8 +118,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 33,
-      "quote": "Ok, to wystawiam, tak?"
+      "turn": 31,
+      "quote": "To ja już zakładam, dobrze?"
      }
     ],
     "reason": "keyword rule"
@@ -133,20 +133,15 @@
   ],
   "objections": [
    {
-    "type": "competitor_cheaper",
-    "turn": 9,
-    "quote": "Teraz mam OC w innej firmie, kończy się w grudniu."
-   },
-   {
     "type": "already_insured",
-    "turn": 21,
-    "quote": "Już coś mam: mam OC w innej firmie, kończy się"
+    "turn": 20,
+    "quote": "Mam już swoją polisę i jestem z niej zadowolony."
    }
   ],
   "crm": {
    "product": "oc",
    "outcome": "sold",
-   "premium_pln": 670,
+   "premium_pln": 600,
    "policy_start": null,
    "callback_at": null,
    "document_channel": null,

@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "TU Kalinowa, dzień dobry, słucham."
+      "quote": "Dzień dobry, Ewelina Kaczmarek przy telefonie. W czym mogę pomóc?"
      }
     ],
     "reason": "keyword rule"
@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Na wstępie informuję, że ta rozmowa jest nagrywana."
+      "quote": "Tylko dla porządku: rozmowa jest nagrywana."
      }
     ],
     "reason": "keyword rule"
@@ -34,19 +34,19 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 4,
-      "quote": "Jaki to metraż?"
+      "turn": 6,
+      "quote": "Jakie ryzyka są dla pana najważniejsze w mieszkaniu?"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
       "turn": 6,
-      "quote": "Co pana najbardziej niepokoi, jeśli chodzi o lokal?"
+      "quote": "Jakie ryzyka są dla pana najważniejsze w mieszkaniu?"
      }
     ],
     "reason": "keyword rule"
@@ -64,13 +64,8 @@
    },
    {
     "id": 7,
-    "level": "2",
-    "evidence": [
-     {
-      "turn": 10,
-      "quote": "Ta oferta, czyli ubezpieczenie mieszkania, obejmuje pożar, zalanie, kradzież z włamaniem oraz"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -79,7 +74,7 @@
     "evidence": [
      {
       "turn": 10,
-      "quote": "Ta oferta, czyli ubezpieczenie mieszkania, obejmuje pożar, zalanie, kradzież z włamaniem oraz"
+      "quote": "Co dostaje pan? Ochronę przed pożarem, zalaniem i kradzieżą z włamaniem. Udział"
      }
     ],
     "reason": "keyword rule"
@@ -119,8 +114,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 16,
-      "quote": "Dobrze, czyli jesteśmy umówieni: w piątek o 15:30 dzwonię z odpowiedzią na"
+      "turn": 14,
+      "quote": "Dobrze, czyli jesteśmy umówieni: w piątek o 9:30 dzwonię z odpowiedzią na"
      }
     ],
     "reason": "keyword rule"
@@ -130,9 +125,9 @@
   "crm": {
    "product": "home",
    "outcome": "follow_up",
-   "premium_pln": 360000,
+   "premium_pln": 200,
    "policy_start": null,
-   "callback_at": "2026-11-27T15:30",
+   "callback_at": "2026-11-27T09:30",
    "document_channel": null,
    "next_step": ""
   },

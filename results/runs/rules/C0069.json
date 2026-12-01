@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
+      "quote": "Chciałam uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
      }
     ],
     "reason": "keyword rule"
@@ -34,8 +34,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
+      "turn": 4,
+      "quote": "Najpierw sprawdźmy, jak jest teraz. Co pani ma obecnie ubezpieczone?"
      }
     ],
     "reason": "keyword rule"
@@ -45,8 +45,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 10,
-      "quote": "Przed czym chciałaby pani szczególnie ochronić samochód?"
+      "turn": 11,
+      "quote": "Jakiego ryzyka pani chciałaby się koniecznie zabezpieczyć?"
      }
     ],
     "reason": "keyword rule"
@@ -56,21 +56,16 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 14,
-      "quote": "To ja pani zaproponuję pakiet OC z AC."
+      "turn": 15,
+      "quote": "Zaproponuję pani pakiet OC z AC."
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 7,
-    "level": "2",
-    "evidence": [
-     {
-      "turn": 10,
-      "quote": "Przed czym chciałaby pani szczególnie ochronić samochód?"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -78,7 +73,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 15,
+      "turn": 16,
       "quote": "Co dostaje pani w pakiecie? OC za cudze szkody i AC za"
      }
     ],
@@ -92,7 +87,7 @@
    },
    {
     "id": 10,
-    "level": "2",
+    "level": "1",
     "evidence": [],
     "reason": "keyword rule"
    },
@@ -102,7 +97,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
+      "quote": "Chciałam uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
      }
     ],
     "reason": "keyword rule"
@@ -128,15 +123,20 @@
   ],
   "objections": [
    {
+    "type": "competitor_cheaper",
+    "turn": 5,
+    "quote": "Obecnie nie mam AC, tylko OC w innej firmie."
+   },
+   {
     "type": "price",
-    "turn": 19,
-    "quote": "Dużo to kosztuje, może być taniej?"
+    "turn": 20,
+    "quote": "Hmm, 2 940 zł? To sporo."
    }
   ],
   "crm": {
    "product": "oc_ac",
    "outcome": "lost",
-   "premium_pln": 78000,
+   "premium_pln": 79000,
    "policy_start": null,
    "callback_at": null,
    "document_channel": "post",

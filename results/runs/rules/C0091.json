@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, TU Kalinowa, infolinia ubezpieczeń, mówi Damian Rutkowski. W czym mogę"
+      "quote": "Dzień dobry, tu Damian Rutkowski z TU Kalinowa, infolinia ubezpieczeniowa. Słucham pana."
      }
     ],
     "reason": "keyword rule"
@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Zanim zaczniemy, informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi"
+      "quote": "Jedna ważna rzecz na początek: ta rozmowa jest nagrywana, dla jakości naszej"
      }
     ],
     "reason": "keyword rule"
@@ -31,35 +31,20 @@
    },
    {
     "id": 4,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 6,
-      "quote": "Jakie ryzyka są dla pana najważniejsze na drodze?"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 6,
-      "quote": "Jakie ryzyka są dla pana najważniejsze na drodze?"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
     "id": 6,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 9,
-      "quote": "Polecam ubezpieczenie OC, bo to sprawdzone i popularne rozwiązanie."
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -88,13 +73,8 @@
    },
    {
     "id": 11,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 2,
-      "quote": "Zanim zaczniemy, informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -114,7 +94,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 18,
+      "turn": 20,
       "quote": "No trudno, jakby pan zmienił zdanie, to jesteśmy. Dziękuję."
      }
     ],
@@ -124,8 +104,8 @@
   "objections": [
    {
     "type": "already_insured",
-    "turn": 15,
-    "quote": "Mam już ubezpieczenie, nie szukam nowego."
+    "turn": 16,
+    "quote": "Nie potrzebuję, bo jestem ubezpieczony."
    }
   ],
   "crm": {

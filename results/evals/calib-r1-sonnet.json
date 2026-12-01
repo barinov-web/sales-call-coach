@@ -1,0 +1,235 @@
+{
+ "n_calls": 40,
+ "summary": {
+  "item_accuracy": 87.1,
+  "kappa_mean_all": 0.859,
+  "kappa_mean_mandatory": 0.882,
+  "kappa_min_mandatory": 0.706
+ },
+ "items": [
+  {
+   "id": 1,
+   "name": "Introduction and purpose",
+   "mandatory": false,
+   "accuracy": 92.5,
+   "kappa": 0.938,
+   "n_scored": 40,
+   "na_agreement": 100.0,
+   "confusion": {
+    "0->1": 2,
+    "1->2": 1
+   }
+  },
+  {
+   "id": 2,
+   "name": "Recording notice",
+   "mandatory": true,
+   "accuracy": 100.0,
+   "kappa": 1.0,
+   "n_scored": 40,
+   "na_agreement": 100.0,
+   "confusion": {}
+  },
+  {
+   "id": 3,
+   "name": "Reason we may call",
+   "mandatory": false,
+   "accuracy": 100.0,
+   "kappa": 1.0,
+   "n_scored": 26,
+   "na_agreement": 100.0,
+   "confusion": {}
+  },
+  {
+   "id": 4,
+   "name": "Needs analysis (APK)",
+   "mandatory": true,
+   "accuracy": 82.5,
+   "kappa": 0.795,
+   "n_scored": 40,
+   "na_agreement": 100.0,
+   "confusion": {
+    "0->1": 5,
+    "2->1": 2
+   }
+  },
+  {
+   "id": 5,
+   "name": "Risks and exclusions check",
+   "mandatory": false,
+   "accuracy": 90.0,
+   "kappa": 0.9,
+   "n_scored": 40,
+   "na_agreement": 100.0,
+   "confusion": {
+    "2->1": 4
+   }
+  },
+  {
+   "id": 6,
+   "name": "Offer matches the needs",
+   "mandatory": false,
+   "accuracy": 55.0,
+   "kappa": 0.484,
+   "n_scored": 40,
+   "na_agreement": 100.0,
+   "confusion": {
+    "2->1": 12,
+    "0->1": 3,
+    "1->0": 2,
+    "0->2": 1
+   }
+  },
+  {
+   "id": 7,
+   "name": "Objective product information",
+   "mandatory": true,
+   "accuracy": 77.5,
+   "kappa": 0.706,
+   "n_scored": 40,
+   "na_agreement": 100.0,
+   "confusion": {
+    "1->2": 5,
+    "0->1": 2,
+    "0->2": 1,
+    "1->0": 1
+   }
+  },
+  {
+   "id": 8,
+   "name": "Price, period and payment",
+   "mandatory": false,
+   "accuracy": 100.0,
+   "kappa": 1.0,
+   "n_scored": 40,
+   "na_agreement": 100.0,
+   "confusion": {}
+  },
+  {
+   "id": 9,
+   "name": "No misleading statements",
+   "mandatory": true,
+   "accuracy": 87.5,
+   "kappa": 0.908,
+   "n_scored": 40,
+   "na_agreement": 100.0,
+   "confusion": {
+    "2->1": 5
+   }
+  },
+  {
+   "id": 10,
+   "name": "Objection handling",
+   "mandatory": false,
+   "accuracy": 75.0,
+   "kappa": 0.732,
+   "n_scored": 23,
+   "na_agreement": 97.5,
+   "confusion": {
+    "2->1": 5,
+    "1->0": 3,
+    "0->1": 1,
+    "na->0": 1
+   }
+  },
+  {
+   "id": 11,
+   "name": "Documents (IPID / OWU) and how they are sent",
+   "mandatory": true,
+   "accuracy": 100.0,
+   "kappa": 1.0,
+   "n_scored": 40,
+   "na_agreement": 100.0,
+   "confusion": {}
+  },
+  {
+   "id": 12,
+   "name": "Seller status and pay",
+   "mandatory": false,
+   "accuracy": 95.0,
+   "kappa": 0.902,
+   "n_scored": 17,
+   "na_agreement": 100.0,
+   "confusion": {
+    "1->0": 2
+   }
+  },
+  {
+   "id": 13,
+   "name": "Clear customer decision",
+   "mandatory": false,
+   "accuracy": 97.5,
+   "kappa": 0.944,
+   "n_scored": 16,
+   "na_agreement": 100.0,
+   "confusion": {
+    "0->1": 1
+   }
+  },
+  {
+   "id": 14,
+   "name": "Next step and summary",
+   "mandatory": false,
+   "accuracy": 67.5,
+   "kappa": 0.717,
+   "n_scored": 40,
+   "na_agreement": 100.0,
+   "confusion": {
+    "2->1": 10,
+    "1->0": 2,
+    "0->1": 1
+   }
+  }
+ ],
+ "red_flags": {
+  "precision": 97.2,
+  "recall": 81.4,
+  "tp": 35,
+  "fp": 1,
+  "fn": 8
+ },
+ "objections": {
+  "precision": 96.7,
+  "recall": 100.0,
+  "f1": 98.3,
+  "tp": 29,
+  "fp": 1,
+  "fn": 0
+ },
+ "crm": {
+  "field_accuracy": 97.1,
+  "per_field": {
+   "product": 100.0,
+   "outcome": 82.5,
+   "premium_pln": 100.0,
+   "policy_start": 100.0,
+   "callback_at": 100.0,
+   "document_channel": 100.0
+  },
+  "calls_all_fields_right": 82.5
+ },
+ "ranking": {
+  "pairs": 552,
+  "concordance": 96.7
+ },
+ "evidence": {
+  "quotes": 541,
+  "verified": 100.0
+ },
+ "pii": {
+  "pii_values": 43,
+  "masked": 100.0
+ },
+ "review": {
+  "routed_to_human": 90.0
+ },
+ "usage": {
+  "cost_per_call_usd": 0.03081,
+  "latency_p50_s": 15.5,
+  "latency_p95_s": 20.4,
+  "input_tokens_mean": 5978,
+  "output_tokens_mean": 2244,
+  "cost_per_call_minute_usd": 0.01261
+ },
+ "run": "calib-v1-sonnet"
+}

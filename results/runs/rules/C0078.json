@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, w TU Kalinowa mówi Tomasz Pawlak, dział sprzedaży ubezpieczeń. W"
+      "quote": "Dzień dobry, tu Tomasz Pawlak z TU Kalinowa, infolinia ubezpieczeniowa. Słucham pana."
      }
     ],
     "reason": "keyword rule"
@@ -31,17 +31,22 @@
    },
    {
     "id": 4,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 7,
+      "quote": "Co pana najbardziej niepokoi, jeśli chodzi o lokal?"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
       "turn": 7,
-      "quote": "Jakiego ryzyka pan chciałby się koniecznie zabezpieczyć?"
+      "quote": "Co pana najbardziej niepokoi, jeśli chodzi o lokal?"
      }
     ],
     "reason": "keyword rule"
@@ -51,8 +56,8 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 11,
-      "quote": "Zaproponuję panu ubezpieczenie mieszkania."
+      "turn": 10,
+      "quote": "To ja panu zaproponuję ubezpieczenie mieszkania."
      }
     ],
     "reason": "keyword rule"
@@ -74,8 +79,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 16,
-      "quote": "Słyszałem, że od nowego roku składki mają rosnąć, więc lepiej nie odkładać"
+      "turn": 13,
+      "quote": "Takie stawki nie zawsze się utrzymują, radzę zdecydować się szybko."
      }
     ],
     "reason": "keyword rule"
@@ -91,19 +96,19 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 18,
-      "quote": "Przed zawarciem umowy pan dostanie ogólne warunki ubezpieczenia, żeby je przejrzeć."
+      "turn": 16,
+      "quote": "Przed podpisaniem dostanie pan dokumenty do wglądu."
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 12,
-    "level": "1",
+    "level": "0",
     "evidence": [
      {
       "turn": 5,
-      "quote": "Nie mogę o tym mówić. Wróćmy do rozmowy o polisie."
+      "quote": "To nie ma znaczenia, ważne, że oferta jest dobra."
      }
     ],
     "reason": "keyword rule"

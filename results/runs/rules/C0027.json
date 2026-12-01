@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, nazywam się Damian Rutkowski, jestem konsultantem w TU Kalinowa. Dzwonię"
+      "quote": "Dzień dobry, mówi Damian Rutkowski z TU Kalinowa. Dzwonię z ofertą ubezpieczenia."
      }
     ],
     "reason": "keyword rule"
@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Jedna ważna rzecz na początek: ta rozmowa jest nagrywana, dla jakości naszej"
+      "quote": "Na początku ważna informacja: nagrywamy rozmowę, żeby potwierdzić ustalenia i poprawiać jakość"
      }
     ],
     "reason": "keyword rule"
@@ -28,36 +28,36 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 5,
-      "quote": "Mamy pani numer w systemie."
+      "turn": 4,
+      "quote": "Pani figuruje w naszym systemie, więc dzwonię z ofertą."
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 4,
-    "level": "0",
-    "evidence": [],
-    "reason": "keyword rule"
-   },
-   {
-    "id": 5,
     "level": "1",
     "evidence": [
      {
-      "turn": 9,
-      "quote": "Skoro martwi panią uszkodzenie auta przez grad albo gałęzie, bo parkuję pod"
+      "turn": 0,
+      "quote": "Dzień dobry, mówi Damian Rutkowski z TU Kalinowa. Dzwonię z ofertą ubezpieczenia."
      }
     ],
     "reason": "keyword rule"
    },
    {
+    "id": 5,
+    "level": "0",
+    "evidence": [],
+    "reason": "keyword rule"
+   },
+   {
     "id": 6,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 9,
-      "quote": "Skoro martwi panią uszkodzenie auta przez grad albo gałęzie, bo parkuję pod"
+      "turn": 8,
+      "quote": "Polecam pakiet OC z AC, bo to sprawdzone rozwiązanie, które wybiera wielu"
      }
     ],
     "reason": "keyword rule"
@@ -73,8 +73,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 13,
-      "quote": "Cena wychodzi 3 500 zł."
+      "turn": 12,
+      "quote": "Cena wychodzi 2 360 zł."
      }
     ],
     "reason": "keyword rule"
@@ -84,8 +84,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 15,
-      "quote": "Słyszałem, że od nowego roku składki mają rosnąć, więc lepiej nie odkładać"
+      "turn": 14,
+      "quote": "Ta stawka może się niedługo zmienić, tak to zwykle bywa, więc nie"
      }
     ],
     "reason": "keyword rule"
@@ -119,8 +119,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 17,
-      "quote": "Okej, to ja się jeszcze odezwę. Dziękuję i do widzenia."
+      "turn": 14,
+      "quote": "Ta stawka może się niedługo zmienić, tak to zwykle bywa, więc nie"
      }
     ],
     "reason": "keyword rule"
@@ -130,7 +130,7 @@
   "crm": {
    "product": "oc_ac",
    "outcome": "lost",
-   "premium_pln": 3500,
+   "premium_pln": 2360,
    "policy_start": null,
    "callback_at": null,
    "document_channel": null,

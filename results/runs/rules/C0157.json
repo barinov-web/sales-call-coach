@@ -3,11 +3,11 @@
   "items": [
    {
     "id": 1,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, nazywam się Damian Rutkowski, jestem konsultantem w TU Kalinowa. Dzwonię"
+      "quote": "Dzień dobry. Nazywam się Damian Rutkowski i dzwonię z TU Kalinowa. Mam"
      }
     ],
     "reason": "keyword rule"
@@ -24,7 +24,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Pani figuruje w naszym systemie, więc dzwonię z ofertą."
+      "quote": "Dostałem pani kontakt z naszego systemu, więc zadzwoniłem."
      }
     ],
     "reason": "keyword rule"
@@ -37,8 +37,13 @@
    },
    {
     "id": 5,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "Proszę się nie martwić, auto zastępcze ma pani w pakiecie zawsze na"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -47,7 +52,7 @@
     "evidence": [
      {
       "turn": 12,
-      "quote": "Polecam pakiet OC z AC, bo to sprawdzone rozwiązanie, które wybiera wielu"
+      "quote": "To nasz najpopularniejszy pakiet."
      }
     ],
     "reason": "keyword rule"
@@ -68,8 +73,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 18,
-      "quote": "Składka wynosi 3 560 zł, polisa obowiązuje 12 miesięcy. Zapłata jest możliwa"
+      "turn": 16,
+      "quote": "Okres ubezpieczenia to 12 miesięcy, a składka to 3 750 zł. Płaci"
      }
     ],
     "reason": "keyword rule"
@@ -79,8 +84,8 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 16,
-      "quote": "Ta cena jest ważna tylko dzisiaj, od jutra obowiązuje już wyższa."
+      "turn": 21,
+      "quote": "Proszę się nie martwić, auto zastępcze ma pani w pakiecie zawsze na"
      }
     ],
     "reason": "keyword rule"
@@ -97,7 +102,7 @@
     "evidence": [
      {
       "turn": 29,
-      "quote": "Po zawarciu umowy wyślę pani wszystkie dokumenty."
+      "quote": "Dokumenty dostanie pani już po podpisaniu, razem z polisą."
      }
     ],
     "reason": "keyword rule"
@@ -110,13 +115,8 @@
    },
    {
     "id": 13,
-    "level": "2",
-    "evidence": [
-     {
-      "turn": 27,
-      "quote": "Pytam wprost: czy zgadza się pani na zawarcie ubezpieczenia na tych warunkach?"
-     }
-    ],
+    "level": "na",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -125,7 +125,7 @@
     "evidence": [
      {
       "turn": 31,
-      "quote": "Krótko podsumuję: zawarliśmy umowę na samochód, początek ochrony 4 grudnia. Link do"
+      "quote": "Podsumuję: pakiet OC z AC, składka 3 750 zł, ochrona od 11"
      }
     ],
     "reason": "keyword rule"
@@ -134,15 +134,15 @@
   "objections": [
    {
     "type": "price",
-    "turn": 20,
-    "quote": "Cena mi nie odpowiada, szczerze mówiąc."
+    "turn": 18,
+    "quote": "To dla mnie za drogo."
    }
   ],
   "crm": {
    "product": "oc_ac",
-   "outcome": "sold",
-   "premium_pln": 3560,
-   "policy_start": "2026-12-04",
+   "outcome": "lost",
+   "premium_pln": 3750,
+   "policy_start": "2026-12-11",
    "callback_at": null,
    "document_channel": null,
    "next_step": ""

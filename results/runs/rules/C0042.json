@@ -17,8 +17,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Na wstępie informuję, że ta rozmowa jest nagrywana."
+      "turn": 32,
+      "quote": "Aha, jeszcze informacja, że nagrywamy tę rozmowę."
      }
     ],
     "reason": "keyword rule"
@@ -31,19 +31,24 @@
    },
    {
     "id": 4,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
       "turn": 6,
-      "quote": "Jak pan z niego korzysta, jak często i gdzie?"
+      "quote": "Co pan ma teraz, jeśli chodzi o ubezpieczenie?"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 11,
+      "quote": "Pracuję w TU Kalinowa, ale to szczegóły. Nie musi pan się tym"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -51,19 +56,19 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 15,
-      "quote": "To ja panu zaproponuję pakiet OC z AC."
+      "turn": 16,
+      "quote": "Proponuję pakiet OC z AC."
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 7,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 16,
-      "quote": "W pakiecie z AC chroni pana nie tylko OC, ale też pana"
+      "turn": 17,
+      "quote": "AC pokrywa naprawę samochodu po kolizji, a także szkody po zdarzeniach losowych"
      }
     ],
     "reason": "keyword rule"
@@ -73,8 +78,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 18,
-      "quote": "Przechodzę do ceny. pakiet OC z AC na okres 12 miesięcy kosztuje"
+      "turn": 19,
+      "quote": "Podam panu konkrety. Za 12 miesięcy ochrony zapłaci pan 2 160 zł."
      }
     ],
     "reason": "keyword rule"
@@ -87,17 +92,17 @@
    },
    {
     "id": 10,
-    "level": "na",
+    "level": "1",
     "evidence": [],
     "reason": "keyword rule"
    },
    {
     "id": 11,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 24,
-      "quote": "Muszę jeszcze przekazać panu dwa dokumenty: kartę produktu, czyli IPID, i OWU."
+      "turn": 22,
+      "quote": "Muszę jeszcze o czymś powiedzieć. Przed zawarciem umowy dostanie pan OWU i"
      }
     ],
     "reason": "keyword rule"
@@ -107,8 +112,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 22,
-      "quote": "Firma mi płaci, jak każdemu pracownikowi, ale nie wiem dokładnie, jak to"
+      "turn": 11,
+      "quote": "Pracuję w TU Kalinowa, ale to szczegóły. Nie musi pan się tym"
      }
     ],
     "reason": "keyword rule"
@@ -125,18 +130,24 @@
     "evidence": [
      {
       "turn": 34,
-      "quote": "Czyli mamy: pakiet OC z AC, składka 3 930 zł, start 5"
+      "quote": "Zamykając: ubezpieczenie na samochód, płatność 2 160 zł, ochrona od 7 grudnia."
      }
     ],
     "reason": "keyword rule"
    }
   ],
-  "objections": [],
+  "objections": [
+   {
+    "type": "competitor_cheaper",
+    "turn": 7,
+    "quote": "Teraz nie mam AC, tylko OC w innej firmie."
+   }
+  ],
   "crm": {
    "product": "oc_ac",
    "outcome": "lost",
-   "premium_pln": 3930,
-   "policy_start": "2026-12-05",
+   "premium_pln": 2160,
+   "policy_start": "2026-12-07",
    "callback_at": null,
    "document_channel": "email",
    "next_step": ""

@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, dzwonię w sprawie pana ubezpieczenia, ma pan moment?"
+      "quote": "Dzień dobry, czy ma pan chwilę? Dzwonię w sprawie ubezpieczenia."
      }
     ],
     "reason": "keyword rule"
@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 3,
-      "quote": "Na wstępie informuję, że ta rozmowa jest nagrywana."
+      "quote": "Uprzedzam, że nagrywamy rozmowę, a teraz do rzeczy."
      }
     ],
     "reason": "keyword rule"
@@ -39,8 +39,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 7,
-      "quote": "Najpierw sprawdźmy, jak jest teraz. Jak wygląda pana obecna ochrona?"
+      "turn": 0,
+      "quote": "Dzień dobry, czy ma pan chwilę? Dzwonię w sprawie ubezpieczenia."
      }
     ],
     "reason": "keyword rule"
@@ -50,8 +50,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 22,
-      "quote": "Proszę się nie martwić, w OC ma pan od razu szyby i"
+      "turn": 13,
+      "quote": "Czego pan najbardziej się obawia w związku z jazdą?"
      }
     ],
     "reason": "keyword rule"
@@ -59,12 +59,7 @@
    {
     "id": 6,
     "level": "0",
-    "evidence": [
-     {
-      "turn": 2,
-      "quote": "Chciałem panu zaproponować nową ofertę."
-     }
-    ],
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -73,7 +68,7 @@
     "evidence": [
      {
       "turn": 15,
-      "quote": "Rozumiem. W tym zakresie szkody w cudzym aucie, także na parkingu, pokrywa"
+      "quote": "Dobrze. Co do tego: OC pokrywa szkody, które wyrządzi pan innym kierowcom"
      }
     ],
     "reason": "keyword rule"
@@ -83,8 +78,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 24,
-      "quote": "Koszt to 1 300 zł na 12 miesięcy. Ma pan do wyboru"
+      "turn": 21,
+      "quote": "Składka za ubezpieczenie OC na 12 miesięcy wynosi 840 zł. Może pan"
      }
     ],
     "reason": "keyword rule"
@@ -94,7 +89,7 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 22,
+      "turn": 29,
       "quote": "Proszę się nie martwić, w OC ma pan od razu szyby i"
      }
     ],
@@ -129,7 +124,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 32,
+      "turn": 31,
       "quote": "To będziemy w kontakcie, dziękuję."
      }
     ],
@@ -139,19 +134,19 @@
   "objections": [
    {
     "type": "competitor_cheaper",
-    "turn": 8,
-    "quote": "Obecnie mam OC w innej firmie, kończy się w grudniu."
+    "turn": 12,
+    "quote": "Teraz mam OC w innej firmie, kończy się w grudniu."
    },
    {
     "type": "already_insured",
-    "turn": 26,
-    "quote": "Mam już swoją polisę i jestem z niej zadowolony."
+    "turn": 23,
+    "quote": "Nie potrzebuję, bo jestem ubezpieczony."
    }
   ],
   "crm": {
    "product": "oc",
    "outcome": "lost",
-   "premium_pln": 1300,
+   "premium_pln": 840,
    "policy_start": null,
    "callback_at": null,
    "document_channel": null,

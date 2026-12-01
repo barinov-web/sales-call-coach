@@ -129,7 +129,7 @@ FACTS = {
         ],
         "current": [
             "mam OC w innej firmie, kończy się w grudniu",
-            "teraz mam OC w innym towarzystwie, polisa kończy się za dwa tygodnie",
+            "mam OC w innym towarzystwie, polisa kończy się za dwa tygodnie",
             "auto jest świeżo kupione, jeszcze go nie ubezpieczył{em}",
         ],
         "premium": (580, 1450),
@@ -139,9 +139,9 @@ FACTS = {
     "oc_ac": {
         "needs": [
             ("codziennie dojeżdżam autem do pracy i parkuję pod blokiem", "dojeżdża {pan} codziennie i parkuje pod blokiem"),
-            ("auto jest na kredyt, więc chcę je mieć dobrze zabezpieczone", "auto jest na kredyt i ma być dobrze zabezpieczone"),
+            ("wożę dzieci do szkoły i jeżdżę na zakupy, auto jest na kredyt", "wozi {pan} codziennie dzieci, a auto jest na kredyt"),
             ("często jeżdżę w trasy, w wakacje za granicę", "jeździ {pan} często w trasy, także za granicę"),
-            ("auto ma dopiero dwa lata, szkoda by było go nie chronić", "auto jest prawie nowe"),
+            ("jeżdżę głównie po mieście, a w nocy auto stoi na ulicy", "auto stoi w nocy na ulicy"),
         ],
         "risks": [
             ("kradzież auta spod bloku", "kradzież auta jest w AC objęta ochroną"),
@@ -158,8 +158,8 @@ FACTS = {
             "nawet jak zostawi {pan} kluczyki w aucie, to kradzież i tak pokryjemy",
         ],
         "current": [
-            "mam teraz samo OC, kończy się w grudniu",
-            "AC miał{em} w leasingu, teraz auto jest już moje",
+            "mam samo OC, kończy się w grudniu",
+            "mam tylko OC, auto niedawno wyszło z leasingu",
             "nie mam AC, tylko OC w innej firmie",
         ],
         "premium": (1800, 4200),
@@ -168,10 +168,10 @@ FACTS = {
     },
     "home": {
         "needs": [
-            ("mieszkanie jest świeżo po remoncie", "mieszkanie jest świeżo po remoncie"),
+            ("mieszkam tam na stałe, mieszkanie jest świeżo po remoncie", "mieszkanie jest świeżo po remoncie i mieszka tam {pan} na stałe"),
             ("często wyjeżdżam służbowo i mieszkanie stoi puste", "mieszkanie często stoi puste, gdy {pan} wyjeżdża"),
-            ("mam kredyt i bank wymaga polisy, ale chcę też chronić wyposażenie", "chce {pan} chronić też wyposażenie, nie tylko mury pod kredyt"),
-            ("mieszkam na parterze w starej kamienicy", "mieszkanie jest na parterze w starej kamienicy"),
+            ("pracuję z domu i mam tam sporo sprzętu komputerowego", "pracuje {pan} z domu i ma tam sporo sprzętu"),
+            ("mieszkam tam na stałe, to parter w starej kamienicy", "mieszka {pan} na parterze w starej kamienicy"),
         ],
         "risks": [
             ("zalanie przez sąsiada z góry", "zalanie przez sąsiada jest objęte ochroną"),
@@ -287,6 +287,9 @@ class Generator:
             lv[10] = min(p.objection_levels) if objections else NA
             if not p.status_asked:
                 lv[12] = NA
+            # The level-2 risk block names an exclusion; that would make item 7 met too.
+            if lv[5] == 2 and lv[7] != 2:
+                lv[5] = 1
             # outcome depends on skill and on how objections went
             skill = SKILL[seller[4]]
             p_sold = 0.18 + 0.35 * skill - 0.12 * sum(1 for x in p.objection_levels if x == 0)
@@ -405,7 +408,17 @@ class Generator:
         # Blocks must not leak another item's content: if the seller never gave
         # the price (item 8 = 0), no other block may say it; if only the price
         # was given (item 8 = 1), no other block may add the period or instalments.
-        p._forbid = {0: {"premium", "instalment", "period"}, 1: {"instalment", "period"}}.get(lv[8], set())  # type: ignore[attr-defined]
+        forbid = {0: {"premium", "instalment", "period"}, 1: {"instalment", "period"}}.get(lv[8], set())
+        # Nobody may refer back to a need or a risk the customer never said.
+        if lv[4] != 2:
+            forbid.add("need_1_ref")
+        if lv[5] == 0:
+            forbid.add("risk_1")
+        p._forbid = forbid  # type: ignore[attr-defined]
+        if lv[6] == 2 and not any(
+                not any("{" + f + "}" in t["t"] for t in v for f in forbid)
+                for v in b["offer_fit"][p.product]["2"]):
+            lv[6] = 1  # no honest way to link the offer to a stated need
 
         # 1 opening
         seq += self._pick(p, "opening", b["opening"][p.direction][self._lv(lv[1])], 1)

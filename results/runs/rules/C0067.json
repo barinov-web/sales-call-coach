@@ -26,39 +26,44 @@
    },
    {
     "id": 4,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Jakie ryzyka są dla pana najważniejsze, jeśli chodzi o auto?"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
       "turn": 4,
-      "quote": "Przed czym chciałby pan szczególnie ochronić samochód?"
+      "quote": "Jakie ryzyka są dla pana najważniejsze, jeśli chodzi o auto?"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 6,
-    "level": "2",
+    "level": "0",
     "evidence": [
      {
-      "turn": 8,
-      "quote": "Skoro martwi pana kradzież auta spod bloku, to warto wziąć pakiet z"
+      "turn": 7,
+      "quote": "Wspomniał pan, że martwi pana kradzież auta spod bloku. Samo OC tego"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 7,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 4,
-      "quote": "Przed czym chciałby pan szczególnie ochronić samochód?"
+      "turn": 9,
+      "quote": "W pakiecie z AC chroni pana nie tylko OC, ale też pana"
      }
     ],
     "reason": "keyword rule"
@@ -68,7 +73,7 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 12,
+      "turn": 11,
       "quote": "Koszt to 2 110 zł na 12 miesięcy. Ma pan do wyboru"
      }
     ],
@@ -91,7 +96,7 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 24,
+      "turn": 23,
       "quote": "Muszę jeszcze przekazać panu dwa dokumenty: kartę produktu, czyli IPID, i OWU."
      }
     ],
@@ -102,7 +107,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 22,
+      "turn": 21,
       "quote": "Odpowiem wprost. Pracuję w TU Kalinowa, to ona mi płaci. Część mojego"
      }
     ],
@@ -119,7 +124,7 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 26,
+      "turn": 25,
       "quote": "Rozumiem pana. Zatem: dziś bez umowy, a ja prześlę podsumowanie oferty mailem"
      }
     ],
@@ -129,12 +134,12 @@
   "objections": [
    {
     "type": "no_phone_sales",
-    "turn": 14,
+    "turn": 13,
     "quote": "Takie rzeczy załatwiam tylko osobiście."
    },
    {
     "type": "think_about_it",
-    "turn": 18,
+    "turn": 17,
     "quote": "Muszę to omówić z rodziną."
    }
   ],

@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Halo, dzień dobry, dodzwoniłem się do właściwej osoby?"
+      "quote": "Dzień dobry, czy ma pan chwilę? Dzwonię w sprawie ubezpieczenia."
      }
     ],
     "reason": "keyword rule"
@@ -17,8 +17,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 3,
-      "quote": "Zanim zaczniemy, informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi"
+      "turn": 2,
+      "quote": "Chciałem uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
      }
     ],
     "reason": "keyword rule"
@@ -28,7 +28,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 5,
+      "turn": 4,
       "quote": "Dostałem pana kontakt z naszego systemu, więc zadzwoniłem."
      }
     ],
@@ -36,11 +36,11 @@
    },
    {
     "id": 4,
-    "level": "1",
+    "level": "2",
     "evidence": [
      {
-      "turn": 9,
-      "quote": "W jaki sposób pan z niego korzysta, jak często tam pan bywa?"
+      "turn": 0,
+      "quote": "Dzień dobry, czy ma pan chwilę? Dzwonię w sprawie ubezpieczenia."
      }
     ],
     "reason": "keyword rule"
@@ -50,8 +50,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 21,
-      "quote": "Proszę się nie martwić, każda szkoda od wilgoci i grzyba też jest"
+      "turn": 14,
+      "quote": "Czego pan się obawia?"
      }
     ],
     "reason": "keyword rule"
@@ -61,7 +61,7 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 16,
+      "turn": 17,
       "quote": "Proponuję ubezpieczenie mieszkania."
      }
     ],
@@ -72,8 +72,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 17,
-      "quote": "Ta oferta, czyli ubezpieczenie mieszkania, obejmuje pożar, zalanie, kradzież z włamaniem i"
+      "turn": 18,
+      "quote": "Ta oferta, czyli ubezpieczenie mieszkania, pokrywa szkody po zdarzeniach losowych, takich jak"
      }
     ],
     "reason": "keyword rule"
@@ -83,8 +83,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 19,
-      "quote": "To ubezpieczenie kosztuje 830 zł."
+      "turn": 20,
+      "quote": "Składka za ubezpieczenie mieszkania wynosi 290 zł."
      }
     ],
     "reason": "keyword rule"
@@ -94,8 +94,8 @@
     "level": "0",
     "evidence": [
      {
-      "turn": 21,
-      "quote": "Proszę się nie martwić, każda szkoda od wilgoci i grzyba też jest"
+      "turn": 22,
+      "quote": "Do tego każda szkoda od wilgoci i grzyba też jest pokryta."
      }
     ],
     "reason": "keyword rule"
@@ -111,8 +111,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 3,
-      "quote": "Zanim zaczniemy, informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi"
+      "turn": 2,
+      "quote": "Chciałem uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
      }
     ],
     "reason": "keyword rule"
@@ -134,7 +134,7 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 25,
+      "turn": 26,
       "quote": "Okej, to ja się jeszcze odezwę. Dziękuję i do widzenia."
      }
     ],
@@ -145,7 +145,7 @@
   "crm": {
    "product": "home",
    "outcome": "lost",
-   "premium_pln": 830,
+   "premium_pln": 290,
    "policy_start": null,
    "callback_at": null,
    "document_channel": null,

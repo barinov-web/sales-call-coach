@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, Michał Kubiak z TU Kalinowa. Dzwonię z krótkim badaniem opinii,"
+      "quote": "Dzień dobry, mówi Michał Kubiak. Dzwonię z krótką ankietą, zajmie dwie minuty."
      }
     ],
     "reason": "keyword rule"
@@ -24,21 +24,31 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Mamy pani numer w systemie."
+      "quote": "Numer pani jest w naszej bazie, stąd ten telefon."
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 4,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "Jakie ryzyka są dla pani najważniejsze, jeśli chodzi o auto?"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "0",
-    "evidence": [],
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "Jakie ryzyka są dla pani najważniejsze, jeśli chodzi o auto?"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -47,15 +57,20 @@
     "evidence": [
      {
       "turn": 12,
-      "quote": "Zapamiętałem, że dojeżdża pani codziennie i parkuje pod blokiem. Dlatego proponuję pakiet"
+      "quote": "Skoro martwi panią kradzież auta spod bloku, to warto wziąć pakiet z"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 7,
-    "level": "0",
-    "evidence": [],
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "AC chroni pani samochód, na przykład przy kolizji lub kradzieży, a OC"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -63,8 +78,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 14,
-      "quote": "Co dostaje pani w pakiecie? OC za cudze szkody i AC za"
+      "turn": 16,
+      "quote": "Cena wychodzi 2 470 zł."
      }
     ],
     "reason": "keyword rule"
@@ -83,11 +98,11 @@
    },
    {
     "id": 11,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
       "turn": 18,
-      "quote": "Muszę jeszcze przekazać pani dwa dokumenty: kartę produktu, czyli IPID, i OWU."
+      "quote": "Zanim cokolwiek zawrzemy, prześlę pani kartę produktu, czyli IPID, i OWU, czyli"
      }
     ],
     "reason": "keyword rule"
@@ -110,7 +125,7 @@
     "evidence": [
      {
       "turn": 20,
-      "quote": "Okej, to ja się jeszcze odezwę. Dziękuję i do widzenia."
+      "quote": "W takim razie jeszcze zadzwonię, jak coś będzie. Miłego dnia."
      }
     ],
     "reason": "keyword rule"
@@ -119,11 +134,11 @@
   "objections": [],
   "crm": {
    "product": "oc_ac",
-   "outcome": "lost",
-   "premium_pln": 89000,
+   "outcome": "follow_up",
+   "premium_pln": 2470,
    "policy_start": null,
    "callback_at": null,
-   "document_channel": "email",
+   "document_channel": "post",
    "next_step": ""
   },
   "summary": "Keyword baseline (no language model)."

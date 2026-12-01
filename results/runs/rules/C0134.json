@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, Kamil Wieczorek przy telefonie. W czym mogę pomóc?"
+      "quote": "TU Kalinowa, dzień dobry, słucham."
      }
     ],
     "reason": "keyword rule"
@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Proszę pamiętać, że rozmowa jest nagrywana. Przejdźmy do tematu."
+      "quote": "Uprzedzam, że nagrywamy rozmowę, a teraz do rzeczy."
      }
     ],
     "reason": "keyword rule"
@@ -35,7 +35,7 @@
     "evidence": [
      {
       "turn": 4,
-      "quote": "Najpierw sprawdźmy, jak jest teraz. Co pan ma obecnie ubezpieczone?"
+      "quote": "Chciałem lepiej poznać pana sytuację. Co dokładnie będziemy ubezpieczać?"
      }
     ],
     "reason": "keyword rule"
@@ -52,20 +52,15 @@
     "evidence": [
      {
       "turn": 10,
-      "quote": "To nasza najlepsza propozycja dla kierowców."
+      "quote": "Polecam pakiet OC z AC, bo to sprawdzone rozwiązanie, które wybiera wielu"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 7,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 12,
-      "quote": "AC pokrywa naprawę samochodu po kolizji, a także szkody po zdarzeniach losowych"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -74,7 +69,7 @@
     "evidence": [
      {
       "turn": 16,
-      "quote": "To ubezpieczenie kosztuje 3 850 zł."
+      "quote": "Za pakiet OC z AC zapłaci pan 3 220 zł."
      }
     ],
     "reason": "keyword rule"
@@ -85,7 +80,7 @@
     "evidence": [
      {
       "turn": 14,
-      "quote": "Ta oferta wygasa dziś o północy, potem nie da się jej już"
+      "quote": "Do tego nawet jak zostawi pan kluczyki w aucie, to kradzież i"
      }
     ],
     "reason": "keyword rule"
@@ -102,7 +97,7 @@
     "evidence": [
      {
       "turn": 24,
-      "quote": "Muszę jeszcze o czymś powiedzieć. Przed zawarciem umowy dostanie pan OWU i"
+      "quote": "Zanim cokolwiek zawrzemy, prześlę panu kartę produktu, czyli IPID, i OWU, czyli"
      }
     ],
     "reason": "keyword rule"
@@ -113,7 +108,7 @@
     "evidence": [
      {
       "turn": 22,
-      "quote": "Firma mi płaci, jak każdemu pracownikowi, ale nie wiem dokładnie, jak to"
+      "quote": "Jestem od TU Kalinowa. Zarobki są normalne, jak wszędzie."
      }
     ],
     "reason": "keyword rule"
@@ -133,18 +128,23 @@
   ],
   "objections": [
    {
+    "type": "competitor_cheaper",
+    "turn": 9,
+    "quote": "Teraz nie mam AC, tylko OC w innej firmie."
+   },
+   {
     "type": "think_about_it",
     "turn": 18,
-    "quote": "Zastanowię się i oddzwonię."
+    "quote": "Muszę to jeszcze przemyśleć."
    }
   ],
   "crm": {
    "product": "oc_ac",
    "outcome": "sold",
-   "premium_pln": 3850,
-   "policy_start": "2026-12-15",
+   "premium_pln": 3220,
+   "policy_start": "2026-12-19",
    "callback_at": null,
-   "document_channel": "post",
+   "document_channel": "email",
    "next_step": ""
   },
   "summary": "Keyword baseline (no language model)."

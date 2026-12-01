@@ -1,0 +1,197 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "TU Kalinowa, infolinia ubezpieczeń, mówi Marta Zielińska. W czym mogę pomóc?"
+     }
+    ],
+    "reason": "Gives name, company and insurance hotline context on an inbound call."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "ta rozmowa jest nagrywana dla jakości obsługi i jako dokumentacja oferty. Jeżeli pan nie wyraża zgody, proszę dać znać."
+     }
+    ],
+    "reason": "Recording notice early, with purpose and chance to object."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Jakim samochodem pan jeździ?"
+     },
+     {
+      "turn": 8,
+      "quote": "Jak wygląda pana obecna ochrona tego auta?"
+     },
+     {
+      "turn": 10,
+      "quote": "Jakiej kwoty za ubezpieczenie pan oczekuje?"
+     }
+    ],
+    "reason": "Several open questions on car, current cover, budget and usage, answered before the offer."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Są jakieś konkretne zdarzenia, które pana niepokoją?"
+     },
+     {
+      "turn": 14,
+      "quote": "Warto też wiedzieć o wyłączeniu: szkody, gdy kierowca był pod wpływem alkoholu."
+     }
+    ],
+    "reason": "Asked about risks, confirmed at-fault collision is covered by AC and named an exclusion."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Biorąc pod uwagę, że auto jest prawie nowe, polecam pakiet OC z AC."
+     }
+    ],
+    "reason": "Links the car's condition and the customer's risk to AC cover."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "obejmuje szkody wyrządzone innym oraz szkody w pana samochodzie, na przykład po kolizji, kradzieży czy pożarze."
+     },
+     {
+      "turn": 14,
+      "quote": "Warto też wiedzieć o wyłączeniu: szkody, gdy kierowca był pod wpływem alkoholu."
+     }
+    ],
+    "reason": "Describes cover and names an exclusion, though no deductible or sum insured. Exclusion came before the offer."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Okres ubezpieczenia to 12 miesięcy, a składka to 3 480 zł."
+     }
+    ],
+    "reason": "States premium, period, and one-off or instalment payment."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "Umowa zawarta przez telefon ma taką samą moc i warunki jak w oddziale"
+     }
+    ],
+    "reason": "No false urgency or misleading claims found."
+   },
+   {
+    "id": 10,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "Rozumiem, że przez telefon wiele osób czuje się niepewnie."
+     },
+     {
+      "turn": 23,
+      "quote": "Czy to rozwiewa pana wątpliwość?"
+     }
+    ],
+    "reason": "Acknowledged, answered with substance, and checked; the customer confirmed."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 26,
+      "quote": "Zanim cokolwiek zawrzemy, prześlę panu kartę produktu, czyli IPID, i OWU"
+     },
+     {
+      "turn": 26,
+      "quote": "Jak pan woli, e-mailem czy pocztą?"
+     }
+    ],
+    "reason": "Both documents promised before signing and medium asked."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 28,
+      "quote": "w środę o 18:00 dzwonię z odpowiedzią na pytania i z ostateczną ofertą."
+     }
+    ],
+    "reason": "Concrete call-back time, but no summary of what was agreed (product, price, payment, documents)."
+   }
+  ],
+  "objections": [
+   {
+    "type": "no_phone_sales",
+    "turn": 22,
+    "quote": "Takie rzeczy załatwiam tylko osobiście."
+   }
+  ],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "follow_up",
+   "premium_pln": 3480,
+   "policy_start": null,
+   "callback_at": "2026-11-25T18:00",
+   "document_channel": "post",
+   "next_step": "Seller sends IPID and OWU by post and calls back Wednesday at 18:00 with the final offer."
+  },
+  "summary": "Inbound OC+AC enquiry. Strong needs analysis, recording notice and objection handling. Price quoted at 3,480 PLN. Documents by post. Callback agreed, but the call had no summary."
+ },
+ "usage": {
+  "input_tokens": 6162,
+  "output_tokens": 2953,
+  "cost_usd": 0.03912,
+  "latency_s": 18.787487541965675,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

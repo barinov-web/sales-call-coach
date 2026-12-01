@@ -1,0 +1,184 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "nazywam się Marta Zielińska, jestem konsultantem w TU Kalinowa. Dzwonię w sprawie ubezpieczenia."
+     }
+    ],
+    "reason": "Gave name, company and stated insurance purpose."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "ta rozmowa jest nagrywana dla jakości obsługi i jako dokumentacja oferty. Jeżeli pani nie wyraża zgody, proszę dać znać."
+     }
+    ],
+    "reason": "Recording notice early, with purpose and chance to object."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "wypełniła pani kalkulator na naszej stronie i zaznaczyła zgodę na kontakt telefoniczny."
+     }
+    ],
+    "reason": "Named source and consent basis."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "W jaki sposób pani z niego korzysta, jak często tam pani bywa?"
+     },
+     {
+      "turn": 10,
+      "quote": "Co pani ma teraz, jeśli chodzi o ubezpieczenie?"
+     }
+    ],
+    "reason": "Open questions on object, usage, current cover, all answered, before the offer."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Jakie sytuacje w domu budzą w pani największy niepokój?"
+     },
+     {
+      "turn": 14,
+      "quote": "zalanie przez sąsiada jest objęte ochroną. Uwaga na wyłączenie: szkody powstające stopniowo"
+     }
+    ],
+    "reason": "Asked about risks and checked the named risk against covered and excluded items."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "ochrona działa także wtedy, gdy pani nie ma w lokalu."
+     }
+    ],
+    "reason": "Linked the empty-home need to the cover feature."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "Pokrywamy szkody takie jak zalanie, pożar czy wandalizm, do sumy 240 000 zł."
+     }
+    ],
+    "reason": "Described cover, sum insured and an exclusion."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Za 12 miesięcy ochrony zapłaci pani 930 zł."
+     },
+     {
+      "turn": 22,
+      "quote": "4 raty po 242 zł, albo jedna płatność"
+     }
+    ],
+    "reason": "Premium, period and payment options all stated."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 26,
+      "quote": "Ceny pewnie niedługo pójdą w górę, więc lepiej nie zwlekać z decyzją."
+     }
+    ],
+    "reason": "Vague time pressure about price rises, not clearly false."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer raised no objection."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 27,
+      "quote": "Zanim cokolwiek zawrzemy, prześlę pani kartę produktu, czyli IPID, i OWU"
+     }
+    ],
+    "reason": "IPID and OWU promised before signing, medium asked."
+   },
+   {
+    "id": 12,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 24,
+      "quote": "Występuję jako agent i działam w imieniu TU Kalinowa. Dostaję prowizję od zawartych umów"
+     }
+    ],
+    "reason": "Stated status, principal and commission included in the premium."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 29,
+      "quote": "przemyśli pani ofertę, a ja zadzwonię w czwartek o 9:30."
+     }
+    ],
+    "reason": "Concrete callback time, but no real recap of offer; customer did not confirm."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "home",
+   "outcome": "follow_up",
+   "premium_pln": 930,
+   "policy_start": null,
+   "callback_at": "2026-11-26T09:30",
+   "document_channel": "email",
+   "next_step": "Send IPID and OWU by email, then call the customer back on Thursday 26 Nov at 9:30."
+  },
+  "summary": "Strong outbound home-insurance call: full disclosures, needs analysis, exclusions, price and documents. Minor issue: vague price-rise pressure. Follow-up call set for Thursday 9:30."
+ },
+ "usage": {
+  "input_tokens": 6214,
+  "output_tokens": 2295,
+  "cost_usd": 0.0235752,
+  "latency_s": 14.199631583003793,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

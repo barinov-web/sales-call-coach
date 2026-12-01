@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, mówi Joanna Baran. Dzwonię z krótką ankietą, zajmie dwie minuty."
+      "quote": "Dzień dobry, tu Joanna Baran. Mam dla pani propozycję ubezpieczenia. Można chwilę?"
      }
     ],
     "reason": "keyword rule"
@@ -17,8 +17,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 25,
-      "quote": "A, i jeszcze jedno, rozmowa jest nagrywana."
+      "turn": 23,
+      "quote": "Dla porządku dodam, że całość jest nagrywana."
      }
     ],
     "reason": "keyword rule"
@@ -29,26 +29,26 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Dzwonię, ponieważ zostawiła pani prośbę o kontakt w formularzu na naszej stronie."
+      "quote": "Mam pani kontakt, bo wypełniła pani kalkulator na naszej stronie i zaznaczyła"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 4,
-    "level": "1",
-    "evidence": [
-     {
-      "turn": 4,
-      "quote": "Jaki to samochód?"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "0",
-    "evidence": [],
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Skoro najbardziej martwi panią stłuczka z mojej winy i płacenie z własnej"
+     }
+    ],
     "reason": "keyword rule"
    },
    {
@@ -56,19 +56,19 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Dzwonię, ponieważ zostawiła pani prośbę o kontakt w formularzu na naszej stronie."
+      "turn": 12,
+      "quote": "Skoro najbardziej martwi panią stłuczka z mojej winy i płacenie z własnej"
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 7,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 11,
-      "quote": "Rozumiem. W tym zakresie OC pokrywa szkody, które wyrządzi pani innym kierowcom"
+      "turn": 12,
+      "quote": "Skoro najbardziej martwi panią stłuczka z mojej winy i płacenie z własnej"
      }
     ],
     "reason": "keyword rule"
@@ -78,8 +78,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 17,
-      "quote": "Podam pani konkrety. Za 12 miesięcy ochrony zapłaci pani 950 zł."
+      "turn": 19,
+      "quote": "Okres ubezpieczenia to 12 miesięcy, a składka to 1 330 zł. Płaci"
      }
     ],
     "reason": "keyword rule"
@@ -92,7 +92,7 @@
    },
    {
     "id": 10,
-    "level": "1",
+    "level": "2",
     "evidence": [],
     "reason": "keyword rule"
    },
@@ -101,19 +101,19 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 23,
-      "quote": "Dokumenty przekażę pani przed zawarciem umowy."
+      "turn": 21,
+      "quote": "Przed podpisaniem dostanie pani dokumenty do wglądu."
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 12,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
       "turn": 7,
-      "quote": "Jasne. Reprezentuję TU Kalinowa, jestem jej pracownikiem. Wynagrodzenie dostaję od firmy, a"
+      "quote": "Odpowiem wprost. Pracuję w TU Kalinowa, to ona mi płaci. Część mojego"
      }
     ],
     "reason": "keyword rule"
@@ -134,14 +134,14 @@
   "objections": [
    {
     "type": "dont_need_it",
-    "turn": 20,
-    "quote": "Nie potrzebuję tego."
+    "turn": 16,
+    "quote": "Ubezpieczenia to pieniądze wyrzucone w błoto."
    }
   ],
   "crm": {
    "product": "oc",
    "outcome": "lost",
-   "premium_pln": 950,
+   "premium_pln": 1330,
    "policy_start": null,
    "callback_at": null,
    "document_channel": null,

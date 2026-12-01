@@ -3,11 +3,11 @@
   "items": [
    {
     "id": 1,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
       "turn": 0,
-      "quote": "TU Kalinowa, dzień dobry, mówi Karolina Mazur. Chciałam przedstawić panu propozycję: pakiet"
+      "quote": "Dzień dobry, Karolina Mazur z TU Kalinowa, dzwonię w sprawie ubezpieczenia. Czy"
      }
     ],
     "reason": "keyword rule"
@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Chciałam uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
+      "quote": "Zanim zaczniemy, informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi"
      }
     ],
     "reason": "keyword rule"
@@ -29,7 +29,7 @@
     "evidence": [
      {
       "turn": 4,
-      "quote": "Dzwonię w związku z tym, że prosił pan wczoraj na czacie na"
+      "quote": "Pozwolę sobie wyjaśnić, skąd mam pana kontakt: prosił pan wczoraj na czacie"
      }
     ],
     "reason": "keyword rule"
@@ -40,7 +40,7 @@
     "evidence": [
      {
       "turn": 8,
-      "quote": "Do czego głównie pan go używa?"
+      "quote": "Jak pan z niego korzysta, jak często i gdzie?"
      }
     ],
     "reason": "keyword rule"
@@ -56,8 +56,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 18,
-      "quote": "Skoro auto jest prawie nowe, to pakiet z AC ma sens, bo"
+      "turn": 16,
+      "quote": "Zapamiętałam, że dojeżdża pan codziennie i parkuje pod blokiem. Dlatego proponuję pakiet"
      }
     ],
     "reason": "keyword rule"
@@ -68,7 +68,7 @@
     "evidence": [
      {
       "turn": 18,
-      "quote": "Skoro auto jest prawie nowe, to pakiet z AC ma sens, bo"
+      "quote": "Ta oferta, czyli pakiet OC z AC, obejmuje szkody komunikacyjne, kradzież oraz"
      }
     ],
     "reason": "keyword rule"
@@ -78,8 +78,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 20,
-      "quote": "W pakiecie mamy OC, które pokrywa szkody wyrządzone innym, oraz AC, które"
+      "turn": 18,
+      "quote": "Ta oferta, czyli pakiet OC z AC, obejmuje szkody komunikacyjne, kradzież oraz"
      }
     ],
     "reason": "keyword rule"
@@ -102,7 +102,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Chciałam uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
+      "quote": "Zanim zaczniemy, informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi"
      }
     ],
     "reason": "keyword rule"
@@ -121,11 +121,11 @@
    },
    {
     "id": 14,
-    "level": "2",
+    "level": "1",
     "evidence": [
      {
-      "turn": 37,
-      "quote": "Zamykając: ubezpieczenie na samochód, płatność 1 880 zł, ochrona od 3 grudnia."
+      "turn": 35,
+      "quote": "Zatem ustaliliśmy: pakiet OC z AC na 12 miesięcy za 3 710"
      }
     ],
     "reason": "keyword rule"
@@ -134,15 +134,15 @@
   "objections": [
    {
     "type": "already_insured",
-    "turn": 24,
+    "turn": 20,
     "quote": "Mam już ubezpieczenie, nie szukam nowego."
    }
   ],
   "crm": {
    "product": "oc_ac",
    "outcome": "lost",
-   "premium_pln": 70000,
-   "policy_start": "2026-12-03",
+   "premium_pln": 61000,
+   "policy_start": "2026-12-13",
    "callback_at": null,
    "document_channel": "post",
    "next_step": ""

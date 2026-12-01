@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "TU Kalinowa, dzień dobry, mówi Paweł Wróbel. Chciałem przedstawić panu propozycję: pakiet"
+      "quote": "Dzień dobry, dzwoni Paweł Wróbel z TU Kalinowa. Chodzi o ofertę ubezpieczenia:"
      }
     ],
     "reason": "keyword rule"
@@ -17,8 +17,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 29,
-      "quote": "Aha, jeszcze informacja, że nagrywamy tę rozmowę."
+      "turn": 2,
+      "quote": "Uprzedzam, że nagrywamy rozmowę, a teraz do rzeczy."
      }
     ],
     "reason": "keyword rule"
@@ -28,8 +28,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 2,
-      "quote": "Mam pana kontakt, bo prosił pan wczoraj na czacie na naszej stronie"
+      "turn": 4,
+      "quote": "Jeśli pan się zastanawia, skąd ten telefon: wypełnił pan kalkulator na naszej"
      }
     ],
     "reason": "keyword rule"
@@ -40,7 +40,7 @@
     "evidence": [
      {
       "turn": 6,
-      "quote": "Do czego głównie pan go używa?"
+      "quote": "Chciałem lepiej poznać pana sytuację. Co dokładnie będziemy ubezpieczać?"
      }
     ],
     "reason": "keyword rule"
@@ -67,8 +67,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 14,
-      "quote": "Dobrze. Co do tego: stłuczki z pana winy pokrywa AC. Natomiast ochrona"
+      "turn": 18,
+      "quote": "Pakiet obejmuje odpowiedzialność wobec innych i szkody w pana samochodzie. Udział własny"
      }
     ],
     "reason": "keyword rule"
@@ -78,8 +78,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 25,
-      "quote": "Składka wynosi 1 970 zł, polisa obowiązuje 12 miesięcy. Zapłata jest możliwa"
+      "turn": 18,
+      "quote": "Pakiet obejmuje odpowiedzialność wobec innych i szkody w pana samochodzie. Udział własny"
      }
     ],
     "reason": "keyword rule"
@@ -89,8 +89,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 20,
-      "quote": "Ta stawka może się niedługo zmienić, tak to zwykle bywa, więc nie"
+      "turn": 26,
+      "quote": "Wie pan, im później, tym zwykle drożej, dlatego nie ma co zbyt"
      }
     ],
     "reason": "keyword rule"
@@ -106,8 +106,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 27,
-      "quote": "Muszę jeszcze o czymś powiedzieć. Przed zawarciem umowy dostanie pan OWU i"
+      "turn": 28,
+      "quote": "Przed podpisaniem umowy dostanie pan dokument z informacjami o produkcie, czyli kartę"
      }
     ],
     "reason": "keyword rule"
@@ -129,8 +129,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 31,
-      "quote": "Dobrze. Podsumowując, omówiliśmy pakiet OC z AC za 1 970 zł, a"
+      "turn": 30,
+      "quote": "Dobrze. Podsumowując, omówiliśmy pakiet OC z AC za 3 210 zł, a"
      }
     ],
     "reason": "keyword rule"
@@ -139,16 +139,16 @@
   "objections": [
    {
     "type": "dont_need_it",
-    "turn": 22,
-    "quote": "To dla mnie zbędny wydatek."
+    "turn": 23,
+    "quote": "Nigdy nic mi się nie stało, po co mi to?"
    }
   ],
   "crm": {
    "product": "oc_ac",
    "outcome": "lost",
-   "premium_pln": 1970,
+   "premium_pln": 500,
    "policy_start": null,
-   "callback_at": "2026-11-27T10:00",
+   "callback_at": "2026-11-27T09:30",
    "document_channel": "email",
    "next_step": ""
   },

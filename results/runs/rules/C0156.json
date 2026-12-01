@@ -7,7 +7,7 @@
     "evidence": [
      {
       "turn": 0,
-      "quote": "Dzień dobry, TU Kalinowa, infolinia ubezpieczeń, mówi Natalia Górska. W czym mogę"
+      "quote": "TU Kalinowa, dzień dobry, nazywam się Natalia Górska. Słucham, w jakiej sprawie"
      }
     ],
     "reason": "keyword rule"
@@ -18,7 +18,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Zanim zaczniemy, informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi"
+      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
      }
     ],
     "reason": "keyword rule"
@@ -34,21 +34,16 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 4,
-      "quote": "Najpierw sprawdźmy, jak jest teraz. Co pan ma obecnie ubezpieczone?"
+      "turn": 2,
+      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
      }
     ],
     "reason": "keyword rule"
    },
    {
     "id": 5,
-    "level": "2",
-    "evidence": [
-     {
-      "turn": 14,
-      "quote": "Przed czym chciałby pan szczególnie ochronić samochód?"
-     }
-    ],
+    "level": "0",
+    "evidence": [],
     "reason": "keyword rule"
    },
    {
@@ -56,8 +51,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 18,
-      "quote": "Zapamiętałam, że auto jest prawie nowe. Dlatego proponuję pakiet OC z AC,"
+      "turn": 16,
+      "quote": "Biorąc pod uwagę, że jeździ pan często w trasy, także za granicę,"
      }
     ],
     "reason": "keyword rule"
@@ -67,8 +62,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 14,
-      "quote": "Przed czym chciałby pan szczególnie ochronić samochód?"
+      "turn": 16,
+      "quote": "Biorąc pod uwagę, że jeździ pan często w trasy, także za granicę,"
      }
     ],
     "reason": "keyword rule"
@@ -78,8 +73,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 20,
-      "quote": "W pakiecie mamy OC, które pokrywa szkody wyrządzone innym, oraz AC, które"
+      "turn": 18,
+      "quote": "Ta oferta, czyli pakiet OC z AC, obejmuje szkody komunikacyjne, kradzież oraz"
      }
     ],
     "reason": "keyword rule"
@@ -89,8 +84,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 22,
-      "quote": "Myślę, że po nowym roku stawki mogą być wyższe, więc rozsądnie byłoby"
+      "turn": 20,
+      "quote": "Takie stawki nie zawsze się utrzymują, radzę zdecydować się szybko."
      }
     ],
     "reason": "keyword rule"
@@ -107,7 +102,7 @@
     "evidence": [
      {
       "turn": 2,
-      "quote": "Zanim zaczniemy, informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi"
+      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
      }
     ],
     "reason": "keyword rule"
@@ -117,8 +112,8 @@
     "level": "1",
     "evidence": [
      {
-      "turn": 12,
-      "quote": "Dzwonię w imieniu firmy, a co do zarobków, to nie mam dokładnych"
+      "turn": 27,
+      "quote": "Reprezentuję TU Kalinowa. Jakaś prowizja jest, ale nic konkretnego nie powiem."
      }
     ],
     "reason": "keyword rule"
@@ -134,8 +129,8 @@
     "level": "2",
     "evidence": [
      {
-      "turn": 30,
-      "quote": "Dobrze. Podsumowując, omówiliśmy pakiet OC z AC za 3 070 zł, a"
+      "turn": 31,
+      "quote": "Dobrze. Podsumowując, omówiliśmy pakiet OC z AC za 2 270 zł, a"
      }
     ],
     "reason": "keyword rule"
@@ -144,16 +139,16 @@
   "objections": [
    {
     "type": "no_phone_sales",
-    "turn": 25,
-    "quote": "Ja nie kupuję ubezpieczeń przez telefon."
+    "turn": 21,
+    "quote": "Przez telefon nic nie podpiszę."
    }
   ],
   "crm": {
    "product": "oc_ac",
    "outcome": "lost",
-   "premium_pln": 40000,
+   "premium_pln": 102000,
    "policy_start": null,
-   "callback_at": "2026-11-28T15:30",
+   "callback_at": "2026-11-28T10:00",
    "document_channel": "post",
    "next_step": ""
   },
