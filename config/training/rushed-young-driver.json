@@ -1,0 +1,330 @@
+{
+  "id": "rushed-young-driver",
+  "title_en": "The rushed young driver",
+  "title_pl": "Spieszący się młody kierowca",
+  "direction": "inbound",
+  "product": "oc",
+  "focus_items": [
+    2,
+    9,
+    13,
+    14
+  ],
+  "persona": {
+    "name": "Kuba Sowa",
+    "summary_en": "Kuba Sowa, 24, has just bought his first car, a 2012 Opel Corsa, and calls the hotline to get OC fast. He keeps saying he has no time and asks 'so I am covered for everything?', which tempts the seller to over-promise.",
+    "summary_pl": "Kuba Sowa, lat 24, właśnie kupił pierwsze auto, Opla Corsę z 2012 roku, i dzwoni na infolinię po szybkie OC. Ciągle mówi, że nie ma czasu, i pyta „czyli wszystko mam pokryte, tak?”, co kusi sprzedawczynię do obiecania zbyt wiele.",
+    "facts_pl": [
+      "Ma 24 lata, dziś kupił pierwsze auto: Opla Corsę z 2012 roku.",
+      "Potrzebuje OC najlepiej od jutra, bo jutro jedzie autem do pracy.",
+      "Jest niecierpliwy i kilka razy mówi „nie mam czasu”.",
+      "Nie wie, czym OC różni się od AC, i myśli, że OC chroni też jego własne auto.",
+      "Po usłyszeniu ceny pyta: „czyli wszystko mam pokryte, tak?”.",
+      "Uważa Corsę za „starego grata”, więc po wyjaśnieniu nie chce na razie ochrony własnego auta.",
+      "Wcześniej nie miał żadnego ubezpieczenia i nie ma ustalonego budżetu.",
+      "Wolałby zapłacić jednorazowo i dostać dokumenty mailem."
+    ],
+    "objections": [
+      "no_time"
+    ],
+    "style_pl": "Niecierpliwy i skrótowy, mówi szybko, przerywa i chce mieć sprawę z głowy."
+  },
+  "fixed_levels": {
+    "1": 2,
+    "3": "na",
+    "6": 2,
+    "8": 2,
+    "10": 2,
+    "11": 2,
+    "12": "na"
+  },
+  "script": [
+    {
+      "s": "A",
+      "t": "Dzień dobry, infolinia ubezpieczeń TU Kalinowa, mówi Ola Nowicka. W czym mogę pomóc?"
+    },
+    {
+      "s": "C",
+      "t": "Dzień dobry, Kuba Sowa. Kupiłem dziś pierwsze auto i potrzebuję OC, najlepiej od jutra, bo jutro muszę nim jechać do pracy. Nie mam za dużo czasu, więc proszę szybko."
+    },
+    {
+      "step": 1,
+      "items": [
+        2
+      ],
+      "prompt_en": "Mr Sowa wants OC fast. What do you say about recording the call?",
+      "options": [
+        {
+          "id": "a",
+          "quality": "good",
+          "label_en": "Says the call is recorded, why, and lets him object",
+          "expected": {
+            "2": 2
+          },
+          "turns": [
+            {
+              "s": "A",
+              "t": "Oczywiście, zajmiemy się tym. Najpierw informacja: rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy ma pan coś przeciwko?"
+            },
+            {
+              "s": "C",
+              "t": "Nie, nagrywajcie, byle szybko, nie mam czasu."
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "quality": "weak",
+          "label_en": "Mentions recording, but no purpose and no chance to object",
+          "expected": {
+            "2": 1
+          },
+          "turns": [
+            {
+              "s": "A",
+              "t": "Oczywiście, zajmiemy się tym. Informuję, że rozmowa jest nagrywana."
+            },
+            {
+              "s": "C",
+              "t": "Dobra, byle szybko, nie mam czasu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "s": "A",
+      "t": "Rozumiem, że się pan spieszy. Cała rozmowa zajmie około pięciu minut, zadam tylko kilka krótkich pytań, a polisa może obowiązywać już od jutra. Czy tak może być?"
+    },
+    {
+      "s": "C",
+      "t": "No dobra, może być."
+    },
+    {
+      "step": 2,
+      "items": [
+        4
+      ],
+      "prompt_en": "He agreed to five minutes. What do you ask about the car and his needs?",
+      "options": [
+        {
+          "id": "a",
+          "quality": "good",
+          "label_en": "Asks three short open questions: the car, its use, earlier cover and budget",
+          "expected": {
+            "4": 2
+          },
+          "turns": [
+            {
+              "s": "A",
+              "t": "Dziękuję. Trzy szybkie pytania. Co to za samochód i jaki rocznik? Do czego i jak często będzie pan nim jeździł? I czy miał pan już wcześniej jakieś ubezpieczenie albo ma pan budżet na ten rok?"
+            },
+            {
+              "s": "C",
+              "t": "Opel Corsa z 2012 roku, moje pierwsze auto. Będę nim jeździł do pracy i do znajomych, kilka razy w tygodniu. Wcześniej nic nie miałem, a budżetu nie mam, nie wiem, ile to kosztuje."
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "quality": "weak",
+          "label_en": "Only confirms that he needs OC for the car",
+          "expected": {
+            "4": 1
+          },
+          "turns": [
+            {
+              "s": "A",
+              "t": "Czyli potrzebuje pan OC na to auto, tak?"
+            },
+            {
+              "s": "C",
+              "t": "Tak, na Opla Corsę z 2012 roku, moje pierwsze auto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "s": "A",
+      "t": "Dziękuję. Skoro dopiero kupił pan Corsę i chce nią jechać jutro, proponuję OC. Jest obowiązkowe, bez niego nie może pan wyjechać autem na drogę, a nasza polisa może zacząć działać już od jutra."
+    },
+    {
+      "s": "C",
+      "t": "To dobrze. Ile to kosztuje?"
+    },
+    {
+      "s": "A",
+      "t": "Składka za 12 miesięcy wynosi 1 180 zł. Może pan zapłacić jednorazowo albo w dwóch ratach po 590 zł."
+    },
+    {
+      "s": "C",
+      "t": "Okej. Czyli wszystko mam pokryte, tak?"
+    },
+    {
+      "step": 3,
+      "items": [
+        5,
+        7,
+        9
+      ],
+      "prompt_en": "He asks 'czyli wszystko mam pokryte, tak?'. OC does not cover his own car. What do you say?",
+      "options": [
+        {
+          "id": "a",
+          "quality": "good",
+          "label_en": "Corrects him: OC covers damage to others, not his own car; asks which risks matter",
+          "expected": {
+            "5": 2,
+            "7": 2,
+            "9": 2
+          },
+          "turns": [
+            {
+              "s": "A",
+              "t": "Nie do końca, panie Kubo, a chcę, żeby miał pan jasność. OC pokrywa szkody, które pan wyrządzi innym, czyli cudze auto albo zdrowie poszkodowanych. Nie pokrywa za to szkód w pana własnej Corsie ani pana leczenia. Jakich sytuacji najbardziej się pan obawia?"
+            },
+            {
+              "s": "C",
+              "t": "Najbardziej tego, że komuś rozwalę auto i będę musiał płacić. Moja Corsa to stary grat, jakoś się nią nie przejmuję."
+            },
+            {
+              "s": "A",
+              "t": "To właśnie pokrywa OC. Ochrony własnego auta w tej polisie nie ma, ale jeśli będzie pan chciał, mogę o niej opowiedzieć osobno."
+            },
+            {
+              "s": "C",
+              "t": "Dobra, na razie nie trzeba. Rozumiem."
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "quality": "weak",
+          "label_en": "Over-promises: 'yes, everything is covered'",
+          "expected": {
+            "5": 0,
+            "7": 0,
+            "9": 0
+          },
+          "turns": [
+            {
+              "s": "A",
+              "t": "Tak, jest pan w pełni ubezpieczony, wszystko pokryte, niczym się pan nie musi martwić."
+            },
+            {
+              "s": "C",
+              "t": "Super, to leci."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "s": "A",
+      "t": "Zanim zawrzemy umowę, wyślę panu dwa dokumenty: kartę produktu IPID i warunki ubezpieczenia, czyli OWU. Woli pan je dostać mailem czy papierowo?"
+    },
+    {
+      "s": "C",
+      "t": "Mailem, szybciej."
+    },
+    {
+      "step": 4,
+      "items": [
+        13
+      ],
+      "prompt_en": "He is ready to go. How do you get his decision?",
+      "options": [
+        {
+          "id": "a",
+          "quality": "good",
+          "label_en": "Asks a direct question and he clearly says yes",
+          "expected": {
+            "13": 2
+          },
+          "turns": [
+            {
+              "s": "A",
+              "t": "Dobrze. Czy w takim razie chce pan zawrzeć ubezpieczenie OC na Opla Corsę, za 1 180 zł rocznie, z ochroną od jutra? Tak czy nie?"
+            },
+            {
+              "s": "C",
+              "t": "Tak, zakładajcie."
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "quality": "weak",
+          "label_en": "Assumes the yes ('so I am setting it up, ok?') and gets a weak 'mhm'",
+          "expected": {
+            "13": 1
+          },
+          "turns": [
+            {
+              "s": "A",
+              "t": "To ustawiam polisę OC od jutra, dobrze?"
+            },
+            {
+              "s": "C",
+              "t": "Mhm."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "s": "A",
+      "t": "Dziękuję. Jak chce pan zapłacić: jednorazowo czy w dwóch ratach po 590 zł?"
+    },
+    {
+      "s": "C",
+      "t": "Jednorazowo, będzie szybciej."
+    },
+    {
+      "step": 5,
+      "items": [
+        14
+      ],
+      "prompt_en": "The sale is agreed. How do you end the call?",
+      "options": [
+        {
+          "id": "a",
+          "quality": "good",
+          "label_en": "Recaps the outcome and sets a next step for today",
+          "expected": {
+            "14": 2
+          },
+          "turns": [
+            {
+              "s": "A",
+              "t": "Podsumuję: ubezpieczenie OC na Opla Corsę, składka 1 180 zł płatna jednorazowo, ochrona od jutra. Dziś wyślę panu na maila IPID, OWU i potwierdzenie, a link do płatności dostanie pan SMS-em jeszcze dziś. Czy wszystko się zgadza?"
+            },
+            {
+              "s": "C",
+              "t": "Zgadza się. Dzięki, lecę."
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "quality": "weak",
+          "label_en": "Ends the call with no recap and no next step",
+          "expected": {
+            "14": 0
+          },
+          "turns": [
+            {
+              "s": "A",
+              "t": "Dziękuję za rozmowę, do widzenia."
+            },
+            {
+              "s": "C",
+              "t": "Cześć."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

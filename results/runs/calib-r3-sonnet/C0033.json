@@ -1,0 +1,174 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Łukasz Szulc z TU Kalinowa, dzwonię w sprawie ubezpieczenia"
+     }
+    ],
+    "reason": "Gave name, company and the insurance purpose."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "ta rozmowa jest nagrywana dla jakości obsługi i jako dokumentacja oferty. Jeżeli pani nie wyraża zgody, proszę dać znać."
+     }
+    ],
+    "reason": "Recording notice early, with purpose and a chance to object."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "zostawiła pani prośbę o kontakt w formularzu na naszej stronie"
+     }
+    ],
+    "reason": "States source and basis: the customer's own web form request."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "Jak pani z niego korzysta na co dzień?"
+     },
+     {
+      "turn": 11,
+      "quote": "Jak wygląda pani obecna ochrona?"
+     },
+     {
+      "turn": 13,
+      "quote": "Ile pani chciałaby przeznaczyć na takie ubezpieczenie?"
+     }
+    ],
+    "reason": "Asked object, use, current cover and budget before the offer; customer answered."
+   },
+   {
+    "id": 5,
+    "level": "0",
+    "evidence": [],
+    "reason": "Never asked about the customer's risks or checked exclusions."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "To nasz najpopularniejszy produkt dla właścicieli mieszkań."
+     }
+    ],
+    "reason": "Only a generic reason; not linked to home-office equipment or the bank policy covering only walls."
+   },
+   {
+    "id": 7,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "Zakres jest taki jak zwykle, nie ma co wchodzić w szczegóły."
+     }
+    ],
+    "reason": "No real product information; the seller refused to describe the scope."
+   },
+   {
+    "id": 8,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "To ubezpieczenie kosztuje 590 zł."
+     }
+    ],
+    "reason": "Premium only; no period or payment method."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency, fake deadlines or false cover claims; vague scope is judged under item 7."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "The customer raised no objection."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 24,
+      "quote": "Dostanie pani je przed podpisaniem. Jak pani wygodniej, e-mailem czy pocztą?"
+     }
+    ],
+    "reason": "Named IPID and OWU, promised before signing, asked for the medium."
+   },
+   {
+    "id": 12,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Jestem pracownikiem TU Kalinowa i działam w jej imieniu."
+     },
+     {
+      "turn": 22,
+      "quote": "prowizję od sprzedaży, ale jest ona już wliczona w składkę"
+     }
+    ],
+    "reason": "Stated employee status, whose behalf, and commission included in the premium."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy was sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 26,
+      "quote": "W takim razie jeszcze zadzwonię, jak coś będzie."
+     }
+    ],
+    "reason": "Vague next step with no timing and no recap."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "home",
+   "outcome": "follow_up",
+   "premium_pln": 590,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": "post",
+   "next_step": "Documents (IPID, OWU) will be posted to the customer; the seller will call again, with no date set."
+  },
+  "summary": "Outbound home insurance call after web form request. Good intro, recording notice, needs analysis and documents. No risk check or product details, only a price, and a vague next step."
+ },
+ "usage": {
+  "input_tokens": 6105,
+  "output_tokens": 1880,
+  "cost_usd": 0.0271285,
+  "latency_s": 12.124322499963455,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

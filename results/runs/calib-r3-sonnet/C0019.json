@@ -1,0 +1,171 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Nazywam się Paweł Wróbel i dzwonię z TU Kalinowa. Mam ofertę ubezpieczeniową"
+     }
+    ],
+    "reason": "Gives name, company and says the call is about an insurance offer."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "ta rozmowa jest nagrywana, dla jakości naszej obsługi i żeby mieć zapis ustaleń"
+     }
+    ],
+    "reason": "Recording, purpose and chance to object given near the start."
+   },
+   {
+    "id": 3,
+    "level": "0",
+    "evidence": [],
+    "reason": "Outbound call; seller never says where the contact or number comes from or on what basis."
+   },
+   {
+    "id": 4,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "To ja panu zaproponuję pakiet OC z AC."
+     }
+    ],
+    "reason": "No needs questions about the car, its use, current cover or budget before proposing the product."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Czego pan najbardziej się obawia, jeśli chodzi o auto?"
+     },
+     {
+      "turn": 6,
+      "quote": "stłuczki z pana winy pokrywa AC. Natomiast ochrona nie zadziała w takiej sytuacji"
+     }
+    ],
+    "reason": "Asks about the customer's risk and checks it against covered items and exclusions."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "AC chroni pana samochód, na przykład przy kolizji lub kradzieży"
+     }
+    ],
+    "reason": "Links the named at-fault collision risk to AC cover, which was proposed after that need."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "Trzeba znać zastrzeżenie: szkody, gdy kierowca był pod wpływem alkoholu."
+     }
+    ],
+    "reason": "Describes cover and names exclusions."
+   },
+   {
+    "id": 8,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "Nie chcę zgadywać. Jak uzupełnimy dane, to wszystko się okaże."
+     }
+    ],
+    "reason": "The customer asked twice and got no price, period or payment terms."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency or misleading claims found."
+   },
+   {
+    "id": 10,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Rozumiem, dobrze, że ma pan już ochronę."
+     },
+     {
+      "turn": 12,
+      "quote": "Czy to rozwiewa pana wątpliwość?"
+     }
+    ],
+    "reason": "Acknowledges, answers with substance (comparison, no gap) and checks it helped."
+   },
+   {
+    "id": 11,
+    "level": "0",
+    "evidence": [],
+    "reason": "No mention of IPID, OWU or any documents."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold."
+   },
+   {
+    "id": 14,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "Dobrze, dziękuję, do widzenia."
+     }
+    ],
+    "reason": "Call ends with no recap and no next step."
+   }
+  ],
+  "objections": [
+   {
+    "type": "already_insured",
+    "turn": 11,
+    "quote": "Po co mi druga polisa, skoro już jest ubezpieczenie?"
+   }
+  ],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "follow_up",
+   "premium_pln": null,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Customer agreed to a comparison, but no concrete next step or time was set."
+  },
+  "summary": "Seller introduced himself, gave the recording notice and checked risks against exclusions. He gave no price, documents or next step, and skipped needs analysis. Customer wanted a comparison."
+ },
+ "usage": {
+  "input_tokens": 5892,
+  "output_tokens": 1395,
+  "cost_usd": 0.0214265,
+  "latency_s": 8.783084166992921,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

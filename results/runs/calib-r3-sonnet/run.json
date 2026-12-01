@@ -1,0 +1,10 @@
+{
+ "run": "calib-r3-sonnet",
+ "brain": "claude-code-cli",
+ "model": "claude-sonnet-5-5",
+ "n": 40,
+ "data_version": "v3",
+ "prompt_version": "score-v3",
+ "scorecard_version": "1.2",
+ "split": "calibration C0001-C0040"
+}

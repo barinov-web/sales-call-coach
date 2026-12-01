@@ -1,0 +1,167 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "0",
+    "evidence": [],
+    "reason": "Seller answered 'Tak, słucham?' and never gave name or company."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "rozmowa jest nagrywana w celu poprawy jakości obsługi i udokumentowania oferty. Czy wyraża pan na to zgodę?"
+     }
+    ],
+    "reason": "Recording notice early, with purpose and a chance to consent."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call."
+   },
+   {
+    "id": 4,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Rozumiem, że interesuje pana ubezpieczenie mieszkania, dobrze?"
+     }
+    ],
+    "reason": "Only confirmed the product; no questions about the flat, its use, current cover or budget. Risk question belongs to item 5."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Jakie sytuacje w domu budzą w panu największy niepokój?"
+     },
+     {
+      "turn": 8,
+      "quote": "W tym zakresie kradzież z włamaniem jest objęta ochroną."
+     }
+    ],
+    "reason": "Asked about risks, confirmed burglary is covered, and named exclusions (gradual damage, unlocked door)."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "Zaproponuję panu ubezpieczenie mieszkania."
+     }
+    ],
+    "reason": "Offer given without an explicit reason; burglary link came earlier, in turn 8, not as a rationale for the offer."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 11,
+      "quote": "Trzeba jednak znać zastrzeżenie: kradzież, gdy drzwi nie były zamknięte na zamek."
+     }
+    ],
+    "reason": "Described cover (fire, flooding, burglary) and named exclusions."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Okres ubezpieczenia to 12 miesięcy, a składka to 510 zł."
+     }
+    ],
+    "reason": "Gave premium, period and payment options (one-off or two instalments)."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "Ceny pewnie niedługo pójdą w górę, więc lepiej nie zwlekać z decyzją."
+     }
+    ],
+    "reason": "Vague time pressure about price increases, not clearly false."
+   },
+   {
+    "id": 10,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Czy to odpowiada na pana wątpliwość?"
+     }
+    ],
+    "reason": "Acknowledged the objection, answered with substance, checked it helped, and the customer agreed."
+   },
+   {
+    "id": 11,
+    "level": "0",
+    "evidence": [],
+    "reason": "No mention of IPID or OWU documents."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "Wyślę panu jeszcze dziś ofertę z ceną 510 zł na e-mail i nie będę dzwonić."
+     }
+    ],
+    "reason": "Recapped the outcome and set a concrete next step: offer sent by e-mail today."
+   }
+  ],
+  "objections": [
+   {
+    "type": "dont_need_it",
+    "turn": 15,
+    "quote": "Nigdy nic mi się nie stało, po co mi to?"
+   }
+  ],
+  "crm": {
+   "product": "home",
+   "outcome": "follow_up",
+   "premium_pln": 510,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Seller sends the home insurance offer (510 PLN) by e-mail today; no call-back planned."
+  },
+  "summary": "Inbound home insurance call. Recording notice and objection handling were good, but the seller gave no introduction and no IPID/OWU. The seller also used vague price-rise pressure. The offer will be e-mailed today."
+ },
+ "usage": {
+  "input_tokens": 15157,
+  "output_tokens": 4485,
+  "cost_usd": 0.0662048,
+  "latency_s": 26.274451125005726,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

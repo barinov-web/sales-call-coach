@@ -1,0 +1,191 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "TU Kalinowa, dzień dobry, mówi Joanna Baran. Chciałam przedstawić panu propozycję: ubezpieczenie OC."
+     }
+    ],
+    "reason": "Gives name, company and states the insurance offer purpose."
+   },
+   {
+    "id": 2,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 5,
+      "quote": "Ee, to tylko formalność, nieważne. Wróćmy do oferty."
+     }
+    ],
+    "reason": "Customer asked about recording; seller brushed it off and never gave notice."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "zostawił pan prośbę o kontakt w formularzu na naszej stronie."
+     }
+    ],
+    "reason": "States source and basis: customer's web contact request."
+   },
+   {
+    "id": 4,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 7,
+      "quote": "Czyli interesuje pana samo OC, tak?"
+     }
+    ],
+    "reason": "Only confirms product; no open questions on vehicle, usage, current cover or budget."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "Na jakich zdarzeniach zależy panu najbardziej?"
+     },
+     {
+      "turn": 11,
+      "quote": "Pamiętajmy jednak o wyłączeniu: szkody wyrządzone przez kierowcę bez prawa jazdy, tu też jest regres."
+     }
+    ],
+    "reason": "Asked about risks and checked against what OC covers and an exclusion."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Dlatego ubezpieczenie OC pasuje, bo OC pokrywa szkody, które wyrządzi pan innym kierowcom i pieszym."
+     }
+    ],
+    "reason": "Links to named worry, but OC does not cover own-fault damage, so the link is flawed."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "w granicach sum gwarancyjnych z ustawy. Uwaga na wyłączenie: szkody wyrządzone przez kierowcę bez prawa jazdy"
+     }
+    ],
+    "reason": "Describes cover and names limits and an exclusion."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "Za 12 miesięcy ochrony zapłaci pan 1 070 zł."
+     },
+     {
+      "turn": 19,
+      "quote": "12 rat po 93 zł, albo jedna płatność"
+     }
+    ],
+    "reason": "States premium, 12-month period and payment options."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Dlatego ubezpieczenie OC pasuje, bo OC pokrywa szkody, które wyrządzi pan innym kierowcom i pieszym."
+     }
+    ],
+    "reason": "Implies OC fits fear of own-fault collision; not clearly false but misleading. Unsure, so lower level; also unsupported 'better' claim."
+   },
+   {
+    "id": 10,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "Nie wiem, co tam pan dostał, ale nasza oferta jest lepsza i tyle."
+     }
+    ],
+    "reason": "Price objection dismissed with no substance; branch-visit concern also not addressed properly."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 26,
+      "quote": "Dokumenty trafią do pana jeszcze przed decyzją: karta produktu i ogólne warunki ubezpieczenia. Przesłać e-mailem czy pocztą?"
+     }
+    ],
+    "reason": "Names both documents before decision and asks for the medium."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold."
+   },
+   {
+    "id": 14,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 28,
+      "quote": "Rozumiem, dziękuję. Do widzenia."
+     }
+    ],
+    "reason": "Call ends with no recap and no concrete next step or timing."
+   }
+  ],
+  "objections": [
+   {
+    "type": "competitor_cheaper",
+    "turn": 20,
+    "quote": "W porównywarce wyszło mi 910 zł, to taniej."
+   },
+   {
+    "type": "no_phone_sales",
+    "turn": 23,
+    "quote": "Wolę załatwić to w oddziale."
+   }
+  ],
+  "crm": {
+   "product": "oc",
+   "outcome": "follow_up",
+   "premium_pln": 1070,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": "email",
+   "next_step": "Seller sends the product information document and policy terms by email; no call-back agreed."
+  },
+  "summary": "Outbound OC call: good intro, source, risk check and documents, but recording question brushed off, competitor price objection dismissed, no needs analysis, no next step."
+ },
+ "usage": {
+  "input_tokens": 6228,
+  "output_tokens": 1698,
+  "cost_usd": 0.025800500000000004,
+  "latency_s": 10.262578041991219,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

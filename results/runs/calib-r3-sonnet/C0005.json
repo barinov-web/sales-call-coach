@@ -1,0 +1,167 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Dzwonię z krótką ankietą, zajmie dwie minuty."
+     }
+    ],
+    "reason": "Gives name but no company, and blurs the sales purpose as a survey."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Informuję, że rozmowa jest nagrywana, po to, żebyśmy mieli dokładny zapis tego, co pani usłyszy w ofercie"
+     }
+    ],
+    "reason": "Recording stated early, with purpose, and customer asked for consent and agreed."
+   },
+   {
+    "id": 3,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 7,
+      "quote": "To nieistotne, ważne, że mam coś interesującego dla pani."
+     }
+    ],
+    "reason": "Dodged the customer's repeated question about where the number came from."
+   },
+   {
+    "id": 4,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "Dobrze, czyli ubezpieczamy samochód, tak?"
+     }
+    ],
+    "reason": "Only confirmed the car; no open questions about use, current cover or budget before the offer."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "Co panią najbardziej niepokoi?"
+     }
+    ],
+    "reason": "Asked about worries but never checked them against exclusions."
+   },
+   {
+    "id": 6,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "To nasz podstawowy produkt, klienci są z niego zadowoleni."
+     }
+    ],
+    "reason": "Customer's own-fault collision worry was ignored; only generic praise, no real link. Recommendation gave no need-based reason."
+   },
+   {
+    "id": 7,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "To standardowe OC, szczegóły są w umowie, nie będę panią zanudzać."
+     }
+    ],
+    "reason": "No real product information; refers to the contract."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "Okres ubezpieczenia to 12 miesięcy, a składka to 1 100 zł."
+     }
+    ],
+    "reason": "States premium, 12-month period and payment options (one-off or 4 instalments)."
+   },
+   {
+    "id": 9,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "Takie stawki nie zawsze się utrzymują, radzę zdecydować się szybko."
+     }
+    ],
+    "reason": "Time pressure built on a vague claim. Also implies OC covers own-fault damage worry without correction, so I choose the lower level as mandatory."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "The customer raised no objection."
+   },
+   {
+    "id": 11,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Dokumenty przekażę pani przed zawarciem umowy."
+     }
+    ],
+    "reason": "Documents mentioned before the contract but IPID/OWU not named and medium not asked."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy was sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Dobrze, to się odezwę. Dziękuję."
+     }
+    ],
+    "reason": "Vague next step with no timing and no recap."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "oc",
+   "outcome": "follow_up",
+   "premium_pln": 1100,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Seller will contact the customer again; no date or time agreed."
+  },
+  "summary": "Outbound OC call framed as a survey. Seller dodged the number's source, skipped needs analysis and product details, applied vague time pressure, quoted 1,100 PLN and ended with a vague call-back."
+ },
+ "usage": {
+  "input_tokens": 5767,
+  "output_tokens": 1367,
+  "cost_usd": 0.020646499999999998,
+  "latency_s": 8.878583042009268,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

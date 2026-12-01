@@ -1,0 +1,224 @@
+{
+ "call_id": "C0127",
+ "duration_s": 130.4,
+ "tts_model": "macOS say, voice Zosia (pl_PL), pitch-shifted per speaker",
+ "chars": 1671,
+ "timeline": [
+  {
+   "i": 0,
+   "speaker": "agent",
+   "start": 0.0,
+   "end": 6.3,
+   "text": "TU Kalinowa, dzień dobry, z tej strony Michał Kubiak. W czym mogę pomóc w sprawie ubezpieczenia?",
+   "file": "000.mp3"
+  },
+  {
+   "i": 1,
+   "speaker": "customer",
+   "start": 6.75,
+   "end": 10.22,
+   "text": "Dzień dobry, chciałabym zapytać o pakiet OC z AC.",
+   "file": "001.mp3"
+  },
+  {
+   "i": 2,
+   "speaker": "agent",
+   "start": 10.67,
+   "end": 19.81,
+   "text": "Na początku ważna informacja: nagrywamy rozmowę, żeby potwierdzić ustalenia i poprawiać jakość obsługi. Czy pani wyraża zgodę na nagrywanie?",
+   "file": "002.mp3"
+  },
+  {
+   "i": 3,
+   "speaker": "customer",
+   "start": 20.26,
+   "end": 21.62,
+   "text": "Tak, wyrażam.",
+   "file": "003.mp3"
+  },
+  {
+   "i": 4,
+   "speaker": "customer",
+   "start": 22.07,
+   "end": 25.34,
+   "text": "Przepraszam, mam tu hałas, jestem w drodze.",
+   "file": "004.mp3"
+  },
+  {
+   "i": 5,
+   "speaker": "agent",
+   "start": 25.79,
+   "end": 30.6,
+   "text": "Chciałem lepiej poznać pani sytuację. Co dokładnie będziemy ubezpieczać?",
+   "file": "005.mp3"
+  },
+  {
+   "i": 6,
+   "speaker": "customer",
+   "start": 31.05,
+   "end": 34.58,
+   "text": "Chodzi o Volkswagen Golf z 2017 roku.",
+   "file": "006.mp3"
+  },
+  {
+   "i": 7,
+   "speaker": "agent",
+   "start": 35.03,
+   "end": 38.14,
+   "text": "Jak wygląda użytkowanie tego samochodu na co dzień?",
+   "file": "007.mp3"
+  },
+  {
+   "i": 8,
+   "speaker": "customer",
+   "start": 38.59,
+   "end": 42.77,
+   "text": "Przede wszystkim codziennie dojeżdżam autem do pracy i parkuję pod blokiem.",
+   "file": "008.mp3"
+  },
+  {
+   "i": 9,
+   "speaker": "agent",
+   "start": 43.22,
+   "end": 46.17,
+   "text": "Jak wygląda obecne ubezpieczenie tego pojazdu?",
+   "file": "009.mp3"
+  },
+  {
+   "i": 10,
+   "speaker": "customer",
+   "start": 46.62,
+   "end": 49.36,
+   "text": "Teraz mam samo OC, kończy się w grudniu.",
+   "file": "010.mp3"
+  },
+  {
+   "i": 11,
+   "speaker": "customer",
+   "start": 49.81,
+   "end": 54.33,
+   "text": "A czy ktoś zarabia na tym, że to kupię? Pytam, bo chcę wiedzieć.",
+   "file": "011.mp3"
+  },
+  {
+   "i": 12,
+   "speaker": "agent",
+   "start": 54.78,
+   "end": 59.3,
+   "text": "Dzwonię w imieniu firmy, a co do zarobków, to nie mam dokładnych danych.",
+   "file": "012.mp3"
+  },
+  {
+   "i": 13,
+   "speaker": "customer",
+   "start": 59.75,
+   "end": 60.38,
+   "text": "Okej.",
+   "file": "013.mp3"
+  },
+  {
+   "i": 14,
+   "speaker": "agent",
+   "start": 60.83,
+   "end": 66.39,
+   "text": "Polecam pakiet OC z AC, bo to sprawdzone rozwiązanie, które wybiera wielu klientów.",
+   "file": "014.mp3"
+  },
+  {
+   "i": 15,
+   "speaker": "customer",
+   "start": 66.84,
+   "end": 67.6,
+   "text": "No dobrze.",
+   "file": "015.mp3"
+  },
+  {
+   "i": 16,
+   "speaker": "agent",
+   "start": 68.05,
+   "end": 82.21,
+   "text": "Co dostaje pani w pakiecie? OC za cudze szkody i AC za szkody we własnym aucie, do wartości 72 000 zł. Czego nie ma? Ochrony w takim przypadku: szkody, gdy kierowca był pod wpływem alkoholu.",
+   "file": "016.mp3"
+  },
+  {
+   "i": 17,
+   "speaker": "customer",
+   "start": 82.66,
+   "end": 83.29,
+   "text": "Okej.",
+   "file": "017.mp3"
+  },
+  {
+   "i": 18,
+   "speaker": "agent",
+   "start": 83.74,
+   "end": 95.63,
+   "text": "Okres ubezpieczenia to 12 miesięcy, a składka to 3 550 zł. Płaci pani jednorazowo lub w ratach, 2 raty po 1 775 zł.",
+   "file": "018.mp3"
+  },
+  {
+   "i": 19,
+   "speaker": "customer",
+   "start": 96.08,
+   "end": 97.57,
+   "text": "Jednorazowo mi pasuje.",
+   "file": "019.mp3"
+  },
+  {
+   "i": 20,
+   "speaker": "customer",
+   "start": 98.02,
+   "end": 100.42,
+   "text": "Takie rzeczy załatwiam tylko osobiście.",
+   "file": "020.mp3"
+  },
+  {
+   "i": 21,
+   "speaker": "agent",
+   "start": 100.87,
+   "end": 111.4,
+   "text": "Rozumiem, że woli pani kontakt osobisty. Telefon przyspiesza sprawę, ale nie zamyka drogi do oddziału, jeśli pani woli podpisać tam. Czy to wyjaśnia sprawę?",
+   "file": "021.mp3"
+  },
+  {
+   "i": 22,
+   "speaker": "customer",
+   "start": 111.85,
+   "end": 112.97,
+   "text": "To zmienia sprawę.",
+   "file": "022.mp3"
+  },
+  {
+   "i": 23,
+   "speaker": "agent",
+   "start": 113.42,
+   "end": 124.31,
+   "text": "Przed podpisaniem umowy dostanie pani dokument z informacjami o produkcie, czyli kartę produktu, oraz ogólne warunki ubezpieczenia, OWU. Wysłać pani je e-mailem czy pocztą?",
+   "file": "023.mp3"
+  },
+  {
+   "i": 24,
+   "speaker": "customer",
+   "start": 124.76,
+   "end": 125.83,
+   "text": "Proszę e-mailem.",
+   "file": "024.mp3"
+  },
+  {
+   "i": 25,
+   "speaker": "agent",
+   "start": 126.28,
+   "end": 128.71,
+   "text": "Dobrze, dziękuję, do widzenia.",
+   "file": "025.mp3"
+  },
+  {
+   "i": 26,
+   "speaker": "customer",
+   "start": 129.16,
+   "end": 129.97,
+   "text": "Do widzenia.",
+   "file": "026.mp3"
+  }
+ ]
+}

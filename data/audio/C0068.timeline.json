@@ -1,0 +1,200 @@
+{
+ "call_id": "C0068",
+ "duration_s": 124.7,
+ "tts_model": "macOS say, voice Zosia (pl_PL), pitch-shifted per speaker",
+ "chars": 1682,
+ "timeline": [
+  {
+   "i": 0,
+   "speaker": "agent",
+   "start": 0.0,
+   "end": 6.66,
+   "text": "Dzień dobry, mówi Agnieszka Sikora z TU Kalinowa. Dzwonię z ofertą ubezpieczenia. Czy ma pani dwie minuty?",
+   "file": "000.mp3"
+  },
+  {
+   "i": 1,
+   "speaker": "customer",
+   "start": 7.11,
+   "end": 9.49,
+   "text": "Dzień dobry. Tak, słucham.",
+   "file": "001.mp3"
+  },
+  {
+   "i": 2,
+   "speaker": "agent",
+   "start": 9.94,
+   "end": 22.5,
+   "text": "Jedna ważna rzecz na początek: ta rozmowa jest nagrywana, dla jakości naszej obsługi i żeby mieć zapis ustaleń. Jeśli pani nie chce, możemy się umówić na inny sposób kontaktu. Czy to w porządku?",
+   "file": "002.mp3"
+  },
+  {
+   "i": 3,
+   "speaker": "customer",
+   "start": 22.95,
+   "end": 24.49,
+   "text": "Tak, w porządku.",
+   "file": "003.mp3"
+  },
+  {
+   "i": 4,
+   "speaker": "agent",
+   "start": 24.94,
+   "end": 31.65,
+   "text": "Dzwonię w związku z tym, że prosiła pani wczoraj na czacie na naszej stronie o telefon z ofertą. Czy to się zgadza?",
+   "file": "004.mp3"
+  },
+  {
+   "i": 5,
+   "speaker": "customer",
+   "start": 32.1,
+   "end": 33.54,
+   "text": "Tak, zgadza się.",
+   "file": "005.mp3"
+  },
+  {
+   "i": 6,
+   "speaker": "agent",
+   "start": 33.99,
+   "end": 37.39,
+   "text": "Jakiego ryzyka pani chciałaby się koniecznie zabezpieczyć?",
+   "file": "006.mp3"
+  },
+  {
+   "i": 7,
+   "speaker": "customer",
+   "start": 37.84,
+   "end": 41.71,
+   "text": "Przede wszystkim stłuczka z własnej winy i płacenie z własnej kieszeni.",
+   "file": "007.mp3"
+  },
+  {
+   "i": 8,
+   "speaker": "agent",
+   "start": 42.16,
+   "end": 52.69,
+   "text": "Rozumiem. Z tym jest tak: OC pokrywa szkody, które wyrządzi pani innym kierowcom i pieszym. Pamiętajmy o jednym wyłączeniu: szkody w pani własnym samochodzie.",
+   "file": "008.mp3"
+  },
+  {
+   "i": 9,
+   "speaker": "customer",
+   "start": 53.14,
+   "end": 53.77,
+   "text": "Okej.",
+   "file": "009.mp3"
+  },
+  {
+   "i": 10,
+   "speaker": "agent",
+   "start": 54.22,
+   "end": 66.78,
+   "text": "Wspomniała pani, co panią martwi: stłuczka z własnej winy i płacenie z własnej kieszeni. Dlatego ubezpieczenie OC pasuje, bo OC pokrywa szkody, które wyrządzi pani innym kierowcom i pieszym.",
+   "file": "010.mp3"
+  },
+  {
+   "i": 11,
+   "speaker": "customer",
+   "start": 67.23,
+   "end": 68.01,
+   "text": "Rozumiem.",
+   "file": "011.mp3"
+  },
+  {
+   "i": 12,
+   "speaker": "agent",
+   "start": 68.46,
+   "end": 84.45,
+   "text": "Co obejmuje OC? Szkody wyrządzone innym, zarówno w mieniu, jak i na zdrowiu. Czego nie obejmuje? Własnego auta. Poza ochroną jest też takie zdarzenie: jazda po alkoholu, bo wtedy towarzystwo może żądać od kierowcy zwrotu wypłaconej kwoty.",
+   "file": "012.mp3"
+  },
+  {
+   "i": 13,
+   "speaker": "customer",
+   "start": 84.9,
+   "end": 85.53,
+   "text": "Okej.",
+   "file": "013.mp3"
+  },
+  {
+   "i": 14,
+   "speaker": "agent",
+   "start": 85.98,
+   "end": 89.95,
+   "text": "Za ubezpieczenie OC zapłaci pani 920 zł.",
+   "file": "014.mp3"
+  },
+  {
+   "i": 15,
+   "speaker": "customer",
+   "start": 90.4,
+   "end": 91.86,
+   "text": "Hm, okej.",
+   "file": "015.mp3"
+  },
+  {
+   "i": 16,
+   "speaker": "customer",
+   "start": 92.31,
+   "end": 96.05,
+   "text": "Kto mi to właściwie sprzedaje, firma czy jakiś pośrednik?",
+   "file": "016.mp3"
+  },
+  {
+   "i": 17,
+   "speaker": "agent",
+   "start": 96.5,
+   "end": 109.82,
+   "text": "Oczywiście. Pracuję w TU Kalinowa, na etacie, i sprzedaję produkty tej firmy. Moje wynagrodzenie składa się z pensji i premii, a ta premia jest wliczona w cenę polisy. Nie ma żadnych dodatkowych opłat dla pani.",
+   "file": "017.mp3"
+  },
+  {
+   "i": 18,
+   "speaker": "customer",
+   "start": 110.27,
+   "end": 111.11,
+   "text": "Mhm.",
+   "file": "018.mp3"
+  },
+  {
+   "i": 19,
+   "speaker": "customer",
+   "start": 111.56,
+   "end": 113.26,
+   "text": "Rozumiem, dziękuję.",
+   "file": "019.mp3"
+  },
+  {
+   "i": 20,
+   "speaker": "agent",
+   "start": 113.71,
+   "end": 116.98,
+   "text": "Jeszcze przed decyzją dostanie pani kartę produktu i OWU.",
+   "file": "020.mp3"
+  },
+  {
+   "i": 21,
+   "speaker": "customer",
+   "start": 117.43,
+   "end": 118.06,
+   "text": "Okej.",
+   "file": "021.mp3"
+  },
+  {
+   "i": 22,
+   "speaker": "agent",
+   "start": 118.51,
+   "end": 122.01,
+   "text": "Dobrze, to może się jeszcze odezwiemy. Miłego dnia.",
+   "file": "022.mp3"
+  },
+  {
+   "i": 23,
+   "speaker": "customer",
+   "start": 122.46,
+   "end": 124.21,
+   "text": "Wzajemnie, do widzenia.",
+   "file": "023.mp3"
+  }
+ ]
+}

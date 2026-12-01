@@ -1,0 +1,232 @@
+{
+ "call_id": "C0067",
+ "duration_s": 130.6,
+ "tts_model": "macOS say, voice Zosia (pl_PL), pitch-shifted per speaker",
+ "chars": 1655,
+ "timeline": [
+  {
+   "i": 0,
+   "speaker": "agent",
+   "start": 0.0,
+   "end": 3.21,
+   "text": "Dzień dobry, TU Kalinowa. W czym mogę pomóc?",
+   "file": "000.mp3"
+  },
+  {
+   "i": 1,
+   "speaker": "customer",
+   "start": 3.66,
+   "end": 8.05,
+   "text": "Dzień dobry, szukam oferty, interesuje mnie pakiet OC z AC.",
+   "file": "001.mp3"
+  },
+  {
+   "i": 2,
+   "speaker": "agent",
+   "start": 8.5,
+   "end": 12.58,
+   "text": "Dobrze, czyli ubezpieczamy samochód w pakiecie z AC, tak?",
+   "file": "002.mp3"
+  },
+  {
+   "i": 3,
+   "speaker": "customer",
+   "start": 13.03,
+   "end": 13.53,
+   "text": "Tak.",
+   "file": "003.mp3"
+  },
+  {
+   "i": 4,
+   "speaker": "agent",
+   "start": 13.98,
+   "end": 17.79,
+   "text": "Jakie ryzyka są dla pana najważniejsze, jeśli chodzi o auto?",
+   "file": "004.mp3"
+  },
+  {
+   "i": 5,
+   "speaker": "customer",
+   "start": 18.24,
+   "end": 21.14,
+   "text": "Najbardziej martwi mnie kradzież auta spod bloku.",
+   "file": "005.mp3"
+  },
+  {
+   "i": 6,
+   "speaker": "agent",
+   "start": 21.59,
+   "end": 24.28,
+   "text": "Rozumiem, dziękuję. Idziemy dalej.",
+   "file": "006.mp3"
+  },
+  {
+   "i": 7,
+   "speaker": "agent",
+   "start": 24.73,
+   "end": 34.08,
+   "text": "Wspomniał pan, co pana martwi: kradzież auta spod bloku. Dlatego pakiet OC z AC pasuje, bo kradzież auta jest w AC objęta ochroną.",
+   "file": "007.mp3"
+  },
+  {
+   "i": 8,
+   "speaker": "customer",
+   "start": 34.53,
+   "end": 35.34,
+   "text": "Rozumiem.",
+   "file": "008.mp3"
+  },
+  {
+   "i": 9,
+   "speaker": "agent",
+   "start": 35.79,
+   "end": 40.41,
+   "text": "W pakiecie z AC chroni pana nie tylko OC, ale też pana własny pojazd.",
+   "file": "009.mp3"
+  },
+  {
+   "i": 10,
+   "speaker": "customer",
+   "start": 40.86,
+   "end": 41.67,
+   "text": "Rozumiem.",
+   "file": "010.mp3"
+  },
+  {
+   "i": 11,
+   "speaker": "agent",
+   "start": 42.12,
+   "end": 52.2,
+   "text": "Koszt to 2 110 zł na 12 miesięcy. Ma pan do wyboru dwie formy płatności: jednorazowo albo 4 raty po 549 zł.",
+   "file": "011.mp3"
+  },
+  {
+   "i": 12,
+   "speaker": "customer",
+   "start": 52.65,
+   "end": 53.9,
+   "text": "W takim razie raty.",
+   "file": "012.mp3"
+  },
+  {
+   "i": 13,
+   "speaker": "customer",
+   "start": 54.35,
+   "end": 56.78,
+   "text": "Takie rzeczy załatwiam tylko osobiście.",
+   "file": "013.mp3"
+  },
+  {
+   "i": 14,
+   "speaker": "agent",
+   "start": 57.23,
+   "end": 68.51,
+   "text": "Rozumiem pana. Jeśli pan woli, mogę przygotować ofertę, a umowę zawrze pan sam online albo w oddziale. Dziś tylko przejdziemy przez warunki. Czy teraz jest to dla pana jaśniejsze?",
+   "file": "014.mp3"
+  },
+  {
+   "i": 15,
+   "speaker": "customer",
+   "start": 68.96,
+   "end": 69.64,
+   "text": "Dobrze.",
+   "file": "015.mp3"
+  },
+  {
+   "i": 16,
+   "speaker": "customer",
+   "start": 70.09,
+   "end": 71.4,
+   "text": "To mi bardziej pasuje.",
+   "file": "016.mp3"
+  },
+  {
+   "i": 17,
+   "speaker": "customer",
+   "start": 71.85,
+   "end": 73.39,
+   "text": "Muszę to omówić z rodziną.",
+   "file": "017.mp3"
+  },
+  {
+   "i": 18,
+   "speaker": "agent",
+   "start": 73.84,
+   "end": 81.83,
+   "text": "Proszę posłuchać, pakiet OC z AC za 2 110 zł, to naprawdę dobra cena. Warto to zrobić od razu.",
+   "file": "018.mp3"
+  },
+  {
+   "i": 19,
+   "speaker": "customer",
+   "start": 82.28,
+   "end": 83.95,
+   "text": "Ale ja chcę to przemyśleć.",
+   "file": "019.mp3"
+  },
+  {
+   "i": 20,
+   "speaker": "customer",
+   "start": 84.4,
+   "end": 88.92,
+   "text": "A czy ktoś zarabia na tym, że to kupię? Pytam, bo chcę wiedzieć.",
+   "file": "020.mp3"
+  },
+  {
+   "i": 21,
+   "speaker": "agent",
+   "start": 89.37,
+   "end": 100.5,
+   "text": "Odpowiem wprost. Pracuję w TU Kalinowa, to ona mi płaci. Część mojego wynagrodzenia zależy od sprzedaży, ale jest już wliczona w składkę, więc pan nie dopłaca nic.",
+   "file": "021.mp3"
+  },
+  {
+   "i": 22,
+   "speaker": "customer",
+   "start": 100.95,
+   "end": 101.76,
+   "text": "Rozumiem.",
+   "file": "022.mp3"
+  },
+  {
+   "i": 23,
+   "speaker": "agent",
+   "start": 102.21,
+   "end": 112.71,
+   "text": "Muszę jeszcze przekazać panu dwa dokumenty: kartę produktu, czyli IPID, i OWU. Dostanie pan je przed podpisaniem. Jak panu wygodniej, e-mailem czy pocztą?",
+   "file": "023.mp3"
+  },
+  {
+   "i": 24,
+   "speaker": "customer",
+   "start": 113.16,
+   "end": 114.49,
+   "text": "Niech będzie e-mailem.",
+   "file": "024.mp3"
+  },
+  {
+   "i": 25,
+   "speaker": "agent",
+   "start": 114.94,
+   "end": 125.75,
+   "text": "Rozumiem pana. Zatem: dziś bez umowy, a ja prześlę podsumowanie oferty mailem jeszcze dziś. Decyzja zostaje po pana stronie, nie będę dzwonić. Miłego dnia.",
+   "file": "025.mp3"
+  },
+  {
+   "i": 26,
+   "speaker": "customer",
+   "start": 126.2,
+   "end": 128.84,
+   "text": "Dziękuję, wzajemnie. Do widzenia.",
+   "file": "026.mp3"
+  },
+  {
+   "i": 27,
+   "speaker": "agent",
+   "start": 129.29,
+   "end": 130.1,
+   "text": "Do widzenia.",
+   "file": "027.mp3"
+  }
+ ]
+}

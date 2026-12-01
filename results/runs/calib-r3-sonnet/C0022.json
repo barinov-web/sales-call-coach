@@ -1,0 +1,190 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "TU Kalinowa, dzień dobry, słucham."
+     }
+    ],
+    "reason": "Gives only the company name, no own name. Inbound call, so purpose came from the customer."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 3,
+      "quote": "rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty. Czy ma pani coś przeciwko?"
+     }
+    ],
+    "reason": "Recording notice with purpose and chance to object, early in the call."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call."
+   },
+   {
+    "id": 4,
+    "level": "0",
+    "evidence": [],
+    "reason": "No questions about the car, its use, current cover or budget. Only a risk question (item 5), then went to price."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 5,
+      "quote": "Jakie sytuacje na drodze budzą w pani największy niepokój?"
+     },
+     {
+      "turn": 11,
+      "quote": "Nie obejmuje szkód we własnym samochodzie, to ważne ograniczenie."
+     }
+    ],
+    "reason": "Asked about risks, then said what OC covers and does not cover, including own-car damage after own-fault collision."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "To nasz podstawowy produkt, klienci są z niego zadowoleni."
+     }
+    ],
+    "reason": "Recommendation rests on a generic reason. Seller never explained how OC meets the customer's worry about paying for her own-fault collision."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 11,
+      "quote": "Nie obejmuje szkód we własnym samochodzie, to ważne ograniczenie."
+     }
+    ],
+    "reason": "Describes cover and names limits and an exclusion (own car, driver without licence)."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Koszt to 1 340 zł na 12 miesięcy. Ma pani do wyboru dwie formy płatności"
+     }
+    ],
+    "reason": "Premium, 12-month period and payment options all stated."
+   },
+   {
+    "id": 9,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "Jeśli nie wykupi pani tego do końca dnia, to według przepisów grozi pani kara, a cena będzie wyższa."
+     }
+    ],
+    "reason": "False deadline, a false claim about legal penalty and a price rise."
+   },
+   {
+    "id": 10,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Słusznie, ostrożność nie zaszkodzi."
+     },
+     {
+      "turn": 16,
+      "quote": "Czy to odpowiada na pani wątpliwość?"
+     }
+    ],
+    "reason": "Acknowledged the distrust, answered with substance (see everything first, can withdraw) and checked that it helped."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "Przed zawarciem umowy dostanie pani OWU i dokument informacyjny o produkcie"
+     },
+     {
+      "turn": 23,
+      "quote": "Czy pani woli e-mail, czy papier?"
+     }
+    ],
+    "reason": "Both documents promised before signing and the medium was asked."
+   },
+   {
+    "id": 12,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "Proszę się tym nie przejmować, wróćmy do oferty."
+     }
+    ],
+    "reason": "Customer asked if seller is agent or employee. Seller avoided the question and never answered it."
+   },
+   {
+    "id": 13,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 33,
+      "quote": "Czy podejmuje pani decyzję o zakupie tego ubezpieczenia?"
+     }
+    ],
+    "reason": "Direct decision question, and the customer clearly answered 'Tak, biorę'."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 35,
+      "quote": "Link do płatności wyślę dziś SMS-em."
+     }
+    ],
+    "reason": "Recaps product, premium and start date, and sets a concrete next step for today."
+   }
+  ],
+  "objections": [
+   {
+    "type": "no_phone_sales",
+    "turn": 15,
+    "quote": "Nie ufam takim rozmowom przez telefon."
+   }
+  ],
+  "crm": {
+   "product": "oc",
+   "outcome": "sold",
+   "premium_pln": 1340,
+   "policy_start": "2026-12-13",
+   "callback_at": null,
+   "document_channel": "post",
+   "next_step": "Seller sends the payment link by SMS today; OWU and IPID go by post."
+  },
+  "summary": "Inbound OC sale closed with clear consent and documents offered, but seller used a false deadline and legal-penalty claim and dodged the status question."
+ },
+ "usage": {
+  "input_tokens": 6597,
+  "output_tokens": 3059,
+  "cost_usd": 0.0408865,
+  "latency_s": 20.339338458958082,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

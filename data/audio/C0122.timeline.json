@@ -1,0 +1,240 @@
+{
+ "call_id": "C0122",
+ "duration_s": 136.3,
+ "tts_model": "macOS say, voice Zosia (pl_PL), pitch-shifted per speaker",
+ "chars": 1757,
+ "timeline": [
+  {
+   "i": 0,
+   "speaker": "agent",
+   "start": 0.0,
+   "end": 8.02,
+   "text": "TU Kalinowa, dzień dobry, mówi Natalia Górska. Chciałam przedstawić panu propozycję: pakiet OC z AC. Czy mogę?",
+   "file": "000.mp3"
+  },
+  {
+   "i": 1,
+   "speaker": "customer",
+   "start": 8.47,
+   "end": 10.17,
+   "text": "No dobrze, słucham.",
+   "file": "001.mp3"
+  },
+  {
+   "i": 2,
+   "speaker": "agent",
+   "start": 10.62,
+   "end": 19.42,
+   "text": "Zanim zaczniemy, informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi i udokumentowania oferty. Czy wyraża pan na to zgodę?",
+   "file": "002.mp3"
+  },
+  {
+   "i": 3,
+   "speaker": "customer",
+   "start": 19.87,
+   "end": 21.33,
+   "text": "Tak, może być.",
+   "file": "003.mp3"
+  },
+  {
+   "i": 4,
+   "speaker": "agent",
+   "start": 21.78,
+   "end": 29.2,
+   "text": "Powód mojego telefonu jest taki: zostawił pan prośbę o kontakt w formularzu na naszej stronie. Na tej podstawie dzwonię.",
+   "file": "004.mp3"
+  },
+  {
+   "i": 5,
+   "speaker": "customer",
+   "start": 29.65,
+   "end": 31.48,
+   "text": "Ach tak, rzeczywiście.",
+   "file": "005.mp3"
+  },
+  {
+   "i": 6,
+   "speaker": "agent",
+   "start": 31.93,
+   "end": 35.17,
+   "text": "Zacznijmy od samochodu. Proszę o nim opowiedzieć.",
+   "file": "006.mp3"
+  },
+  {
+   "i": 7,
+   "speaker": "customer",
+   "start": 35.62,
+   "end": 38.18,
+   "text": "To Kia Ceed z 2020 roku.",
+   "file": "007.mp3"
+  },
+  {
+   "i": 8,
+   "speaker": "agent",
+   "start": 38.63,
+   "end": 41.71,
+   "text": "Jak pan z niego korzysta, jak często i gdzie?",
+   "file": "008.mp3"
+  },
+  {
+   "i": 9,
+   "speaker": "customer",
+   "start": 42.16,
+   "end": 46.52,
+   "text": "Generalnie wożę dzieci do szkoły i jeżdżę na zakupy, auto jest na kredyt.",
+   "file": "009.mp3"
+  },
+  {
+   "i": 10,
+   "speaker": "agent",
+   "start": 46.97,
+   "end": 51.25,
+   "text": "Co pana najbardziej interesuje, jeśli chodzi o ochronę własnego auta?",
+   "file": "010.mp3"
+  },
+  {
+   "i": 11,
+   "speaker": "customer",
+   "start": 51.7,
+   "end": 58.26,
+   "text": "Zależy mi, żeby było zabezpieczone, bo wożę dzieci do szkoły i jeżdżę na zakupy, auto jest na kredyt.",
+   "file": "011.mp3"
+  },
+  {
+   "i": 12,
+   "speaker": "agent",
+   "start": 58.71,
+   "end": 60.04,
+   "text": "Czego pan się obawia?",
+   "file": "012.mp3"
+  },
+  {
+   "i": 13,
+   "speaker": "customer",
+   "start": 60.49,
+   "end": 65.58,
+   "text": "Obawiam się przede wszystkim jednego: grad albo gałęzie przy parkowaniu pod drzewami.",
+   "file": "013.mp3"
+  },
+  {
+   "i": 14,
+   "speaker": "agent",
+   "start": 66.03,
+   "end": 68.67,
+   "text": "Mhm, jasne, zapisuję.",
+   "file": "014.mp3"
+  },
+  {
+   "i": 15,
+   "speaker": "agent",
+   "start": 69.12,
+   "end": 79.44,
+   "text": "Skoro najbardziej martwi pana grad albo gałęzie przy parkowaniu pod drzewami, proponuję pakiet OC z AC, bo szkody od gradu i spadających gałęzi są w AC objęte.",
+   "file": "015.mp3"
+  },
+  {
+   "i": 16,
+   "speaker": "customer",
+   "start": 79.89,
+   "end": 80.6,
+   "text": "To dobrze.",
+   "file": "016.mp3"
+  },
+  {
+   "i": 17,
+   "speaker": "customer",
+   "start": 81.05,
+   "end": 83.3,
+   "text": "Co dokładnie obejmuje ten pakiet?",
+   "file": "017.mp3"
+  },
+  {
+   "i": 18,
+   "speaker": "agent",
+   "start": 83.75,
+   "end": 87.62,
+   "text": "To nasz standardowy pakiet, wszystko jest opisane w umowie.",
+   "file": "018.mp3"
+  },
+  {
+   "i": 19,
+   "speaker": "agent",
+   "start": 88.07,
+   "end": 92.38,
+   "text": "Za pakiet OC z AC zapłaci pan 4 050 zł.",
+   "file": "019.mp3"
+  },
+  {
+   "i": 20,
+   "speaker": "customer",
+   "start": 92.83,
+   "end": 94.29,
+   "text": "Hm, okej.",
+   "file": "020.mp3"
+  },
+  {
+   "i": 21,
+   "speaker": "customer",
+   "start": 94.74,
+   "end": 96.59,
+   "text": "Czy dostaje się od tego prowizję?",
+   "file": "021.mp3"
+  },
+  {
+   "i": 22,
+   "speaker": "agent",
+   "start": 97.04,
+   "end": 108.17,
+   "text": "Odpowiem wprost. Pracuję w TU Kalinowa, to ona mi płaci. Część mojego wynagrodzenia zależy od sprzedaży, ale jest już wliczona w składkę, więc pan nie dopłaca nic.",
+   "file": "022.mp3"
+  },
+  {
+   "i": 23,
+   "speaker": "customer",
+   "start": 108.62,
+   "end": 109.43,
+   "text": "Rozumiem.",
+   "file": "023.mp3"
+  },
+  {
+   "i": 24,
+   "speaker": "agent",
+   "start": 109.88,
+   "end": 120.04,
+   "text": "Muszę jeszcze o czymś powiedzieć. Przed zawarciem umowy dostanie pan OWU i dokument informacyjny o produkcie, czyli kartę produktu. Czy pan woli e-mail, czy papier?",
+   "file": "024.mp3"
+  },
+  {
+   "i": 25,
+   "speaker": "customer",
+   "start": 120.49,
+   "end": 121.53,
+   "text": "Wolę e-mailem.",
+   "file": "025.mp3"
+  },
+  {
+   "i": 26,
+   "speaker": "agent",
+   "start": 121.98,
+   "end": 132.27,
+   "text": "Krótko: pakiet OC z AC za 4 050 zł, decyzja po pana stronie, a ja odezwę się w niedzielę o 12:00. Dziękuję za rozmowę.",
+   "file": "026.mp3"
+  },
+  {
+   "i": 27,
+   "speaker": "customer",
+   "start": 132.72,
+   "end": 134.57,
+   "text": "Dziękuję, do usłyszenia.",
+   "file": "027.mp3"
+  },
+  {
+   "i": 28,
+   "speaker": "agent",
+   "start": 135.02,
+   "end": 135.83,
+   "text": "Do widzenia.",
+   "file": "028.mp3"
+  }
+ ]
+}

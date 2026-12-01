@@ -1,0 +1,158 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "tu Michał Kubiak z TU Kalinowa, infolinia ubezpieczeniowa"
+     }
+    ],
+    "reason": "Gave name, company and insurance hotline; inbound call, customer stated the purpose."
+   },
+   {
+    "id": 2,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Proszę pamiętać, że rozmowa jest nagrywana."
+     }
+    ],
+    "reason": "Recording mentioned early but no purpose and no chance to object."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call."
+   },
+   {
+    "id": 4,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Czyli chce pani ubezpieczyć dom, zgadza się?"
+     }
+    ],
+    "reason": "No needs questions; only a confirmation (and house vs flat confusion) before the price."
+   },
+   {
+    "id": 5,
+    "level": "0",
+    "evidence": [],
+    "reason": "No discussion of the customer's risks or exclusions."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "to sprawdzone rozwiązanie, które wybiera wielu klientów"
+     }
+    ],
+    "reason": "Generic reason only, no link to a customer need."
+   },
+   {
+    "id": 7,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "pokrywa szkody po zdarzeniach losowych, takich jak zalanie, pożar czy wandalizm"
+     }
+    ],
+    "reason": "Describes coverage but names no exclusions or limits."
+   },
+   {
+    "id": 8,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "Kwota to 640 zł."
+     }
+    ],
+    "reason": "Only the amount stated; no period or payment method."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency or misleading claims found."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "To uczciwa uwaga, cena jest ważna."
+     }
+    ],
+    "reason": "Acknowledged and offered a cheaper scope, but the answer was thin and the customer's reply was weak."
+   },
+   {
+    "id": 11,
+    "level": "0",
+    "evidence": [],
+    "reason": "No mention of IPID, OWU or documents."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Dobrze, to się odezwę. Dziękuję."
+     }
+    ],
+    "reason": "Vague next step with no recap and no time."
+   }
+  ],
+  "objections": [
+   {
+    "type": "price",
+    "turn": 12,
+    "quote": "To dla mnie za drogo."
+   }
+  ],
+  "crm": {
+   "product": "home",
+   "outcome": "follow_up",
+   "premium_pln": 640,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Seller will contact the customer later with a cheaper, narrower home insurance option; no date set."
+  },
+  "summary": "Inbound home insurance enquiry. Seller gave a price of 640 zł with no needs analysis, and the customer found it too expensive. The call ended with a vague promise to call back."
+ },
+ "usage": {
+  "input_tokens": 5599,
+  "output_tokens": 1175,
+  "cost_usd": 0.0180545,
+  "latency_s": 7.791815040982328,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

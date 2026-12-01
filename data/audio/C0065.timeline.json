@@ -1,0 +1,208 @@
+{
+ "call_id": "C0065",
+ "duration_s": 135.1,
+ "tts_model": "macOS say, voice Zosia (pl_PL), pitch-shifted per speaker",
+ "chars": 1698,
+ "timeline": [
+  {
+   "i": 0,
+   "speaker": "agent",
+   "start": 0.0,
+   "end": 3.21,
+   "text": "Dzień dobry, TU Kalinowa. W czym mogę pomóc?",
+   "file": "000.mp3"
+  },
+  {
+   "i": 1,
+   "speaker": "customer",
+   "start": 3.66,
+   "end": 8.02,
+   "text": "Dzień dobry, szukam oferty, interesuje mnie pakiet OC z AC.",
+   "file": "001.mp3"
+  },
+  {
+   "i": 2,
+   "speaker": "agent",
+   "start": 8.47,
+   "end": 17.35,
+   "text": "Zanim zaczniemy, informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi i udokumentowania oferty. Czy wyraża pani na to zgodę?",
+   "file": "002.mp3"
+  },
+  {
+   "i": 3,
+   "speaker": "customer",
+   "start": 17.8,
+   "end": 19.24,
+   "text": "Tak, może być.",
+   "file": "003.mp3"
+  },
+  {
+   "i": 4,
+   "speaker": "agent",
+   "start": 19.69,
+   "end": 24.47,
+   "text": "Najpierw sprawdźmy, jak jest teraz. Co pani ma obecnie ubezpieczone?",
+   "file": "004.mp3"
+  },
+  {
+   "i": 5,
+   "speaker": "customer",
+   "start": 24.92,
+   "end": 28.11,
+   "text": "Obecnie nie mam AC, tylko OC w innej firmie.",
+   "file": "005.mp3"
+  },
+  {
+   "i": 6,
+   "speaker": "agent",
+   "start": 28.56,
+   "end": 31.15,
+   "text": "Jaki to samochód i do czego służy na co dzień?",
+   "file": "006.mp3"
+  },
+  {
+   "i": 7,
+   "speaker": "customer",
+   "start": 31.6,
+   "end": 38.86,
+   "text": "To Dacia Duster z 2021 roku. Przede wszystkim często jeżdżę w trasy, w wakacje za granicę.",
+   "file": "007.mp3"
+  },
+  {
+   "i": 8,
+   "speaker": "agent",
+   "start": 39.31,
+   "end": 41.79,
+   "text": "Czy ma pani jakiś budżet na ubezpieczenie?",
+   "file": "008.mp3"
+  },
+  {
+   "i": 9,
+   "speaker": "customer",
+   "start": 42.24,
+   "end": 44.38,
+   "text": "Nie za wysoki, ale rozsądny.",
+   "file": "009.mp3"
+  },
+  {
+   "i": 10,
+   "speaker": "agent",
+   "start": 44.83,
+   "end": 46.24,
+   "text": "Czego pani się obawia?",
+   "file": "010.mp3"
+  },
+  {
+   "i": 11,
+   "speaker": "customer",
+   "start": 46.69,
+   "end": 50.53,
+   "text": "Obawiam się przede wszystkim jednego: stłuczka z własnej winy.",
+   "file": "011.mp3"
+  },
+  {
+   "i": 12,
+   "speaker": "agent",
+   "start": 50.98,
+   "end": 53.62,
+   "text": "Mhm, jasne, zapisuję.",
+   "file": "012.mp3"
+  },
+  {
+   "i": 13,
+   "speaker": "agent",
+   "start": 54.07,
+   "end": 65.83,
+   "text": "Mówiła pani, że jeździ pani często w trasy, także za granicę. Dlatego proponuję pakiet OC z AC: AC działa także za granicą w Europie, więc wakacyjna trasa jest chroniona.",
+   "file": "013.mp3"
+  },
+  {
+   "i": 14,
+   "speaker": "customer",
+   "start": 66.28,
+   "end": 68.13,
+   "text": "No tak, to ma sens.",
+   "file": "014.mp3"
+  },
+  {
+   "i": 15,
+   "speaker": "agent",
+   "start": 68.58,
+   "end": 77.85,
+   "text": "Ta oferta, czyli pakiet OC z AC, obejmuje szkody wyrządzone innym oraz szkody w pani samochodzie, na przykład po kolizji, kradzieży czy pożarze.",
+   "file": "015.mp3"
+  },
+  {
+   "i": 16,
+   "speaker": "customer",
+   "start": 78.3,
+   "end": 78.8,
+   "text": "Aha.",
+   "file": "016.mp3"
+  },
+  {
+   "i": 17,
+   "speaker": "agent",
+   "start": 79.25,
+   "end": 90.33,
+   "text": "Składka wynosi 2 000 zł, polisa obowiązuje 12 miesięcy. Zapłata jest możliwa w jednej kwocie lub w ratach: 12 rat po 174 zł.",
+   "file": "017.mp3"
+  },
+  {
+   "i": 18,
+   "speaker": "customer",
+   "start": 90.78,
+   "end": 92.14,
+   "text": "Wezmę jedną kwotę.",
+   "file": "018.mp3"
+  },
+  {
+   "i": 19,
+   "speaker": "customer",
+   "start": 92.59,
+   "end": 97.81,
+   "text": "Inna firma policzyła mi 1 760 zł, więc u was jest drożej.",
+   "file": "019.mp3"
+  },
+  {
+   "i": 20,
+   "speaker": "agent",
+   "start": 98.26,
+   "end": 113.8,
+   "text": "Słusznie, że pani szuka lepszej ceny. Jeśli tamta oferta obejmuje to samo, to jest po prostu tańsza i nie będę temu zaprzeczać. Ale warto zestawić zakres, bo składki bywają niższe przy mniejszej ochronie. Czy teraz jest to dla pani jaśniejsze?",
+   "file": "020.mp3"
+  },
+  {
+   "i": 21,
+   "speaker": "customer",
+   "start": 114.25,
+   "end": 116.63,
+   "text": "Sprawdzę, co tam jest w zakresie.",
+   "file": "021.mp3"
+  },
+  {
+   "i": 22,
+   "speaker": "agent",
+   "start": 117.08,
+   "end": 130.22,
+   "text": "Podsumuję: omówiliśmy pakiet OC z AC, składka 2 000 zł na 12 miesięcy. Oddzwonię w niedzielę o 17:00, a wtedy usłyszę, co pani postanowiła. Dziękuję za rozmowę.",
+   "file": "022.mp3"
+  },
+  {
+   "i": 23,
+   "speaker": "customer",
+   "start": 130.67,
+   "end": 133.39,
+   "text": "Dobrze, do usłyszenia. Do widzenia.",
+   "file": "023.mp3"
+  },
+  {
+   "i": 24,
+   "speaker": "agent",
+   "start": 133.84,
+   "end": 134.65,
+   "text": "Do widzenia.",
+   "file": "024.mp3"
+  }
+ ]
+}

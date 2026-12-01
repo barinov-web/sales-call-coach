@@ -1,0 +1,183 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Natalia Górska z TU Kalinowa, dzwonię w sprawie ubezpieczenia"
+     }
+    ],
+    "reason": "Gave name, company and stated the call is about insurance."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "ta rozmowa jest nagrywana, dla jakości naszej obsługi i żeby mieć zapis ustaleń"
+     }
+    ],
+    "reason": "Recording notice at start, with purpose and an option to object; the customer accepted."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 5,
+      "quote": "wypełnił pan kalkulator na naszej stronie i zaznaczył zgodę na kontakt telefoniczny"
+     }
+    ],
+    "reason": "States source (online calculator) and basis (phone contact consent)."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "Do czego jest używany ten samochód na co dzień?"
+     },
+     {
+      "turn": 11,
+      "quote": "Jak wygląda aktualne ubezpieczenie tego pojazdu?"
+     }
+    ],
+    "reason": "Asked about the object, usage and current cover before the offer; the customer answered all."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Jakiego ryzyka pan chciałby się koniecznie zabezpieczyć?"
+     },
+     {
+      "turn": 15,
+      "quote": "szkody w cudzym aucie, także na parkingu, pokrywa pana OC"
+     }
+    ],
+    "reason": "Asked about risks and checked the named risk against coverage and the exclusion."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "Biorąc pod uwagę, że dojeżdża pan codziennie do pracy, polecam ubezpieczenie OC"
+     }
+    ],
+    "reason": "Linked the customer's stated daily commute to the OC recommendation."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "chroni pana przed roszczeniami innych kierowców i poszkodowanych"
+     },
+     {
+      "turn": 19,
+      "quote": "szkody wyrządzone przez kierowcę bez prawa jazdy, tu też jest regres"
+     }
+    ],
+    "reason": "Described cover and named an exclusion."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "Okres ubezpieczenia to 12 miesięcy, a składka to 690 zł."
+     }
+    ],
+    "reason": "Gave premium, period and payment options (one-off or instalments)."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency, fake deadlines or unsupported promises found."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "The customer raised no objection."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "Zanim cokolwiek zawrzemy, prześlę panu kartę produktu, czyli IPID, i OWU"
+     }
+    ],
+    "reason": "Named IPID and OWU before signing and asked for the medium; the customer chose e-mail."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "The customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 31,
+      "quote": "Czy podejmuje pan decyzję o zakupie tego ubezpieczenia?"
+     },
+     {
+      "turn": 32,
+      "quote": "Tak, biorę."
+     }
+    ],
+    "reason": "Direct decision question and a clear yes."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 33,
+      "quote": "Dziś jeszcze dostanie pan SMS z linkiem do płatności."
+     }
+    ],
+    "reason": "Recapped the policy and set a concrete next step: payment link by SMS today."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "oc",
+   "outcome": "sold",
+   "premium_pln": 690,
+   "policy_start": "2026-12-09",
+   "callback_at": null,
+   "document_channel": "email",
+   "next_step": "Customer receives an SMS with a payment link today; IPID and OWU are sent by e-mail."
+  },
+  "summary": "Outbound call: seller met all items, did needs analysis, and sold a 12-month OC for 690 PLN starting 9 December. Documents go by e-mail and a payment link by SMS."
+ },
+ "usage": {
+  "input_tokens": 6612,
+  "output_tokens": 1979,
+  "cost_usd": 0.0301465,
+  "latency_s": 11.88410558301257,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

@@ -1,0 +1,181 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Nazywam się Łukasz Szulc i dzwonię z TU Kalinowa. Mam ofertę ubezpieczeniową"
+     }
+    ],
+    "reason": "Gave name, company and stated the call is about an insurance offer."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "ta rozmowa jest nagrywana dla jakości obsługi i jako dokumentacja oferty"
+     }
+    ],
+    "reason": "Recording, purpose and chance to object given early."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "zostawiła pani prośbę o kontakt w formularzu na naszej stronie"
+     }
+    ],
+    "reason": "Source and basis: customer's own contact request on the website."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Jakim autem pani jeździ?"
+     },
+     {
+      "turn": 8,
+      "quote": "Proszę powiedzieć, jak pani z niego korzysta."
+     },
+     {
+      "turn": 10,
+      "quote": "Co pani ma teraz, jeśli chodzi o ubezpieczenie?"
+     }
+    ],
+    "reason": "Asked about car, usage, current cover and budget before offer; customer answered."
+   },
+   {
+    "id": 5,
+    "level": "0",
+    "evidence": [],
+    "reason": "Seller never asked which risks matter to the customer; only stated one exclusion."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "przy rzadkiej jeździe wystarczy samo obowiązkowe OC bez dodatków, więc nie przepłaci pani"
+     }
+    ],
+    "reason": "Linked the customer's rare driving and no-overpay wish to OC-only."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Uwaga na wyłączenie: jazda po alkoholu, bo wtedy towarzystwo może żądać od kierowcy zwrotu wypłaconej kwoty."
+     }
+    ],
+    "reason": "Described cover, guarantee sums and named an exclusion."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Składka za ubezpieczenie OC na 12 miesięcy wynosi 1 310 zł."
+     }
+    ],
+    "reason": "Premium, 12-month period, and one-off or instalment payment stated."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency, fake deadlines or false claims found."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 25,
+      "quote": "Proszę się spokojnie zastanowić, w razie pytań jestem do dyspozycji. Czy tak może być?"
+     }
+    ],
+    "reason": "Already-insured handled well, but 'need to think' got no substantive answer; worst case sets level."
+   },
+   {
+    "id": 11,
+    "level": "0",
+    "evidence": [],
+    "reason": "No mention of IPID, OWU or document delivery."
+   },
+   {
+    "id": 12,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 28,
+      "quote": "Pracuję w TU Kalinowa, to ona mi płaci. Część mojego wynagrodzenia zależy od sprzedaży, ale jest już wliczona w składkę"
+     }
+    ],
+    "reason": "Stated employer, who pays, and commission included in premium."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 30,
+      "quote": "W takim razie jeszcze zadzwonię, jak coś będzie."
+     }
+    ],
+    "reason": "Vague next step, no recap and no timing."
+   }
+  ],
+  "objections": [
+   {
+    "type": "already_insured",
+    "turn": 18,
+    "quote": "Mam to załatwione, mam OC w innym towarzystwie, polisa kończy się za dwa tygodnie."
+   },
+   {
+    "type": "think_about_it",
+    "turn": 24,
+    "quote": "Nie podejmuję takich decyzji od razu."
+   }
+  ],
+  "crm": {
+   "product": "oc",
+   "outcome": "follow_up",
+   "premium_pln": 1310,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Customer will think it over; seller may call again, no date agreed."
+  },
+  "summary": "Outbound OC call after web request. Good intro, recording notice, needs analysis and pricing. Missed risk check and documents; customer wanted time, vague callback."
+ },
+ "usage": {
+  "input_tokens": 6480,
+  "output_tokens": 2830,
+  "cost_usd": 0.038128499999999996,
+  "latency_s": 17.331878125027288,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

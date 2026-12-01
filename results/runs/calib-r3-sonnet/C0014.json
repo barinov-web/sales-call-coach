@@ -1,0 +1,160 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "0",
+    "evidence": [],
+    "reason": "Seller opened with only 'Halo, słucham' and never gave a name or company."
+   },
+   {
+    "id": 2,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 25,
+      "quote": "rozmowa jest nagrywana, tak na marginesie"
+     }
+    ],
+    "reason": "Recording mentioned only late, with no purpose and no chance to object."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Proszę o nim opowiedzieć."
+     },
+     {
+      "turn": 4,
+      "quote": "Jak pan z niego korzysta, jak często i gdzie?"
+     },
+     {
+      "turn": 6,
+      "quote": "Co pana najbardziej interesuje, jeśli chodzi o ochronę własnego auta?"
+     }
+    ],
+    "reason": "Three open questions on car, usage and protection needs before the offer; customer answered them."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "Co pana najbardziej niepokoi w związku z samochodem?"
+     }
+    ],
+    "reason": "Asked about worries (theft) but never checked theft against exclusions."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "W pakiecie z AC chroni pana nie tylko OC, ale też pana własny pojazd."
+     }
+    ],
+    "reason": "Generic reason; seller did not link AC to the customer's stated theft concern."
+   },
+   {
+    "id": 7,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "chroni pana nie tylko OC, ale też pana własny pojazd"
+     }
+    ],
+    "reason": "Only a brief statement of cover; no exclusions, limits or sum insured."
+   },
+   {
+    "id": 8,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "To się liczy indywidualnie."
+     }
+    ],
+    "reason": "No premium, period or payment terms ever stated, though the customer asked."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency, false promises or false claims found."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer raised no objection."
+   },
+   {
+    "id": 11,
+    "level": "0",
+    "evidence": [],
+    "reason": "No mention of IPID, OWU or any documents before signing."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 24,
+      "quote": "Dobrze, to wystawiam polisę od 4 grudnia."
+     }
+    ],
+    "reason": "Policy set up without asking for the customer's decision; the customer never said yes."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 27,
+      "quote": "resztę wyślę niebawem"
+     }
+    ],
+    "reason": "No recap and a vague next step with no concrete timing."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "sold",
+   "premium_pln": null,
+   "policy_start": "2026-12-04",
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Seller will send the remaining policy materials soon; no date given."
+  },
+  "summary": "Inbound OC+AC call: good needs questions, but no introduction, no price, no documents, and no confirmed decision. Policy set up for 4 December. Recording notice came late."
+ },
+ "usage": {
+  "input_tokens": 5893,
+  "output_tokens": 2307,
+  "cost_usd": 0.0305505,
+  "latency_s": 15.632517207995988,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

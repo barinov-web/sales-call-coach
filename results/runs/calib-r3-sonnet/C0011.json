@@ -1,0 +1,166 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "dzwoni Marta Zielińska z TU Kalinowa. Chodzi o ofertę ubezpieczenia: pakiet OC z AC."
+     }
+    ],
+    "reason": "Gave name, company and stated the insurance offer purpose."
+   },
+   {
+    "id": 2,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 24,
+      "quote": "A, i jeszcze jedno, rozmowa jest nagrywana."
+     }
+    ],
+    "reason": "Recording mentioned only late, without purpose and without a chance to object."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "zostawił pan prośbę o kontakt w formularzu na naszej stronie"
+     }
+    ],
+    "reason": "States the source and basis: customer's contact request via website form."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "Jak wygląda pana obecna ochrona tego auta?"
+     },
+     {
+      "turn": 6,
+      "quote": "Do czego głównie pan go używa?"
+     }
+    ],
+    "reason": "Asked about car, use, current cover and budget before the offer; customer answered all."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Jakiego zdarzenia pan się boi najbardziej?"
+     }
+    ],
+    "reason": "Asked about risks (hail, branches) but never checked them against exclusions."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "Skoro jeździ pan często w trasy, także za granicę, proponuję pakiet OC z AC"
+     }
+    ],
+    "reason": "Links customer's stated foreign trips to AC cover abroad."
+   },
+   {
+    "id": 7,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "AC pokrywa naprawę samochodu po kolizji, a także szkody po zdarzeniach losowych czy wandalizmie"
+     }
+    ],
+    "reason": "Describes coverage but names no exclusion, deductible or limit."
+   },
+   {
+    "id": 8,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "To ubezpieczenie kosztuje 3 450 zł."
+     }
+    ],
+    "reason": "Premium only; no period or payment method."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency or clearly false claims; the Europe AC statement is not shown to be false."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer raised no objection."
+   },
+   {
+    "id": 11,
+    "level": "0",
+    "evidence": [],
+    "reason": "No mention of IPID, OWU or documents."
+   },
+   {
+    "id": 12,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "jestem jej pracownikiem. Wynagrodzenie dostaję od firmy, a prowizja jest już zawarta w składce"
+     }
+    ],
+    "reason": "Clearly stated employee status, whom she represents and how pay works."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 26,
+      "quote": "pakiet OC z AC za 3 450 zł, decyzja po pana stronie, a ja odezwę się w piątek o 18:00"
+     }
+    ],
+    "reason": "Recaps the offer and sets a concrete call-back time."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "follow_up",
+   "premium_pln": 3450,
+   "policy_start": null,
+   "callback_at": "2026-11-27T18:00",
+   "document_channel": null,
+   "next_step": "Seller will call the customer back on Friday 27 Nov at 18:00 for his decision."
+  },
+  "summary": "Good needs analysis and need-linked offer for OC+AC at 3,450 PLN. Recording notice was late, no documents were mentioned, and exclusions were not covered. Call-back set for Friday 18:00."
+ },
+ "usage": {
+  "input_tokens": 6094,
+  "output_tokens": 1965,
+  "cost_usd": 0.0279345,
+  "latency_s": 12.721144250012003,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

@@ -1,0 +1,165 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "w TU Kalinowa mówi Damian Rutkowski, dział sprzedaży ubezpieczeń"
+     }
+    ],
+    "reason": "Gives name, company and insurance sales department; inbound call, purpose clear."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "ta rozmowa jest nagrywana, dla jakości naszej obsługi i żeby mieć zapis ustaleń. Jeśli pani nie chce"
+     }
+    ],
+    "reason": "Recording, purpose and chance to object given near the start."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call."
+   },
+   {
+    "id": 4,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 5,
+      "quote": "czyli ubezpieczamy samochód, tak?"
+     }
+    ],
+    "reason": "Only confirmed the car; no open questions about the vehicle, usage, current cover or budget before the offer."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "Co panią najbardziej niepokoi?"
+     }
+    ],
+    "reason": "Asked about worries, but did not check them against exclusions or say what is covered."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Nigdzie indziej nie dostanie pani takiej ochrony"
+     }
+    ],
+    "reason": "Generic praise, no link to the named parking damage need; the explanation of OC in turn 12 is not a link either."
+   },
+   {
+    "id": 7,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "ubezpieczyciel wypłaca odszkodowanie osobie, której pani wyrządzi szkodę na drodze"
+     }
+    ],
+    "reason": "Only a basic description of cover; no exclusions or limits (sum insured, etc.) named. The false claim is judged in item 9. Level 1 would be generous, but the description is minimal."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "ubezpieczenie OC na okres 12 miesięcy kosztuje 970 zł"
+     },
+     {
+      "turn": 18,
+      "quote": "Albo całość od razu, albo 12 rat po 84 zł."
+     }
+    ],
+    "reason": "Premium, 12-month period and payment options all stated."
+   },
+   {
+    "id": 9,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "w OC ma pani od razu szyby i opony bez dopłat"
+     },
+     {
+      "turn": 14,
+      "quote": "inne firmy nie chcą takich klientów"
+     }
+    ],
+    "reason": "Claims glass and tyres are covered by OC, which is false, and makes a false claim about other insurers."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "No objection raised by the customer."
+   },
+   {
+    "id": 11,
+    "level": "0",
+    "evidence": [],
+    "reason": "No mention of IPID, OWU or any documents."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "Dobrze, dziękuję, do widzenia."
+     }
+    ],
+    "reason": "Call ends with no recap and no next step."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "oc",
+   "outcome": "follow_up",
+   "premium_pln": 970,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "No next step agreed; customer did not decide and the call ended after the price and payment options."
+  },
+  "summary": "Inbound OC enquiry. Seller gave a good intro and recording notice, but skipped needs analysis, falsely claimed glass and tyres are covered, never mentioned documents, and ended with no next step."
+ },
+ "usage": {
+  "input_tokens": 5731,
+  "output_tokens": 1371,
+  "cost_usd": 0.0324921,
+  "latency_s": 8.765543666959275,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

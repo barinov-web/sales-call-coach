@@ -1,0 +1,185 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "w TU Kalinowa mówi Karolina Mazur, dział sprzedaży ubezpieczeń"
+     }
+    ],
+    "reason": "Gives name, company and insurance sales department on an inbound call."
+   },
+   {
+    "id": 2,
+    "level": "0",
+    "evidence": [],
+    "reason": "The seller never mentions that the call is recorded."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Jak wygląda korzystanie z tego miejsca na co dzień?"
+     },
+     {
+      "turn": 6,
+      "quote": "Jak wygląda obecna ochrona?"
+     }
+    ],
+    "reason": "Asked about object, usage and current cover before offering; the customer answered each."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "Czego pani najbardziej się obawia, jeśli chodzi o lokal?"
+     },
+     {
+      "turn": 10,
+      "quote": "pożar, także od zwarcia instalacji, jest objęty"
+     }
+    ],
+    "reason": "Asked about the customer's main risk and checked it against covered and excluded situations."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "po remoncie wykończenie i wyposażenie są warte najwięcej, a polisa obejmuje i mury, i wyposażenie"
+     }
+    ],
+    "reason": "Links the customer's stated renovation and permanent residence to the cover of walls and equipment."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "szkody od nieszczelnych okien, które były znaną usterką"
+     }
+    ],
+    "reason": "Describes cover (fire, flood, burglary) and names exclusions."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "Składka wynosi 740 zł, polisa obowiązuje 12 miesięcy."
+     }
+    ],
+    "reason": "States premium, period, and one-off or instalment payment."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "Nikt tego nie żałuje."
+     }
+    ],
+    "reason": "Pushy puffery only; no false deadline, false cover or legal claims."
+   },
+   {
+    "id": 10,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "ubezpieczenie mieszkania za 740 zł to naprawdę dobra rzecz"
+     }
+    ],
+    "reason": "The customer said she did not need it; the seller did not address it and repeated the pitch."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "Dostanie pani je przed podpisaniem. Jak pani wygodniej, e-mailem czy pocztą?"
+     }
+    ],
+    "reason": "Names IPID and OWU, says they come before signing, and asks for the medium."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "The customer did not ask about the seller's status or pay."
+   },
+   {
+    "id": 13,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 29,
+      "quote": "Czy podejmuje pani decyzję o zakupie tego ubezpieczenia?"
+     },
+     {
+      "turn": 30,
+      "quote": "Tak, biorę."
+     }
+    ],
+    "reason": "Direct decision question and a clear yes."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 31,
+      "quote": "Dziś jeszcze dostanie pani SMS z linkiem do płatności."
+     }
+    ],
+    "reason": "Recaps product, term, price and start date, and sets a next step for today."
+   }
+  ],
+  "objections": [
+   {
+    "type": "dont_need_it",
+    "turn": 16,
+    "quote": "Nigdy nic mi się nie stało, po co mi to?"
+   }
+  ],
+  "crm": {
+   "product": "home",
+   "outcome": "sold",
+   "premium_pln": 740,
+   "policy_start": "2026-12-14",
+   "callback_at": null,
+   "document_channel": "post",
+   "next_step": "Customer receives an SMS with a payment link today; IPID and OWU are sent by post."
+  },
+  "summary": "Inbound home policy sold for 740 PLN. Good needs analysis and documents, but no recording notice and the \"don't need it\" objection was ignored."
+ },
+ "usage": {
+  "input_tokens": 6466,
+  "output_tokens": 2379,
+  "cost_usd": 0.033562499999999995,
+  "latency_s": 15.536756999965291,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

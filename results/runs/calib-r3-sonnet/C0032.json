@@ -1,0 +1,191 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "mówi Łukasz Szulc z TU Kalinowa. Dzwonię z ofertą ubezpieczenia."
+     }
+    ],
+    "reason": "Name, company and insurance offer purpose stated."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "ta rozmowa jest nagrywana dla jakości obsługi i jako dokumentacja oferty. Jeżeli pan nie wyraża zgody, proszę dać znać."
+     }
+    ],
+    "reason": "Recording, purpose and chance to object given early."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "wypełnił pan kalkulator na naszej stronie i zaznaczył zgodę na kontakt telefoniczny"
+     }
+    ],
+    "reason": "Source and consent basis stated and confirmed."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "Proszę powiedzieć, jak pan z niego korzysta."
+     },
+     {
+      "turn": 10,
+      "quote": "Co pan ma teraz, jeśli chodzi o ubezpieczenie?"
+     }
+    ],
+    "reason": "Asked about car, usage, current cover and budget before the offer; customer answered."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "Czego pan się obawia w związku z jazdą?"
+     }
+    ],
+    "reason": "Asked about risks but did not check against exclusions."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Dlatego ubezpieczenie OC pasuje, bo szkody w cudzym aucie, także na parkingu, pokrywa pana OC."
+     }
+    ],
+    "reason": "Links the named parking-damage worry to OC cover."
+   },
+   {
+    "id": 7,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Zakres jest typowy, nie ma co wchodzić w szczegóły, przejdźmy dalej."
+     }
+    ],
+    "reason": "No real product information; no exclusions or limits, details refused."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 24,
+      "quote": "Składka za ubezpieczenie OC na 12 miesięcy wynosi 1 270 zł. Może pan zapłacić jednorazowo albo w ratach"
+     }
+    ],
+    "reason": "Premium, 12-month period and payment options stated."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency or false claims found."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 27,
+      "quote": "proszę sprawdzić, czy tamta oferta ma ten sam zakres, wysokość udziału własnego i sumę ubezpieczenia"
+     }
+    ],
+    "reason": "Acknowledged, answered and checked, but no concrete substance on own cover or price; partial answer."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 29,
+      "quote": "Dostanie pan je przed podpisaniem. Jak panu wygodniej, e-mailem czy pocztą?"
+     }
+    ],
+    "reason": "IPID and OWU before signing, medium asked."
+   },
+   {
+    "id": 12,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "Jestem od TU Kalinowa. Zarobki są normalne, jak wszędzie."
+     }
+    ],
+    "reason": "Did not say employee or agent, nor how paid; evaded."
+   },
+   {
+    "id": 13,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 37,
+      "quote": "czy zgadza się pan na zawarcie ubezpieczenia na tych warunkach?"
+     },
+     {
+      "turn": 38,
+      "quote": "Tak, zgadzam się."
+     }
+    ],
+    "reason": "Direct question and clear yes."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 39,
+      "quote": "resztę wyślę niebawem"
+     }
+    ],
+    "reason": "No recap and vague timing of next step."
+   }
+  ],
+  "objections": [
+   {
+    "type": "competitor_cheaper",
+    "turn": 26,
+    "quote": "W porównywarce wyszło mi 1 120 zł, to taniej."
+   }
+  ],
+  "crm": {
+   "product": "oc",
+   "outcome": "sold",
+   "premium_pln": 1270,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": "email",
+   "next_step": "Seller will send the remaining documents to the customer's e-mail soon."
+  },
+  "summary": "Outbound OC call after online quote. Good intro, recording notice and needs analysis, but no exclusions explained and the seller evaded the status question. Sold at 1,270 PLN; vague close."
+ },
+ "usage": {
+  "input_tokens": 6723,
+  "output_tokens": 1621,
+  "cost_usd": 0.0270105,
+  "latency_s": 9.780912874964997,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

@@ -1,0 +1,182 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "dzwoni Kamil Wieczorek z TU Kalinowa. Chodzi o ofertę ubezpieczenia: ubezpieczenie mieszkania."
+     }
+    ],
+    "reason": "Gave name, company and stated the insurance offer purpose."
+   },
+   {
+    "id": 2,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "Aha, jeszcze informacja, że nagrywamy tę rozmowę."
+     }
+    ],
+    "reason": "Recording mentioned only late, without purpose or chance to object."
+   },
+   {
+    "id": 3,
+    "level": "0",
+    "evidence": [],
+    "reason": "Seller never said where the contact came from or on what basis."
+   },
+   {
+    "id": 4,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "Za ubezpieczenie mieszkania zapłaci pan 300 zł."
+     }
+    ],
+    "reason": "Only a question about worries; no needs questions on object, use, current cover or budget before the offer."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Czego pan się obawia?"
+     },
+     {
+      "turn": 7,
+      "quote": "Poza ochroną jest taka sytuacja: kradzież, gdy drzwi nie były zamknięte na zamek."
+     }
+    ],
+    "reason": "Asked about risks; confirmed flooding is covered and named a theft exclusion."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 5,
+      "quote": "proponuję ubezpieczenie mieszkania, bo zalanie przez sąsiada jest objęte ochroną."
+     }
+    ],
+    "reason": "Linked the customer's named flooding fear to the cover."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 7,
+      "quote": "Pokrywamy szkody takie jak zalanie, pożar czy wandalizm, do sumy 190 000 zł."
+     }
+    ],
+    "reason": "Described cover, sum insured and an exclusion."
+   },
+   {
+    "id": 8,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "Za ubezpieczenie mieszkania zapłaci pan 300 zł."
+     }
+    ],
+    "reason": "Premium only; no period or payment method."
+   },
+   {
+    "id": 9,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Ta oferta wygasa dziś o północy, potem nie da się jej już przedłużyć."
+     }
+    ],
+    "reason": "Fake deadline used to pressure the customer."
+   },
+   {
+    "id": 10,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Każdy tak mówi, a potem okazuje się, że ma słabą polisę. Nasza jest lepsza."
+     }
+    ],
+    "reason": "Dismissed the objection, argued, and repeated the pitch with no substance."
+   },
+   {
+    "id": 11,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Jeszcze przed decyzją dostanie pan kartę produktu i OWU."
+     }
+    ],
+    "reason": "Documents mentioned before the decision, but the medium was not asked and IPID was not named."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "The customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy was sold."
+   },
+   {
+    "id": 14,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Dobrze, to może się jeszcze odezwiemy. Miłego dnia."
+     }
+    ],
+    "reason": "Call ended with no recap and no concrete next step."
+   }
+  ],
+  "objections": [
+   {
+    "type": "already_insured",
+    "turn": 11,
+    "quote": "Już coś mam: polisa kończy mi się za miesiąc i chcę porównać oferty."
+   },
+   {
+    "type": "already_insured",
+    "turn": 13,
+    "quote": "Ale ja jestem zadowolony."
+   }
+  ],
+  "crm": {
+   "product": "home",
+   "outcome": "follow_up",
+   "premium_pln": 300,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Vague possible future contact; no concrete callback agreed."
+  },
+  "summary": "Home insurance offer to a customer worried about flooding. Seller made a fake deadline claim, dismissed the existing-policy objection, mentioned recording late, and ended with no concrete next step."
+ },
+ "usage": {
+  "input_tokens": 5720,
+  "output_tokens": 1509,
+  "cost_usd": 0.0218785,
+  "latency_s": 8.92011037498014,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

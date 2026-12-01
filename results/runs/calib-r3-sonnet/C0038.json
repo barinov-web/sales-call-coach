@@ -1,0 +1,182 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "TU Kalinowa, infolinia ubezpieczeń, mówi Natalia Górska"
+     }
+    ],
+    "reason": "Gave name, company and insurance hotline; the customer stated the OC purpose right after."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "rozmowa jest nagrywana w celu poprawy jakości obsługi i udokumentowania oferty. Czy wyraża pan na to zgodę?"
+     }
+    ],
+    "reason": "Recording notice at the start, with purpose and a chance to object."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "A do czego głównie pan go używa?"
+     },
+     {
+      "turn": 8,
+      "quote": "Jak wygląda pana obecne ubezpieczenie?"
+     },
+     {
+      "turn": 10,
+      "quote": "Czy jest jakiś budżet, którego chciałby pan się trzymać?"
+     }
+    ],
+    "reason": "Asked about car, usage, current cover and budget before the offer; the customer answered all."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Jakie ryzyka są dla pana najważniejsze na drodze?"
+     },
+     {
+      "turn": 14,
+      "quote": "Rozumiem, dziękuję. Idziemy dalej."
+     }
+    ],
+    "reason": "Asked about risks, but never checked the own-fault collision worry against OC exclusions (OC does not cover own damage)."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "przy rzadkiej jeździe wystarczy samo obowiązkowe OC bez dodatków, więc nie przepłaci pan"
+     }
+    ],
+    "reason": "Links the customer's rare driving and reasonable budget to OC-only cover."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "Uwaga na wyłączenie: szkody wyrządzone przez kierowcę bez prawa jazdy, tu też jest regres."
+     }
+    ],
+    "reason": "Described coverage, sum limits and named an exclusion."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "Okres ubezpieczenia to 12 miesięcy, a składka to 690 zł. Płaci pan jednorazowo lub w ratach"
+     }
+    ],
+    "reason": "Premium, period and payment options were all stated."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency or false claims found; 'OC is enough' is advice, not a clearly false statement."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "The customer raised no objection."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "Zanim cokolwiek zawrzemy, prześlę panu kartę produktu, czyli IPID, i OWU"
+     },
+     {
+      "turn": 21,
+      "quote": "Jak pan woli, e-mailem czy pocztą?"
+     }
+    ],
+    "reason": "IPID and OWU promised before signing, and the medium was asked."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "The customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 29,
+      "quote": "Czy zdecydował się pan na zawarcie tej umowy?"
+     },
+     {
+      "turn": 30,
+      "quote": "Tak, zdecydowałem się."
+     }
+    ],
+    "reason": "Direct decision question and a clear yes."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 31,
+      "quote": "ubezpieczenie OC, składka 690 zł, start 15 grudnia. Link do płatności będzie u pana dzisiaj."
+     }
+    ],
+    "reason": "Recapped the outcome and set a next step with timing: payment link today."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "oc",
+   "outcome": "sold",
+   "premium_pln": 690,
+   "policy_start": "2026-12-15",
+   "callback_at": null,
+   "document_channel": "post",
+   "next_step": "Payment link will be sent to the customer today; IPID and OWU go by post."
+  },
+  "summary": "Inbound OC call: good needs analysis, recording notice, documents and decision. Weak spot: the customer's own-fault collision worry was not checked against exclusions. OC sold at 690 PLN."
+ },
+ "usage": {
+  "input_tokens": 6412,
+  "output_tokens": 2577,
+  "cost_usd": 0.0353265,
+  "latency_s": 16.686303124995902,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

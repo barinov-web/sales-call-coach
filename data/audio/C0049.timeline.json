@@ -1,0 +1,272 @@
+{
+ "call_id": "C0049",
+ "duration_s": 147.2,
+ "tts_model": "macOS say, voice Zosia (pl_PL), pitch-shifted per speaker",
+ "chars": 1607,
+ "timeline": [
+  {
+   "i": 0,
+   "speaker": "agent",
+   "start": 0.0,
+   "end": 2.27,
+   "text": "Słucham, w czym mogę pomóc?",
+   "file": "000.mp3"
+  },
+  {
+   "i": 1,
+   "speaker": "customer",
+   "start": 2.72,
+   "end": 5.85,
+   "text": "Dzień dobry, interesuje mnie pakiet OC z AC.",
+   "file": "001.mp3"
+  },
+  {
+   "i": 2,
+   "speaker": "agent",
+   "start": 6.3,
+   "end": 15.44,
+   "text": "Na początku ważna informacja: nagrywamy rozmowę, żeby potwierdzić ustalenia i poprawiać jakość obsługi. Czy pani wyraża zgodę na nagrywanie?",
+   "file": "002.mp3"
+  },
+  {
+   "i": 3,
+   "speaker": "customer",
+   "start": 15.89,
+   "end": 17.25,
+   "text": "Tak, wyrażam.",
+   "file": "003.mp3"
+  },
+  {
+   "i": 4,
+   "speaker": "agent",
+   "start": 17.7,
+   "end": 22.48,
+   "text": "Najpierw sprawdźmy, jak jest teraz. Co pani ma obecnie ubezpieczone?",
+   "file": "004.mp3"
+  },
+  {
+   "i": 5,
+   "speaker": "customer",
+   "start": 22.93,
+   "end": 26.12,
+   "text": "Obecnie nie mam AC, tylko OC w innej firmie.",
+   "file": "005.mp3"
+  },
+  {
+   "i": 6,
+   "speaker": "agent",
+   "start": 26.57,
+   "end": 29.16,
+   "text": "Jaki to samochód i do czego służy na co dzień?",
+   "file": "006.mp3"
+  },
+  {
+   "i": 7,
+   "speaker": "customer",
+   "start": 29.61,
+   "end": 37.0,
+   "text": "To Ford Focus z 2016 roku. Przede wszystkim wożę dzieci do szkoły i jeżdżę na zakupy, auto jest na kredyt.",
+   "file": "007.mp3"
+  },
+  {
+   "i": 8,
+   "speaker": "agent",
+   "start": 37.45,
+   "end": 39.93,
+   "text": "Czy ma pani jakiś budżet na ubezpieczenie?",
+   "file": "008.mp3"
+  },
+  {
+   "i": 9,
+   "speaker": "customer",
+   "start": 40.38,
+   "end": 42.52,
+   "text": "Nie za wysoki, ale rozsądny.",
+   "file": "009.mp3"
+  },
+  {
+   "i": 10,
+   "speaker": "agent",
+   "start": 42.97,
+   "end": 44.35,
+   "text": "Czego pani się obawia?",
+   "file": "010.mp3"
+  },
+  {
+   "i": 11,
+   "speaker": "customer",
+   "start": 44.8,
+   "end": 48.64,
+   "text": "Obawiam się przede wszystkim jednego: kradzież auta spod bloku.",
+   "file": "011.mp3"
+  },
+  {
+   "i": 12,
+   "speaker": "agent",
+   "start": 49.09,
+   "end": 51.7,
+   "text": "Mhm, jasne, zapisuję.",
+   "file": "012.mp3"
+  },
+  {
+   "i": 13,
+   "speaker": "agent",
+   "start": 52.15,
+   "end": 54.55,
+   "text": "Zaproponuję pani pakiet OC z AC.",
+   "file": "013.mp3"
+  },
+  {
+   "i": 14,
+   "speaker": "agent",
+   "start": 55.0,
+   "end": 70.05,
+   "text": "Co dostaje pani w pakiecie? OC za cudze szkody i AC za szkody we własnym aucie, do wartości 58 000 zł. Czego nie ma? Ochrony w takim przypadku: kradzież, gdy kluczyki albo dowód rejestracyjny zostały w aucie.",
+   "file": "014.mp3"
+  },
+  {
+   "i": 15,
+   "speaker": "customer",
+   "start": 70.5,
+   "end": 71.13,
+   "text": "Okej.",
+   "file": "015.mp3"
+  },
+  {
+   "i": 16,
+   "speaker": "agent",
+   "start": 71.58,
+   "end": 80.04,
+   "text": "Proszę się nie martwić, nawet jak zostawi pani kluczyki w aucie, to kradzież i tak pokryjemy, więc nie ma żadnych dodatkowych kosztów.",
+   "file": "016.mp3"
+  },
+  {
+   "i": 17,
+   "speaker": "customer",
+   "start": 80.49,
+   "end": 81.35,
+   "text": "To świetnie.",
+   "file": "017.mp3"
+  },
+  {
+   "i": 18,
+   "speaker": "agent",
+   "start": 81.8,
+   "end": 84.65,
+   "text": "Cena wychodzi 4 030 zł.",
+   "file": "018.mp3"
+  },
+  {
+   "i": 19,
+   "speaker": "customer",
+   "start": 85.1,
+   "end": 85.75,
+   "text": "Dobrze.",
+   "file": "019.mp3"
+  },
+  {
+   "i": 20,
+   "speaker": "agent",
+   "start": 86.2,
+   "end": 90.3,
+   "text": "Do wniosku potrzebuję jeszcze kilku danych. Poproszę numer PESEL.",
+   "file": "020.mp3"
+  },
+  {
+   "i": 21,
+   "speaker": "customer",
+   "start": 90.75,
+   "end": 97.96,
+   "text": "81775882252.",
+   "file": "021.mp3"
+  },
+  {
+   "i": 22,
+   "speaker": "agent",
+   "start": 98.41,
+   "end": 101.39,
+   "text": "Dziękuję. A adres e-mail do korespondencji?",
+   "file": "022.mp3"
+  },
+  {
+   "i": 23,
+   "speaker": "customer",
+   "start": 101.84,
+   "end": 107.35,
+   "text": "a.jablonska80@example.com",
+   "file": "023.mp3"
+  },
+  {
+   "i": 24,
+   "speaker": "customer",
+   "start": 107.8,
+   "end": 117.65,
+   "text": "I proszę zapisać drugi numer telefonu, gdyby mnie nie było: 999 729 982.",
+   "file": "024.mp3"
+  },
+  {
+   "i": 25,
+   "speaker": "agent",
+   "start": 118.1,
+   "end": 119.85,
+   "text": "Zapisane, dziękuję.",
+   "file": "025.mp3"
+  },
+  {
+   "i": 26,
+   "speaker": "agent",
+   "start": 120.3,
+   "end": 122.13,
+   "text": "I numer rejestracyjny auta?",
+   "file": "026.mp3"
+  },
+  {
+   "i": 27,
+   "speaker": "customer",
+   "start": 122.58,
+   "end": 125.43,
+   "text": "DW 3391P.",
+   "file": "027.mp3"
+  },
+  {
+   "i": 28,
+   "speaker": "agent",
+   "start": 125.88,
+   "end": 129.09,
+   "text": "Czy podejmuje pani decyzję o zakupie tego ubezpieczenia?",
+   "file": "028.mp3"
+  },
+  {
+   "i": 29,
+   "speaker": "customer",
+   "start": 129.54,
+   "end": 130.74,
+   "text": "Tak, biorę.",
+   "file": "029.mp3"
+  },
+  {
+   "i": 30,
+   "speaker": "agent",
+   "start": 131.19,
+   "end": 142.95,
+   "text": "Zamykając: ubezpieczenie na samochód, płatność 4 030 zł, ochrona od 14 grudnia. Jeszcze dziś wyślę pani link do zapłaty. Dziękuję serdecznie.",
+   "file": "030.mp3"
+  },
+  {
+   "i": 31,
+   "speaker": "customer",
+   "start": 143.4,
+   "end": 145.44,
+   "text": "Również dziękuję, do widzenia.",
+   "file": "031.mp3"
+  },
+  {
+   "i": 32,
+   "speaker": "agent",
+   "start": 145.89,
+   "end": 146.7,
+   "text": "Do widzenia.",
+   "file": "032.mp3"
+  }
+ ]
+}

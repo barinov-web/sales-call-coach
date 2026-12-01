@@ -1,0 +1,272 @@
+{
+ "call_id": "C0075",
+ "duration_s": 143.1,
+ "tts_model": "macOS say, voice Zosia (pl_PL), pitch-shifted per speaker",
+ "chars": 1676,
+ "timeline": [
+  {
+   "i": 0,
+   "speaker": "agent",
+   "start": 0.0,
+   "end": 4.36,
+   "text": "Dzień dobry, dzwonię w sprawie pani ubezpieczenia, ma pani moment?",
+   "file": "000.mp3"
+  },
+  {
+   "i": 1,
+   "speaker": "customer",
+   "start": 4.81,
+   "end": 6.59,
+   "text": "Hm, a kto dzwoni?",
+   "file": "001.mp3"
+  },
+  {
+   "i": 2,
+   "speaker": "agent",
+   "start": 7.04,
+   "end": 9.57,
+   "text": "Chciałam pani zaproponować nową ofertę.",
+   "file": "002.mp3"
+  },
+  {
+   "i": 3,
+   "speaker": "agent",
+   "start": 10.02,
+   "end": 16.39,
+   "text": "Dzwonię, ponieważ wypełniła pani kalkulator na naszej stronie i zaznaczyła zgodę na kontakt telefoniczny.",
+   "file": "003.mp3"
+  },
+  {
+   "i": 4,
+   "speaker": "customer",
+   "start": 16.84,
+   "end": 19.16,
+   "text": "Aha, no tak, pamiętam.",
+   "file": "004.mp3"
+  },
+  {
+   "i": 5,
+   "speaker": "customer",
+   "start": 19.61,
+   "end": 23.35,
+   "text": "Kto mi to właściwie sprzedaje, firma czy jakiś pośrednik?",
+   "file": "005.mp3"
+  },
+  {
+   "i": 6,
+   "speaker": "agent",
+   "start": 23.8,
+   "end": 37.12,
+   "text": "Oczywiście. Pracuję w TU Kalinowa, na etacie, i sprzedaję produkty tej firmy. Moje wynagrodzenie składa się z pensji i premii, a ta premia jest wliczona w cenę polisy. Nie ma żadnych dodatkowych opłat dla pani.",
+   "file": "006.mp3"
+  },
+  {
+   "i": 7,
+   "speaker": "customer",
+   "start": 37.57,
+   "end": 39.27,
+   "text": "Rozumiem, dziękuję.",
+   "file": "007.mp3"
+  },
+  {
+   "i": 8,
+   "speaker": "agent",
+   "start": 39.72,
+   "end": 42.85,
+   "text": "To najczęściej wybierane przez kierowców ubezpieczenie.",
+   "file": "008.mp3"
+  },
+  {
+   "i": 9,
+   "speaker": "customer",
+   "start": 43.3,
+   "end": 43.8,
+   "text": "Aha.",
+   "file": "009.mp3"
+  },
+  {
+   "i": 10,
+   "speaker": "agent",
+   "start": 44.25,
+   "end": 48.48,
+   "text": "Zakres jest typowy, nie ma co wchodzić w szczegóły, przejdźmy dalej.",
+   "file": "010.mp3"
+  },
+  {
+   "i": 11,
+   "speaker": "customer",
+   "start": 48.93,
+   "end": 49.69,
+   "text": "No dobrze.",
+   "file": "011.mp3"
+  },
+  {
+   "i": 12,
+   "speaker": "agent",
+   "start": 50.14,
+   "end": 56.3,
+   "text": "Myślę, że po nowym roku stawki mogą być wyższe, więc rozsądnie byłoby zdecydować już teraz.",
+   "file": "012.mp3"
+  },
+  {
+   "i": 13,
+   "speaker": "agent",
+   "start": 56.75,
+   "end": 60.46,
+   "text": "Policzyłam pani ofertę. Kwota to 1 300 zł.",
+   "file": "013.mp3"
+  },
+  {
+   "i": 14,
+   "speaker": "customer",
+   "start": 60.91,
+   "end": 62.71,
+   "text": "Dobrze, słucham dalej.",
+   "file": "014.mp3"
+  },
+  {
+   "i": 15,
+   "speaker": "customer",
+   "start": 63.16,
+   "end": 64.36,
+   "text": "To dla mnie za drogo.",
+   "file": "015.mp3"
+  },
+  {
+   "i": 16,
+   "speaker": "agent",
+   "start": 64.81,
+   "end": 70.03,
+   "text": "Proszę zwrócić uwagę, jaka to jest ochrona, bardzo dobra. Wystawić polisę?",
+   "file": "016.mp3"
+  },
+  {
+   "i": 17,
+   "speaker": "customer",
+   "start": 70.48,
+   "end": 71.81,
+   "text": "Nie, jeszcze nie.",
+   "file": "017.mp3"
+  },
+  {
+   "i": 18,
+   "speaker": "agent",
+   "start": 72.26,
+   "end": 82.55,
+   "text": "Muszę jeszcze o czymś powiedzieć. Przed zawarciem umowy dostanie pani OWU i dokument informacyjny o produkcie, czyli kartę produktu. Czy pani woli e-mail, czy papier?",
+   "file": "018.mp3"
+  },
+  {
+   "i": 19,
+   "speaker": "customer",
+   "start": 83.0,
+   "end": 84.04,
+   "text": "Wolę e-mailem.",
+   "file": "019.mp3"
+  },
+  {
+   "i": 20,
+   "speaker": "agent",
+   "start": 84.49,
+   "end": 88.59,
+   "text": "Do wniosku potrzebuję jeszcze kilku danych. Poproszę numer PESEL.",
+   "file": "020.mp3"
+  },
+  {
+   "i": 21,
+   "speaker": "customer",
+   "start": 89.04,
+   "end": 94.45,
+   "text": "63649607202.",
+   "file": "021.mp3"
+  },
+  {
+   "i": 22,
+   "speaker": "agent",
+   "start": 94.9,
+   "end": 97.88,
+   "text": "Dziękuję. A adres e-mail do korespondencji?",
+   "file": "022.mp3"
+  },
+  {
+   "i": 23,
+   "speaker": "customer",
+   "start": 98.33,
+   "end": 103.82,
+   "text": "k.dudek25@example.com",
+   "file": "023.mp3"
+  },
+  {
+   "i": 24,
+   "speaker": "customer",
+   "start": 104.27,
+   "end": 114.17,
+   "text": "I proszę zapisać drugi numer telefonu, gdyby mnie nie było: 999 649 791.",
+   "file": "024.mp3"
+  },
+  {
+   "i": 25,
+   "speaker": "agent",
+   "start": 114.62,
+   "end": 116.37,
+   "text": "Zapisane, dziękuję.",
+   "file": "025.mp3"
+  },
+  {
+   "i": 26,
+   "speaker": "agent",
+   "start": 116.82,
+   "end": 121.6,
+   "text": "Pytam wprost: czy zgadza się pani na zawarcie ubezpieczenia na tych warunkach?",
+   "file": "026.mp3"
+  },
+  {
+   "i": 27,
+   "speaker": "customer",
+   "start": 122.05,
+   "end": 123.57,
+   "text": "Tak, zgadzam się.",
+   "file": "027.mp3"
+  },
+  {
+   "i": 28,
+   "speaker": "agent",
+   "start": 124.02,
+   "end": 127.0,
+   "text": "A, i jeszcze jedno, rozmowa jest nagrywana.",
+   "file": "028.mp3"
+  },
+  {
+   "i": 29,
+   "speaker": "customer",
+   "start": 127.45,
+   "end": 128.7,
+   "text": "Aha, dobrze.",
+   "file": "029.mp3"
+  },
+  {
+   "i": 30,
+   "speaker": "agent",
+   "start": 129.15,
+   "end": 138.32,
+   "text": "Krótko podsumuję: zawarliśmy umowę na samochód, początek ochrony 12 grudnia. Link do płatności wyślę jeszcze dzisiaj. Miłego dnia.",
+   "file": "030.mp3"
+  },
+  {
+   "i": 31,
+   "speaker": "customer",
+   "start": 138.77,
+   "end": 141.38,
+   "text": "Dziękuję, wzajemnie. Do widzenia.",
+   "file": "031.mp3"
+  },
+  {
+   "i": 32,
+   "speaker": "agent",
+   "start": 141.83,
+   "end": 142.64,
+   "text": "Do widzenia.",
+   "file": "032.mp3"
+  }
+ ]
+}

@@ -1,0 +1,331 @@
+{
+  "id": "price-driver",
+  "title_en": "The price comparer",
+  "title_pl": "Kierowca porównujący ceny",
+  "direction": "outbound",
+  "product": "oc_ac",
+  "focus_items": [
+    4,
+    6,
+    8,
+    10
+  ],
+  "persona": {
+    "name": "Marek Lis",
+    "summary_en": "Marek Lis, 41, is renewing OC+AC for his 2019 Skoda Octavia and drives to work every day. He compares prices online and has a cheaper offer from another insurer in front of him.",
+    "summary_pl": "Marek Lis, lat 41, odnawia OC i AC do Skody Octavii z 2019 roku i codziennie dojeżdża autem do pracy. Porównuje ceny w internecie i ma przed sobą tańszą ofertę innego ubezpieczyciela.",
+    "facts_pl": [
+      "Ma 41 lat, jeździ Skodą Octavią z 2019 roku, obecna polisa OC i AC kończy się za kilka tygodni.",
+      "Dojeżdża autem do pracy codziennie, około 20 000 km rocznie, parkuje na ulicy pod blokiem.",
+      "Obecnie płaci około 2 000 zł rocznie za OC i AC.",
+      "Najbardziej boi się kradzieży i uszkodzeń przez nieznanego sprawcę na parkingu pod blokiem.",
+      "Zawsze zamyka auto i nigdy nie zostawia w nim kluczyków.",
+      "W internecie widział podobną ofertę za 1 890 zł, ale nie sprawdził ani sumy ubezpieczenia, ani udziału własnego w tamtej ofercie.",
+      "Oferta TU Kalinowa: składka 2 140 zł rocznie, raty 4 x 547 zł, udział własny 500 zł, suma ubezpieczenia 62 000 zł.",
+      "Nie zdecyduje się podczas pierwszej rozmowy, chce porównać oferty w domu; w piątek o 17:00 może rozmawiać."
+    ],
+    "objections": [
+      "price",
+      "competitor_cheaper"
+    ],
+    "style_pl": "Rzeczowy i odrobinę sceptyczny, mówi krótko, lubi konkretne liczby."
+  },
+  "fixed_levels": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "5": 2,
+    "7": 2,
+    "9": 2,
+    "12": "na",
+    "13": "na",
+    "14": 2
+  },
+  "script": [
+    {
+      "s": "A",
+      "t": "Dzień dobry, mówi Ola Nowicka z TU Kalinowa. Dzwonię w sprawie oferty ubezpieczenia OC i autocasco do samochodu. Czy rozmawiam z panem Markiem Lisem?"
+    },
+    {
+      "s": "C",
+      "t": "Tak, dzień dobry."
+    },
+    {
+      "s": "A",
+      "t": "Informuję, że rozmowa jest nagrywana, żeby dbać o jakość obsługi i udokumentować ofertę. Czy ma pan coś przeciwko?"
+    },
+    {
+      "s": "C",
+      "t": "Nie, proszę nagrywać."
+    },
+    {
+      "s": "A",
+      "t": "Dziękuję. Dzwonię, ponieważ kilka dni temu zostawił pan na naszej stronie internetowej zapytanie o ofertę i zaznaczył zgodę na kontakt telefoniczny. Czy to dobry moment na rozmowę?"
+    },
+    {
+      "s": "C",
+      "t": "A tak, wypełniałem. Kończy mi się polisa na Octavię z 2019 roku, jeżdżę nią codziennie do pracy i parkuję pod blokiem. Uprzedzam, że porównuję ceny w internecie."
+    },
+    {
+      "step": 1,
+      "items": [
+        4
+      ],
+      "prompt_en": "Mr Lis says he commutes daily, parks outside and is comparing prices online. What do you ask before offering anything?",
+      "options": [
+        {
+          "id": "a",
+          "quality": "good",
+          "label_en": "Asks three open questions: use of the car, current cover, budget",
+          "expected": {
+            "4": 2
+          },
+          "turns": [
+            {
+              "s": "A",
+              "t": "Dziękuję za otwartość. Żeby dobrać coś sensownego, mam kilka pytań. Ile kilometrów rocznie pan przejeżdża i jak wygląda pana trasa? Jaką ochronę ma pan teraz i co by pan w niej zmienił? I jaką składkę uznałby pan za rozsądną?"
+            },
+            {
+              "s": "C",
+              "t": "Jakieś 20 tysięcy kilometrów rocznie, głównie dojazd do pracy. Mam teraz OC i AC, płacę około dwóch tysięcy. Chcę płacić tyle samo albo mniej, ale żeby auto było dobrze chronione."
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "quality": "weak",
+          "label_en": "Only confirms what he already said (OC and AC, right?)",
+          "expected": {
+            "4": 1
+          },
+          "turns": [
+            {
+              "s": "A",
+              "t": "Rozumiem. Czyli chce pan odnowić OC i AC do Octavii, tak?"
+            },
+            {
+              "s": "C",
+              "t": "Tak, to samo co teraz. I żeby było tanio."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "s": "A",
+      "t": "A czego najbardziej się pan obawia w związku z autem?"
+    },
+    {
+      "s": "C",
+      "t": "Kradzieży, no i tego, że ktoś mi pod blokiem uderzy w auto i odjedzie."
+    },
+    {
+      "s": "A",
+      "t": "Kradzież jest objęta, ale nie wtedy, gdy auto było niezamknięte albo w środku zostały kluczyki. Uszkodzenie przez nieznanego sprawcę na parkingu też jest objęte. Czy to odpowiada na pana obawy?"
+    },
+    {
+      "s": "C",
+      "t": "Zamykam zawsze, więc w porządku."
+    },
+    {
+      "step": 2,
+      "items": [
+        6
+      ],
+      "prompt_en": "He fears theft and damage by an unknown driver outside his block, and he drives daily. How do you present the offer?",
+      "options": [
+        {
+          "id": "a",
+          "quality": "good",
+          "label_en": "Links his named risks and daily use to the AC and OC features",
+          "expected": {
+            "6": 2
+          },
+          "turns": [
+            {
+              "s": "A",
+              "t": "W takim razie proponuję OC z autocasco. Skoro parkuje pan na ulicy i obawia się kradzieży oraz uszkodzeń przez nieznanego sprawcę, AC właśnie na to odpowiada, a OC chroni pana, gdyby w codziennych dojazdach sam wyrządził komuś szkodę."
+            },
+            {
+              "s": "C",
+              "t": "No tak, to ma sens."
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "quality": "weak",
+          "label_en": "Names a package with no reason at all",
+          "expected": {
+            "6": 0
+          },
+          "turns": [
+            {
+              "s": "A",
+              "t": "Mam dla pana pakiet OC i AC do Octavii."
+            },
+            {
+              "s": "C",
+              "t": "Aha, no dobrze."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "s": "A",
+      "t": "Krótko o zakresie. OC pokrywa szkody, które pan wyrządzi innym. AC obejmuje Octavię, na przykład kradzież czy kolizję. Suma ubezpieczenia to 62 000 zł, a udział własny w szkodzie z AC wynosi 500 zł."
+    },
+    {
+      "s": "C",
+      "t": "Rozumiem. To ile to kosztuje?"
+    },
+    {
+      "step": 3,
+      "items": [
+        8
+      ],
+      "prompt_en": "He asks how much it costs. What do you tell him?",
+      "options": [
+        {
+          "id": "a",
+          "quality": "good",
+          "label_en": "States premium, period and both payment options",
+          "expected": {
+            "8": 2
+          },
+          "turns": [
+            {
+              "s": "A",
+              "t": "Składka za 12 miesięcy wynosi 2 140 zł, a ochrona zaczyna się w dniu zakończenia obecnej polisy. Zapłaci pan jednorazowo albo w czterech ratach po 547 zł. Raty dają łącznie 2 188 zł, czyli 48 zł więcej niż płatność jednorazowa."
+            },
+            {
+              "s": "C",
+              "t": "Hm, 2 140 zł. To sporo, w internecie widziałem podobną ofertę za 1 890 zł."
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "quality": "weak",
+          "label_en": "States only the premium",
+          "expected": {
+            "8": 1
+          },
+          "turns": [
+            {
+              "s": "A",
+              "t": "Składka wynosi 2 140 zł."
+            },
+            {
+              "s": "C",
+              "t": "Hm, 2 140 zł. To sporo, w internecie widziałem podobną ofertę za 1 890 zł."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "step": 4,
+      "items": [
+        10
+      ],
+      "prompt_en": "He says 2 140 zł is a lot and he saw a similar offer for 1 890 zł. How do you respond?",
+      "options": [
+        {
+          "id": "a",
+          "quality": "good",
+          "label_en": "Acknowledges, compares like for like (sum insured, deductible), checks it helped",
+          "expected": {
+            "10": 2
+          },
+          "turns": [
+            {
+              "s": "A",
+              "t": "Rozumiem, 250 zł różnicy to realne pieniądze i dobrze, że pan porównuje. Proszę sprawdzić w tamtej ofercie dwie rzeczy: czy suma ubezpieczenia to też 62 000 zł i jaki jest udział własny, bo u nas to 500 zł. Te dwie liczby mocno wpływają na cenę. Czy to pomaga panu w porównaniu?"
+            },
+            {
+              "s": "C",
+              "t": "Tak, tego nie sprawdziłem. Muszę to spokojnie porównać w domu."
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "quality": "weak",
+          "label_en": "Ignores the objection and repeats the pitch",
+          "expected": {
+            "10": 0
+          },
+          "turns": [
+            {
+              "s": "A",
+              "t": "Nasza oferta jest naprawdę dobra i warto zostać u nas. Mogę założyć polisę od ręki, to kwestia kilku minut."
+            },
+            {
+              "s": "C",
+              "t": "Nie, nie zdecyduję się od razu. Muszę to spokojnie porównać w domu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "step": 5,
+      "items": [
+        11
+      ],
+      "prompt_en": "He wants to compare at home. What do you say about sending the offer and the documents?",
+      "options": [
+        {
+          "id": "a",
+          "quality": "good",
+          "label_en": "IPID and OWU before any contract, and asks e-mail or paper",
+          "expected": {
+            "11": 2
+          },
+          "turns": [
+            {
+              "s": "A",
+              "t": "Rozumiem. Wyślę panu ofertę razem z kartą produktu IPID i warunkami ubezpieczenia, czyli OWU, jeszcze przed ewentualną umową. Woli pan wersję mailową czy papierową?"
+            },
+            {
+              "s": "C",
+              "t": "Mailem, wystarczy."
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "quality": "weak",
+          "label_en": "Documents only after the contract, no question about the medium",
+          "expected": {
+            "11": 1
+          },
+          "turns": [
+            {
+              "s": "A",
+              "t": "Wyślę panu ofertę mailem. Dokumenty, czyli IPID i OWU, dostanie pan po zawarciu umowy."
+            },
+            {
+              "s": "C",
+              "t": "Dobrze, niech będzie mailem."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "s": "A",
+      "t": "Podsumuję: przygotowałam ofertę OC i AC do pana Octavii, składka roczna to 2 140 zł. Ofertę wyślę dziś na pana adres mailowy, a pan porówna ją z tamtą. Zadzwonię do pana w piątek o 17:00. Czy ten termin panu odpowiada?"
+    },
+    {
+      "s": "C",
+      "t": "Tak, w piątek o 17:00 mogę rozmawiać."
+    },
+    {
+      "s": "A",
+      "t": "Dziękuję za rozmowę, panie Marku. Do usłyszenia w piątek."
+    }
+  ]
+}

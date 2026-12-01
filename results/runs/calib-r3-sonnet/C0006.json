@@ -1,0 +1,192 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "0",
+    "evidence": [],
+    "reason": "Seller never gives her name or the company; only says she has an insurance offer."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 3,
+      "quote": "Informuję, że rozmowa jest nagrywana, po to, żebyśmy mieli dokładny zapis tego, co pan usłyszy w ofercie"
+     },
+     {
+      "turn": 3,
+      "quote": "Czy pan się zgadza?"
+     }
+    ],
+    "reason": "Early notice with purpose and chance to object; customer agrees."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 5,
+      "quote": "prosił pan wczoraj na czacie na naszej stronie o telefon z ofertą"
+     }
+    ],
+    "reason": "Names the source (chat request) and says the call is based on it."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "Jak pan z niego korzysta na co dzień?"
+     },
+     {
+      "turn": 11,
+      "quote": "Jak wygląda pana obecna ochrona?"
+     },
+     {
+      "turn": 13,
+      "quote": "Ile pan chciałby przeznaczyć na takie ubezpieczenie?"
+     }
+    ],
+    "reason": "Open questions on object, use, current cover and budget before the offer; customer answered."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "Są jakieś konkretne zdarzenia, które pana niepokoją?"
+     },
+     {
+      "turn": 17,
+      "quote": "zalanie przez sąsiada jest objęte ochroną"
+     }
+    ],
+    "reason": "Asked about risks, confirmed flood is covered and named the theft exclusion."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "Dlatego ubezpieczenie mieszkania pasuje, bo zalanie przez sąsiada jest objęte ochroną."
+     }
+    ],
+    "reason": "Links the named flood worry to a covered feature."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "Uwaga na wyłączenie: szkody od nieszczelnych okien, które były znaną usterką."
+     }
+    ],
+    "reason": "Describes cover, sum insured 330,000 zł and an exclusion."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "Okres ubezpieczenia to 12 miesięcy, a składka to 800 zł."
+     }
+    ],
+    "reason": "Premium, period and payment options (one-off or 2 instalments) all stated."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency, fake deadlines or unsupported promises found."
+   },
+   {
+    "id": 10,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 26,
+      "quote": "Rozumiem, nikt nie lubi wydawać więcej, niż musi."
+     },
+     {
+      "turn": 26,
+      "quote": "Czy to wyjaśnia sprawę?"
+     }
+    ],
+    "reason": "Acknowledged the price objection, offered instalments, and checked the answer helped; customer agreed."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 28,
+      "quote": "Przed złożeniem podpisu pan zapozna się z kartą produktu i z OWU"
+     },
+     {
+      "turn": 28,
+      "quote": "Chce pan dostać je e-mailem, czy listownie?"
+     }
+    ],
+    "reason": "Product card and OWU promised before signing; medium asked. IPID called 'karta produktu'."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy was sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 30,
+      "quote": "Kiedyś jeszcze się odezwę."
+     }
+    ],
+    "reason": "No recap and next step is vague, with no day or time."
+   }
+  ],
+  "objections": [
+   {
+    "type": "price",
+    "turn": 25,
+    "quote": "Hmm, 800 zł? To sporo."
+   }
+  ],
+  "crm": {
+   "product": "home",
+   "outcome": "follow_up",
+   "premium_pln": 800,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": "post",
+   "next_step": "Documents to be sent by post; seller will contact the customer again at an unspecified time."
+  },
+  "summary": "Outbound home insurance call after a chat request. Good needs analysis, exclusions and recording notice, but no seller name or company and a vague ending. Not sold."
+ },
+ "usage": {
+  "input_tokens": 6398,
+  "output_tokens": 2645,
+  "cost_usd": 0.0359505,
+  "latency_s": 17.032424584031105,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

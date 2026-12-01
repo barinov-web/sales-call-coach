@@ -1,0 +1,181 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Dzień dobry, mam ofertę ubezpieczenia dla pana, ma pan chwilę?"
+     }
+    ],
+    "reason": "Seller never gives own name or company; only mentions an insurance offer."
+   },
+   {
+    "id": 2,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 5,
+      "quote": "A to nieistotne, nagrywanie czy nie."
+     }
+    ],
+    "reason": "Customer asked about recording and seller brushed it off; never gave notice."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "wypełnił pan kalkulator na naszej stronie i zaznaczył zgodę na kontakt telefoniczny"
+     }
+    ],
+    "reason": "States source (online calculator) and basis (consent to phone contact)."
+   },
+   {
+    "id": 4,
+    "level": "0",
+    "evidence": [],
+    "reason": "No questions about the vehicle, usage, current cover or budget before offering OC."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 7,
+      "quote": "Jakie ryzyka są dla pana najważniejsze na drodze?"
+     }
+    ],
+    "reason": "Asked about risks, but did not check parking damage against exclusions."
+   },
+   {
+    "id": 6,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "Zaproponuję panu ubezpieczenie OC."
+     }
+    ],
+    "reason": "Recommends OC with no reason linked to the stated parking-damage worry."
+   },
+   {
+    "id": 7,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 11,
+      "quote": "pokrywa koszty szkód wyrządzonych innym uczestnikom ruchu drogowego"
+     }
+    ],
+    "reason": "Describes cover only; no exclusions, limits or sum insured named."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Za 12 miesięcy ochrony zapłaci pan 640 zł."
+     },
+     {
+      "turn": 15,
+      "quote": "12 rat po 56 zł, albo jedna płatność"
+     }
+    ],
+    "reason": "States premium, 12-month period and payment options (instalments or one-off)."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency or false claims. Dismissing recording is under item 2."
+   },
+   {
+    "id": 10,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "ubezpieczenie OC to bardzo solidny produkt i wiele osób go wybiera. Przejdźmy dalej."
+     }
+    ],
+    "reason": "Price objection ignored and pitch repeated; think-about-it answered only by vague call-back offer."
+   },
+   {
+    "id": 11,
+    "level": "0",
+    "evidence": [],
+    "reason": "No mention of IPID, OWU or delivery medium."
+   },
+   {
+    "id": 12,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "Pracuję w TU Kalinowa, na etacie, i sprzedaję produkty tej firmy."
+     },
+     {
+      "turn": 23,
+      "quote": "ta premia jest wliczona w cenę polisy"
+     }
+    ],
+    "reason": "Clear: employee, which company, pay is salary plus bonus included in premium."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold."
+   },
+   {
+    "id": 14,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 25,
+      "quote": "Rozumiem, dziękuję. Do widzenia."
+     }
+    ],
+    "reason": "Call ended with no recap or concrete next step; earlier callback offer was vague and not agreed."
+   }
+  ],
+  "objections": [
+   {
+    "type": "price",
+    "turn": 16,
+    "quote": "Dużo to wychodzi, za dużo jak na mój budżet."
+   },
+   {
+    "type": "think_about_it",
+    "turn": 19,
+    "quote": "Potrzebuję trochę czasu, nie zdecyduję teraz."
+   }
+  ],
+  "crm": {
+   "product": "oc",
+   "outcome": "follow_up",
+   "premium_pln": 640,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Customer needs time; seller vaguely offered a call-back but no date was agreed."
+  },
+  "summary": "Outbound OC call after online calculator lead. Seller skipped introduction, recording notice, needs analysis and documents; ignored price objection. Customer undecided, no concrete next step."
+ },
+ "usage": {
+  "input_tokens": 6117,
+  "output_tokens": 1503,
+  "cost_usd": 0.0234065,
+  "latency_s": 9.264179125020746,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

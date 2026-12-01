@@ -1,0 +1,288 @@
+{
+ "call_id": "C0072",
+ "duration_s": 144.1,
+ "tts_model": "macOS say, voice Zosia (pl_PL), pitch-shifted per speaker",
+ "chars": 1689,
+ "timeline": [
+  {
+   "i": 0,
+   "speaker": "agent",
+   "start": 0.0,
+   "end": 5.46,
+   "text": "Dzień dobry, mówi Kamil Wieczorek. Dzwonię z krótką ankietą, zajmie dwie minuty.",
+   "file": "000.mp3"
+  },
+  {
+   "i": 1,
+   "speaker": "customer",
+   "start": 5.91,
+   "end": 7.11,
+   "text": "No... dobrze.",
+   "file": "001.mp3"
+  },
+  {
+   "i": 2,
+   "speaker": "agent",
+   "start": 7.56,
+   "end": 15.08,
+   "text": "Powód mojego telefonu jest taki: zostawiła pani prośbę o kontakt w formularzu na naszej stronie. Na tej podstawie dzwonię.",
+   "file": "002.mp3"
+  },
+  {
+   "i": 3,
+   "speaker": "customer",
+   "start": 15.53,
+   "end": 17.38,
+   "text": "Ach tak, rzeczywiście.",
+   "file": "003.mp3"
+  },
+  {
+   "i": 4,
+   "speaker": "agent",
+   "start": 17.83,
+   "end": 23.08,
+   "text": "Żeby dobrze dobrać pakiet, zadam kilka pytań. Jakim samochodem pani jeździ?",
+   "file": "004.mp3"
+  },
+  {
+   "i": 5,
+   "speaker": "customer",
+   "start": 23.53,
+   "end": 27.08,
+   "text": "To Hyundai i30 z 2022 roku.",
+   "file": "005.mp3"
+  },
+  {
+   "i": 6,
+   "speaker": "agent",
+   "start": 27.53,
+   "end": 29.36,
+   "text": "Do czego głównie pani go używa?",
+   "file": "006.mp3"
+  },
+  {
+   "i": 7,
+   "speaker": "customer",
+   "start": 29.81,
+   "end": 33.36,
+   "text": "No, często jeżdżę w trasy, w wakacje za granicę.",
+   "file": "007.mp3"
+  },
+  {
+   "i": 8,
+   "speaker": "agent",
+   "start": 33.81,
+   "end": 36.68,
+   "text": "Jak wygląda pani obecna ochrona tego auta?",
+   "file": "008.mp3"
+  },
+  {
+   "i": 9,
+   "speaker": "customer",
+   "start": 37.13,
+   "end": 40.4,
+   "text": "Teraz mam tylko OC, auto niedawno wyszło z leasingu.",
+   "file": "009.mp3"
+  },
+  {
+   "i": 10,
+   "speaker": "agent",
+   "start": 40.85,
+   "end": 43.59,
+   "text": "Jakiej kwoty za ubezpieczenie pani oczekuje?",
+   "file": "010.mp3"
+  },
+  {
+   "i": 11,
+   "speaker": "customer",
+   "start": 44.04,
+   "end": 48.92,
+   "text": "Chciałabym, żeby nie było przesadnie drogo, ale konkretnego limitu nie mam.",
+   "file": "011.mp3"
+  },
+  {
+   "i": 12,
+   "speaker": "agent",
+   "start": 49.37,
+   "end": 51.85,
+   "text": "Jakiego zdarzenia pani się boi najbardziej?",
+   "file": "012.mp3"
+  },
+  {
+   "i": 13,
+   "speaker": "customer",
+   "start": 52.3,
+   "end": 55.85,
+   "text": "Z ryzyk liczy się dla mnie głównie: stłuczka z własnej winy.",
+   "file": "013.mp3"
+  },
+  {
+   "i": 14,
+   "speaker": "agent",
+   "start": 56.3,
+   "end": 57.84,
+   "text": "Dobrze, rozumiem.",
+   "file": "014.mp3"
+  },
+  {
+   "i": 15,
+   "speaker": "agent",
+   "start": 58.29,
+   "end": 63.85,
+   "text": "Polecam pakiet OC z AC, bo to sprawdzone rozwiązanie, które wybiera wielu klientów.",
+   "file": "015.mp3"
+  },
+  {
+   "i": 16,
+   "speaker": "customer",
+   "start": 64.3,
+   "end": 65.06,
+   "text": "No dobrze.",
+   "file": "016.mp3"
+  },
+  {
+   "i": 17,
+   "speaker": "agent",
+   "start": 65.51,
+   "end": 80.11,
+   "text": "Pakiet obejmuje odpowiedzialność wobec innych i szkody w pani samochodzie. Udział własny wynosi 500 zł, czyli tyle pani pokrywa sama w szkodzie. Poza ochroną jest też taka sytuacja: szkody, gdy kierowca był pod wpływem alkoholu.",
+   "file": "017.mp3"
+  },
+  {
+   "i": 18,
+   "speaker": "customer",
+   "start": 80.56,
+   "end": 81.21,
+   "text": "Dobrze.",
+   "file": "018.mp3"
+  },
+  {
+   "i": 19,
+   "speaker": "customer",
+   "start": 81.66,
+   "end": 82.76,
+   "text": "Ile to kosztuje?",
+   "file": "019.mp3"
+  },
+  {
+   "i": 20,
+   "speaker": "agent",
+   "start": 83.21,
+   "end": 88.83,
+   "text": "Ceny są różne, wszystko zależy od indywidualnej kalkulacji. Zacznijmy od wniosku.",
+   "file": "020.mp3"
+  },
+  {
+   "i": 21,
+   "speaker": "customer",
+   "start": 89.28,
+   "end": 91.84,
+   "text": "Nigdy nic mi się nie stało, po co mi to?",
+   "file": "021.mp3"
+  },
+  {
+   "i": 22,
+   "speaker": "agent",
+   "start": 92.29,
+   "end": 96.76,
+   "text": "Proszę pamiętać, że jedna szkoda może kosztować więcej niż składka.",
+   "file": "022.mp3"
+  },
+  {
+   "i": 23,
+   "speaker": "customer",
+   "start": 97.21,
+   "end": 97.89,
+   "text": "Hm.",
+   "file": "023.mp3"
+  },
+  {
+   "i": 24,
+   "speaker": "agent",
+   "start": 98.34,
+   "end": 102.44,
+   "text": "Do wniosku potrzebuję jeszcze kilku danych. Poproszę numer PESEL.",
+   "file": "024.mp3"
+  },
+  {
+   "i": 25,
+   "speaker": "customer",
+   "start": 102.89,
+   "end": 108.82,
+   "text": "55242066709.",
+   "file": "025.mp3"
+  },
+  {
+   "i": 26,
+   "speaker": "agent",
+   "start": 109.27,
+   "end": 112.25,
+   "text": "Dziękuję. A adres e-mail do korespondencji?",
+   "file": "026.mp3"
+  },
+  {
+   "i": 27,
+   "speaker": "customer",
+   "start": 112.7,
+   "end": 118.47,
+   "text": "b.wieczorek45@example.com",
+   "file": "027.mp3"
+  },
+  {
+   "i": 28,
+   "speaker": "agent",
+   "start": 118.92,
+   "end": 120.75,
+   "text": "I numer rejestracyjny auta?",
+   "file": "028.mp3"
+  },
+  {
+   "i": 29,
+   "speaker": "customer",
+   "start": 121.2,
+   "end": 124.28,
+   "text": "DW 9773P.",
+   "file": "029.mp3"
+  },
+  {
+   "i": 30,
+   "speaker": "agent",
+   "start": 124.73,
+   "end": 128.02,
+   "text": "Dobrze, to zakładam ubezpieczenie, okej?",
+   "file": "030.mp3"
+  },
+  {
+   "i": 31,
+   "speaker": "customer",
+   "start": 128.47,
+   "end": 129.7,
+   "text": "Hm… no.",
+   "file": "031.mp3"
+  },
+  {
+   "i": 32,
+   "speaker": "agent",
+   "start": 130.15,
+   "end": 139.37,
+   "text": "Krótko podsumuję: zawarliśmy umowę na samochód, początek ochrony 16 grudnia. Link do płatności wyślę jeszcze dzisiaj. Miłego dnia.",
+   "file": "032.mp3"
+  },
+  {
+   "i": 33,
+   "speaker": "customer",
+   "start": 139.82,
+   "end": 142.43,
+   "text": "Dziękuję, wzajemnie. Do widzenia.",
+   "file": "033.mp3"
+  },
+  {
+   "i": 34,
+   "speaker": "agent",
+   "start": 142.88,
+   "end": 143.69,
+   "text": "Do widzenia.",
+   "file": "034.mp3"
+  }
+ ]
+}

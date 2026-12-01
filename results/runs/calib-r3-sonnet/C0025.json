@@ -1,0 +1,175 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "dzwoni Joanna Baran z TU Kalinowa. Chodzi o ofertę ubezpieczenia: ubezpieczenie mieszkania."
+     }
+    ],
+    "reason": "Name, company and insurance purpose all stated."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "ta rozmowa jest nagrywana, dla jakości naszej obsługi i żeby mieć zapis ustaleń"
+     }
+    ],
+    "reason": "Recording, purpose and chance to object given at the start."
+   },
+   {
+    "id": 3,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 5,
+      "quote": "Mamy pani dane w naszym systemie, dlatego dzwonię."
+     }
+    ],
+    "reason": "Vague source, no basis or consent given."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 7,
+      "quote": "Co dokładnie pani chce ubezpieczyć?"
+     },
+     {
+      "turn": 11,
+      "quote": "Jak wygląda pani obecna ochrona?"
+     },
+     {
+      "turn": 13,
+      "quote": "Ile pani chciałaby przeznaczyć na takie ubezpieczenie?"
+     }
+    ],
+    "reason": "Asked object, use, current cover and budget before the offer; customer answered."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "Jakiego zdarzenia pani się boi najbardziej?"
+     }
+    ],
+    "reason": "Asked about risks but never checked fire from old wiring against exclusions."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "To nasz najpopularniejszy produkt dla właścicieli mieszkań."
+     }
+    ],
+    "reason": "Only a generic reason; not linked to the named fire risk."
+   },
+   {
+    "id": 7,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "pokrywa szkody po zdarzeniach losowych, takich jak zalanie, pożar czy wandalizm"
+     }
+    ],
+    "reason": "Describes cover but names no exclusion or limit."
+   },
+   {
+    "id": 8,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 25,
+      "quote": "Składka za ubezpieczenie mieszkania wynosi 320 zł."
+     }
+    ],
+    "reason": "Premium only; no period or payment method."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency or false claims; 'most popular' is vague praise only."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer raised no objection."
+   },
+   {
+    "id": 11,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 27,
+      "quote": "Przed zawarciem umowy pani dostanie ogólne warunki ubezpieczenia, żeby je przejrzeć."
+     }
+    ],
+    "reason": "Only OWU mentioned, no IPID, and no medium asked."
+   },
+   {
+    "id": 12,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Reprezentuję TU Kalinowa, jestem jej pracownikiem. Wynagrodzenie dostaję od firmy, a prowizja jest już zawarta w składce"
+     }
+    ],
+    "reason": "Clear answer: employee, on behalf of the company, commission included in premium."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 29,
+      "quote": "omówiliśmy ubezpieczenie mieszkania za 320 zł, a rozmowę kontynuujemy w środę o 17:00"
+     }
+    ],
+    "reason": "Recap given and a concrete callback time set."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "home",
+   "outcome": "follow_up",
+   "premium_pln": 320,
+   "policy_start": null,
+   "callback_at": "2026-11-25T17:00",
+   "document_channel": null,
+   "next_step": "Seller continues the call on Wednesday 25 November at 17:00."
+  },
+  "summary": "Outbound home insurance call: good intro, recording notice and needs questions, but weak on exclusions, price terms and documents. Premium 320 zł; callback agreed for Wednesday 17:00."
+ },
+ "usage": {
+  "input_tokens": 6189,
+  "output_tokens": 2011,
+  "cost_usd": 0.0287745,
+  "latency_s": 12.53869187500095,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

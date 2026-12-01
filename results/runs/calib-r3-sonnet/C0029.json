@@ -1,0 +1,156 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Tak, słucham?"
+     }
+    ],
+    "reason": "Seller never gave own name or company name on the inbound call."
+   },
+   {
+    "id": 2,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Na wstępie informuję, że ta rozmowa jest nagrywana."
+     }
+    ],
+    "reason": "Recording mentioned early, but no purpose given and no chance to object."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "W jaki sposób pan z niego korzysta, jak często i na jakich trasach?"
+     },
+     {
+      "turn": 8,
+      "quote": "Co pan ma teraz, jeśli chodzi o OC?"
+     }
+    ],
+    "reason": "Asked about the car, its use and current cover before recommending; customer answered all."
+   },
+   {
+    "id": 5,
+    "level": "0",
+    "evidence": [],
+    "reason": "Seller never asked which risks matter to the customer."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "w mieście najczęściej zdarzają się drobne stłuczki, a z OC naprawa auta poszkodowanego nie idzie z pana kieszeni"
+     }
+    ],
+    "reason": "Reason is tied to city use, but the customer named no risk or need."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Nie obejmuje szkód we własnym samochodzie, to ważne ograniczenie."
+     }
+    ],
+    "reason": "Describes covered damage and names limits: own car and recourse after drunk driving."
+   },
+   {
+    "id": 8,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "Zależy od kalkulacji, za chwilę dojdziemy do tego etapu."
+     }
+    ],
+    "reason": "Customer asked twice; no price, period or payment was given."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency, fake deadline or false claims; downplaying price is not a factual claim."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "Asking for the price is a question, not an objection."
+   },
+   {
+    "id": 11,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "Przed podpisaniem dostanie pan dokumenty do wglądu."
+     }
+    ],
+    "reason": "Documents promised before signing, but IPID/OWU not named and no medium asked."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "ja w piątek o 18:00 dzwonię z odpowiedzią na pytania"
+     }
+    ],
+    "reason": "Closing recap with concrete call-back day and time, though the customer had no offer to consider."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "oc",
+   "outcome": "follow_up",
+   "premium_pln": null,
+   "policy_start": null,
+   "callback_at": "2026-11-27T18:00",
+   "document_channel": null,
+   "next_step": "Seller will call the customer on Friday at 18:00 to answer questions about the OC offer."
+  },
+  "summary": "Inbound OC enquiry: good needs analysis and exclusions, but no introduction, no price despite repeated requests, vague documents. Call-back set for Friday 18:00."
+ },
+ "usage": {
+  "input_tokens": 5937,
+  "output_tokens": 2326,
+  "cost_usd": 0.0309165,
+  "latency_s": 15.053093624999747,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

@@ -1,0 +1,240 @@
+{
+ "call_id": "C0117",
+ "duration_s": 141.1,
+ "tts_model": "macOS say, voice Zosia (pl_PL), pitch-shifted per speaker",
+ "chars": 1685,
+ "timeline": [
+  {
+   "i": 0,
+   "speaker": "agent",
+   "start": 0.0,
+   "end": 6.58,
+   "text": "Dzień dobry, Łukasz Szulc z TU Kalinowa, dzwonię w sprawie ubezpieczenia. Czy rozmawiam w dobrym momencie?",
+   "file": "000.mp3"
+  },
+  {
+   "i": 1,
+   "speaker": "customer",
+   "start": 7.03,
+   "end": 8.96,
+   "text": "Eee, w miarę, tak.",
+   "file": "001.mp3"
+  },
+  {
+   "i": 2,
+   "speaker": "agent",
+   "start": 9.41,
+   "end": 21.9,
+   "text": "Jedna ważna rzecz na początek: ta rozmowa jest nagrywana, dla jakości naszej obsługi i żeby mieć zapis ustaleń. Jeśli pan nie chce, możemy się umówić na inny sposób kontaktu. Czy to w porządku?",
+   "file": "002.mp3"
+  },
+  {
+   "i": 3,
+   "speaker": "customer",
+   "start": 22.35,
+   "end": 23.79,
+   "text": "Tak, słucham.",
+   "file": "003.mp3"
+  },
+  {
+   "i": 4,
+   "speaker": "customer",
+   "start": 24.24,
+   "end": 25.78,
+   "text": "Tak, w porządku.",
+   "file": "004.mp3"
+  },
+  {
+   "i": 5,
+   "speaker": "agent",
+   "start": 26.23,
+   "end": 34.8,
+   "text": "Jeśli pan się zastanawia, skąd ten telefon: prosił pan wczoraj na czacie na naszej stronie o telefon z ofertą. Dlatego dzwonię teraz.",
+   "file": "005.mp3"
+  },
+  {
+   "i": 6,
+   "speaker": "customer",
+   "start": 35.25,
+   "end": 37.55,
+   "text": "A, w porządku, rozumiem.",
+   "file": "006.mp3"
+  },
+  {
+   "i": 7,
+   "speaker": "agent",
+   "start": 38.0,
+   "end": 39.33,
+   "text": "Czego pan się obawia?",
+   "file": "007.mp3"
+  },
+  {
+   "i": 8,
+   "speaker": "customer",
+   "start": 39.78,
+   "end": 43.62,
+   "text": "Obawiam się przede wszystkim jednego: stłuczka z własnej winy.",
+   "file": "008.mp3"
+  },
+  {
+   "i": 9,
+   "speaker": "agent",
+   "start": 44.07,
+   "end": 46.68,
+   "text": "Mhm, jasne, zapisuję.",
+   "file": "009.mp3"
+  },
+  {
+   "i": 10,
+   "speaker": "agent",
+   "start": 47.13,
+   "end": 56.09,
+   "text": "Wspomniał pan, co pana martwi: stłuczka z własnej winy. Dlatego pakiet OC z AC pasuje, bo stłuczki z pana winy pokrywa AC.",
+   "file": "010.mp3"
+  },
+  {
+   "i": 11,
+   "speaker": "customer",
+   "start": 56.54,
+   "end": 57.35,
+   "text": "Rozumiem.",
+   "file": "011.mp3"
+  },
+  {
+   "i": 12,
+   "speaker": "agent",
+   "start": 57.8,
+   "end": 65.35,
+   "text": "AC pokrywa naprawę samochodu po kolizji, a także szkody po zdarzeniach losowych czy wandalizmie, a OC pokrywa cudze szkody.",
+   "file": "012.mp3"
+  },
+  {
+   "i": 13,
+   "speaker": "customer",
+   "start": 65.8,
+   "end": 66.48,
+   "text": "Dobrze.",
+   "file": "013.mp3"
+  },
+  {
+   "i": 14,
+   "speaker": "agent",
+   "start": 66.93,
+   "end": 71.29,
+   "text": "Składka za pakiet OC z AC wynosi 2 900 zł.",
+   "file": "014.mp3"
+  },
+  {
+   "i": 15,
+   "speaker": "customer",
+   "start": 71.74,
+   "end": 72.5,
+   "text": "No dobrze.",
+   "file": "015.mp3"
+  },
+  {
+   "i": 16,
+   "speaker": "customer",
+   "start": 72.95,
+   "end": 75.51,
+   "text": "Nie widzę potrzeby, żeby to kupować.",
+   "file": "016.mp3"
+  },
+  {
+   "i": 17,
+   "speaker": "agent",
+   "start": 75.96,
+   "end": 92.52,
+   "text": "Rozumiem, że to wydatek, który trudno uzasadnić, dopóki nic się nie dzieje. Proszę pomyśleć o jednym zdarzeniu, które mogłoby kosztować więcej niż 2 900 zł. Ochrona jest właśnie na takie sytuacje. Czy to odpowiada na pana wątpliwość?",
+   "file": "017.mp3"
+  },
+  {
+   "i": 18,
+   "speaker": "customer",
+   "start": 92.97,
+   "end": 95.92,
+   "text": "No, jedna szkoda by mnie kosztowała więcej.",
+   "file": "018.mp3"
+  },
+  {
+   "i": 19,
+   "speaker": "agent",
+   "start": 96.37,
+   "end": 107.18,
+   "text": "Przed podpisaniem umowy dostanie pan dokument z informacjami o produkcie, czyli kartę produktu, oraz ogólne warunki ubezpieczenia, OWU. Wysłać panu je e-mailem czy pocztą?",
+   "file": "019.mp3"
+  },
+  {
+   "i": 20,
+   "speaker": "customer",
+   "start": 107.63,
+   "end": 108.65,
+   "text": "Proszę pocztą.",
+   "file": "020.mp3"
+  },
+  {
+   "i": 21,
+   "speaker": "agent",
+   "start": 109.1,
+   "end": 113.2,
+   "text": "Do wniosku potrzebuję jeszcze kilku danych. Poproszę numer PESEL.",
+   "file": "021.mp3"
+  },
+  {
+   "i": 22,
+   "speaker": "customer",
+   "start": 113.65,
+   "end": 120.1,
+   "text": "40766059257.",
+   "file": "022.mp3"
+  },
+  {
+   "i": 23,
+   "speaker": "agent",
+   "start": 120.55,
+   "end": 123.53,
+   "text": "Dziękuję. A adres e-mail do korespondencji?",
+   "file": "023.mp3"
+  },
+  {
+   "i": 24,
+   "speaker": "customer",
+   "start": 123.98,
+   "end": 129.6,
+   "text": "m.wieczorek92@example.com",
+   "file": "024.mp3"
+  },
+  {
+   "i": 25,
+   "speaker": "agent",
+   "start": 130.05,
+   "end": 133.26,
+   "text": "Czy mam rozumieć, że pan decyduje się na tę polisę?",
+   "file": "025.mp3"
+  },
+  {
+   "i": 26,
+   "speaker": "customer",
+   "start": 133.71,
+   "end": 135.56,
+   "text": "Tak, zdecydowałem się.",
+   "file": "026.mp3"
+  },
+  {
+   "i": 27,
+   "speaker": "agent",
+   "start": 136.01,
+   "end": 138.52,
+   "text": "Dziękuję, to na tyle. Do widzenia.",
+   "file": "027.mp3"
+  },
+  {
+   "i": 28,
+   "speaker": "customer",
+   "start": 138.97,
+   "end": 140.62,
+   "text": "Hm, do widzenia.",
+   "file": "028.mp3"
+  }
+ ]
+}
