@@ -1,0 +1,18 @@
+# sales-call-coach settings. Values here are examples for the demo scenario.
+
+[model]
+brain = "cli"                  # cli (Claude Code login) | api (ANTHROPIC_API_KEY) | replay (saved results)
+name = "claude-sonnet-5-5"
+
+[privacy]
+mask_before_model = true       # PESEL, phone, e-mail, IBAN, plates, postcodes and the customer's name
+retention_days_audio = 90      # recordings: delete after 90 days (quality checks need ~3 months)
+retention_days_transcript = 180
+retention_days_scores = 365    # scores and audit log are kept longer for coaching history
+
+[review]
+random_sample_share = 0.05     # share of "fine" calls a person still checks every week
+uncertain_to_human = true      # unverified quotes or missing items go to a person
+
+[cost]
+asr_usd_per_minute = 0.003     # API speech-to-text price used in the report (OpenAI gpt-4o-mini-transcribe, list price 2026-12-01)

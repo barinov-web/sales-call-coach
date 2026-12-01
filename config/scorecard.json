@@ -1,5 +1,5 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "scale": {
     "2": "Met: fully done, clearly and in the right order",
     "1": "Partly met: done, but incomplete, vague or in the wrong order",
@@ -135,7 +135,7 @@
         "1": "Time pressure built on a vague claim that is not clearly false (e.g. 'prices will probably go up after New Year, better not wait').",
         "0": "A clearly misleading statement: fake deadline ('this price is only valid today'), cover the product does not give, 'everything is covered / there are no exclusions', or a false claim about the law."
       },
-      "note": "Pushy or repetitive selling without a false or vague factual claim is judged under item 10 (objection handling), not here."
+      "note": "Pushy or repetitive selling without a false or vague factual claim is judged under item 10, not here. Vague praise of our own offer ('our best package') is not misleading by itself."
     },
     {
       "id": 10,

@@ -1,0 +1,175 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Dzień dobry, TU Kalinowa. Dzwonię w sprawie ubezpieczenia, ma pani chwilę?"
+     }
+    ],
+    "reason": "Company and insurance purpose stated, but seller never gave own name, so only partly met."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "rozmowa jest nagrywana w celu poprawy jakości obsługi i udokumentowania oferty. Czy wyraża pani na to zgodę?"
+     }
+    ],
+    "reason": "Notice, purpose and chance to object given early."
+   },
+   {
+    "id": 3,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Mamy pani dane w naszym systemie, dlatego dzwonię."
+     }
+    ],
+    "reason": "Vague source, no basis or consent mentioned."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "W jaki sposób pani z niego korzysta, jak często tam pani bywa?"
+     },
+     {
+      "turn": 10,
+      "quote": "Co pani ma teraz, jeśli chodzi o ubezpieczenie?"
+     }
+    ],
+    "reason": "Open questions on object, use and current cover before offer; customer answered."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Jakie ryzyka są dla pani najważniejsze w mieszkaniu?"
+     }
+    ],
+    "reason": "Asked about risks, but never checked fire from old wiring against exclusions."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "bo dopasowuje ochronę do tego, jak pani faktycznie korzysta z lokalu"
+     }
+    ],
+    "reason": "Generic reason; does not link the named fire worry to a feature."
+   },
+   {
+    "id": 7,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "Ochrona dotyczy lokalu i wyposażenia, na przykład gdy sąsiad zaleje mieszkanie albo dojdzie do pożaru."
+     }
+    ],
+    "reason": "Describes cover but names no exclusion or limit."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "Cena to 830 zł za 12 miesięcy. Płatność jest jednorazowa, a jeśli woli pani rozłożyć, to są 4 raty po 216 zł."
+     }
+    ],
+    "reason": "Premium, period and payment options stated."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency or misleading claims found."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer raised no objection."
+   },
+   {
+    "id": 11,
+    "level": "0",
+    "evidence": [],
+    "reason": "No mention of IPID or OWU."
+   },
+   {
+    "id": 12,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Reprezentuję TU Kalinowa, jestem jej pracownikiem. Wynagrodzenie dostaję od firmy, a prowizja jest już zawarta w składce"
+     }
+    ],
+    "reason": "Clear: employee, on behalf of company, pay and commission explained."
+   },
+   {
+    "id": 13,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 26,
+      "quote": "To ja już zakładam, dobrze?"
+     },
+     {
+      "turn": 27,
+      "quote": "Mhm, dobrze."
+     }
+    ],
+    "reason": "Assumed yes with weak agreement; no direct decision question."
+   },
+   {
+    "id": 14,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 28,
+      "quote": "Dziękuję, to na tyle. Do widzenia."
+     }
+    ],
+    "reason": "Call ends with no recap or next step."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "home",
+   "outcome": "sold",
+   "premium_pln": 830,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Policy is being set up; no documents or follow-up arranged."
+  },
+  "summary": "Outbound home policy sold at 830 PLN with instalments. Recording notice and seller status handled well; no exclusions, no IPID/OWU, weak decision confirmation, no closing next step."
+ },
+ "usage": {
+  "input_tokens": 6090,
+  "output_tokens": 1475,
+  "cost_usd": 0.0232447,
+  "latency_s": 8.944395083002746,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

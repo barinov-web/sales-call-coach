@@ -1,0 +1,170 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "dzwoni Marta Zielińska z TU Kalinowa. Chodzi o ofertę ubezpieczenia: pakiet OC z AC."
+     }
+    ],
+    "reason": "Gave name, company and stated the insurance offer purpose."
+   },
+   {
+    "id": 2,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 24,
+      "quote": "A, i jeszcze jedno, rozmowa jest nagrywana."
+     }
+    ],
+    "reason": "Recording mentioned only late, with no purpose and no chance to object."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "zostawił pan prośbę o kontakt w formularzu na naszej stronie"
+     }
+    ],
+    "reason": "Named the source and basis: the customer's own contact request via the website form."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Do czego głównie pan go używa?"
+     },
+     {
+      "turn": 8,
+      "quote": "Jak wygląda pana obecna ochrona tego auta?"
+     },
+     {
+      "turn": 10,
+      "quote": "Jakiej kwoty za ubezpieczenie pan oczekuje?"
+     }
+    ],
+    "reason": "Asked about car, usage, current cover and budget before the offer; customer answered each."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Jakiego zdarzenia pan się boi najbardziej?"
+     }
+    ],
+    "reason": "Asked about risks (hail, branches) but never checked them against exclusions."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "Skoro jeździ pan często w trasy, także za granicę, to pakiet z AC ma sens"
+     }
+    ],
+    "reason": "Linked the customer's stated frequent and foreign trips to AC covering own car."
+   },
+   {
+    "id": 7,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "AC pokrywa naprawę samochodu po kolizji, a także szkody po zdarzeniach losowych czy wandalizmie"
+     }
+    ],
+    "reason": "Described cover but named no exclusions, deductible or limits."
+   },
+   {
+    "id": 8,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "To ubezpieczenie kosztuje 3 450 zł."
+     }
+    ],
+    "reason": "Premium only; no policy period or payment method."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency, false legal claims or unsupported promises detected."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer raised no objection."
+   },
+   {
+    "id": 11,
+    "level": "0",
+    "evidence": [],
+    "reason": "IPID and OWU never mentioned."
+   },
+   {
+    "id": 12,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Reprezentuję TU Kalinowa, jestem jej pracownikiem. Wynagrodzenie dostaję od firmy, a prowizja jest już zawarta w składce"
+     }
+    ],
+    "reason": "Clearly stated employee status, whom she represents, and commission included in premium."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 26,
+      "quote": "pakiet OC z AC za 3 450 zł, decyzja po pana stronie, a ja odezwę się w piątek o 18:00"
+     }
+    ],
+    "reason": "Recapped offer and set a concrete call-back day and time."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "follow_up",
+   "premium_pln": 3450,
+   "policy_start": null,
+   "callback_at": "2026-11-27T18:00",
+   "document_channel": null,
+   "next_step": "Seller will call the customer back on Friday 27 November at 18:00 for his decision."
+  },
+  "summary": "Outbound OC+AC offer after web form request. Good needs analysis and seller-status answer; recording notice late, no exclusions, no payment terms, no documents. Callback agreed."
+ },
+ "usage": {
+  "input_tokens": 6036,
+  "output_tokens": 1990,
+  "cost_usd": 0.0281787,
+  "latency_s": 12.545101624971721,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

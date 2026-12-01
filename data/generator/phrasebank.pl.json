@@ -1777,7 +1777,7 @@
     [
      {
       "s": "A",
-      "t": "Skoro {need_1_ref}, to {product} będzie dobrym wyborem, bo pokrywa szkody wyrządzone innym uczestnikom ruchu, a to ryzyko dotyczy każdego kierowcy."
+      "t": "Skoro {need_1_ref}, proponuję {product}, bo {need_fit}."
      },
      {
       "s": "C",
@@ -1787,51 +1787,41 @@
     [
      {
       "s": "A",
-      "t": "Zapamiętał{aem}, że {need_1_ref}. Dlatego proponuję {product}, bo odpowiada za szkody, które {pan} może wyrządzić innym przy każdej jeździe."
+      "t": "Mówił{a} {pan}, że {need_1_ref}. Dlatego proponuję {product}: {need_fit}."
      },
      {
       "s": "C",
-      "t": "No tak."
+      "t": "No tak, to ma sens."
      }
     ],
     [
      {
       "s": "A",
-      "t": "Ponieważ {need_1_ref}, taka polisa daje {panu} spokój, że ewentualna kolizja nie obciąży {pana_g} finansowo wobec poszkodowanego."
+      "t": "Biorąc pod uwagę, że {need_1_ref}, polecam {product}, bo {need_fit}."
      },
      {
       "s": "C",
-      "t": "No tak, o to mi chodzi."
+      "t": "Aha, okej."
      }
     ],
     [
      {
       "s": "A",
-      "t": "Z tego, co {pan} powiedział{a}, wynika, że {need_1_ref}. Dlatego proponuję {product}, bo pokrywa cudze szkody, a one są zwykle najkosztowniejsze po kolizji."
+      "t": "Skoro najbardziej martwi {pana} {risk_1}, proponuję {product}, bo {risk_1_covered}."
      },
      {
       "s": "C",
-      "t": "Aha."
+      "t": "To dobrze."
      }
     ],
     [
      {
       "s": "A",
-      "t": "Biorąc pod uwagę, że {need_1_ref}, polecam {product}. Chroni {pana} wtedy, gdy to {pan} będzie sprawcą zdarzenia."
+      "t": "Wspomniał{a} {pan}, co {pana} martwi: {risk_1}. Dlatego {product} pasuje, bo {risk_1_covered}."
      },
      {
       "s": "C",
-      "t": "Okej, to ma sens."
-     }
-    ],
-    [
-     {
-      "s": "A",
-      "t": "Skoro najbardziej martwi {pana} {risk_1}, to {product} jest tu podstawą, bo właśnie takie szkody wobec innych pokrywa."
-     },
-     {
-      "s": "C",
-      "t": "No tak."
+      "t": "Rozumiem."
      }
     ]
    ],
@@ -1903,7 +1893,7 @@
     [
      {
       "s": "A",
-      "t": "Skoro {need_1_ref}, to pakiet z AC ma sens, bo oprócz cudzych szkód chroni także {pana_g} własny samochód."
+      "t": "Skoro {need_1_ref}, proponuję {product}, bo {need_fit}."
      },
      {
       "s": "C",
@@ -1913,47 +1903,37 @@
     [
      {
       "s": "A",
-      "t": "Zapamiętał{aem}, że {need_1_ref}. Dlatego proponuję {product}, bo gdy coś się stanie z autem, naprawa nie obciąży wtedy tylko {pana_g}."
+      "t": "Mówił{a} {pan}, że {need_1_ref}. Dlatego proponuję {product}: {need_fit}."
      },
      {
       "s": "C",
-      "t": "No tak."
+      "t": "No tak, to ma sens."
      }
     ],
     [
      {
       "s": "A",
-      "t": "Skoro martwi {pana} {risk_1}, to warto wziąć pakiet z AC, bo to właśnie AC zabezpiecza własny pojazd, a samo OC tego nie robi."
+      "t": "Biorąc pod uwagę, że {need_1_ref}, polecam {product}, bo {need_fit}."
      },
      {
       "s": "C",
-      "t": "Rozumiem."
+      "t": "Aha, okej."
      }
     ],
     [
      {
       "s": "A",
-      "t": "Z tego, co {pan} powiedział{a}, wynika, że {need_1_ref}. Dlatego proponuję {product}, bo łączy odpowiedzialność wobec innych z ochroną {pana_g} auta."
+      "t": "Skoro najbardziej martwi {pana} {risk_1}, proponuję {product}, bo {risk_1_covered}."
      },
      {
       "s": "C",
-      "t": "Aha."
+      "t": "To dobrze."
      }
     ],
     [
      {
       "s": "A",
-      "t": "Biorąc pod uwagę, że {need_1_ref}, polecam {product}. Chroni {pana} niezależnie od tego, czy to {pan} spowoduje zdarzenie, czy ktoś inny uszkodzi auto."
-     },
-     {
-      "s": "C",
-      "t": "Okej, to ma sens."
-     }
-    ],
-    [
-     {
-      "s": "A",
-      "t": "Wspomniał{a} {pan}, że martwi {pana} {risk_1}. Samo OC tego nie pokryje, dlatego proponuję {product}."
+      "t": "Wspomniał{a} {pan}, co {pana} martwi: {risk_1}. Dlatego {product} pasuje, bo {risk_1_covered}."
      },
      {
       "s": "C",
@@ -2029,7 +2009,7 @@
     [
      {
       "s": "A",
-      "t": "Skoro {need_1_ref}, to {product} będzie dobrym wyborem, bo szkody takie jak pożar czy zalanie zdarzają się niezależnie od tego, czy {pan} jest w domu."
+      "t": "Skoro {need_1_ref}, proponuję {product}, bo {need_fit}."
      },
      {
       "s": "C",
@@ -2039,51 +2019,41 @@
     [
      {
       "s": "A",
-      "t": "Zapamiętał{aem}, że {need_1_ref}. Dlatego proponuję {product}, bo ochrona działa także wtedy, gdy {pana_g} nie ma w lokalu."
+      "t": "Mówił{a} {pan}, że {need_1_ref}. Dlatego proponuję {product}: {need_fit}."
      },
      {
       "s": "C",
-      "t": "No tak."
+      "t": "No tak, to ma sens."
      }
     ],
     [
      {
       "s": "A",
-      "t": "Skoro martwi {pana} {risk_1}, to {product} jest dobrym rozwiązaniem, bo chroni lokal i wyposażenie właśnie przed szkodami z tej grupy."
+      "t": "Biorąc pod uwagę, że {need_1_ref}, polecam {product}, bo {need_fit}."
      },
      {
       "s": "C",
-      "t": "Rozumiem."
+      "t": "Aha, okej."
      }
     ],
     [
      {
       "s": "A",
-      "t": "Z tego, co {pan} powiedział{a}, wynika, że {need_1_ref}. Dlatego proponuję {product}, bo dopasowuje ochronę do tego, jak {pan} faktycznie korzysta z lokalu."
-     },
-     {
-      "s": "C",
-      "t": "Aha."
-     }
-    ],
-    [
-     {
-      "s": "A",
-      "t": "Biorąc pod uwagę, że {need_1_ref}, polecam {product}. Zabezpiecza {pana} finansowo przed skutkami szkody, której samemu trudno uniknąć."
-     },
-     {
-      "s": "C",
-      "t": "Okej, to ma sens."
-     }
-    ],
-    [
-     {
-      "s": "A",
-      "t": "Wspomniał{a} {pan}, że martwi {pana} {risk_1}. Właśnie dlatego proponuję {product}, bo to ryzyko jest w zakresie."
+      "t": "Skoro najbardziej martwi {pana} {risk_1}, proponuję {product}, bo {risk_1_covered}."
      },
      {
       "s": "C",
       "t": "To dobrze."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Wspomniał{a} {pan}, co {pana} martwi: {risk_1}. Dlatego {product} pasuje, bo {risk_1_covered}."
+     },
+     {
+      "s": "C",
+      "t": "Rozumiem."
      }
     ]
    ],
@@ -3168,7 +3138,7 @@
      [
       {
        "s": "A",
-       "t": "Rozumiem. To prześlę {panu} ofertę mailem."
+       "t": "Jasne, prześlę ofertę mailem, żeby mógł{a} {pan} spokojnie porównać zakres i cenę."
       },
       {
        "s": "C",
@@ -3304,11 +3274,11 @@
      [
       {
        "s": "A",
-       "t": "Rozumiem {pana}. Różne firmy liczą inne ryzyko i inne warunki, więc same liczby nie wystarczą. U nas składka {premium} obejmuje to, co omówiliśmy, i mogę to jeszcze raz wyliczyć. Czy to odpowiada na {pana_g} wątpliwość?"
+       "t": "Rozumiem {pana}, różnica w cenie jest widoczna. Tańsze oferty często mają wyższy udział własny albo niższą sumę ubezpieczenia, a u nas udział własny to {deductible}. Proszę sprawdzić te dwie rzeczy w tamtej ofercie. Czy to odpowiada na {pana_g} wątpliwość?"
       },
       {
        "s": "C",
-       "t": "Tak, dobrze."
+       "t": "Tak, sprawdzę udział własny."
       }
      ],
      [
@@ -3356,7 +3326,7 @@
      [
       {
        "s": "A",
-       "t": "Rozumiem {pana}. Ceny są różne, ale zakres mamy dobry."
+       "t": "Różnica w cenie zwykle wynika z udziału własnego i sumy ubezpieczenia, warto je porównać."
       },
       {
        "s": "C",
@@ -3494,7 +3464,7 @@
      [
       {
        "s": "A",
-       "t": "Rozumiem. Nasza oferta może być korzystniejsza."
+       "t": "Przy odnowieniu warto porównać zakres i udział własny, bo polisy mocno się tym różnią."
       },
       {
        "s": "C",
@@ -3514,7 +3484,7 @@
      [
       {
        "s": "A",
-       "t": "Mamy bardzo dobrą ofertę, warto ją zobaczyć. Czy to {panu} coś mówi?"
+       "t": "Obecną polisę można zestawić z naszą, kiedy będzie się kończyć, i wtedy wybrać lepszą."
       },
       {
        "s": "C",
@@ -3682,7 +3652,7 @@
      [
       {
        "s": "A",
-       "t": "Wiele osób kupuje tak ubezpieczenia, to wygodne."
+       "t": "Umowę można też zawrzeć online albo w oddziale, a dziś tylko przedstawię warunki."
       },
       {
        "s": "C",
@@ -3798,7 +3768,7 @@
      [
       {
        "s": "A",
-       "t": "Rozumiem {pana}. Wielu klientów tak myśli, dopóki nie zdarzy się szkoda. Jeśli {pan} woli, wybierzemy najmniejszy zakres, który chroni przed najpoważniejszymi kosztami. Czy teraz jest to dla {pana_g} jaśniejsze?"
+       "t": "Rozumiem {pana}, dotąd nic się nie stało i to dobrze. Ale jedna poważna szkoda kosztuje zwykle więcej niż składka za kilka lat, a polisa jest właśnie na tę jedną sytuację. Czy teraz jest to dla {pana_g} jaśniejsze?"
       },
       {
        "s": "C",
@@ -3850,7 +3820,7 @@
      [
       {
        "s": "A",
-       "t": "Rozumiem {pana}. Ochrona jest ważna, nawet jeśli nic się dotąd nie działo. Czy to {panu} coś mówi?"
+       "t": "Jedna szkoda potrafi kosztować kilka razy więcej niż roczna składka, dlatego to ma sens."
       },
       {
        "s": "C",
@@ -3860,7 +3830,7 @@
      [
       {
        "s": "A",
-       "t": "Wielu klientów tak myśli, ale potem się cieszą, że mają polisę."
+       "t": "Polisa nie jest na codzienność, tylko na jedną dużą szkodę, której nikt nie planuje."
       },
       {
        "s": "C",
@@ -4595,7 +4565,7 @@
     [
      {
       "s": "A",
-      "t": "Dobrze, czyli jesteśmy umówieni: {callback} dzwonię z odpowiedzią na pytania i z ostateczną ofertą. Miłego dnia."
+      "t": "Dobrze, czyli jesteśmy umówieni: przemyśli {pan} ofertę na {product}, a ja {callback} dzwonię z odpowiedzią na pytania. Miłego dnia."
      },
      {
       "s": "C",
@@ -4719,7 +4689,7 @@
     [
      {
       "s": "A",
-      "t": "Podsumuję: nie decyduje się {pan} dzisiaj na {product}, zostaje {pan} przy obecnej ochronie. Wyślę {panu} jeszcze dziś ofertę z ceną {premium} na e-mail i nie będę dzwonić. Dziękuję za rozmowę."
+      "t": "Podsumuję: nie decyduje się {pan} dzisiaj na {product}. Wyślę {panu} jeszcze dziś ofertę z ceną {premium} na e-mail i nie będę dzwonić. Dziękuję za rozmowę."
      },
      {
       "s": "C",
@@ -4761,7 +4731,7 @@
     [
      {
       "s": "A",
-      "t": "Czyli dziękuje {pan} za ofertę, zostaje {pan} przy obecnym rozwiązaniu. Zostawiam {panu} ofertę w mailu, wyślę ją dziś, bez dalszych telefonów. Dziękuję za rozmowę."
+      "t": "Czyli dziękuje {pan} za ofertę i dziś nie zawieramy umowy. Wyślę {panu} ofertę mailem jeszcze dzisiaj, bez dalszych telefonów. Dziękuję za rozmowę."
      },
      {
       "s": "C",

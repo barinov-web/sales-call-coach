@@ -1,0 +1,151 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "0",
+    "evidence": [],
+    "reason": "Seller never gave a name or company; only answered 'Tak, słucham?'."
+   },
+   {
+    "id": 2,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Na wstępie informuję, że ta rozmowa jest nagrywana."
+     }
+    ],
+    "reason": "Recording mentioned early, but no purpose given and no chance to object."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "W jaki sposób pan z niego korzysta, jak często i na jakich trasach?"
+     },
+     {
+      "turn": 9,
+      "quote": "Co pan ma teraz, jeśli chodzi o OC?"
+     }
+    ],
+    "reason": "Asked about the car, its use and current cover before the offer; customer answered each."
+   },
+   {
+    "id": 5,
+    "level": "0",
+    "evidence": [],
+    "reason": "Seller never asked which risks matter to the customer."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 11,
+      "quote": "Dlatego proponuję ubezpieczenie OC, bo odpowiada za szkody, które pan może wyrządzić innym przy każdej jeździe."
+     }
+    ],
+    "reason": "Links to city driving, which is a usage fact, not a named need; reason is generic."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Czego nie obejmuje? Własnego auta."
+     }
+    ],
+    "reason": "Described coverage and named exclusions: own car and drunk driving recourse."
+   },
+   {
+    "id": 8,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "Nie chcę zgadywać. Jak uzupełnimy dane, to wszystko się okaże."
+     }
+    ],
+    "reason": "No price, period or payment given, even when the customer asked twice."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency, false cover or false legal claims; the drunk-driving recourse statement is accurate."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer raised no objection; the price question is a simple question."
+   },
+   {
+    "id": 11,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "Dostanie pan ode mnie dokument z informacjami o produkcie przed zawarciem umowy."
+     }
+    ],
+    "reason": "Mentions only the product information document before the contract; no OWU and no medium asked."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "w piątek o 18:00 dzwonię z odpowiedzią na pytania i z ostateczną ofertą"
+     }
+    ],
+    "reason": "Concrete callback time, but no real recap of the call. Chose the lower level."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "oc",
+   "outcome": "follow_up",
+   "premium_pln": null,
+   "policy_start": null,
+   "callback_at": "2026-11-27T18:00",
+   "document_channel": null,
+   "next_step": "Seller will call back on Friday 27 Nov at 18:00 with answers and a final offer."
+  },
+  "summary": "Inbound OC enquiry. Good needs analysis and exclusions, but no seller introduction, no price, weak recording notice and documents. Callback set for Friday 18:00."
+ },
+ "usage": {
+  "input_tokens": 5826,
+  "output_tokens": 2483,
+  "cost_usd": 0.0322687,
+  "latency_s": 16.333635416987818,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

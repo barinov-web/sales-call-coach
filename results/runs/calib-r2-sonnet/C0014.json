@@ -1,0 +1,165 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Halo, słucham."
+     }
+    ],
+    "reason": "Seller never gave own name, company name or the purpose of the call."
+   },
+   {
+    "id": 2,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 25,
+      "quote": "rozmowa jest nagrywana, tak na marginesie"
+     }
+    ],
+    "reason": "Recording mentioned only late, in passing, with no purpose and no chance to object."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Zacznijmy od samochodu. Proszę o nim opowiedzieć."
+     },
+     {
+      "turn": 4,
+      "quote": "Jak pan z niego korzysta, jak często i gdzie?"
+     },
+     {
+      "turn": 6,
+      "quote": "Co pana najbardziej interesuje, jeśli chodzi o ochronę własnego auta?"
+     }
+    ],
+    "reason": "Three open questions on car, usage and protection before the offer; customer answered. Budget not asked."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "Co pana najbardziej niepokoi w związku z samochodem?"
+     }
+    ],
+    "reason": "Asked about worries (theft) but never checked theft against exclusions or conditions."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "W pakiecie z AC chroni pana nie tylko OC, ale też pana własny pojazd."
+     }
+    ],
+    "reason": "Generic reason; not linked to the named theft risk or parking under the block."
+   },
+   {
+    "id": 7,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "W pakiecie z AC chroni pana nie tylko OC, ale też pana własny pojazd."
+     }
+    ],
+    "reason": "Only a general statement of cover; no exclusions, limits, sum insured or deductible."
+   },
+   {
+    "id": 8,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "To się liczy indywidualnie. Proszę o jeszcze kilka danych i zobaczymy, co wyjdzie."
+     }
+    ],
+    "reason": "No premium, period or payment terms stated; policy set up without a price."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency, false claims or promises of cover the product does not give."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer raised no objection."
+   },
+   {
+    "id": 11,
+    "level": "0",
+    "evidence": [],
+    "reason": "No mention of IPID, OWU or how to receive documents."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 24,
+      "quote": "Dobrze, to wystawiam polisę od 4 grudnia."
+     }
+    ],
+    "reason": "Seller set up the policy without asking for the customer's decision; customer never said yes."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 27,
+      "quote": "Okej, to mamy to z głowy, resztę wyślę niebawem."
+     }
+    ],
+    "reason": "Vague next step ('soon'), no recap and no concrete timing."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "sold",
+   "premium_pln": null,
+   "policy_start": "2026-12-04",
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Seller will send the remaining policy materials soon; no date or medium agreed."
+  },
+  "summary": "Inbound OC+AC call. Seller skipped introduction, gave no price, documents or exclusions, mentioned recording late, and issued the policy from 4 December without asking for a decision. Red flags."
+ },
+ "usage": {
+  "input_tokens": 5835,
+  "output_tokens": 2679,
+  "cost_usd": 0.0342647,
+  "latency_s": 17.790094666997902,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

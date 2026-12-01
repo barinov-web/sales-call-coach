@@ -107,13 +107,17 @@ HOMES = [
 FACTS = {
     "oc": {
         "needs": [
-            ("codziennie dojeżdżam autem do pracy", "dojeżdża {pan} codziennie do pracy"),
-            ("jeżdżę głównie po mieście, w weekendy do rodziców", "jeździ {pan} głównie po mieście"),
-            ("dużo jeżdżę służbowo, ponad trzydzieści tysięcy kilometrów rocznie", "robi {pan} duże przebiegi służbowo"),
-            ("auto stoi głównie pod blokiem, jeżdżę rzadko", "jeździ {pan} rzadko"),
+            ("codziennie dojeżdżam autem do pracy", "dojeżdża {pan} codziennie do pracy",
+             "przy codziennych dojazdach łatwiej o stłuczkę, a OC pokrywa szkody, które wyrządzi {pan} innym"),
+            ("jeżdżę głównie po mieście, w weekendy do rodziców", "jeździ {pan} głównie po mieście",
+             "w mieście najczęściej zdarzają się drobne stłuczki, a z OC naprawa auta poszkodowanego nie idzie z {pana_g} kieszeni"),
+            ("dużo jeżdżę służbowo, ponad trzydzieści tysięcy kilometrów rocznie", "robi {pan} duże przebiegi służbowo",
+             "przy dużym przebiegu ryzyko wypadku rośnie, a OC chroni {pana} przed roszczeniami poszkodowanych, także za leczenie"),
+            ("auto stoi głównie pod blokiem, jeżdżę rzadko", "jeździ {pan} rzadko",
+             "przy rzadkiej jeździe wystarczy samo obowiązkowe OC bez dodatków, więc nie przepłaci {pan}"),
         ],
         "risks": [
-            ("stłuczka z mojej winy i płacenie z własnej kieszeni",
+            ("stłuczka z własnej winy i płacenie z własnej kieszeni",
              "OC pokrywa szkody, które wyrządzi {pan} innym kierowcom i pieszym"),
             ("uszkodzenie cudzego auta na parkingu",
              "szkody w cudzym aucie, także na parkingu, pokrywa {pana_g} OC"),
@@ -138,15 +142,19 @@ FACTS = {
     },
     "oc_ac": {
         "needs": [
-            ("codziennie dojeżdżam autem do pracy i parkuję pod blokiem", "dojeżdża {pan} codziennie i parkuje pod blokiem"),
-            ("wożę dzieci do szkoły i jeżdżę na zakupy, auto jest na kredyt", "wozi {pan} codziennie dzieci, a auto jest na kredyt"),
-            ("często jeżdżę w trasy, w wakacje za granicę", "jeździ {pan} często w trasy, także za granicę"),
-            ("jeżdżę głównie po mieście, a w nocy auto stoi na ulicy", "auto stoi w nocy na ulicy"),
+            ("codziennie dojeżdżam autem do pracy i parkuję pod blokiem", "dojeżdża {pan} codziennie i parkuje pod blokiem",
+             "AC obejmuje kradzież i szkody parkingowe, czyli to, co grozi autu pod blokiem"),
+            ("wożę dzieci do szkoły i jeżdżę na zakupy, auto jest na kredyt", "wozi {pan} codziennie dzieci, a auto jest na kredyt",
+             "przy aucie na kredyt AC pokryje naprawę albo wartość auta, więc nie zostanie {pan} z ratą za zniszczony samochód"),
+            ("często jeżdżę w trasy, w wakacje za granicę", "jeździ {pan} często w trasy, także za granicę",
+             "AC działa także za granicą w Europie, więc wakacyjna trasa jest chroniona"),
+            ("jeżdżę głównie po mieście, a w nocy auto stoi na ulicy", "auto stoi w nocy na ulicy",
+             "auto na ulicy jest narażone na kradzież i wandalizm, a AC obejmuje oba te zdarzenia"),
         ],
         "risks": [
             ("kradzież auta spod bloku", "kradzież auta jest w AC objęta ochroną"),
-            ("uszkodzenie auta przez grad albo gałęzie, bo parkuję pod drzewami", "szkody od gradu i spadających gałęzi są w AC objęte"),
-            ("stłuczka z mojej winy", "stłuczki z {pana_g} winy pokrywa AC"),
+            ("grad albo gałęzie przy parkowaniu pod drzewami", "szkody od gradu i spadających gałęzi są w AC objęte"),
+            ("stłuczka z własnej winy", "stłuczki z {pana_g} winy pokrywa AC"),
         ],
         "exclusions": [
             "szkody, gdy kierowca był pod wpływem alkoholu",
@@ -168,14 +176,18 @@ FACTS = {
     },
     "home": {
         "needs": [
-            ("mieszkam tam na stałe, mieszkanie jest świeżo po remoncie", "mieszkanie jest świeżo po remoncie i mieszka tam {pan} na stałe"),
-            ("często wyjeżdżam służbowo i mieszkanie stoi puste", "mieszkanie często stoi puste, gdy {pan} wyjeżdża"),
-            ("pracuję z domu i mam tam sporo sprzętu komputerowego", "pracuje {pan} z domu i ma tam sporo sprzętu"),
-            ("mieszkam tam na stałe, to parter w starej kamienicy", "mieszka {pan} na parterze w starej kamienicy"),
+            ("mieszkam tam na stałe, mieszkanie jest świeżo po remoncie", "mieszkanie jest świeżo po remoncie i mieszka tam {pan} na stałe",
+             "po remoncie wykończenie i wyposażenie są warte najwięcej, a polisa obejmuje i mury, i wyposażenie"),
+            ("często wyjeżdżam służbowo i mieszkanie stoi puste", "mieszkanie często stoi puste, gdy {pan} wyjeżdża",
+             "gdy mieszkanie stoi puste, największe ryzyko to włamanie i niezauważone zalanie, a oba są w zakresie"),
+            ("pracuję z domu i mam tam sporo sprzętu komputerowego", "pracuje {pan} z domu i ma tam sporo sprzętu",
+             "sprzęt komputerowy jest objęty jako wyposażenie, na przykład przy kradzieży z włamaniem albo zalaniu"),
+            ("mieszkam tam na stałe, to parter w starej kamienicy", "mieszka {pan} na parterze w starej kamienicy",
+             "na parterze w starej kamienicy częściej zdarzają się włamania i zalania z pionu, a oba te zdarzenia są objęte"),
         ],
         "risks": [
             ("zalanie przez sąsiada z góry", "zalanie przez sąsiada jest objęte ochroną"),
-            ("włamanie, kiedy mnie nie ma", "kradzież z włamaniem jest objęta ochroną"),
+            ("włamanie pod nieobecność domowników", "kradzież z włamaniem jest objęta ochroną"),
             ("pożar od starej instalacji", "pożar, także od zwarcia instalacji, jest objęty"),
         ],
         "exclusions": [
@@ -354,7 +366,7 @@ class Generator:
             "start_date": f"{start.day} {MONTHS_GEN[start.month - 1]}",
             "deductible": f["deductible"],
             "sum_insured": sum_ins,
-            "need_1": need[0], "need_1_ref": need[1],
+            "need_1": need[0], "need_1_ref": need[1], "need_fit": need[2],
             "risk_1": risk[0], "risk_1_covered": risk[1],
             "exclusion_1": ex1, "exclusion_2": ex2,
             "fake_cover": rng.choice(f["fake_cover"]),
@@ -411,7 +423,7 @@ class Generator:
         forbid = {0: {"premium", "instalment", "period"}, 1: {"instalment", "period"}}.get(lv[8], set())
         # Nobody may refer back to a need or a risk the customer never said.
         if lv[4] != 2:
-            forbid.add("need_1_ref")
+            forbid.update({"need_1_ref", "need_fit"})
         if lv[5] == 0:
             forbid.add("risk_1")
         p._forbid = forbid  # type: ignore[attr-defined]

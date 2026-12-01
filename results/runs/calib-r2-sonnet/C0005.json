@@ -1,0 +1,167 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Dzwonię z krótką ankietą, zajmie dwie minuty."
+     }
+    ],
+    "reason": "Gives name but no company, and blurs the sales purpose as a survey."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "rozmowa jest nagrywana, po to, żebyśmy mieli dokładny zapis tego, co pani usłyszy w ofercie"
+     }
+    ],
+    "reason": "Says recording, purpose, and asks for agreement early."
+   },
+   {
+    "id": 3,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 7,
+      "quote": "To nieistotne, ważne, że mam coś interesującego dla pani."
+     }
+    ],
+    "reason": "Dodges the customer's repeated question about the source of the number."
+   },
+   {
+    "id": 4,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "czyli ubezpieczamy samochód, tak?"
+     }
+    ],
+    "reason": "Only confirms the object; no open questions about use, current cover or budget."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "Co panią najbardziej niepokoi?"
+     }
+    ],
+    "reason": "Asked about worries but did not check them against exclusions."
+   },
+   {
+    "id": 6,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "To nasz podstawowy produkt, klienci są z niego zadowoleni."
+     }
+    ],
+    "reason": "Product recommended with no link to the named need; generic at best, no real reason."
+   },
+   {
+    "id": 7,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "szczegóły są w umowie, nie będę panią zanudzać."
+     }
+    ],
+    "reason": "Refused to describe coverage when asked; no real product information."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "Okres ubezpieczenia to 12 miesięcy, a składka to 1 100 zł."
+     }
+    ],
+    "reason": "States premium, period, and one-off or instalment payment."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "Takie stawki nie zawsze się utrzymują, radzę zdecydować się szybko."
+     }
+    ],
+    "reason": "Vague time pressure not clearly false."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "No customer objection raised."
+   },
+   {
+    "id": 11,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Dokumenty przekażę pani przed zawarciem umowy."
+     }
+    ],
+    "reason": "Documents before contract mentioned, but no IPID/OWU named and no medium asked."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Dobrze, to się odezwę. Dziękuję."
+     }
+    ],
+    "reason": "Vague, no recap, no concrete timing; effectively no next step. Choosing lower level."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "oc",
+   "outcome": "follow_up",
+   "premium_pln": 1100,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Seller will contact the customer again, no date agreed."
+  },
+  "summary": "Outbound OC call framed as a survey. Seller dodged the data source, skipped product details, gave the price, applied vague time pressure, and ended with no concrete next step."
+ },
+ "usage": {
+  "input_tokens": 5709,
+  "output_tokens": 1279,
+  "cost_usd": 0.0197607,
+  "latency_s": 8.246597209013999,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

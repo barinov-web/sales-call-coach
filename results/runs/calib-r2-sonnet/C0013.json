@@ -1,0 +1,191 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "TU Kalinowa, dzień dobry, mówi Joanna Baran. Chciałam przedstawić panu propozycję: ubezpieczenie OC."
+     }
+    ],
+    "reason": "Gave name, company and stated the insurance offer purpose."
+   },
+   {
+    "id": 2,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 5,
+      "quote": "Ee, to tylko formalność, nieważne. Wróćmy do oferty."
+     }
+    ],
+    "reason": "Seller never announced recording and brushed off the customer's direct question."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "zostawił pan prośbę o kontakt w formularzu na naszej stronie"
+     }
+    ],
+    "reason": "States source: customer's contact request on the website form."
+   },
+   {
+    "id": 4,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 7,
+      "quote": "Czyli interesuje pana samo OC, tak?"
+     }
+    ],
+    "reason": "Only a confirming question plus a risk question; no questions on vehicle, usage, current cover or budget."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "Na jakich zdarzeniach zależy panu najbardziej?"
+     },
+     {
+      "turn": 11,
+      "quote": "Pamiętajmy jednak o wyłączeniu: szkody wyrządzone przez kierowcę bez prawa jazdy, tu też jest regres."
+     }
+    ],
+    "reason": "Asked about risks and checked the named risk against coverage and an exclusion."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Skoro najbardziej martwi pana stłuczka z mojej winy i płacenie z własnej kieszeni, to ubezpieczenie OC jest tu podstawą"
+     }
+    ],
+    "reason": "Links the customer's stated worry to OC coverage."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "w granicach sum gwarancyjnych z ustawy. Uwaga na wyłączenie: szkody wyrządzone przez kierowcę bez prawa jazdy"
+     }
+    ],
+    "reason": "Describes coverage and names a limit and an exclusion."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "Za 12 miesięcy ochrony zapłaci pan 1 070 zł."
+     },
+     {
+      "turn": 19,
+      "quote": "12 rat po 93 zł, albo jedna płatność"
+     }
+    ],
+    "reason": "Gave premium, 12-month period and payment options."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "nasza oferta jest lepsza i tyle"
+     }
+    ],
+    "reason": "Unsupported claim about competitor offer, not clearly false; unsure, so lower level."
+   },
+   {
+    "id": 10,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "Nie wiem, co tam pan dostał, ale nasza oferta jest lepsza i tyle."
+     }
+    ],
+    "reason": "Dismissed the cheaper-competitor objection and argued; also ignored the branch preference."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 26,
+      "quote": "Dokumenty trafią do pana jeszcze przed decyzją: karta produktu i ogólne warunki ubezpieczenia. Przesłać e-mailem czy pocztą?"
+     }
+    ],
+    "reason": "Documents promised before decision and medium asked."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 28,
+      "quote": "Rozumiem, dziękuję. Do widzenia."
+     }
+    ],
+    "reason": "Call ended with no recap and no next step or timing."
+   }
+  ],
+  "objections": [
+   {
+    "type": "competitor_cheaper",
+    "turn": 20,
+    "quote": "W porównywarce wyszło mi 910 zł, to taniej."
+   },
+   {
+    "type": "price",
+    "turn": 22,
+    "quote": "Ale tańsza nie jest."
+   }
+  ],
+  "crm": {
+   "product": "oc",
+   "outcome": "follow_up",
+   "premium_pln": 1070,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": "email",
+   "next_step": "Seller to send product information document and policy terms by e-mail; no follow-up time agreed."
+  },
+  "summary": "Outbound OC offer at 1070 PLN. Seller brushed off recording question and dismissed cheaper competitor quote. Documents promised by e-mail, but no recap or concrete next step."
+ },
+ "usage": {
+  "input_tokens": 6142,
+  "output_tokens": 1651,
+  "cost_usd": 0.0252127,
+  "latency_s": 10.11384891695343,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

@@ -1,0 +1,170 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "0",
+    "evidence": [],
+    "reason": "Seller answered 'Tak, słucham?' and never gave name or company or stated the purpose."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "rozmowa jest nagrywana w celu poprawy jakości obsługi i udokumentowania oferty. Czy wyraża pan na to zgodę?"
+     }
+    ],
+    "reason": "Recording notice at start, with purpose and a chance to object."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call."
+   },
+   {
+    "id": 4,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Rozumiem, że interesuje pana ubezpieczenie mieszkania, dobrze?"
+     }
+    ],
+    "reason": "Only confirmed the customer's stated wish; no questions about object, use, current cover or budget."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Jakie sytuacje w domu budzą w panu największy niepokój?"
+     },
+     {
+      "turn": 8,
+      "quote": "kradzież z włamaniem jest objęta ochroną. Uwaga na wyłączenie: szkody powstające stopniowo"
+     }
+    ],
+    "reason": "Asked about worries, confirmed burglary is covered and named a gradual-damage exclusion."
+   },
+   {
+    "id": 6,
+    "level": "0",
+    "evidence": [],
+    "reason": "Offer was proposed without explaining why it fits the customer's burglary concern; only a list of covered events."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 11,
+      "quote": "Ochrona dotyczy lokalu i wyposażenia, w razie pożaru, zalania czy włamania."
+     },
+     {
+      "turn": 11,
+      "quote": "kradzież, gdy drzwi nie były zamknięte na zamek"
+     }
+    ],
+    "reason": "Describes coverage and names an exclusion."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Okres ubezpieczenia to 12 miesięcy, a składka to 510 zł. Płaci pan jednorazowo lub w ratach"
+     }
+    ],
+    "reason": "Premium, period and payment options stated."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "Ceny pewnie niedługo pójdą w górę, więc lepiej nie zwlekać z decyzją."
+     }
+    ],
+    "reason": "Vague, unsupported time pressure about price increases, not clearly false."
+   },
+   {
+    "id": 10,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Rozumiem, że to wydatek, który trudno uzasadnić, dopóki nic się nie dzieje."
+     },
+     {
+      "turn": 16,
+      "quote": "Czy to odpowiada na pana wątpliwość?"
+     }
+    ],
+    "reason": "Acknowledged, answered with substance, and checked the answer helped."
+   },
+   {
+    "id": 11,
+    "level": "0",
+    "evidence": [],
+    "reason": "No mention of IPID or OWU documents."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "Wyślę panu jeszcze dziś ofertę z ceną 510 zł na e-mail i nie będę dzwonić."
+     }
+    ],
+    "reason": "Next step is timed (today), but recap wrongly says the customer declined and keeps current cover."
+   }
+  ],
+  "objections": [
+   {
+    "type": "dont_need_it",
+    "turn": 15,
+    "quote": "Nigdy nic mi się nie stało, po co mi to?"
+   }
+  ],
+  "crm": {
+   "product": "home",
+   "outcome": "follow_up",
+   "premium_pln": 510,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Seller sends the home insurance offer at 510 PLN by e-mail today; no call-back planned."
+  },
+  "summary": "Inbound home insurance call. Recording consent and exclusions were handled well. The seller never introduced themselves, skipped documents, used vague price-rise pressure, and gave a recap that didn't match the customer's words. The offer will be e-mailed."
+ },
+ "usage": {
+  "input_tokens": 5906,
+  "output_tokens": 2588,
+  "cost_usd": 0.0336387,
+  "latency_s": 16.706125500029884,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

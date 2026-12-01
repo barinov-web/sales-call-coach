@@ -1,0 +1,184 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "TU Kalinowa, infolinia ubezpieczeń, mówi Marta Zielińska"
+     }
+    ],
+    "reason": "Gives name, company and insurance hotline; customer then asks about an insurance package."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "ta rozmowa jest nagrywana dla jakości obsługi i jako dokumentacja oferty"
+     }
+    ],
+    "reason": "Recording notice early, with purpose and a chance to object."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Do czego głównie pan go używa?"
+     },
+     {
+      "turn": 8,
+      "quote": "Jak wygląda pana obecna ochrona tego auta?"
+     },
+     {
+      "turn": 10,
+      "quote": "Jakiej kwoty za ubezpieczenie pan oczekuje?"
+     }
+    ],
+    "reason": "Asked about car, use, current cover and budget before the offer; customer answered all."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Co pana najbardziej niepokoi w związku z samochodem?"
+     }
+    ],
+    "reason": "Asked about risks, but never checked them against the product's exclusions."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "Samo OC tego nie pokryje, dlatego proponuję pakiet OC z AC."
+     }
+    ],
+    "reason": "Links the customer's named worry (at-fault collision) to the AC cover."
+   },
+   {
+    "id": 7,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "obejmuje szkody wyrządzone innym oraz szkody w pana samochodzie, na przykład po kolizji, kradzieży czy pożarze"
+     }
+    ],
+    "reason": "Describes cover but names no exclusion, deductible or sum insured."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "Okres ubezpieczenia to 12 miesięcy, a składka to 3 480 zł."
+     }
+    ],
+    "reason": "Gives premium, period and payment options (one-off or 12 instalments)."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency or false claims; statement about phone contracts is accurate."
+   },
+   {
+    "id": 10,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Rozumiem, że przez telefon wiele osób czuje się niepewnie."
+     },
+     {
+      "turn": 22,
+      "quote": "Czy to rozwiewa pana wątpliwość?"
+     }
+    ],
+    "reason": "Acknowledged, answered with substance (payment by link, consent first) and checked; customer agreed."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 25,
+      "quote": "Zanim cokolwiek zawrzemy, prześlę panu kartę produktu, czyli IPID, i OWU"
+     },
+     {
+      "turn": 25,
+      "quote": "Jak pan woli, e-mailem czy pocztą?"
+     }
+    ],
+    "reason": "IPID and OWU promised before signing, medium asked."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 27,
+      "quote": "w środę o 18:00 dzwonię z odpowiedzią na pytania i z ostateczną ofertą"
+     }
+    ],
+    "reason": "Concrete callback time set, but no real recap of the outcome; unsure, so lower level."
+   }
+  ],
+  "objections": [
+   {
+    "type": "no_phone_sales",
+    "turn": 21,
+    "quote": "Takie rzeczy załatwiam tylko osobiście."
+   }
+  ],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "follow_up",
+   "premium_pln": 3480,
+   "policy_start": null,
+   "callback_at": "2026-11-25T18:00",
+   "document_channel": "post",
+   "next_step": "Send IPID and OWU by post; seller calls back Wednesday 25 Nov at 18:00 with final offer."
+  },
+  "summary": "Inbound OC+AC enquiry. Good needs analysis, recording notice and documents; no exclusions named. Phone-sales objection handled well. Documents by post, callback Wednesday 18:00."
+ },
+ "usage": {
+  "input_tokens": 6245,
+  "output_tokens": 2744,
+  "cost_usd": 0.036554699999999996,
+  "latency_s": 16.197087957989424,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

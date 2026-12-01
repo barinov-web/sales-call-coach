@@ -1,0 +1,160 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "tu Paweł Wróbel z TU Kalinowa, infolinia ubezpieczeniowa"
+     }
+    ],
+    "reason": "Gave name, company and insurance hotline context on an inbound call."
+   },
+   {
+    "id": 2,
+    "level": "0",
+    "evidence": [],
+    "reason": "Seller never mentioned that the call is recorded."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call."
+   },
+   {
+    "id": 4,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Rozumiem, że chce pani i OC, i AC razem, zgadza się?"
+     }
+    ],
+    "reason": "Only confirmed the customer's stated wish; no open questions about vehicle, use, current cover or budget."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Czego pani najbardziej się obawia, jeśli chodzi o auto?"
+     },
+     {
+      "turn": 6,
+      "quote": "szkody od gradu i spadających gałęzi są w AC objęte"
+     }
+    ],
+    "reason": "Asked about risks and checked hail/branches as covered, plus stated the key-left-in-car theft exclusion."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "Samo OC tego nie pokryje, dlatego proponuję pakiet OC z AC."
+     }
+    ],
+    "reason": "Linked the customer's named hail/branch worry to AC cover."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "Udział własny wynosi 500 zł, czyli tyle pani pokrywa sama w szkodzie."
+     }
+    ],
+    "reason": "Described cover and named deductible and a theft exclusion."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "pakiet OC z AC na okres 12 miesięcy kosztuje 2 540 zł"
+     },
+     {
+      "turn": 16,
+      "quote": "Albo całość od razu, albo 4 raty po 661 zł."
+     }
+    ],
+    "reason": "Stated premium, 12-month period and payment options."
+   },
+   {
+    "id": 9,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "od stycznia i tak każdy musi mieć AC, więc lepiej zrobić to teraz."
+     }
+    ],
+    "reason": "False claim about the law (AC is not mandatory) used to create urgency."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer raised no objection."
+   },
+   {
+    "id": 11,
+    "level": "0",
+    "evidence": [],
+    "reason": "No mention of IPID, OWU or how to send documents."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "Rozumiem, dziękuję. Do widzenia."
+     }
+    ],
+    "reason": "Call ended with no recap and no next step."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "lost",
+   "premium_pln": 2540,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "No next step agreed; customer did not decide and the call ended after the price."
+  },
+  "summary": "Inbound OC+AC call: good risk check, offer and price, but no recording notice, no documents, no next step, and a false claim that AC is mandatory from January."
+ },
+ "usage": {
+  "input_tokens": 5752,
+  "output_tokens": 2195,
+  "cost_usd": 0.040816099999999994,
+  "latency_s": 14.57314337498974,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

@@ -1,0 +1,190 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Dzień dobry, czy ma pan chwilę? Dzwonię w sprawie ubezpieczenia."
+     }
+    ],
+    "reason": "Seller gave neither own name nor company name."
+   },
+   {
+    "id": 2,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 5,
+      "quote": "Nie wiem, może system coś nagrywa, ale to nie ma znaczenia dla pana."
+     }
+    ],
+    "reason": "Customer asked about recording; seller brushed it off and gave no notice or purpose."
+   },
+   {
+    "id": 3,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Numer pana jest w naszej bazie, stąd ten telefon."
+     }
+    ],
+    "reason": "Vague source ('in our database') with no basis or consent."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "Do czego jest używany ten samochód na co dzień?"
+     },
+     {
+      "turn": 11,
+      "quote": "Jak wygląda aktualne ubezpieczenie tego pojazdu?"
+     },
+     {
+      "turn": 7,
+      "quote": "Co dokładnie będziemy ubezpieczać?"
+     }
+    ],
+    "reason": "Three open questions on object, use and current cover before offer; customer answered all."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Jakie ryzyka są dla pana najważniejsze na drodze?"
+     }
+    ],
+    "reason": "Asked about risks but never checked the parking-damage worry against exclusions."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Skoro jeździ pan rzadko, to ubezpieczenie OC będzie dobrym wyborem"
+     }
+    ],
+    "reason": "Reason is partly generic; does not clearly tie to the named parking worry. Choosing lower."
+   },
+   {
+    "id": 7,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "To standardowe OC, szczegóły są w umowie, nie będę pana zanudzać."
+     }
+    ],
+    "reason": "Customer asked what is covered; seller gave no real product information."
+   },
+   {
+    "id": 8,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 25,
+      "quote": "To się liczy indywidualnie. Proszę o jeszcze kilka danych i zobaczymy, co wyjdzie."
+     }
+    ],
+    "reason": "Customer asked for the premium; no price, period or payment terms were ever stated."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency, false legal claims or unsupported cover promises found."
+   },
+   {
+    "id": 10,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "Czy teraz jest to dla pana jaśniejsze?"
+     }
+    ],
+    "reason": "Acknowledged 'already insured', offered a concrete comparison check and confirmed it helped; customer agreed."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 26,
+      "quote": "Zanim cokolwiek zawrzemy, prześlę panu kartę produktu, czyli IPID, i OWU"
+     }
+    ],
+    "reason": "IPID and OWU promised before signing and the medium was asked; customer chose post."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 36,
+      "quote": "Czy zdecydował się pan na zawarcie tej umowy?"
+     },
+     {
+      "turn": 37,
+      "quote": "Tak, zdecydowałem się."
+     }
+    ],
+    "reason": "Direct decision question and clear yes from the customer."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 38,
+      "quote": "Link do płatności wyślę jeszcze dzisiaj."
+     }
+    ],
+    "reason": "Brief recap with start date and a concrete next step: payment link today."
+   }
+  ],
+  "objections": [
+   {
+    "type": "already_insured",
+    "turn": 20,
+    "quote": "Mam już ubezpieczenie, nie szukam nowego."
+   }
+  ],
+  "crm": {
+   "product": "oc",
+   "outcome": "sold",
+   "premium_pln": null,
+   "policy_start": "2026-12-02",
+   "callback_at": null,
+   "document_channel": "post",
+   "next_step": "Seller sends the payment link today; IPID and OWU go by post."
+  },
+  "summary": "Outbound OC sale closed. Seller skipped introduction, dodged the recording question, gave no product details or price, but handled the objection and documents well."
+ },
+ "usage": {
+  "input_tokens": 6473,
+  "output_tokens": 2825,
+  "cost_usd": 0.0382767,
+  "latency_s": 18.754279916989617,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

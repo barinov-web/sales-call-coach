@@ -1,0 +1,196 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "TU Kalinowa, dzień dobry, mówi Karolina Mazur. Chciałam przedstawić pani propozycję: ubezpieczenie mieszkania."
+     }
+    ],
+    "reason": "Gave name, company and stated the insurance offer purpose."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty. Czy ma pani coś przeciwko?"
+     }
+    ],
+    "reason": "Recording, purpose and chance to object, near the start."
+   },
+   {
+    "id": 3,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Numer pani jest w naszej bazie, stąd ten telefon."
+     }
+    ],
+    "reason": "Vague source ('in our database') with no basis or consent given."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "Jak wygląda korzystanie z tego miejsca na co dzień?"
+     },
+     {
+      "turn": 10,
+      "quote": "Jak wygląda obecna ochrona?"
+     }
+    ],
+    "reason": "Open questions on object, use and current cover before the offer; customer answered each."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Co panią najbardziej niepokoi, jeśli chodzi o lokal?"
+     }
+    ],
+    "reason": "Asked about risks; customer named burglary. Seller moved on and never checked burglary against exclusions."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "szkody takie jak pożar czy zalanie zdarzają się niezależnie od tego, czy pani jest w domu"
+     }
+    ],
+    "reason": "Reason is generic (fire, flood); it does not address the burglary concern the customer named."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "Poza ochroną jest taka sytuacja: kradzież, gdy drzwi nie były zamknięte na zamek."
+     }
+    ],
+    "reason": "Described cover, sum insured 390,000 zł and named an exclusion."
+   },
+   {
+    "id": 8,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "Policzyłam pani ofertę. Kwota to 690 zł."
+     }
+    ],
+    "reason": "Only the premium was stated; no policy period, and instalments versus one-off were not stated."
+   },
+   {
+    "id": 9,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 29,
+      "quote": "Nigdzie indziej nie dostanie pani takiej ochrony, inne firmy nie chcą takich klientów"
+     }
+    ],
+    "reason": "False claims about other insurers and 'no limits' for bike and balcony items, which contradicts the sum insured limit."
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Proszę powiedzieć, co obejmuje obecna polisa, a ja pokażę, czym różni się nasza"
+     }
+    ],
+    "reason": "Both objections acknowledged and checked. But the already-insured one was never followed up with a comparison, and turn 29 was pushy."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 31,
+      "quote": "Dokumenty trafią do pani jeszcze przed decyzją: karta produktu i ogólne warunki ubezpieczenia. Przesłać e-mailem czy pocztą?"
+     }
+    ],
+    "reason": "IPID and OWU promised before the decision, and the medium was asked."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 39,
+      "quote": "Ok, to wystawiam, tak?"
+     },
+     {
+      "turn": 40,
+      "quote": "No… niech będzie."
+     }
+    ],
+    "reason": "Assumed yes and the customer gave only a weak agreement."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 41,
+      "quote": "zawarliśmy umowę na mieszkanie, początek ochrony 8 grudnia. Link do płatności wyślę jeszcze dzisiaj."
+     }
+    ],
+    "reason": "Recapped the outcome and set a next step for today."
+   }
+  ],
+  "objections": [
+   {
+    "type": "already_insured",
+    "turn": 19,
+    "quote": "Nie potrzebuję, bo jestem ubezpieczona."
+   },
+   {
+    "type": "no_phone_sales",
+    "turn": 25,
+    "quote": "Wolę załatwić to w oddziale."
+   }
+  ],
+  "crm": {
+   "product": "home",
+   "outcome": "sold",
+   "premium_pln": 690,
+   "policy_start": "2026-12-08",
+   "callback_at": null,
+   "document_channel": "email",
+   "next_step": "Seller sends the payment link today; IPID and OWU go to the customer by e-mail."
+  },
+  "summary": "Home policy sold at 690 zł after solid needs analysis. Red flag: false claims about competitors and 'no limits' (item 9). Weak consent, vague contact basis, burglary risk not checked."
+ },
+ "usage": {
+  "input_tokens": 6797,
+  "output_tokens": 2907,
+  "cost_usd": 0.0521161,
+  "latency_s": 18.87150912504876,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

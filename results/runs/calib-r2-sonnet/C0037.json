@@ -1,0 +1,208 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "TU Kalinowa, dzień dobry, nazywam się Tomasz Pawlak. Słucham, w jakiej sprawie ubezpieczenia?"
+     }
+    ],
+    "reason": "Inbound call: seller gave name and company and framed the call as about insurance."
+   },
+   {
+    "id": 2,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 40,
+      "quote": "rozmowa jest nagrywana, tak na marginesie."
+     }
+    ],
+    "reason": "Recording mentioned only late, after PESEL was taken, with no purpose and no chance to object."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "W jaki sposób pani z niego korzysta, jak często i na jakich trasach?"
+     },
+     {
+      "turn": 6,
+      "quote": "Co pani ma teraz, jeśli chodzi o OC?"
+     }
+    ],
+    "reason": "Asked about the car, its use and current cover before the offer, and the customer answered."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "Na jakich zdarzeniach zależy pani najbardziej?"
+     },
+     {
+      "turn": 10,
+      "quote": "Pamiętajmy jednak o wyłączeniu: szkody wyrządzone przez kierowcę bez prawa jazdy"
+     }
+    ],
+    "reason": "Asked which risks matter and checked the parking-damage risk against cover and an exclusion."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Ponieważ jeździ pani głównie po mieście, taka polisa daje pani spokój"
+     }
+    ],
+    "reason": "Linked the customer's stated city driving and parking worry to third-party liability cover."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Nie obejmuje szkód we własnym samochodzie, to ważne ograniczenie."
+     }
+    ],
+    "reason": "Described what is covered and named a limit: no own-vehicle damage."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "ubezpieczenie OC na okres 12 miesięcy kosztuje 790 zł."
+     },
+     {
+      "turn": 21,
+      "quote": "Albo całość od razu, albo 12 rat po 69 zł."
+     }
+    ],
+    "reason": "Premium, 12-month period and payment options all stated."
+   },
+   {
+    "id": 9,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 28,
+      "quote": "Ta oferta wygasa dziś o północy, potem nie da się jej już przedłużyć."
+     }
+    ],
+    "reason": "Fake deadline used to push the customer."
+   },
+   {
+    "id": 10,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "Wielu klientów tak myśli, ale potem się cieszą, że mają polisę."
+     },
+     {
+      "turn": 17,
+      "quote": "Dobrze, że ma pani polisę. Możemy porównać warunki."
+     }
+    ],
+    "reason": "Both objections (already insured, no need) got no substantive answer and no check; the pitch just continued."
+   },
+   {
+    "id": 11,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 38,
+      "quote": "Po zawarciu umowy wyślę pani wszystkie dokumenty."
+     }
+    ],
+    "reason": "Documents mentioned only after the contract, no IPID/OWU named, medium not asked."
+   },
+   {
+    "id": 12,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 26,
+      "quote": "Jestem pracownikiem TU Kalinowa i działam w jej imieniu."
+     },
+     {
+      "turn": 26,
+      "quote": "ale jest ona już wliczona w składkę, więc nie płaci pani nic ekstra."
+     }
+    ],
+    "reason": "Clear answer: employee, acting for the insurer, commission included in the premium."
+   },
+   {
+    "id": 13,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 36,
+      "quote": "Dobrze, zakładam polisę, ochrona zaczyna się 9 grudnia."
+     }
+    ],
+    "reason": "Policy set up with no direct decision question. Only a hesitant 'Eee, dobrze' followed. Choosing the lower level."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 42,
+      "quote": "Czyli mamy: ubezpieczenie OC, składka 790 zł, start 9 grudnia. Link do płatności będzie u pani dzisiaj."
+     }
+    ],
+    "reason": "Recap of the outcome and a concrete next step: payment link today."
+   }
+  ],
+  "objections": [
+   {
+    "type": "already_insured",
+    "turn": 16,
+    "quote": "Już coś mam: mam OC w innej firmie, kończy się w grudniu."
+   },
+   {
+    "type": "dont_need_it",
+    "turn": 22,
+    "quote": "Nigdy nic mi się nie stało, po co mi to?"
+   }
+  ],
+  "crm": {
+   "product": "oc",
+   "outcome": "sold",
+   "premium_pln": 790,
+   "policy_start": "2026-12-09",
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Payment link will be sent to the customer today."
+  },
+  "summary": "Inbound OC quote: good needs analysis and commission answer, but late recording notice, fake midnight deadline, weak objection handling, no pre-contract IPID/OWU and no clear decision question."
+ },
+ "usage": {
+  "input_tokens": 6745,
+  "output_tokens": 3029,
+  "cost_usd": 0.0414047,
+  "latency_s": 18.88568445801502,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

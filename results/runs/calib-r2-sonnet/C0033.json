@@ -1,0 +1,175 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Łukasz Szulc z TU Kalinowa, dzwonię w sprawie ubezpieczenia"
+     }
+    ],
+    "reason": "Gave name, company and said call is about insurance."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "ta rozmowa jest nagrywana dla jakości obsługi i jako dokumentacja oferty"
+     }
+    ],
+    "reason": "Recording, purpose and chance to object given at start."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "prosiła pani wczoraj na czacie na naszej stronie o telefon z ofertą"
+     }
+    ],
+    "reason": "States source and basis: customer's chat request."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "Co dokładnie jest do ubezpieczenia?"
+     },
+     {
+      "turn": 10,
+      "quote": "Czy ma pani jakiś budżet na ochronę?"
+     }
+    ],
+    "reason": "Asked about current cover, object and budget; customer answered. Use of the home was volunteered."
+   },
+   {
+    "id": 5,
+    "level": "0",
+    "evidence": [],
+    "reason": "Seller never asked about risks or checked exclusions."
+   },
+   {
+    "id": 6,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "To nasza najlepsza propozycja w tej kategorii."
+     }
+    ],
+    "reason": "No reason given, and not linked to home-office equipment need."
+   },
+   {
+    "id": 7,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "To typowa polisa mieszkaniowa, szczegóły nie są aż tak ważne."
+     }
+    ],
+    "reason": "Refused to describe the cover when asked; no real product information."
+   },
+   {
+    "id": 8,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "Składka za ubezpieczenie mieszkania wynosi 870 zł."
+     }
+    ],
+    "reason": "Only premium stated; no period or payment method."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "To nasza najlepsza propozycja w tej kategorii."
+     }
+    ],
+    "reason": "Unsupported 'best offer' claim, not clearly false; no false urgency. Choosing lower level."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer raised no objection."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "Przed złożeniem podpisu pani zapozna się z kartą produktu i z OWU"
+     },
+     {
+      "turn": 21,
+      "quote": "Chce pani dostać je e-mailem, czy listownie?"
+     }
+    ],
+    "reason": "Both documents before signing, medium asked."
+   },
+   {
+    "id": 12,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Działam w imieniu TU Kalinowa jako jej agent. Moje wynagrodzenie to prowizja płacona przez firmę, wliczona w cenę ubezpieczenia"
+     }
+    ],
+    "reason": "Clear status, principal and commission answer."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold."
+   },
+   {
+    "id": 14,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "W takim razie jeszcze zadzwonię, jak coś będzie. Miłego dnia."
+     }
+    ],
+    "reason": "No recap and no concrete next step or timing; ends vaguely. Strictly this is vague."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "home",
+   "outcome": "follow_up",
+   "premium_pln": 870,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": "email",
+   "next_step": "Seller will send documents by e-mail and call again at an unspecified time."
+  },
+  "summary": "Home policy offer for a house with home-office equipment. Seller handled recording, source, commission and documents well, but gave no product details, no risk check and a vague ending."
+ },
+ "usage": {
+  "input_tokens": 5909,
+  "output_tokens": 1398,
+  "cost_usd": 0.021750699999999998,
+  "latency_s": 9.054178583959583,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

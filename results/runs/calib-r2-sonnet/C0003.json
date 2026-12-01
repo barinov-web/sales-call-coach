@@ -1,0 +1,191 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "TU Kalinowa, dzień dobry, słucham."
+     }
+    ],
+    "reason": "Gives only the company name, no seller name. Inbound call, so the purpose is implied but not stated."
+   },
+   {
+    "id": 2,
+    "level": "0",
+    "evidence": [],
+    "reason": "The seller never mentions that the call is recorded."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call."
+   },
+   {
+    "id": 4,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 3,
+      "quote": "Czyli chce pani ubezpieczyć mieszkanie, zgadza się?"
+     }
+    ],
+    "reason": "Only confirms the customer's stated wish. No questions about the flat, its use, current cover or budget."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "Jakie ryzyka są dla pani najważniejsze w mieszkaniu?"
+     }
+    ],
+    "reason": "Asks about risks but never checks fire from old wiring against exclusions."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 11,
+      "quote": "Skoro martwi panią pożar od starej instalacji, to ubezpieczenie mieszkania jest dobrym rozwiązaniem"
+     }
+    ],
+    "reason": "Links the customer's named fire worry to the cover offered."
+   },
+   {
+    "id": 7,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "To ochrona przed skutkami pożaru, zalania i włamania, w lokalu i w jego wyposażeniu."
+     }
+    ],
+    "reason": "Describes cover but names no exclusion, limit, deductible or sum insured."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Jest też opcja rat, 2 raty po 325 zł, albo jedna płatność, jeśli pani woli."
+     }
+    ],
+    "reason": "States 650 zł, 12 months and payment options (one-off or two instalments)."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "Słyszałam, że od nowego roku składki mają rosnąć, więc lepiej nie odkładać tego za długo."
+     }
+    ],
+    "reason": "Vague, unsupported price-increase claim used as time pressure; not clearly false."
+   },
+   {
+    "id": 10,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Warto to zrobić od razu."
+     },
+     {
+      "turn": 18,
+      "quote": "Podam pani konkrety. Za 12 miesięcy ochrony zapłaci pani 650 zł."
+     }
+    ],
+    "reason": "Ignores the need to consult family and the wish to think it over. Repeats the pitch and pressures."
+   },
+   {
+    "id": 11,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 29,
+      "quote": "Po zawarciu umowy wyślę pani wszystkie dokumenty."
+     }
+    ],
+    "reason": "Documents promised only after the contract. No IPID/OWU named and no medium asked."
+   },
+   {
+    "id": 12,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "To nie ma znaczenia, ważne, że oferta jest dobra."
+     }
+    ],
+    "reason": "Customer asked who sells; seller said it does not matter."
+   },
+   {
+    "id": 13,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 27,
+      "quote": "Czy mam rozumieć, że pani decyduje się na tę polisę?"
+     },
+     {
+      "turn": 28,
+      "quote": "Tak, zdecydowałam się."
+     }
+    ],
+    "reason": "Direct decision question and a clear yes from the customer."
+   },
+   {
+    "id": 14,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 31,
+      "quote": "Dobrze, dziękuję, do widzenia."
+     }
+    ],
+    "reason": "The call ends with no recap and no concrete next step with timing."
+   }
+  ],
+  "objections": [
+   {
+    "type": "think_about_it",
+    "turn": 15,
+    "quote": "Muszę to omówić z rodziną."
+   },
+   {
+    "type": "think_about_it",
+    "turn": 17,
+    "quote": "Ale ja chcę to przemyśleć."
+   }
+  ],
+  "crm": {
+   "product": "home",
+   "outcome": "sold",
+   "premium_pln": 650,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Seller will send documents after the contract is concluded; no date given."
+  },
+  "summary": "Inbound home insurance call. The seller dodged the status question, ignored the customer's wish to think it over and used vague price pressure. The policy was sold at 650 zł, with no recording notice and no exclusions named."
+ },
+ "usage": {
+  "input_tokens": 6049,
+  "output_tokens": 2589,
+  "cost_usd": 0.0459441,
+  "latency_s": 17.45781537500443,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

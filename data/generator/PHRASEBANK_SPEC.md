@@ -40,6 +40,7 @@ Text may contain these slots. Anything else in `{}` is an error.
 | `{sum_insured}` | 250 000 zł | sum insured (home) / car value (AC) |
 | `{need_1}` | codziennie dojeżdżam do pracy / często wyjeżdżam na weekendy | customer's main need, said BY THE CUSTOMER in 1st person |
 | `{need_1_ref}` | dojeżdża {pan} codziennie do pracy | the same need, said BACK by the seller |
+| `{need_fit}` | AC obejmuje kradzież i szkody parkingowe, czyli to, co grozi autu pod blokiem | why the product answers that need |
 | `{risk_1}` | kradzież auta spod bloku / zalanie przez sąsiada | risk the customer cares about |
 | `{risk_1_covered}` | kradzież jest objęta ochroną w AC | seller's correct statement on that risk |
 | `{exclusion_1}` | szkody spowodowane pod wpływem alkoholu | a real exclusion of the product |
