@@ -226,7 +226,7 @@ tests/           offline unit tests
 - **Synthetic voices.** The audio comes from the built-in macOS Polish voice. Real phone speech is harder. The [Polish ASR Leaderboard](https://huggingface.co/blog/michaljunczyk/introducing-polish-asr-leaderboard) reports a median word error rate of about 32% on conversational speech.
 - **Mono recordings** would need a speaker-separation model. The current setup assumes the phone system records two channels.
 - **Partly met must-says are not red flags.** A red flag means *not met*. A call where the documents were promised only after the contract (item 11, partly) shows up in the seller's coaching card and the weekly report. It reaches a person only through the 5% random sample. A stricter team could route partly met must-says to the queue too; it would make the queue longer.
-- **Personal data rules are patterns,** not a model. They catch IDs, phones, emails, IBANs, plates, postcodes and the customer's own name. Other people's names said in passing are not caught.
+- **Personal data rules are patterns,** not a model. They catch IDs, phones, emails, IBANs, plates, postcodes and the customer's own name. Other people's names said in passing are not caught. An email heard without the "@" is caught only in the common forms (initial + surname, or a name with digits).
 - **Not built yet:** production storage (`scc purge` works on a file store; a real deployment would apply the retention periods in its database), login and roles, a real HubSpot portal with the `scc_*` custom properties, a dashboard trend over many weeks, and monitoring for drift once the team's phrasing changes.
 
 ## How this was built
