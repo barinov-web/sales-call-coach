@@ -338,6 +338,15 @@ def cmd_crm_sync(a):
     return 0
 
 
+def cmd_purge(a):
+    from .retention import purge
+    removed = purge(Path(a.store), dry_run=not a.yes)
+    for p in removed:
+        print(("deleted " if a.yes else "would delete ") + str(p))
+    print(f"{len(removed)} file(s) past their retention period" + ("" if a.yes else " (dry run, add --yes to delete)"))
+    return 0
+
+
 def cmd_build_site(a):
     from .site_build import build
     print(build())
@@ -399,6 +408,10 @@ def main(argv=None):
     cs.add_argument("--target", default="local", choices=["local", "hubspot"],
                     help="hubspot = real portal via HUBSPOT_TOKEN; deal ids must exist there")
     cs.set_defaults(fn=cmd_crm_sync)
+    pg = sub.add_parser("purge", help="delete stored audio/transcripts/scores past their retention period")
+    pg.add_argument("--store", default="work/store")
+    pg.add_argument("--yes", action="store_true", help="really delete (default is a dry run)")
+    pg.set_defaults(fn=cmd_purge)
     bs = sub.add_parser("build-site", help="build the static demo in site/ from saved results (no keys)")
     bs.set_defaults(fn=cmd_build_site)
     a = ap.parse_args(argv)

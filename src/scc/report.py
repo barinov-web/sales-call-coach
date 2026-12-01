@@ -49,7 +49,7 @@ def seller_card(seller: dict, reviews: list[dict]) -> dict:
         tip = lib[str(spec.id)]
         focus.append({"item": spec.id, "name": spec.name, "mandatory": spec.mandatory,
                       "met_rate": round(100 * rate), "calls": n, "example": example,
-                      "tip_en": tip["tip_en"], "tip_pl": tip["tip_pl"], "say_pl": tip["say_pl"],
+                      "tip_en": tip["tip_en"], "tip_pl": tip["tip_pl"], "say_pl": tip["say_pl"], "say_en": tip.get("say_en", ""),
                       "scenario": tip["scenario"]})
     return {
         "seller": seller,
