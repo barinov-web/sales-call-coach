@@ -1,0 +1,171 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Tu Kalinowa, dzień dobry, mówi Natalia Górska. Chciałem przedstawić panu propozycję, pakiet o cenzację"
+     }
+    ],
+    "reason": "Gives name, company and says the call is about an insurance package offer."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "rozmowa jest nagrywana w celu poprawy jakości obsługi i udokumentowania oferty. Czy wyraża pan na to zgodę?"
+     }
+    ],
+    "reason": "Recording notice at the start, with purpose and a chance to object."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 5,
+      "quote": "zostawiał pan prośbę o kontakt z formularzu na naszej stronie, na tej podstawie dzwonię."
+     }
+    ],
+    "reason": "States the source (web form request) and the basis for calling."
+   },
+   {
+    "id": 4,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Zacznijmy od samochodu, proszę o nim opowiedzieć."
+     },
+     {
+      "turn": 8,
+      "quote": "Jak pan z niego korzysta, jak często igl dzie?"
+     }
+    ],
+    "reason": "Only two needs questions (car, usage); none on current cover or budget. Lower level chosen for mandatory item."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Czego pan się obawia?"
+     }
+    ],
+    "reason": "Asked about risks, but never checked them against exclusions or said what is not covered."
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "Skoro najbardziej martwi pana grad albo gałęzie przy parkowaniu pod drzewami, proponuję pakiet"
+     }
+    ],
+    "reason": "Links the customer's named hail and branch worry to the package cover."
+   },
+   {
+    "id": 7,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "To nasz standardowy pakiet, wszystko jest opisane w umowie."
+     }
+    ],
+    "reason": "Customer asked what is covered and got no real information or exclusions."
+   },
+   {
+    "id": 8,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "zapłaci pan 4050 zł."
+     }
+    ],
+    "reason": "Only the premium stated; no policy period or payment method."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency or clearly false claims; hail cover claim is not clearly false."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer raised no objection."
+   },
+   {
+    "id": 11,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "Przed zawarciem umowy dostanie pan nowy dokument informacyjny o produkcie, czyli kartę produktu."
+     }
+    ],
+    "reason": "Mentions only the product information document before signing, not OWU; asks for medium."
+   },
+   {
+    "id": 12,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "pracuję w Tukalinowa, to ona mi płaci. Część mojego wynagrodzenia zależy od sprzedaży, ale jest już wliczona w składkę"
+     }
+    ],
+    "reason": "Says employer, who pays, commission-linked pay included in premium."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "decyzja po pana stronie, a ja odezwę się w niedzielę o 12.00."
+     }
+    ],
+    "reason": "Recaps the offer and sets a concrete call-back day and time."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "follow_up",
+   "premium_pln": 4050,
+   "policy_start": null,
+   "callback_at": "2026-11-29T12:00",
+   "document_channel": "email",
+   "next_step": "Seller calls the customer back on Sunday 29 November at 12:00; documents go by email."
+  },
+  "summary": "Outbound call after web form request. Good recording notice, risk-based offer and pay answer. Weak on product details, exclusions, price terms and OWU. Follow-up set for Sunday 12:00."
+ },
+ "usage": {
+  "input_tokens": 13098,
+  "output_tokens": 2387,
+  "cost_usd": 0.0601705,
+  "latency_s": 16.066053999995347,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

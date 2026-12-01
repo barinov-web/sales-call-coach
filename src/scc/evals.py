@@ -200,3 +200,31 @@ def evaluate(calls: list[dict], truths_list: list[dict], preds_list: list[dict])
         "review": review_metric(preds),
         "usage": usage_metric(preds, calls),
     }
+
+
+def compare_transcripts(asr_reviews: list[dict], text_reviews: list[dict], truths_list: list[dict]) -> dict:
+    """Same calls scored twice: from the clean script and from what speech-to-text heard."""
+    truths = {t["call_id"]: t for t in truths_list}
+    text = {r["call_id"]: r for r in text_reviews}
+    rows, same = [], 0
+    match_asr = match_text = n = 0
+    for r in sorted(asr_reviews, key=lambda r: r["call_id"]):
+        cid, t = r["call_id"], text[r["call_id"]]
+        for k, lv in r["levels"].items():
+            n += 1
+            same += lv == t["levels"][k]
+            match_asr += lv == truths[cid]["levels"][k]
+            match_text += t["levels"][k] == truths[cid]["levels"][k]
+            if lv != t["levels"][k]:
+                item = next(i for i in r["items"] if str(i["id"]) == k)
+                rows.append({"call_id": cid, "item": int(k), "text_level": t["levels"][k], "asr_level": lv,
+                             "truth": truths[cid]["levels"][k], "reason": item["reason"]})
+    def ordv(x):
+        return -1 if x == "na" else x
+    return {
+        "calls": len(asr_reviews), "items": n, "same_level": same,
+        "exact_vs_key_text": round(100 * match_text / n, 1), "exact_vs_key_asr": round(100 * match_asr / n, 1),
+        "downgrades": sum(ordv(d["asr_level"]) < ordv(d["text_level"]) for d in rows),
+        "red_flags_same": sum(sorted(r["red_flags"]) == sorted(text[r["call_id"]]["red_flags"]) for r in asr_reviews),
+        "differences": rows,
+    }

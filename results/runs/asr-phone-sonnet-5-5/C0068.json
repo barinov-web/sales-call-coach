@@ -1,0 +1,175 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Dzień dobry, mówi Agnieszka Sikora z Tukalinowa. Dzwonię z ofertą ubezpieczenia."
+     }
+    ],
+    "reason": "Gives name, company and states the call is about an insurance offer."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "ta rozmowa jest nagrywana, dla jakości naszej obsługi i żeby mieć zapis ustaleń"
+     }
+    ],
+    "reason": "Recording notice near the start, with purpose and an option to refuse."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 3,
+      "quote": "prosiła Pani wczoraj na czacie na naszej stronie o telefon z ofertu"
+     }
+    ],
+    "reason": "Names the source and basis: the customer's own chat request for a call, which she confirmed."
+   },
+   {
+    "id": 4,
+    "level": "0",
+    "evidence": [],
+    "reason": "No questions about the car, its use, current cover or budget. The only question is about risks (item 5). Price came next."
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Jakiego ryzyka Pani chciałaby się koniecznie zabezpieczyć?"
+     },
+     {
+      "turn": 7,
+      "quote": "Pamiętajmy o jednym wyłączeniu, szkody w Pani własnym samochodzie."
+     }
+    ],
+    "reason": "Asks about risks, then states that damage to her own car is excluded. Own-fault collision is checked against OC."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "dlatego ubezpieczenie OC pasuje, bo OC pokrywa szkody, które wyrządzi Pani innym kierowcom i pieszym"
+     }
+    ],
+    "reason": "Links to the named worry, but the worry (own-car damage) is exactly what OC excludes, so the link is wrong. Capped at 1."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Poza ochroną jest też takie zdarzenie, jazda po alkoholu, bo wtedy towarzystwo może żądać od kierowcy zwrotu wypłaconej kwoty."
+     }
+    ],
+    "reason": "Describes covered damage to property and health, and names exclusions: own car and drink-driving."
+   },
+   {
+    "id": 8,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Za ubezpieczenie OC zapłaci pani 920 zł."
+     }
+    ],
+    "reason": "Only the premium is stated. No policy period and no payment method."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "dlatego ubezpieczenie OC pasuje, bo OC pokrywa szkody, które wyrządzi Pani innym kierowcom i pieszym"
+     }
+    ],
+    "reason": "No false facts or deadlines. But saying OC 'fits' the own-fault worry may mislead; unsure, so the lower level was chosen for this mandatory item."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "The customer raised no objection. Her question about the seller is not an objection."
+   },
+   {
+    "id": 11,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "Jeszcze przed decyzją dostanie Pani kartę produktu IOWU"
+     }
+    ],
+    "reason": "Documents are promised before the decision but named vaguely and garbled. The seller did not ask about e-mail or post."
+   },
+   {
+    "id": 12,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "pracuję w Tukalinowa, na etacie, i sprzedaję produkty tej firmy"
+     },
+     {
+      "turn": 15,
+      "quote": "ta premia jest wliczona w cenę polisy"
+     }
+    ],
+    "reason": "States employee status, whose products she sells and how she is paid. The answer sits one turn before the question in the transcript."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy was sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Dobrze, to może się jeszcze odezwiemy"
+     }
+    ],
+    "reason": "The ending has no recap and no concrete next step or timing. The contact is only vaguely left open."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "oc",
+   "outcome": "follow_up",
+   "premium_pln": 920,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Seller vaguely said they may contact the customer again; no date or channel was agreed."
+  },
+  "summary": "Outbound OC call after the customer's chat request. Recording notice and source were good, but there was no needs analysis. The price was given without period or payment terms. The ending was vague and had no concrete next step."
+ },
+ "usage": {
+  "input_tokens": 13035,
+  "output_tokens": 4627,
+  "cost_usd": 0.08231849999999999,
+  "latency_s": 31.724115874967538,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

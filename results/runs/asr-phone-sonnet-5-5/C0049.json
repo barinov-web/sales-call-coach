@@ -1,0 +1,182 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Słucham, w czym mogę pomóc?"
+     }
+    ],
+    "reason": "Seller never gave own name or company name, and did not state the call's purpose."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "nagrywamy rozmowę, żeby potwierdzić ustalenia i poprawiać jakość obsługi"
+     }
+    ],
+    "reason": "Recording announced at start, purpose given, and customer asked for consent; she agreed."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "co Pani ma obecnie ubezpieczone?"
+     },
+     {
+      "turn": 7,
+      "quote": "Jaki to samochód i do czego służy na co dzień?"
+     },
+     {
+      "turn": 8,
+      "quote": "Czy ma Pani jakiś budżet na ubezpieczenie?"
+     }
+    ],
+    "reason": "Asked about current cover, car and use, and budget before the offer; customer answered all."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "Czego Pani się obawia?"
+     },
+     {
+      "turn": 15,
+      "quote": "czego nie ma ochrony w takim przypadku kradzież, gdy kluczyki albo dowód rejestracyjny zostały w aucie"
+     }
+    ],
+    "reason": "Asked about worries (theft), but did not clearly check theft against exclusions; exclusion was later contradicted."
+   },
+   {
+    "id": 6,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Zaproponuję Pani pakiet o cen za C."
+     }
+    ],
+    "reason": "Package recommended with no reason, no link to theft fear, kids or loan."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Co dostaje Pani w pakiecie? O cen za cudze szkody i o cen za szkody we własnym aucie?"
+     },
+     {
+      "turn": 15,
+      "quote": "do wartości 58 tysięcy złotych, czego nie ma ochrony w takim przypadku kradzież, gdy kluczyki albo dowód rejestracyjny zostały w aucie"
+     }
+    ],
+    "reason": "Described cover, sum insured and an exclusion; the later contradiction is judged under item 9."
+   },
+   {
+    "id": 8,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "Cena wychodzi 4030 zł."
+     }
+    ],
+    "reason": "Premium stated; start date only at the end, and no payment form (one-off or instalments) given."
+   },
+   {
+    "id": 9,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "nawet jak zostawi pani kluczyki w aucie, to kradzież i tak pokryjemy"
+     }
+    ],
+    "reason": "Seller contradicted the stated exclusion and falsely promised theft cover when keys are left in the car."
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer raised no objection."
+   },
+   {
+    "id": 11,
+    "level": "0",
+    "evidence": [],
+    "reason": "IPID and OWU were never mentioned."
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "Customer did not ask about seller status or pay."
+   },
+   {
+    "id": 13,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 29,
+      "quote": "Czy podejmuje Pani decyzję o zakupie tego ubezpieczenia?"
+     },
+     {
+      "turn": 30,
+      "quote": "Tak, biorę."
+     }
+    ],
+    "reason": "Direct decision question and clear yes from customer."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 31,
+      "quote": "Jeszcze dziś wyślę Pani link do zapłaty."
+     }
+    ],
+    "reason": "Closing recap of price and start date, with concrete next step: payment link sent today."
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "sold",
+   "premium_pln": 4030,
+   "policy_start": "2026-12-14",
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": "Seller sends the payment link to the customer today."
+  },
+  "summary": "Inbound OC+AC sale closed at 4030 PLN. Seller falsely promised theft cover with keys left in car, skipped documents and self-introduction."
+ },
+ "usage": {
+  "input_tokens": 13199,
+  "output_tokens": 2568,
+  "cost_usd": 0.0623845,
+  "latency_s": 16.663501625007484,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

@@ -57,6 +57,15 @@ def cmd_score(a):
         wanted = set(a.only.split(","))
         calls = [c for c in calls if c["call_id"] in wanted]
     calls = [c for c in calls if in_split(c["call_id"], a.split)]
+    if a.transcript != "text":  # score what speech-to-text heard instead of the script
+        variant = a.transcript.removeprefix("asr-")
+        voiced = []
+        for c in calls:
+            p = DATA_DIR / "audio" / f"{c['call_id']}.{variant}.asr.json"
+            if p.exists():
+                segs = json.loads(p.read_text("utf-8"))
+                voiced.append({**c, "turns": [{"i": i, **s} for i, s in enumerate(segs)]})
+        calls = voiced
     run = a.run or (a.brain if a.brain in ("rules",) else f"{a.brain}-{a.model or 'default'}")
     brain = make_brain(a.brain, a.model, run=a.replay_from or run)
     out_dir = run_dir(run)
@@ -91,7 +100,7 @@ def cmd_score(a):
     with reviews_path.open("w", encoding="utf-8") as fh:
         for cid in sorted(done):
             fh.write(json.dumps(done[cid], ensure_ascii=False) + "\n")
-    meta = {"run": run, "brain": brain.name, "model": brain.model, "n": len(done)}
+    meta = {"run": run, "brain": brain.name, "model": brain.model, "n": len(done), "transcript": a.transcript}
     if brain.name != "replay":
         (out_dir / "run.json").write_text(json.dumps(meta, indent=1), encoding="utf-8")
     for cid, err in errors:
@@ -352,6 +361,8 @@ def main(argv=None):
     s.add_argument("--workers", type=int, default=4)
     s.add_argument("--fresh", action="store_true")
     s.add_argument("--split", default="all", choices=["all", "calib", "test"])
+    s.add_argument("--transcript", default="text", choices=["text", "asr-phone", "asr-studio"],
+                   help="asr-phone = score the speech-to-text output of the voiced calls")
     s.set_defaults(fn=cmd_score)
     e = sub.add_parser("eval", help="compare a run with the correct answers")
     e.add_argument("--run", required=True)

@@ -1,0 +1,187 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Dzień dobry, tu Kalinowa. W czym mogę pomóc?"
+     }
+    ],
+    "reason": "Gives only the company name, no personal name. Inbound call, so no sales purpose needed, but the introduction is incomplete."
+   },
+   {
+    "id": 2,
+    "level": "0",
+    "evidence": [],
+    "reason": "The seller never mentions that the call is recorded."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call."
+   },
+   {
+    "id": 4,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Dobrze, czyli ubezpieczamy samochód w pakiecie z AC, tak?"
+     }
+    ],
+    "reason": "Only confirms the package the customer asked for. No questions about the car, its use, current cover or budget."
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Jakie ryzyka są dla pana najważniejsze, jeśli chodzi o auto?"
+     },
+     {
+      "turn": 6,
+      "quote": "Rozumiem, dziękuję. Idziemy dalej."
+     }
+    ],
+    "reason": "Asks about risks and gets theft, but never checks it against exclusions or conditions."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 7,
+      "quote": "dlatego pakiet OC z LAC pasuje, bo kradzież auta jest w OC objęta ochronu"
+     }
+    ],
+    "reason": "Links the named theft worry to the package, but the stated reason is false (theft is not OC cover), so it is not a valid link."
+   },
+   {
+    "id": 7,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "W pakiecie z LAC chroni Pana nie tylko OC, ale też Pana własny pojazd"
+     }
+    ],
+    "reason": "Only a vague line about cover. No real description of AC scope, no exclusions, deductible or sum insured. Mandatory item, so lower level."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 11,
+      "quote": "Koszt to 2110 zł na 12 miesięcy, ma Pan do wyboru dwie formy płatności, jednorazowo albo cztery raty po 549 zł"
+     }
+    ],
+    "reason": "States premium, 12-month period and payment options (one-off or instalments)."
+   },
+   {
+    "id": 9,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 7,
+      "quote": "bo kradzież auta jest w OC objęta ochronu"
+     }
+    ],
+    "reason": "Clearly false claim: theft of the car is covered by AC, not OC. Also mild pressure 'warto to zrobić od razu' in turn 16."
+   },
+   {
+    "id": 10,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "pakiet ocen za cen za 2110 zł, to naprawdę dobra cena, warto to zrobić od razu."
+     }
+    ],
+    "reason": "After 'I want to think / talk to family', the seller repeats the pitch and pushes to buy at once, with no real answer."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Dostanie pan je przed podpisaniem. Jak panu wygodniej? E-mailem czy pocztu?"
+     }
+    ],
+    "reason": "Names IPID and OWU, says they come before signing, and asks for the medium."
+   },
+   {
+    "id": 12,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "pracuję w Tukalinowa, to ona mi płaci. Część mojego wynagrodzenia zależy od sprzedaży"
+     }
+    ],
+    "reason": "Says who employs and pays them, that part of the pay depends on sales and that it is included in the premium."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "dziś bez umowy, a ja prześlę podsumowanie oferty mailem jeszcze dziś. Decyzja zostaje po pana stronie."
+     }
+    ],
+    "reason": "Recaps that there is no contract today and sets a concrete step: offer summary by e-mail today."
+   }
+  ],
+  "objections": [
+   {
+    "type": "no_phone_sales",
+    "turn": 14,
+    "quote": "Takie rzeczy załatwiam tylko osobiście."
+   },
+   {
+    "type": "think_about_it",
+    "turn": 15,
+    "quote": "Muszę to omówić z rodziną."
+   },
+   {
+    "type": "think_about_it",
+    "turn": 18,
+    "quote": "Ale ja chcę to przemyśleć."
+   }
+  ],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "follow_up",
+   "premium_pln": 2110,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": "email",
+   "next_step": "Seller emails the offer summary today; the customer decides on his own and no call-back is planned."
+  },
+  "summary": "Inbound OC+AC enquiry. Seller gave a false theft-under-OC claim, no recording notice and weak needs analysis. Customer will consider; offer summary goes by e-mail today."
+ },
+ "usage": {
+  "input_tokens": 13085,
+  "output_tokens": 3122,
+  "cost_usd": 0.06746850000000001,
+  "latency_s": 19.998795374995098,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

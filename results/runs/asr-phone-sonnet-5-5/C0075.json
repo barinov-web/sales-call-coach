@@ -1,0 +1,190 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 5,
+      "quote": "pracuję w Tukalinowa, na etacie, i sprzedaję produkty tej firmy"
+     }
+    ],
+    "reason": "Company named only after customer asked; seller never gave own name; purpose only vaguely 'about your insurance'."
+   },
+   {
+    "id": 2,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 32,
+      "quote": "rozmowa jest nagrywana"
+     }
+    ],
+    "reason": "Recording mentioned only at the end, with no purpose and no chance to object."
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 3,
+      "quote": "wypełniła Pani kalkulator na naszej stronie i zaznaczyła zgodę na kontakt telefoniczny"
+     }
+    ],
+    "reason": "Gives source (online calculator) and basis (phone contact consent)."
+   },
+   {
+    "id": 4,
+    "level": "0",
+    "evidence": [],
+    "reason": "No questions about the car, usage, current cover or budget before the offer."
+   },
+   {
+    "id": 5,
+    "level": "0",
+    "evidence": [],
+    "reason": "No discussion of customer's risks or exclusions."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "To najczęściej wybierane przez kierowców ubezpieczenie."
+     }
+    ],
+    "reason": "Only generic popularity argument, no link to a customer need."
+   },
+   {
+    "id": 7,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "Zakres jest typowy, nie ma co wchodzić w szczegóły, przejdźmy dalej."
+     }
+    ],
+    "reason": "Refuses to describe cover; no coverage, exclusions or limits given."
+   },
+   {
+    "id": 8,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Kwota to 1300 zł."
+     }
+    ],
+    "reason": "Only premium stated; no policy period or payment terms (instalments or one-off)."
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "po nowym roku stawki mogą być wyższe, więc rozsądnie byłoby zdecydować już teraz"
+     }
+    ],
+    "reason": "Vague time pressure about rates rising, not clearly false; unsure so lower level."
+   },
+   {
+    "id": 10,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Proszę zwrócić uwagę, jaka to jest ochrona."
+     }
+    ],
+    "reason": "Price objection not acknowledged or answered with substance; seller just repeats pitch and asks to issue policy."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "Przed zawarciem umowy dostanie Pani OWU i dokument informacyjny o produkcie"
+     },
+     {
+      "turn": 22,
+      "quote": "Czy Pani woli e-mail, czy papier?"
+     }
+    ],
+    "reason": "Both documents promised before signing and medium asked."
+   },
+   {
+    "id": 12,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 5,
+      "quote": "pracuję w Tukalinowa, na etacie"
+     },
+     {
+      "turn": 6,
+      "quote": "ta premia jest wliczona w cenę"
+     }
+    ],
+    "reason": "States employee status, whose products, and pay (salary plus bonus included in the price)."
+   },
+   {
+    "id": 13,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 30,
+      "quote": "Pytam wprost, czy zgadza się Pani na zawarcie ubezpieczenia na tych warunkach?"
+     },
+     {
+      "turn": 31,
+      "quote": "Tak, zgadzam się."
+     }
+    ],
+    "reason": "Direct decision question and a clear yes."
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 34,
+      "quote": "link do płatności wyślę jeszcze dzisiaj"
+     }
+    ],
+    "reason": "Recaps the deal and start date and sets a concrete next step for today."
+   }
+  ],
+  "objections": [
+   {
+    "type": "price",
+    "turn": 15,
+    "quote": "To dla mnie za drogo."
+   }
+  ],
+  "crm": {
+   "product": "oc",
+   "outcome": "sold",
+   "premium_pln": 1300,
+   "policy_start": "2026-12-12",
+   "callback_at": null,
+   "document_channel": "email",
+   "next_step": "Seller sends the payment link today; OWU and IPID go to the customer's email."
+  },
+  "summary": "Outbound call sold a car policy for 1300 zł. Seller skipped needs analysis and product details, ignored a price objection, and gave a late recording notice."
+ },
+ "usage": {
+  "input_tokens": 13253,
+  "output_tokens": 2707,
+  "cost_usd": 0.0639905,
+  "latency_s": 16.860625334025826,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

@@ -1,0 +1,188 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Tu Kalinowa, dzień dobry, z tej strony Michał Kubiak. W czym mogę pomóc w sprawie ubezpieczenia?"
+     }
+    ],
+    "reason": "Gives name, company and insurance context; inbound call so purpose is the customer's."
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "nagrywamy rozmowę, żeby potwierdzić ustalenia i poprawiać jakość obsługi. Czy Pani wyraża zgodę na nagrywanie?"
+     }
+    ],
+    "reason": "Notice at the start with purpose and a chance to object."
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "Inbound call."
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 3,
+      "quote": "co dokładnie będziemy ubezpieczać?"
+     },
+     {
+      "turn": 6,
+      "quote": "Jak wygląda użytkowanie tego samochodu na co dzień?"
+     },
+     {
+      "turn": 8,
+      "quote": "Jak wygląda obecne ubezpieczenie tego pojazdu?"
+     }
+    ],
+    "reason": "Three open questions on object, use and current cover before the offer; customer answered all."
+   },
+   {
+    "id": 5,
+    "level": "0",
+    "evidence": [],
+    "reason": "Seller never asked which risks matter to the customer."
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "bo to sprawdzone rozwiązanie, które wybiera wielu klientów"
+     }
+    ],
+    "reason": "Generic reason only, no link to named needs such as daily commute or parking."
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "Ocen za cudze szkody i ocen za szkody we własnym aucie, do wartości 72 tys. zł."
+     },
+     {
+      "turn": 16,
+      "quote": "szkody, gdy kierowca był pod wpływem alkoholu"
+     }
+    ],
+    "reason": "Describes cover, sum insured limit and an exclusion (drunk driving)."
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "Okres ubezpieczenia to 12 miesięcy, a składka to 3550 zł."
+     },
+     {
+      "turn": 19,
+      "quote": "Płaci pani jednorazowo lub w ratach, dwa raty po 1775 zł."
+     }
+    ],
+    "reason": "Premium, period and payment options all stated."
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "No false urgency or false claims; 'proven solution' is vague praise only."
+   },
+   {
+    "id": 10,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "Rozumiem, że woli pani kontakt osobisty."
+     },
+     {
+      "turn": 22,
+      "quote": "Czy to wyjaśnia sprawę?"
+     }
+    ],
+    "reason": "Acknowledged, offered branch signing as substance, and checked; customer accepted."
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 25,
+      "quote": "Przed podpisaniem umowy dostanie Pani dokument z informacjami o produkcie, czyli kartę produktu, oraz ogólne warunki ubezpieczenia, OWU."
+     }
+    ],
+    "reason": "Both documents named before signing and medium asked."
+   },
+   {
+    "id": 12,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "Dzwonię w imieniu firmy, a co do zarodków, to nie mam dokładnych danych."
+     }
+    ],
+    "reason": "Customer asked who earns from the sale; seller dodged without stating status or pay."
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "No policy sold in this call."
+   },
+   {
+    "id": 14,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 26,
+      "quote": "Dobrze, dziękuję, do widzenia."
+     }
+    ],
+    "reason": "Call ends with no recap and no concrete next step or timing."
+   }
+  ],
+  "objections": [
+   {
+    "type": "no_phone_sales",
+    "turn": 20,
+    "quote": "Takie rzeczy załatwiam tylko osobiście."
+   }
+  ],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "follow_up",
+   "premium_pln": 3550,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": "email",
+   "next_step": "Send the product information document and OWU to the customer by e-mail before she decides on signing."
+  },
+  "summary": "Inbound OC/AC enquiry for a 2017 Golf. Good recording notice, needs analysis, price and documents. Seller dodged the pay question, skipped risks check, gave no closing next step."
+ },
+ "usage": {
+  "input_tokens": 13113,
+  "output_tokens": 2581,
+  "cost_usd": 0.0621705,
+  "latency_s": 15.696800416975748,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}
