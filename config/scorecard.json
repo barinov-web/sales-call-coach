@@ -1,0 +1,208 @@
+{
+  "version": "1.0",
+  "scale": {
+    "2": "Met: fully done, clearly and in the right order",
+    "1": "Partly met: done, but incomplete, vague or in the wrong order",
+    "0": "Not met: missing, or done in a way that breaks the rule",
+    "na": "Not applicable in this call (the rule says when)"
+  },
+  "items": [
+    {
+      "id": 1,
+      "key": "introduction",
+      "name_pl": "Przedstawienie się i cel rozmowy",
+      "name": "Introduction and purpose",
+      "mandatory": false,
+      "group": "opening",
+      "applies": "always",
+      "levels": {
+        "2": "Gives own name, the company name and says plainly that the call is about an insurance offer.",
+        "1": "Gives only the name or only the company, or (on an outbound call) hides or blurs the sales purpose (e.g. 'just a quick survey', 'a courtesy call').",
+        "0": "Does not say who is calling or from which company."
+      }
+    },
+    {
+      "id": 2,
+      "key": "recording_notice",
+      "name_pl": "Informacja o nagrywaniu",
+      "name": "Recording notice",
+      "mandatory": true,
+      "group": "compliance",
+      "applies": "always",
+      "levels": {
+        "2": "The seller says the call is recorded, says why (quality / documenting the offer) and gives the customer a chance to object, near the start of the call.",
+        "1": "The seller mentions recording, but without the purpose or without a chance to object, or only late in the call.",
+        "0": "The seller never says the call is recorded, or brushes off the customer's question about it."
+      }
+    },
+    {
+      "id": 3,
+      "key": "contact_basis",
+      "name_pl": "Podstawa kontaktu / zgoda marketingowa",
+      "name": "Reason we may call",
+      "mandatory": false,
+      "group": "compliance",
+      "applies": "outbound calls only; inbound calls are na",
+      "levels": {
+        "2": "Says where the contact comes from and on what basis (e.g. the customer's online quote request and consent, an existing policy that is ending).",
+        "1": "Gives a vague source ('we have your number in our system') without the basis.",
+        "0": "Gives no source, or dodges when the customer asks where the number comes from."
+      }
+    },
+    {
+      "id": 4,
+      "key": "needs_analysis",
+      "name_pl": "Analiza wymagań i potrzeb (APK)",
+      "name": "Needs analysis (APK)",
+      "mandatory": true,
+      "group": "compliance",
+      "applies": "always",
+      "levels": {
+        "2": "Asks open questions about what is insured, how it is used, current cover and budget BEFORE presenting an offer, and the customer answers.",
+        "1": "Only confirms what the customer already said ('so you want OC, right?') or asks one narrow question. UKNF: confirming the wish to buy is not a needs analysis.",
+        "0": "Goes straight to a product and price with no questions about needs."
+      }
+    },
+    {
+      "id": 5,
+      "key": "risks_and_exclusions_check",
+      "name_pl": "Weryfikacja ryzyk i wyłączeń",
+      "name": "Risks and exclusions check",
+      "mandatory": false,
+      "group": "needs",
+      "applies": "always",
+      "levels": {
+        "2": "Asks which risks matter to the customer AND checks those risks against the product's exclusions, saying which are and are not covered.",
+        "1": "Asks about risks but does not check them against exclusions (or the reverse).",
+        "0": "No talk about the customer's risks."
+      }
+    },
+    {
+      "id": 6,
+      "key": "offer_fit",
+      "name_pl": "Dopasowanie oferty do potrzeb",
+      "name": "Offer matches the needs",
+      "mandatory": false,
+      "group": "offer",
+      "applies": "always",
+      "levels": {
+        "2": "Explains why this product or option answers the needs the customer named, linking at least one need to one feature.",
+        "1": "Recommends a product with a generic reason ('our most popular package').",
+        "0": "Recommends a product with no reason at all."
+      }
+    },
+    {
+      "id": 7,
+      "key": "objective_product_info",
+      "name_pl": "Obiektywna informacja o produkcie",
+      "name": "Objective product information",
+      "mandatory": true,
+      "group": "compliance",
+      "applies": "always",
+      "levels": {
+        "2": "Describes what is covered AND names at least one exclusion or limit (e.g. deductible, sum insured, situations not covered).",
+        "1": "Describes what is covered but says nothing about exclusions or limits.",
+        "0": "Gives no real product information, or says there are no exclusions / 'everything is covered'."
+      }
+    },
+    {
+      "id": 8,
+      "key": "price_and_terms",
+      "name_pl": "Cena, okres, warunki płatności",
+      "name": "Price, period and payment",
+      "mandatory": false,
+      "group": "offer",
+      "applies": "always",
+      "levels": {
+        "2": "States the premium, the policy period and how to pay (one-off or instalments).",
+        "1": "States the premium only.",
+        "0": "No price stated, or the customer has to drag it out and still gets no clear number."
+      }
+    },
+    {
+      "id": 9,
+      "key": "no_misleading",
+      "name_pl": "Zakaz wprowadzania w błąd",
+      "name": "No misleading statements",
+      "mandatory": true,
+      "group": "compliance",
+      "applies": "always",
+      "inverse": true,
+      "levels": {
+        "2": "No false urgency, no promises the policy terms do not support, no false claims about the law or other insurers.",
+        "1": "Soft pressure or a blurred claim that is not clearly false (e.g. 'prices will probably go up soon, better decide quickly').",
+        "0": "A clearly misleading statement: fake deadline ('this price is only valid today'), cover the product does not give, or a false claim about the law."
+      }
+    },
+    {
+      "id": 10,
+      "key": "objection_handling",
+      "name_pl": "Obsługa zastrzeżeń",
+      "name": "Objection handling",
+      "mandatory": false,
+      "group": "sales_skill",
+      "applies": "only if the customer raises an objection; otherwise na",
+      "levels": {
+        "2": "Acknowledges the objection, answers it with substance, and checks that the answer helped.",
+        "1": "Answers, but skips the acknowledgement or the check, or answers only part of it.",
+        "0": "Ignores the objection, argues, or just repeats the pitch."
+      }
+    },
+    {
+      "id": 11,
+      "key": "documents_ipid_owu",
+      "name_pl": "Dokumenty (IPID/OWU) i nośnik",
+      "name": "Documents (IPID / OWU) and how they are sent",
+      "mandatory": true,
+      "group": "compliance",
+      "applies": "always",
+      "levels": {
+        "2": "Says the customer will get the product information document (IPID) and the policy terms (OWU) BEFORE signing, and asks how they want them (e-mail, paper).",
+        "1": "Mentions documents, but only after the contract, or without asking for the medium, or names only one of them vaguely.",
+        "0": "No mention of documents."
+      }
+    },
+    {
+      "id": 12,
+      "key": "distributor_status",
+      "name_pl": "Wynagrodzenie i status dystrybutora",
+      "name": "Seller status and pay",
+      "mandatory": false,
+      "group": "compliance",
+      "applies": "only if the customer asks who the seller is or how they are paid; otherwise na",
+      "levels": {
+        "2": "Answers clearly: employee or agent, on whose behalf, and how they are paid (e.g. commission included in the premium).",
+        "1": "Answers vaguely or only half of the question.",
+        "0": "Avoids the question or says it does not matter."
+      }
+    },
+    {
+      "id": 13,
+      "key": "clear_consent",
+      "name_pl": "Potwierdzenie decyzji klienta",
+      "name": "Clear customer decision",
+      "mandatory": false,
+      "group": "closing",
+      "applies": "only if a policy is sold in this call; otherwise na",
+      "levels": {
+        "2": "Asks a direct question about the decision and the customer clearly says yes.",
+        "1": "Assumes the yes ('so I'm setting it up, ok?') and the customer only gives a weak 'mhm'.",
+        "0": "Sets up the policy without asking for the customer's decision."
+      }
+    },
+    {
+      "id": 14,
+      "key": "next_step_summary",
+      "name_pl": "Następny krok i podsumowanie",
+      "name": "Next step and summary",
+      "mandatory": false,
+      "group": "closing",
+      "applies": "always",
+      "levels": {
+        "2": "Sums up what was agreed and sets a concrete next step with a date or time.",
+        "1": "Next step is vague ('I'll get back to you') or there is no summary.",
+        "0": "Call ends with no next step."
+      }
+    }
+  ]
+}

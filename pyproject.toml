@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sales-call-coach"
+version = "1.0.0"
+description = "AI review and coaching for insurance sales calls: scorecard with quoted evidence, CRM update, weekly report, AI customer for practice."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Dmytro Barinov" }]
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+asr = ["mlx-whisper>=0.4"]
+
+[project.scripts]
+scc = "scc.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+scc = ["prompts/*.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
