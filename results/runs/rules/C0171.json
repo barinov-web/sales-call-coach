@@ -1,0 +1,164 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Dzień dobry, nazywam się Joanna Baran, jestem konsultantem w TU Kalinowa. Dzwonię"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 2,
+    "level": "0",
+    "evidence": [],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Pozwolę sobie wyjaśnić, skąd mam pani kontakt: wypełniła pani kalkulator na naszej"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 4,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Co obejmuje OC? Szkody wyrządzone innym, zarówno w mieniu, jak i na"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 5,
+    "level": "0",
+    "evidence": [],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 11,
+      "quote": "Z tego, co pani powiedziała, wynika, że robi pani duże przebiegi służbowo."
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "Rozumiem. W tym zakresie szkody w cudzym aucie, także na parkingu, pokrywa"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 8,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "To ubezpieczenie kosztuje 1 240 zł."
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "Ceny pewnie niedługo pójdą w górę, więc lepiej nie zwlekać z decyzją."
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 11,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 24,
+      "quote": "Dostanie pani ode mnie dokument z informacjami o produkcie przed zawarciem umowy."
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 26,
+      "quote": "Podsumuję: nie decyduje się pani dzisiaj na ubezpieczenie OC, zostaje pani przy"
+     }
+    ],
+    "reason": "keyword rule"
+   }
+  ],
+  "objections": [
+   {
+    "type": "dont_need_it",
+    "turn": 16,
+    "quote": "Ubezpieczenia to pieniądze wyrzucone w błoto."
+   },
+   {
+    "type": "competitor_cheaper",
+    "turn": 21,
+    "quote": "Inna firma policzyła mi 1 060 zł, więc u was"
+   }
+  ],
+  "crm": {
+   "product": "oc",
+   "outcome": "lost",
+   "premium_pln": 1240,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": ""
+  },
+  "summary": "Keyword baseline (no language model)."
+ },
+ "usage": {
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "cost_usd": 0.0,
+  "latency_s": 0.0,
+  "extra": {}
+ }
+}

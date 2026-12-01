@@ -1,0 +1,149 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Dzień dobry, Ewelina Kaczmarek przy telefonie. W czym mogę pomóc?"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 2,
+    "level": "0",
+    "evidence": [],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Chciałam lepiej poznać pani sytuację. Co dokładnie będziemy ubezpieczać?"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 5,
+    "level": "0",
+    "evidence": [],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 6,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "To ja pani zaproponuję pakiet OC z AC."
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "Ta oferta, czyli pakiet OC z AC, obejmuje szkody komunikacyjne, kradzież oraz"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 8,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "Ta oferta, czyli pakiet OC z AC, obejmuje szkody komunikacyjne, kradzież oraz"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 9,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Ta cena jest ważna tylko dzisiaj, od jutra obowiązuje już wyższa."
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 11,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "Zanim cokolwiek zawrzemy, prześlę pani kartę produktu, czyli IPID, i OWU, czyli"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 13,
+    "level": "0",
+    "evidence": [],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 14,
+    "level": "0",
+    "evidence": [],
+    "reason": "keyword rule"
+   }
+  ],
+  "objections": [
+   {
+    "type": "competitor_cheaper",
+    "turn": 7,
+    "quote": "Teraz nie mam AC, tylko OC w innej firmie."
+   }
+  ],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "sold",
+   "premium_pln": 32000,
+   "policy_start": "2026-12-10",
+   "callback_at": null,
+   "document_channel": "email",
+   "next_step": ""
+  },
+  "summary": "Keyword baseline (no language model)."
+ },
+ "usage": {
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "cost_usd": 0.0,
+  "latency_s": 0.0,
+  "extra": {}
+ }
+}

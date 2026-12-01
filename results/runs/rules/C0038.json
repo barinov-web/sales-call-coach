@@ -1,0 +1,159 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Dzień dobry, TU Kalinowa, infolinia ubezpieczeń, mówi Natalia Górska. W czym mogę"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Zanim zaczniemy, informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "A do czego głównie pan go używa?"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Jakie ryzyka są dla pana najważniejsze na drodze?"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "Ponieważ jeździ pan rzadko, taka polisa daje panu spokój, że ewentualna kolizja"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "To ubezpieczenie pokrywa koszty szkód, które pan spowoduje cudzemu pojazdowi lub zdrowiu"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "Okres ubezpieczenia to 12 miesięcy, a składka to 690 zł. Płaci pan"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 11,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Zanim zaczniemy, informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 31,
+      "quote": "Czyli mamy: ubezpieczenie OC, składka 690 zł, start 15 grudnia. Link do"
+     }
+    ],
+    "reason": "keyword rule"
+   }
+  ],
+  "objections": [
+   {
+    "type": "competitor_cheaper",
+    "turn": 9,
+    "quote": "Teraz mam OC w innej firmie, kończy się w grudniu."
+   }
+  ],
+  "crm": {
+   "product": "oc",
+   "outcome": "lost",
+   "premium_pln": 690,
+   "policy_start": "2026-12-15",
+   "callback_at": null,
+   "document_channel": "post",
+   "next_step": ""
+  },
+  "summary": "Keyword baseline (no language model)."
+ },
+ "usage": {
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "cost_usd": 0.0,
+  "latency_s": 0.0,
+  "extra": {}
+ }
+}

@@ -1,0 +1,159 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Dzień dobry. Nazywam się Karolina Mazur i dzwonię z TU Kalinowa. Mam"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Na początku ważna informacja: nagrywamy rozmowę, żeby potwierdzić ustalenia i poprawiać jakość"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 3,
+    "level": "0",
+    "evidence": [],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 4,
+    "level": "0",
+    "evidence": [],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 11,
+      "quote": "Czego pan się obawia?"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "To nasz najpopularniejszy pakiet."
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Pakiet obejmuje odpowiedzialność wobec innych i szkody w pana samochodzie. Udział własny"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Pakiet obejmuje odpowiedzialność wobec innych i szkody w pana samochodzie. Udział własny"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 10,
+    "level": "2",
+    "evidence": [],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 11,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "Dokumenty trafią do pana jeszcze przed decyzją: karta produktu i ogólne warunki"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 12,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "Jestem od TU Kalinowa. Zarobki są normalne, jak wszędzie."
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 13,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 31,
+      "quote": "Dobrze, to zakładam ubezpieczenie, okej?"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 14,
+    "level": "0",
+    "evidence": [],
+    "reason": "keyword rule"
+   }
+  ],
+  "objections": [
+   {
+    "type": "think_about_it",
+    "turn": 18,
+    "quote": "Muszę to omówić z rodziną."
+   }
+  ],
+  "crm": {
+   "product": "oc",
+   "outcome": "sold",
+   "premium_pln": 500,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": "email",
+   "next_step": ""
+  },
+  "summary": "Keyword baseline (no language model)."
+ },
+ "usage": {
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "cost_usd": 0.0,
+  "latency_s": 0.0,
+  "extra": {}
+ }
+}

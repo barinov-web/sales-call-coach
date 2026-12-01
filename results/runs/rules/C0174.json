@@ -1,0 +1,164 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Dzień dobry, mówi Joanna Baran z TU Kalinowa. Dzwonię z ofertą ubezpieczenia."
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 2,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Tylko dla porządku: rozmowa jest nagrywana."
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Mam pani kontakt, bo prosiła pani wczoraj na czacie na naszej stronie"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Dzień dobry, mówi Joanna Baran z TU Kalinowa. Dzwonię z ofertą ubezpieczenia."
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Skoro martwi panią pożar od starej instalacji, to ubezpieczenie mieszkania jest dobrym"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Skoro martwi panią pożar od starej instalacji, to ubezpieczenie mieszkania jest dobrym"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Skoro martwi panią pożar od starej instalacji, to ubezpieczenie mieszkania jest dobrym"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Koszt to 490 zł na 12 miesięcy. Ma pani do wyboru dwie"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 11,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "Muszę jeszcze o czymś powiedzieć. Przed zawarciem umowy dostanie pani OWU i"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "Dobrze, czyli jesteśmy umówieni: jutro o 18:00 dzwonię z odpowiedzią na pytania"
+     }
+    ],
+    "reason": "keyword rule"
+   }
+  ],
+  "objections": [
+   {
+    "type": "price",
+    "turn": 18,
+    "quote": "Dużo to kosztuje, może być taniej?"
+   }
+  ],
+  "crm": {
+   "product": "home",
+   "outcome": "follow_up",
+   "premium_pln": 490,
+   "policy_start": null,
+   "callback_at": "2026-11-28T18:00",
+   "document_channel": "email",
+   "next_step": ""
+  },
+  "summary": "Keyword baseline (no language model)."
+ },
+ "usage": {
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "cost_usd": 0.0,
+  "latency_s": 0.0,
+  "extra": {}
+ }
+}

@@ -1,0 +1,159 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Dzień dobry, dzwoni Karolina Mazur z TU Kalinowa. Chodzi o ofertę ubezpieczenia:"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 2,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Zapomniałam powiedzieć, że ta rozmowa jest nagrywana."
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Dzwonię, ponieważ zostawił pan prośbę o kontakt w formularzu na naszej stronie."
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 4,
+    "level": "0",
+    "evidence": [],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 5,
+    "level": "0",
+    "evidence": [],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Dzwonię, ponieważ zostawił pan prośbę o kontakt w formularzu na naszej stronie."
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "Rozumiem. W tym zakresie szkody w cudzym aucie, także na parkingu, pokrywa"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Składka za ubezpieczenie OC na 12 miesięcy wynosi 600 zł. Może pan"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 9,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "Myślę, że po nowym roku stawki mogą być wyższe, więc rozsądnie byłoby"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 11,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Przed zawarciem umowy pan dostanie ogólne warunki ubezpieczenia, żeby je przejrzeć."
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 24,
+      "quote": "Podsumuję: nie decyduje się pan dzisiaj na ubezpieczenie OC, zostaje pan przy"
+     }
+    ],
+    "reason": "keyword rule"
+   }
+  ],
+  "objections": [
+   {
+    "type": "competitor_cheaper",
+    "turn": 16,
+    "quote": "W poprzednim towarzystwie płaciłem mniej, 470 zł."
+   }
+  ],
+  "crm": {
+   "product": "oc",
+   "outcome": "lost",
+   "premium_pln": 600,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": ""
+  },
+  "summary": "Keyword baseline (no language model)."
+ },
+ "usage": {
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "cost_usd": 0.0,
+  "latency_s": 0.0,
+  "extra": {}
+ }
+}

@@ -1,0 +1,174 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Dzień dobry, TU Kalinowa, infolinia ubezpieczeń, mówi Joanna Baran. W czym mogę"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Na początku ważna informacja: nagrywamy rozmowę, żeby potwierdzić ustalenia i poprawiać jakość"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 4,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "A do czego głównie pani go używa?"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Są jakieś konkretne ryzyka, które panią niepokoją?"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Skoro dojeżdża pani codziennie do pracy, to ubezpieczenie OC będzie dobrym wyborem,"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Dziękuję. W tym zakresie OC pokrywa szkody, które wyrządzi pani innym kierowcom"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Składka wynosi 1 330 zł, polisa obowiązuje 12 miesięcy. Zapłata jest możliwa"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 11,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 31,
+      "quote": "Muszę jeszcze o czymś powiedzieć. Przed zawarciem umowy dostanie pani OWU i"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 12,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 29,
+      "quote": "Oczywiście. Pracuję w TU Kalinowa, na etacie, i sprzedaję produkty tej firmy."
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 33,
+      "quote": "Rozumiem. Podsumowując: nie zawieramy dziś umowy, a ja wyślę pani jeszcze dzisiaj"
+     }
+    ],
+    "reason": "keyword rule"
+   }
+  ],
+  "objections": [
+   {
+    "type": "competitor_cheaper",
+    "turn": 9,
+    "quote": "Teraz mam OC w innej firmie, kończy się w grudniu."
+   },
+   {
+    "type": "already_insured",
+    "turn": 22,
+    "quote": "Mam to załatwione, mam OC w innej firmie, kończy się"
+   },
+   {
+    "type": "dont_need_it",
+    "turn": 25,
+    "quote": "Nie widzę potrzeby, żeby to kupować."
+   }
+  ],
+  "crm": {
+   "product": "oc",
+   "outcome": "lost",
+   "premium_pln": 1330,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": "post",
+   "next_step": ""
+  },
+  "summary": "Keyword baseline (no language model)."
+ },
+ "usage": {
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "cost_usd": 0.0,
+  "latency_s": 0.0,
+  "extra": {}
+ }
+}

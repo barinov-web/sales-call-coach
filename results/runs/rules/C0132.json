@@ -1,0 +1,169 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Dzień dobry, mówi Marta Zielińska. Dzwonię z krótką ankietą, zajmie dwie minuty."
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Zanim zaczniemy, informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 3,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 4,
+      "quote": "Powód mojego telefonu jest taki: zostawiła pani prośbę o kontakt w formularzu"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Najpierw sprawdźmy, jak jest teraz. Co pani ma obecnie ubezpieczone?"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 5,
+    "level": "0",
+    "evidence": [],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Zapamiętałam, że auto jest na kredyt i ma być dobrze zabezpieczone. Dlatego"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "Pakiet obejmuje odpowiedzialność wobec innych i szkody w pani samochodzie. Udział własny"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "Pakiet obejmuje odpowiedzialność wobec innych i szkody w pani samochodzie. Udział własny"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 9,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 28,
+      "quote": "Nigdzie indziej nie dostanie pani takiej ochrony, inne firmy nie chcą takich"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 11,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Zanim zaczniemy, informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 32,
+      "quote": "Rozumiem panią. Kiedyś jeszcze się odezwę. Do widzenia."
+     }
+    ],
+    "reason": "keyword rule"
+   }
+  ],
+  "objections": [
+   {
+    "type": "competitor_cheaper",
+    "turn": 7,
+    "quote": "Obecnie nie mam AC, tylko OC w innej firmie."
+   },
+   {
+    "type": "dont_need_it",
+    "turn": 22,
+    "quote": "Ubezpieczenia to pieniądze wyrzucone w błoto."
+   }
+  ],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "lost",
+   "premium_pln": 500,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": "post",
+   "next_step": ""
+  },
+  "summary": "Keyword baseline (no language model)."
+ },
+ "usage": {
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "cost_usd": 0.0,
+  "latency_s": 0.0,
+  "extra": {}
+ }
+}

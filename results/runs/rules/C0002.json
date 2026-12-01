@@ -1,0 +1,143 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Dzień dobry, w TU Kalinowa mówi Damian Rutkowski, dział sprzedaży ubezpieczeń. W"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Jedna ważna rzecz na początek: ta rozmowa jest nagrywana, dla jakości naszej"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 4,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "Co panią najbardziej niepokoi?"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 5,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 8,
+      "quote": "Co panią najbardziej niepokoi?"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 6,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 11,
+      "quote": "Proponuję ubezpieczenie OC."
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 7,
+    "level": "0",
+    "evidence": [],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 8,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Przechodzę do ceny. ubezpieczenie OC na okres 12 miesięcy kosztuje 970 zł."
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 9,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Nigdzie indziej nie dostanie pani takiej ochrony, inne firmy nie chcą takich"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 10,
+    "level": "na",
+    "evidence": [],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 11,
+    "level": "0",
+    "evidence": [],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 12,
+    "level": "na",
+    "evidence": [],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 14,
+    "level": "0",
+    "evidence": [],
+    "reason": "keyword rule"
+   }
+  ],
+  "objections": [],
+  "crm": {
+   "product": "oc",
+   "outcome": "lost",
+   "premium_pln": 970,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": ""
+  },
+  "summary": "Keyword baseline (no language model)."
+ },
+ "usage": {
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "cost_usd": 0.0,
+  "latency_s": 0.0,
+  "extra": {}
+ }
+}

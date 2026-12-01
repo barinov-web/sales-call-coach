@@ -1,0 +1,164 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Dzień dobry, tu Natalia Górska z TU Kalinowa, infolinia ubezpieczeniowa. Słucham panią."
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Chciałam uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 4,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 6,
+      "quote": "Jak pani z niego korzysta, jak często i gdzie?"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 10,
+      "quote": "Jakiego ryzyka pani chciałaby się koniecznie zabezpieczyć?"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 6,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 14,
+      "quote": "Zapamiętałam, że auto jest na kredyt i ma być dobrze zabezpieczone. Dlatego"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 12,
+      "quote": "Rozumiem. Z tym jest tak: stłuczki z pani winy pokrywa AC. Pamiętajmy"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 8,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Co dostaje pani w pakiecie? OC za cudze szkody i AC za"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 9,
+    "level": "2",
+    "evidence": [],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 10,
+    "level": "2",
+    "evidence": [],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 11,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 2,
+      "quote": "Chciałam uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 12,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 25,
+      "quote": "Chętnie wyjaśnię. Występuję jako agent i działam w imieniu TU Kalinowa. Dostaję"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 14,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 29,
+      "quote": "Dobrze, czyli jesteśmy umówieni: w środę o 12:00 dzwonię z odpowiedzią na"
+     }
+    ],
+    "reason": "keyword rule"
+   }
+  ],
+  "objections": [
+   {
+    "type": "already_insured",
+    "turn": 20,
+    "quote": "Mam już swoją polisę i jestem z niej zadowolona."
+   }
+  ],
+  "crm": {
+   "product": "oc_ac",
+   "outcome": "follow_up",
+   "premium_pln": 33000,
+   "policy_start": null,
+   "callback_at": "2026-11-25T12:00",
+   "document_channel": null,
+   "next_step": ""
+  },
+  "summary": "Keyword baseline (no language model)."
+ },
+ "usage": {
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "cost_usd": 0.0,
+  "latency_s": 0.0,
+  "extra": {}
+ }
+}

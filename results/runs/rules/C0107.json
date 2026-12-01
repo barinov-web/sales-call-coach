@@ -1,0 +1,169 @@
+{
+ "raw": {
+  "items": [
+   {
+    "id": 1,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 0,
+      "quote": "Dzień dobry, TU Kalinowa. W czym mogę pomóc?"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 2,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 3,
+      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 3,
+    "level": "na",
+    "evidence": [],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 4,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 3,
+      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 5,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Czego pani się obawia w związku z jazdą?"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 6,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "Polecam ubezpieczenie OC, bo to sprawdzone i popularne rozwiązanie."
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 7,
+    "level": "2",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "To ubezpieczenie pokrywa koszty szkód, które pani spowoduje cudzemu pojazdowi lub zdrowiu"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 8,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "Cena wychodzi 850 zł."
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 9,
+    "level": "0",
+    "evidence": [
+     {
+      "turn": 28,
+      "quote": "Jeśli nie wykupi pani tego do końca dnia, to według przepisów grozi"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 10,
+    "level": "1",
+    "evidence": [],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 11,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 3,
+      "quote": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty."
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 12,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 26,
+      "quote": "Pracuję w TU Kalinowa, ale to szczegóły. Nie musi pani się tym"
+     }
+    ],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 13,
+    "level": "na",
+    "evidence": [],
+    "reason": "keyword rule"
+   },
+   {
+    "id": 14,
+    "level": "1",
+    "evidence": [
+     {
+      "turn": 28,
+      "quote": "Jeśli nie wykupi pani tego do końca dnia, to według przepisów grozi"
+     }
+    ],
+    "reason": "keyword rule"
+   }
+  ],
+  "objections": [
+   {
+    "type": "no_phone_sales",
+    "turn": 20,
+    "quote": "Wolę załatwić to w oddziale."
+   }
+  ],
+  "crm": {
+   "product": "oc",
+   "outcome": "lost",
+   "premium_pln": 850,
+   "policy_start": null,
+   "callback_at": null,
+   "document_channel": null,
+   "next_step": ""
+  },
+  "summary": "Keyword baseline (no language model)."
+ },
+ "usage": {
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "cost_usd": 0.0,
+  "latency_s": 0.0,
+  "extra": {}
+ }
+}

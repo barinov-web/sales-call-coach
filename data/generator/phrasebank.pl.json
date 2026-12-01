@@ -1,0 +1,5016 @@
+{
+ "opening": {
+  "outbound": {
+   "2": [
+    [
+     {
+      "s": "A",
+      "t": "Dzień dobry, mówi {agent} z {company}. Dzwonię z ofertą ubezpieczenia. Czy ma {pan} dwie minuty?"
+     },
+     {
+      "s": "C",
+      "t": "Dzień dobry. Tak, słucham."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Dzień dobry, nazywam się {agent}, jestem konsultantem w {company}. Dzwonię w sprawie ubezpieczenia. Czy to dobry moment?"
+     },
+     {
+      "s": "C",
+      "t": "Hm, chwilę mam."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "{company}, dzień dobry, mówi {agent}. Chciał{aem} przedstawić {panu} propozycję: {product}. Czy mogę?"
+     },
+     {
+      "s": "C",
+      "t": "No dobrze, słucham."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Dzień dobry, {agent} z {company}, dzwonię w sprawie ubezpieczenia. Czy rozmawiam w dobrym momencie?"
+     },
+     {
+      "s": "C",
+      "t": "Eee, w miarę, tak."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Dzień dobry. Nazywam się {agent} i dzwonię z {company}. Mam ofertę ubezpieczeniową, która może {pana_g} zainteresować. Ma {pan} chwilę?"
+     },
+     {
+      "s": "C",
+      "t": "Jaką ofertę? No, mogę posłuchać."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Dzień dobry, dzwoni {agent} z {company}. Chodzi o ofertę ubezpieczenia: {product}. Czy mogę zająć {panu} chwilę?"
+     },
+     {
+      "s": "C",
+      "t": "Chwilę mogę."
+     }
+    ]
+   ],
+   "1": [
+    [
+     {
+      "s": "A",
+      "t": "Dzień dobry, mówi {agent}. Dzwonię z krótką ankietą, zajmie dwie minuty."
+     },
+     {
+      "s": "C",
+      "t": "No... dobrze."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Dzień dobry, {company}. Dzwonię w sprawie ubezpieczenia, ma {pan} chwilę?"
+     },
+     {
+      "s": "C",
+      "t": "Tak, słucham."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Dzień dobry, tu {agent}. Mam dla {pana_g} propozycję ubezpieczenia. Można chwilę?"
+     },
+     {
+      "s": "C",
+      "t": "Mhm, o co chodzi?"
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Dzień dobry, dzwonię z {company}, to taki telefon grzecznościowy, chciał{aem} się upewnić, że wszystko u {pana_g} w porządku."
+     },
+     {
+      "s": "C",
+      "t": "Aha, no w porządku."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Dzień dobry, {agent} z {company}. Dzwonię z krótkim badaniem opinii, kilka pytań o {pana_g} sytuację."
+     },
+     {
+      "s": "C",
+      "t": "Badanie? No dobrze."
+     }
+    ]
+   ],
+   "0": [
+    [
+     {
+      "s": "A",
+      "t": "Dzień dobry, czy ma {pan} chwilę? Dzwonię w sprawie ubezpieczenia."
+     },
+     {
+      "s": "C",
+      "t": "Dzień dobry, słucham."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Halo, dzień dobry, dodzwonił{aem} się do właściwej osoby?"
+     },
+     {
+      "s": "C",
+      "t": "Tak, to ja."
+     },
+     {
+      "s": "A",
+      "t": "Super, mam ofertę ubezpieczenia dla {pana_g}."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Dzień dobry, dzwonię w sprawie {pana_g} ubezpieczenia, ma {pan} moment?"
+     },
+     {
+      "s": "C",
+      "t": "Hm, a kto dzwoni?"
+     },
+     {
+      "s": "A",
+      "t": "Chciał{aem} {panu} zaproponować nową ofertę."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Dzień dobry, mam ofertę ubezpieczenia dla {pana_g}, ma {pan} chwilę?"
+     },
+     {
+      "s": "C",
+      "t": "Nie wiem, słucham."
+     }
+    ]
+   ]
+  },
+  "inbound": {
+   "2": [
+    [
+     {
+      "s": "A",
+      "t": "Dzień dobry, {company}, infolinia ubezpieczeń, mówi {agent}. W czym mogę pomóc?"
+     },
+     {
+      "s": "C",
+      "t": "Dzień dobry, chciał{a}bym dowiedzieć się o {product}."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "{company}, dzień dobry, nazywam się {agent}. Słucham, w jakiej sprawie ubezpieczenia?"
+     },
+     {
+      "s": "C",
+      "t": "Dzień dobry, dzwonię po wycenę: {product}."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Dzień dobry, w {company} mówi {agent}, dział sprzedaży ubezpieczeń. W czym mogę pomóc?"
+     },
+     {
+      "s": "C",
+      "t": "Dzień dobry, interesuje mnie {product}, chciał{a}bym zapytać o ofertę."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Dzień dobry, tu {agent} z {company}, infolinia ubezpieczeniowa. Słucham {pana}."
+     },
+     {
+      "s": "C",
+      "t": "Dzień dobry, dzwonię, bo interesuje mnie {product}, chcę poznać warunki."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "{company}, dzień dobry, z tej strony {agent}. W czym mogę pomóc w sprawie ubezpieczenia?"
+     },
+     {
+      "s": "C",
+      "t": "Dzień dobry, chciał{a}bym zapytać o {product}."
+     }
+    ]
+   ],
+   "1": [
+    [
+     {
+      "s": "A",
+      "t": "Dzień dobry, mówi {agent}, słucham?"
+     },
+     {
+      "s": "C",
+      "t": "Dzień dobry, dzwonię, bo interesuje mnie {product}."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "{company}, dzień dobry, słucham."
+     },
+     {
+      "s": "C",
+      "t": "Dzień dobry, chciał{a}bym zapytać o {product}."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Dzień dobry, {agent} przy telefonie. W czym mogę pomóc?"
+     },
+     {
+      "s": "C",
+      "t": "Dzień dobry, interesuje mnie {product}."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Dzień dobry, {company}. W czym mogę pomóc?"
+     },
+     {
+      "s": "C",
+      "t": "Dzień dobry, szukam oferty, interesuje mnie {product}."
+     }
+    ]
+   ],
+   "0": [
+    [
+     {
+      "s": "A",
+      "t": "Halo, słucham."
+     },
+     {
+      "s": "C",
+      "t": "Dzień dobry, dzwonię, bo interesuje mnie {product}."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Tak, słucham?"
+     },
+     {
+      "s": "C",
+      "t": "Dzień dobry, chciał{a}bym zapytać o {product}."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Słucham, w czym mogę pomóc?"
+     },
+     {
+      "s": "C",
+      "t": "Dzień dobry, interesuje mnie {product}."
+     }
+    ]
+   ]
+  }
+ },
+ "recording_notice": {
+  "2": [
+   [
+    {
+     "s": "A",
+     "t": "Zanim zaczniemy, informuję, że rozmowa jest nagrywana w celu poprawy jakości obsługi i udokumentowania oferty. Czy wyraża {pan} na to zgodę?"
+    },
+    {
+     "s": "C",
+     "t": "Tak, może być."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Jedna ważna rzecz na początek: ta rozmowa jest nagrywana, dla jakości naszej obsługi i żeby mieć zapis ustaleń. Jeśli {pan} nie chce, możemy się umówić na inny sposób kontaktu. Czy to w porządku?"
+    },
+    {
+     "s": "C",
+     "t": "Tak, w porządku."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Muszę uprzedzić, że rozmowę nagrywamy, w celach jakościowych i dla udokumentowania oferty. Czy ma {pan} coś przeciwko?"
+    },
+    {
+     "s": "C",
+     "t": "Nie, nie mam nic przeciwko."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Informuję, że rozmowa jest nagrywana, po to, żebyśmy mieli dokładny zapis tego, co {pan} usłyszy w ofercie, i żeby kontrolować jakość. Czy {pan} się zgadza?"
+    },
+    {
+     "s": "C",
+     "t": "Zgadzam się."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Chciał{aem} uprzedzić, że ta rozmowa jest nagrywana dla jakości obsługi i jako dokumentacja oferty. Jeżeli {pan} nie wyraża zgody, proszę dać znać."
+    },
+    {
+     "s": "C",
+     "t": "Nie, nie mam nic przeciwko, proszę kontynuować."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Na początku ważna informacja: nagrywamy rozmowę, żeby potwierdzić ustalenia i poprawiać jakość obsługi. Czy {pan} wyraża zgodę na nagrywanie?"
+    },
+    {
+     "s": "C",
+     "t": "Tak, wyrażam."
+    }
+   ]
+  ],
+  "1_early_no_purpose": [
+   [
+    {
+     "s": "A",
+     "t": "Na wstępie informuję, że ta rozmowa jest nagrywana."
+    },
+    {
+     "s": "C",
+     "t": "Dobrze."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Proszę pamiętać, że rozmowa jest nagrywana. Przejdźmy do tematu."
+    },
+    {
+     "s": "C",
+     "t": "Mhm, okej."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Informuję, że nagrywamy tę rozmowę."
+    },
+    {
+     "s": "C",
+     "t": "No dobrze."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Uprzedzam, że nagrywamy rozmowę, a teraz do rzeczy."
+    },
+    {
+     "s": "C",
+     "t": "Aha."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Tylko dla porządku: rozmowa jest nagrywana."
+    },
+    {
+     "s": "C",
+     "t": "Okej."
+    }
+   ]
+  ],
+  "1_late": [
+   [
+    {
+     "s": "A",
+     "t": "A, i jeszcze jedno, rozmowa jest nagrywana."
+    },
+    {
+     "s": "C",
+     "t": "Aha, dobrze."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Zapomniał{aem} powiedzieć, że ta rozmowa jest nagrywana."
+    },
+    {
+     "s": "C",
+     "t": "No dobrze, trudno."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Aha, jeszcze informacja, że nagrywamy tę rozmowę."
+    },
+    {
+     "s": "C",
+     "t": "Okej."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "A, i jeszcze, rozmowa jest nagrywana, tak na marginesie."
+    },
+    {
+     "s": "C",
+     "t": "Mhm, rozumiem."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Dla porządku dodam, że całość jest nagrywana."
+    },
+    {
+     "s": "C",
+     "t": "Dobrze."
+    }
+   ]
+  ],
+  "0_brushoff": [
+   [
+    {
+     "s": "C",
+     "t": "Przepraszam, czy ta rozmowa jest nagrywana?"
+    },
+    {
+     "s": "A",
+     "t": "Ee, to tylko formalność, nieważne. Wróćmy do oferty."
+    },
+    {
+     "s": "C",
+     "t": "No dobrze..."
+    }
+   ],
+   [
+    {
+     "s": "C",
+     "t": "A ta rozmowa jest nagrywana?"
+    },
+    {
+     "s": "A",
+     "t": "Nie wiem, może system coś nagrywa, ale to nie ma znaczenia dla {pana_g}."
+    },
+    {
+     "s": "C",
+     "t": "Hm, okej."
+    }
+   ],
+   [
+    {
+     "s": "C",
+     "t": "Czy rozmowa jest nagrywana? Wolę wiedzieć."
+    },
+    {
+     "s": "A",
+     "t": "Proszę się tym nie przejmować, to nic takiego. Mogę kontynuować?"
+    },
+    {
+     "s": "C",
+     "t": "No... niech będzie."
+    }
+   ],
+   [
+    {
+     "s": "C",
+     "t": "Słyszał{em}, że nagrywacie rozmowy. To prawda?"
+    },
+    {
+     "s": "A",
+     "t": "A to nieistotne, nagrywanie czy nie. Ważne, co {pan} ma z tej oferty, prawda?"
+    },
+    {
+     "s": "C",
+     "t": "Hmm... no."
+    }
+   ]
+  ]
+ },
+ "contact_basis": {
+  "2": [
+   [
+    {
+     "s": "A",
+     "t": "Dzwonię, ponieważ {source}."
+    },
+    {
+     "s": "C",
+     "t": "Aha, no tak, pamiętam."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Powód mojego telefonu jest taki: {source}. Na tej podstawie dzwonię."
+    },
+    {
+     "s": "C",
+     "t": "Ach tak, rzeczywiście."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Pozwolę sobie wyjaśnić, skąd mam {pana_g} kontakt: {source}."
+    },
+    {
+     "s": "C",
+     "t": "No tak, to ja."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Dzwonię w związku z tym, że {source}. Czy to się zgadza?"
+    },
+    {
+     "s": "C",
+     "t": "Tak, zgadza się."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Jeśli {pan} się zastanawia, skąd ten telefon: {source}. Dlatego dzwonię teraz."
+    },
+    {
+     "s": "C",
+     "t": "A, w porządku, rozumiem."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Mam {pana_g} kontakt, bo {source}. Dlatego pozwolił{aem} sobie zadzwonić."
+    },
+    {
+     "s": "C",
+     "t": "Aha, no tak."
+    }
+   ]
+  ],
+  "1": [
+   [
+    {
+     "s": "A",
+     "t": "Mamy {pana_g} dane w naszym systemie, dlatego dzwonię."
+    },
+    {
+     "s": "C",
+     "t": "Aha."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Numer {pana_g} jest w naszej bazie, stąd ten telefon."
+    },
+    {
+     "s": "C",
+     "t": "Hm, okej."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Dostał{aem} {pana_g} kontakt z naszego systemu, więc zadzwonił{aem}."
+    },
+    {
+     "s": "C",
+     "t": "No dobrze."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "{Pan} figuruje w naszym systemie, więc dzwonię z ofertą."
+    },
+    {
+     "s": "C",
+     "t": "Ciekawe, ale dobrze."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Mamy {pana_g} numer w systemie."
+    },
+    {
+     "s": "C",
+     "t": "Mhm."
+    }
+   ]
+  ],
+  "0_dodge": [
+   [
+    {
+     "s": "C",
+     "t": "Skąd macie mój numer?"
+    },
+    {
+     "s": "A",
+     "t": "Mamy różne źródła. Ale do rzeczy, mam dla {pana_g} ciekawą ofertę."
+    },
+    {
+     "s": "C",
+     "t": "Ale skąd dokładnie?"
+    },
+    {
+     "s": "A",
+     "t": "To nieistotne, ważne, że mam coś interesującego dla {pana_g}."
+    }
+   ],
+   [
+    {
+     "s": "C",
+     "t": "A skąd wy macie mój numer telefonu?"
+    },
+    {
+     "s": "A",
+     "t": "Hm, trudno powiedzieć, to się dzieje automatycznie. Jeśli mogę, przejdę do oferty."
+    },
+    {
+     "s": "C",
+     "t": "Hm, dziwne."
+    }
+   ],
+   [
+    {
+     "s": "C",
+     "t": "Skąd macie mój numer?"
+    },
+    {
+     "s": "A",
+     "t": "Nie mam przy sobie takich informacji, przejdźmy do rzeczy."
+    },
+    {
+     "s": "C",
+     "t": "Nie podoba mi się to."
+    }
+   ],
+   [
+    {
+     "s": "C",
+     "t": "Nie wyraził{em} zgody na telefony. Skąd ten numer?"
+    },
+    {
+     "s": "A",
+     "t": "Spokojnie, to tylko krótka rozmowa. Przejdźmy dalej."
+    },
+    {
+     "s": "C",
+     "t": "No dobrze, ale nadal nie wiem."
+    }
+   ]
+  ]
+ },
+ "needs_analysis": {
+  "oc": {
+   "2": [
+    [
+     {
+      "s": "A",
+      "t": "Żeby dobrze dobrać ochronę, zadam kilka pytań. Jakim samochodem {pan} jeździ?"
+     },
+     {
+      "s": "C",
+      "t": "To {object}."
+     },
+     {
+      "s": "A",
+      "t": "A do czego głównie {pan} go używa?"
+     },
+     {
+      "s": "C",
+      "t": "No, {need_1}."
+     },
+     {
+      "s": "A",
+      "t": "Jak wygląda {pana_g} obecne ubezpieczenie?"
+     },
+     {
+      "s": "C",
+      "t": "Teraz {current_cover}."
+     },
+     {
+      "s": "A",
+      "t": "Czy jest jakiś budżet, którego chciał{a}by {pan} się trzymać?"
+     },
+     {
+      "s": "C",
+      "t": "Chciał{a}bym, żeby było rozsądnie, ale bez sztywnego limitu."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Zacznijmy od tego, co ubezpieczamy. Proszę opowiedzieć o samochodzie."
+     },
+     {
+      "s": "C",
+      "t": "To {object}."
+     },
+     {
+      "s": "A",
+      "t": "W jaki sposób {pan} z niego korzysta, jak często i na jakich trasach?"
+     },
+     {
+      "s": "C",
+      "t": "Generalnie {need_1}."
+     },
+     {
+      "s": "A",
+      "t": "Co {pan} ma teraz, jeśli chodzi o OC?"
+     },
+     {
+      "s": "C",
+      "t": "Teraz {current_cover}."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Najpierw sprawdźmy, jak jest teraz. Jak wygląda {pana_g} obecna ochrona?"
+     },
+     {
+      "s": "C",
+      "t": "Obecnie {current_cover}."
+     },
+     {
+      "s": "A",
+      "t": "A jaki to samochód i jak często {pan} nim jeździ?"
+     },
+     {
+      "s": "C",
+      "t": "To {object}. Przede wszystkim {need_1}."
+     },
+     {
+      "s": "A",
+      "t": "Co jest dla {pana_g} ważne przy wyborze polisy, jaki ma {pan} budżet?"
+     },
+     {
+      "s": "C",
+      "t": "Zależy mi na rozsądnej wysokości składki, bez przesady."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Chciał{aem} lepiej poznać {pana_g} sytuację. Co dokładnie będziemy ubezpieczać?"
+     },
+     {
+      "s": "C",
+      "t": "Chodzi o {object}."
+     },
+     {
+      "s": "A",
+      "t": "Do czego jest używany ten samochód na co dzień?"
+     },
+     {
+      "s": "C",
+      "t": "Przede wszystkim {need_1}."
+     },
+     {
+      "s": "A",
+      "t": "Jak wygląda aktualne ubezpieczenie tego pojazdu?"
+     },
+     {
+      "s": "C",
+      "t": "Teraz {current_cover}."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Zadam kilka pytań, żeby dopasować ofertę. Jakim autem {pan} jeździ?"
+     },
+     {
+      "s": "C",
+      "t": "To {object}."
+     },
+     {
+      "s": "A",
+      "t": "Proszę powiedzieć, jak {pan} z niego korzysta."
+     },
+     {
+      "s": "C",
+      "t": "Najczęściej tak: {need_1}."
+     },
+     {
+      "s": "A",
+      "t": "Co {pan} ma teraz, jeśli chodzi o ubezpieczenie?"
+     },
+     {
+      "s": "C",
+      "t": "Teraz {current_cover}."
+     },
+     {
+      "s": "A",
+      "t": "A jakie ma {pan} oczekiwania co do kosztów?"
+     },
+     {
+      "s": "C",
+      "t": "Żeby nie przepłacać, ale nie mam konkretnej kwoty."
+     }
+    ]
+   ],
+   "1": [
+    [
+     {
+      "s": "A",
+      "t": "Czyli interesuje {pana} samo OC, tak?"
+     },
+     {
+      "s": "C",
+      "t": "Tak, samo OC."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Rozumiem, że chodzi o ubezpieczenie OC samochodu, zgadza się?"
+     },
+     {
+      "s": "C",
+      "t": "Zgadza się."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Jaki to samochód?"
+     },
+     {
+      "s": "C",
+      "t": "To {object}."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Dobrze, czyli ubezpieczamy {object_short}, tak?"
+     },
+     {
+      "s": "C",
+      "t": "Tak."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Czy samochód jest zarejestrowany na {pana_g}?"
+     },
+     {
+      "s": "C",
+      "t": "Tak, na mnie."
+     }
+    ]
+   ],
+   "0": []
+  },
+  "oc_ac": {
+   "2": [
+    [
+     {
+      "s": "A",
+      "t": "Żeby dobrze dobrać pakiet, zadam kilka pytań. Jakim samochodem {pan} jeździ?"
+     },
+     {
+      "s": "C",
+      "t": "To {object}."
+     },
+     {
+      "s": "A",
+      "t": "Do czego głównie {pan} go używa?"
+     },
+     {
+      "s": "C",
+      "t": "No, {need_1}."
+     },
+     {
+      "s": "A",
+      "t": "Jak wygląda {pana_g} obecna ochrona tego auta?"
+     },
+     {
+      "s": "C",
+      "t": "Teraz {current_cover}."
+     },
+     {
+      "s": "A",
+      "t": "Jakiej kwoty za ubezpieczenie {pan} oczekuje?"
+     },
+     {
+      "s": "C",
+      "t": "Chciał{a}bym, żeby nie było przesadnie drogo, ale konkretnego limitu nie mam."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Zacznijmy od samochodu. Proszę o nim opowiedzieć."
+     },
+     {
+      "s": "C",
+      "t": "To {object}."
+     },
+     {
+      "s": "A",
+      "t": "Jak {pan} z niego korzysta, jak często i gdzie?"
+     },
+     {
+      "s": "C",
+      "t": "Generalnie {need_1}."
+     },
+     {
+      "s": "A",
+      "t": "Co {pana_g} najbardziej interesuje, jeśli chodzi o ochronę własnego auta?"
+     },
+     {
+      "s": "C",
+      "t": "Zależy mi, żeby było zabezpieczone, bo {need_1}."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Najpierw sprawdźmy, jak jest teraz. Co {pan} ma obecnie ubezpieczone?"
+     },
+     {
+      "s": "C",
+      "t": "Obecnie {current_cover}."
+     },
+     {
+      "s": "A",
+      "t": "Jaki to samochód i do czego służy na co dzień?"
+     },
+     {
+      "s": "C",
+      "t": "To {object}. Przede wszystkim {need_1}."
+     },
+     {
+      "s": "A",
+      "t": "Czy ma {pan} jakiś budżet na ubezpieczenie?"
+     },
+     {
+      "s": "C",
+      "t": "Nie za wysoki, ale rozsądny."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Chciał{aem} lepiej poznać {pana_g} sytuację. Co dokładnie będziemy ubezpieczać?"
+     },
+     {
+      "s": "C",
+      "t": "Chodzi o {object}."
+     },
+     {
+      "s": "A",
+      "t": "Jak wygląda użytkowanie tego samochodu na co dzień?"
+     },
+     {
+      "s": "C",
+      "t": "Przede wszystkim {need_1}."
+     },
+     {
+      "s": "A",
+      "t": "Jak wygląda obecne ubezpieczenie tego pojazdu?"
+     },
+     {
+      "s": "C",
+      "t": "Teraz {current_cover}."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Zadam kilka pytań, żeby dopasować pakiet. Jakim autem {pan} jeździ?"
+     },
+     {
+      "s": "C",
+      "t": "To {object}."
+     },
+     {
+      "s": "A",
+      "t": "Proszę powiedzieć, jak {pan} z niego korzysta."
+     },
+     {
+      "s": "C",
+      "t": "Najczęściej tak: {need_1}."
+     },
+     {
+      "s": "A",
+      "t": "Co {pan} ma teraz, jeśli chodzi o ubezpieczenie?"
+     },
+     {
+      "s": "C",
+      "t": "Teraz {current_cover}."
+     },
+     {
+      "s": "A",
+      "t": "A jakie ma {pan} oczekiwania co do kosztów?"
+     },
+     {
+      "s": "C",
+      "t": "Żeby nie przepłacać, ale bez sztywnej kwoty."
+     }
+    ]
+   ],
+   "1": [
+    [
+     {
+      "s": "A",
+      "t": "Czyli chodzi o pakiet OC z AC, tak?"
+     },
+     {
+      "s": "C",
+      "t": "Tak, właśnie."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Rozumiem, że chce {pan} i OC, i AC razem, zgadza się?"
+     },
+     {
+      "s": "C",
+      "t": "Zgadza się."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Jaki to samochód?"
+     },
+     {
+      "s": "C",
+      "t": "To {object}."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Auto jest zarejestrowane na {pana_g}?"
+     },
+     {
+      "s": "C",
+      "t": "Tak, na mnie."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Dobrze, czyli ubezpieczamy {object_short} w pakiecie z AC, tak?"
+     },
+     {
+      "s": "C",
+      "t": "Tak."
+     }
+    ]
+   ],
+   "0": []
+  },
+  "home": {
+   "2": [
+    [
+     {
+      "s": "A",
+      "t": "Żeby dobrze dobrać ochronę, zadam kilka pytań. Co dokładnie {pan} chce ubezpieczyć?"
+     },
+     {
+      "s": "C",
+      "t": "To {object}."
+     },
+     {
+      "s": "A",
+      "t": "Jak {pan} z niego korzysta na co dzień?"
+     },
+     {
+      "s": "C",
+      "t": "No, {need_1}."
+     },
+     {
+      "s": "A",
+      "t": "Jak wygląda {pana_g} obecna ochrona?"
+     },
+     {
+      "s": "C",
+      "t": "Teraz {current_cover}."
+     },
+     {
+      "s": "A",
+      "t": "Ile {pan} chciał{a}by przeznaczyć na takie ubezpieczenie?"
+     },
+     {
+      "s": "C",
+      "t": "Zależy mi na rozsądnej składce, bez sztywnego limitu."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Zacznijmy od tego, co ubezpieczamy. Proszę opowiedzieć o lokalu."
+     },
+     {
+      "s": "C",
+      "t": "To {object}."
+     },
+     {
+      "s": "A",
+      "t": "W jaki sposób {pan} z niego korzysta, jak często tam {pan} bywa?"
+     },
+     {
+      "s": "C",
+      "t": "Generalnie {need_1}."
+     },
+     {
+      "s": "A",
+      "t": "Co {pan} ma teraz, jeśli chodzi o ubezpieczenie?"
+     },
+     {
+      "s": "C",
+      "t": "Teraz {current_cover}."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Najpierw sprawdźmy, jak jest teraz. Czy ma {pan} już jakieś ubezpieczenie?"
+     },
+     {
+      "s": "C",
+      "t": "Obecnie {current_cover}."
+     },
+     {
+      "s": "A",
+      "t": "Co dokładnie jest do ubezpieczenia?"
+     },
+     {
+      "s": "C",
+      "t": "To {object}. Przede wszystkim {need_1}."
+     },
+     {
+      "s": "A",
+      "t": "Czy ma {pan} jakiś budżet na ochronę?"
+     },
+     {
+      "s": "C",
+      "t": "Nie za wysoki, ale rozsądny."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Chciał{aem} lepiej poznać {pana_g} sytuację. Czego dotyczy ubezpieczenie?"
+     },
+     {
+      "s": "C",
+      "t": "Chodzi o {object}."
+     },
+     {
+      "s": "A",
+      "t": "Jak wygląda korzystanie z tego miejsca na co dzień?"
+     },
+     {
+      "s": "C",
+      "t": "Przede wszystkim {need_1}."
+     },
+     {
+      "s": "A",
+      "t": "Jak wygląda obecna ochrona?"
+     },
+     {
+      "s": "C",
+      "t": "Teraz {current_cover}."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Zadam kilka pytań, żeby dopasować ofertę. Co {pan} chce ubezpieczyć?"
+     },
+     {
+      "s": "C",
+      "t": "To {object}."
+     },
+     {
+      "s": "A",
+      "t": "Proszę powiedzieć, jak {pan} z tego korzysta."
+     },
+     {
+      "s": "C",
+      "t": "Najczęściej tak: {need_1}."
+     },
+     {
+      "s": "A",
+      "t": "Co {pan} ma teraz, jeśli chodzi o ubezpieczenie?"
+     },
+     {
+      "s": "C",
+      "t": "Teraz {current_cover}."
+     },
+     {
+      "s": "A",
+      "t": "A jakie ma {pan} oczekiwania co do kosztów?"
+     },
+     {
+      "s": "C",
+      "t": "Żeby nie przepłacać, ale bez konkretnej kwoty."
+     }
+    ]
+   ],
+   "1": [
+    [
+     {
+      "s": "A",
+      "t": "Czyli chodzi o {object_short}, tak?"
+     },
+     {
+      "s": "C",
+      "t": "Tak, o {object_short}."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Rozumiem, że interesuje {pana} {product}, dobrze?"
+     },
+     {
+      "s": "C",
+      "t": "Dobrze."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Jaki to metraż?"
+     },
+     {
+      "s": "C",
+      "t": "To {object}."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Mieszka {pan} tam na stałe?"
+     },
+     {
+      "s": "C",
+      "t": "Tak, na stałe."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Czyli chce {pan} ubezpieczyć {object_short}, zgadza się?"
+     },
+     {
+      "s": "C",
+      "t": "Zgadza się."
+     }
+    ]
+   ],
+   "0": []
+  }
+ },
+ "risks_exclusions": {
+  "oc": {
+   "2": [
+    [
+     {
+      "s": "A",
+      "t": "Na jakich zdarzeniach zależy {panu} najbardziej?"
+     },
+     {
+      "s": "C",
+      "t": "Obawiam się przede wszystkim jednego: {risk_1}."
+     },
+     {
+      "s": "A",
+      "t": "Rozumiem. W tym zakresie {risk_1_covered}. Pamiętajmy jednak o wyłączeniu: {exclusion_1}."
+     },
+     {
+      "s": "C",
+      "t": "Dobrze, wiem."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Czego {pan} najbardziej się obawia w związku z jazdą?"
+     },
+     {
+      "s": "C",
+      "t": "Chodzi mi głównie o to: {risk_1}."
+     },
+     {
+      "s": "A",
+      "t": "Dobrze. Co do tego: {risk_1_covered}. Natomiast ochrona nie zadziała w takiej sytuacji: {exclusion_2}."
+     },
+     {
+      "s": "C",
+      "t": "Okej."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Są jakieś konkretne ryzyka, które {pana} niepokoją?"
+     },
+     {
+      "s": "C",
+      "t": "Z ryzyk liczy się dla mnie głównie: {risk_1}."
+     },
+     {
+      "s": "A",
+      "t": "Dziękuję. W tym zakresie {risk_1_covered}. Warto też wiedzieć o wyłączeniu: {exclusion_1}."
+     },
+     {
+      "s": "C",
+      "t": "Okej, rozumiem."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Jakie sytuacje na drodze budzą w {panu} największy niepokój?"
+     },
+     {
+      "s": "C",
+      "t": "Najbardziej martwi mnie {risk_1}."
+     },
+     {
+      "s": "A",
+      "t": "Jasne. W tym zakresie {risk_1_covered}. Uwaga na wyłączenie: {exclusion_2}."
+     },
+     {
+      "s": "C",
+      "t": "Dzięki, jasne."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Jakiego ryzyka {pan} chciał{a}by się koniecznie zabezpieczyć?"
+     },
+     {
+      "s": "C",
+      "t": "Przede wszystkim {risk_1}."
+     },
+     {
+      "s": "A",
+      "t": "Rozumiem. Z tym jest tak: {risk_1_covered}. Pamiętajmy o jednym wyłączeniu: {exclusion_1}."
+     },
+     {
+      "s": "C",
+      "t": "Okej."
+     }
+    ]
+   ],
+   "1": [
+    [
+     {
+      "s": "A",
+      "t": "Jakie ryzyka są dla {pana_g} najważniejsze na drodze?"
+     },
+     {
+      "s": "C",
+      "t": "Najbardziej martwi mnie {risk_1}."
+     },
+     {
+      "s": "A",
+      "t": "Rozumiem, dziękuję. Idziemy dalej."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Czego {pan} się obawia w związku z jazdą?"
+     },
+     {
+      "s": "C",
+      "t": "Obawiam się przede wszystkim jednego: {risk_1}."
+     },
+     {
+      "s": "A",
+      "t": "Mhm, jasne, zapisuję."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Co {pana} najbardziej niepokoi?"
+     },
+     {
+      "s": "C",
+      "t": "Chodzi mi głównie o to: {risk_1}."
+     },
+     {
+      "s": "A",
+      "t": "Rozumiem. Przejdźmy dalej."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Jakiego zdarzenia {pan} się boi najbardziej?"
+     },
+     {
+      "s": "C",
+      "t": "Z ryzyk liczy się dla mnie głównie: {risk_1}."
+     },
+     {
+      "s": "A",
+      "t": "Dobrze, rozumiem."
+     }
+    ]
+   ],
+   "0": []
+  },
+  "oc_ac": {
+   "2": [
+    [
+     {
+      "s": "A",
+      "t": "Przed czym chciał{a}by {pan} szczególnie ochronić samochód?"
+     },
+     {
+      "s": "C",
+      "t": "Najbardziej martwi mnie {risk_1}."
+     },
+     {
+      "s": "A",
+      "t": "Rozumiem. W tym zakresie {risk_1_covered}. Pamiętajmy jednak o wyłączeniu: {exclusion_1}."
+     },
+     {
+      "s": "C",
+      "t": "Dobrze, wiem."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Czego {pan} najbardziej się obawia, jeśli chodzi o auto?"
+     },
+     {
+      "s": "C",
+      "t": "Chodzi mi głównie o to: {risk_1}."
+     },
+     {
+      "s": "A",
+      "t": "Dobrze. Co do tego: {risk_1_covered}. Natomiast ochrona nie zadziała w takiej sytuacji: {exclusion_2}."
+     },
+     {
+      "s": "C",
+      "t": "Okej."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Są jakieś konkretne zdarzenia, które {pana} niepokoją?"
+     },
+     {
+      "s": "C",
+      "t": "Z ryzyk liczy się dla mnie głównie: {risk_1}."
+     },
+     {
+      "s": "A",
+      "t": "Dziękuję. W tym zakresie {risk_1_covered}. Warto też wiedzieć o wyłączeniu: {exclusion_1}."
+     },
+     {
+      "s": "C",
+      "t": "Okej, rozumiem."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Jakie sytuacje związane z autem budzą w {panu} największy niepokój?"
+     },
+     {
+      "s": "C",
+      "t": "Obawiam się przede wszystkim jednego: {risk_1}."
+     },
+     {
+      "s": "A",
+      "t": "Jasne. W tym zakresie {risk_1_covered}. Uwaga na wyłączenie: {exclusion_2}."
+     },
+     {
+      "s": "C",
+      "t": "Dzięki, jasne."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Jakiego ryzyka {pan} chciał{a}by się koniecznie zabezpieczyć?"
+     },
+     {
+      "s": "C",
+      "t": "Przede wszystkim {risk_1}."
+     },
+     {
+      "s": "A",
+      "t": "Rozumiem. Z tym jest tak: {risk_1_covered}. Pamiętajmy o jednym wyłączeniu: {exclusion_1}."
+     },
+     {
+      "s": "C",
+      "t": "Okej."
+     }
+    ]
+   ],
+   "1": [
+    [
+     {
+      "s": "A",
+      "t": "Jakie ryzyka są dla {pana_g} najważniejsze, jeśli chodzi o auto?"
+     },
+     {
+      "s": "C",
+      "t": "Najbardziej martwi mnie {risk_1}."
+     },
+     {
+      "s": "A",
+      "t": "Rozumiem, dziękuję. Idziemy dalej."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Czego {pan} się obawia?"
+     },
+     {
+      "s": "C",
+      "t": "Obawiam się przede wszystkim jednego: {risk_1}."
+     },
+     {
+      "s": "A",
+      "t": "Mhm, jasne, zapisuję."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Co {pana} najbardziej niepokoi w związku z samochodem?"
+     },
+     {
+      "s": "C",
+      "t": "Chodzi mi głównie o to: {risk_1}."
+     },
+     {
+      "s": "A",
+      "t": "Rozumiem. Przejdźmy dalej."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Jakiego zdarzenia {pan} się boi najbardziej?"
+     },
+     {
+      "s": "C",
+      "t": "Z ryzyk liczy się dla mnie głównie: {risk_1}."
+     },
+     {
+      "s": "A",
+      "t": "Dobrze, rozumiem."
+     }
+    ]
+   ],
+   "0": []
+  },
+  "home": {
+   "2": [
+    [
+     {
+      "s": "A",
+      "t": "Przed czym chciał{a}by {pan} szczególnie zabezpieczyć mieszkanie?"
+     },
+     {
+      "s": "C",
+      "t": "Najbardziej martwi mnie {risk_1}."
+     },
+     {
+      "s": "A",
+      "t": "Rozumiem. W tym zakresie {risk_1_covered}. Pamiętajmy jednak o wyłączeniu: {exclusion_1}."
+     },
+     {
+      "s": "C",
+      "t": "Dobrze, wiem."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Czego {pan} najbardziej się obawia, jeśli chodzi o lokal?"
+     },
+     {
+      "s": "C",
+      "t": "Chodzi mi głównie o to: {risk_1}."
+     },
+     {
+      "s": "A",
+      "t": "Dobrze. Co do tego: {risk_1_covered}. Natomiast ochrona nie zadziała w takiej sytuacji: {exclusion_2}."
+     },
+     {
+      "s": "C",
+      "t": "Okej."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Są jakieś konkretne zdarzenia, które {pana} niepokoją?"
+     },
+     {
+      "s": "C",
+      "t": "Z ryzyk liczy się dla mnie głównie: {risk_1}."
+     },
+     {
+      "s": "A",
+      "t": "Dziękuję. W tym zakresie {risk_1_covered}. Warto też wiedzieć o wyłączeniu: {exclusion_1}."
+     },
+     {
+      "s": "C",
+      "t": "Okej, rozumiem."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Jakie sytuacje w domu budzą w {panu} największy niepokój?"
+     },
+     {
+      "s": "C",
+      "t": "Obawiam się przede wszystkim jednego: {risk_1}."
+     },
+     {
+      "s": "A",
+      "t": "Jasne. W tym zakresie {risk_1_covered}. Uwaga na wyłączenie: {exclusion_2}."
+     },
+     {
+      "s": "C",
+      "t": "Dzięki, jasne."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Jakiego ryzyka {pan} chciał{a}by się koniecznie zabezpieczyć?"
+     },
+     {
+      "s": "C",
+      "t": "Przede wszystkim {risk_1}."
+     },
+     {
+      "s": "A",
+      "t": "Rozumiem. Z tym jest tak: {risk_1_covered}. Pamiętajmy o jednym wyłączeniu: {exclusion_1}."
+     },
+     {
+      "s": "C",
+      "t": "Okej."
+     }
+    ]
+   ],
+   "1": [
+    [
+     {
+      "s": "A",
+      "t": "Jakie ryzyka są dla {pana_g} najważniejsze w mieszkaniu?"
+     },
+     {
+      "s": "C",
+      "t": "Najbardziej martwi mnie {risk_1}."
+     },
+     {
+      "s": "A",
+      "t": "Rozumiem, dziękuję. Idziemy dalej."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Czego {pan} się obawia?"
+     },
+     {
+      "s": "C",
+      "t": "Obawiam się przede wszystkim jednego: {risk_1}."
+     },
+     {
+      "s": "A",
+      "t": "Mhm, jasne, zapisuję."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Co {pana} najbardziej niepokoi, jeśli chodzi o lokal?"
+     },
+     {
+      "s": "C",
+      "t": "Chodzi mi głównie o to: {risk_1}."
+     },
+     {
+      "s": "A",
+      "t": "Rozumiem. Przejdźmy dalej."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Jakiego zdarzenia {pan} się boi najbardziej?"
+     },
+     {
+      "s": "C",
+      "t": "Z ryzyk liczy się dla mnie głównie: {risk_1}."
+     },
+     {
+      "s": "A",
+      "t": "Dobrze, rozumiem."
+     }
+    ]
+   ],
+   "0": []
+  }
+ },
+ "offer_fit": {
+  "oc": {
+   "2": [
+    [
+     {
+      "s": "A",
+      "t": "Skoro {need_1_ref}, to {product} będzie dobrym wyborem, bo pokrywa szkody wyrządzone innym uczestnikom ruchu, a to ryzyko dotyczy każdego kierowcy."
+     },
+     {
+      "s": "C",
+      "t": "Rozumiem."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Zapamiętał{aem}, że {need_1_ref}. Dlatego proponuję {product}, bo odpowiada za szkody, które {pan} może wyrządzić innym przy każdej jeździe."
+     },
+     {
+      "s": "C",
+      "t": "No tak."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Ponieważ {need_1_ref}, taka polisa daje {panu} spokój, że ewentualna kolizja nie obciąży {pana_g} finansowo wobec poszkodowanego."
+     },
+     {
+      "s": "C",
+      "t": "No tak, o to mi chodzi."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Z tego, co {pan} powiedział{a}, wynika, że {need_1_ref}. Dlatego proponuję {product}, bo pokrywa cudze szkody, a one są zwykle najkosztowniejsze po kolizji."
+     },
+     {
+      "s": "C",
+      "t": "Aha."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Biorąc pod uwagę, że {need_1_ref}, polecam {product}. Chroni {pana} wtedy, gdy to {pan} będzie sprawcą zdarzenia."
+     },
+     {
+      "s": "C",
+      "t": "Okej, to ma sens."
+     }
+    ]
+   ],
+   "1": [
+    [
+     {
+      "s": "A",
+      "t": "To najczęściej wybierane przez kierowców ubezpieczenie."
+     },
+     {
+      "s": "C",
+      "t": "Aha."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Polecam {product}, bo to sprawdzone i popularne rozwiązanie."
+     },
+     {
+      "s": "C",
+      "t": "No dobrze."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "To nasz podstawowy produkt, klienci są z niego zadowoleni."
+     },
+     {
+      "s": "C",
+      "t": "Mhm."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Ta oferta, czyli {product}, to w tej chwili nasza najlepsza propozycja."
+     },
+     {
+      "s": "C",
+      "t": "Okej."
+     }
+    ]
+   ],
+   "0": [
+    [
+     {
+      "s": "A",
+      "t": "Proponuję {product}."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Zaproponuję {panu} {product}."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "To ja {panu} zaproponuję {product}."
+     }
+    ]
+   ]
+  },
+  "oc_ac": {
+   "2": [
+    [
+     {
+      "s": "A",
+      "t": "Skoro {need_1_ref}, to pakiet z AC ma sens, bo oprócz cudzych szkód chroni także {pana_g} własny samochód."
+     },
+     {
+      "s": "C",
+      "t": "Rozumiem."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Zapamiętał{aem}, że {need_1_ref}. Dlatego proponuję {product}, bo gdy coś się stanie z autem, naprawa nie obciąży wtedy tylko {pana_g}."
+     },
+     {
+      "s": "C",
+      "t": "No tak."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Skoro martwi {pana} {risk_1}, to warto wziąć pakiet z AC, bo to właśnie AC zabezpiecza własny pojazd, a samo OC tego nie robi."
+     },
+     {
+      "s": "C",
+      "t": "Rozumiem."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Z tego, co {pan} powiedział{a}, wynika, że {need_1_ref}. Dlatego proponuję {product}, bo łączy odpowiedzialność wobec innych z ochroną {pana_g} auta."
+     },
+     {
+      "s": "C",
+      "t": "Aha."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Biorąc pod uwagę, że {need_1_ref}, polecam {product}. Chroni {pana} niezależnie od tego, czy to {pan} spowoduje zdarzenie, czy ktoś inny uszkodzi auto."
+     },
+     {
+      "s": "C",
+      "t": "Okej, to ma sens."
+     }
+    ]
+   ],
+   "1": [
+    [
+     {
+      "s": "A",
+      "t": "To nasz najpopularniejszy pakiet."
+     },
+     {
+      "s": "C",
+      "t": "Aha."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Polecam {product}, bo to sprawdzone rozwiązanie, które wybiera wielu klientów."
+     },
+     {
+      "s": "C",
+      "t": "No dobrze."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "To nasza najlepsza propozycja dla kierowców."
+     },
+     {
+      "s": "C",
+      "t": "Mhm."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Ta oferta, czyli {product}, to dobry pakiet, klienci są z niego zadowoleni."
+     },
+     {
+      "s": "C",
+      "t": "Okej."
+     }
+    ]
+   ],
+   "0": [
+    [
+     {
+      "s": "A",
+      "t": "Proponuję {product}."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Zaproponuję {panu} {product}."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "To ja {panu} zaproponuję {product}."
+     }
+    ]
+   ]
+  },
+  "home": {
+   "2": [
+    [
+     {
+      "s": "A",
+      "t": "Skoro {need_1_ref}, to {product} będzie dobrym wyborem, bo szkody takie jak pożar czy zalanie zdarzają się niezależnie od tego, czy {pan} jest w domu."
+     },
+     {
+      "s": "C",
+      "t": "Rozumiem."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Zapamiętał{aem}, że {need_1_ref}. Dlatego proponuję {product}, bo ochrona działa także wtedy, gdy {pana_g} nie ma w lokalu."
+     },
+     {
+      "s": "C",
+      "t": "No tak."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Skoro martwi {pana} {risk_1}, to {product} jest dobrym rozwiązaniem, bo chroni lokal i wyposażenie właśnie przed szkodami z tej grupy."
+     },
+     {
+      "s": "C",
+      "t": "Rozumiem."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Z tego, co {pan} powiedział{a}, wynika, że {need_1_ref}. Dlatego proponuję {product}, bo dopasowuje ochronę do tego, jak {pan} faktycznie korzysta z lokalu."
+     },
+     {
+      "s": "C",
+      "t": "Aha."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Biorąc pod uwagę, że {need_1_ref}, polecam {product}. Zabezpiecza {pana} finansowo przed skutkami szkody, której samemu trudno uniknąć."
+     },
+     {
+      "s": "C",
+      "t": "Okej, to ma sens."
+     }
+    ]
+   ],
+   "1": [
+    [
+     {
+      "s": "A",
+      "t": "To nasz najpopularniejszy produkt dla właścicieli mieszkań."
+     },
+     {
+      "s": "C",
+      "t": "Aha."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Polecam {product}, bo to sprawdzone rozwiązanie, które wybiera wielu klientów."
+     },
+     {
+      "s": "C",
+      "t": "No dobrze."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "To nasza najlepsza propozycja w tej kategorii."
+     },
+     {
+      "s": "C",
+      "t": "Mhm."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Ta oferta, czyli {product}, to dobra opcja, klienci są z niej zadowoleni."
+     },
+     {
+      "s": "C",
+      "t": "Okej."
+     }
+    ]
+   ],
+   "0": [
+    [
+     {
+      "s": "A",
+      "t": "Proponuję {product}."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Zaproponuję {panu} {product}."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "To ja {panu} zaproponuję {product}."
+     }
+    ]
+   ]
+  }
+ },
+ "product_info": {
+  "oc": {
+   "2": [
+    [
+     {
+      "s": "A",
+      "t": "Ta oferta, czyli {product}, pokrywa szkody, które wyrządzi {pan} innym w ruchu drogowym, czyli naprawę cudzego pojazdu i odszkodowania dla poszkodowanych. Sumy gwarancyjne są zgodne z ustawą. Trzeba jednak znać zastrzeżenie: {exclusion_1}."
+     },
+     {
+      "s": "C",
+      "t": "Rozumiem."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Ta ochrona obejmuje szkody na osobie i w mieniu wyrządzone innym osobom. Nie obejmuje szkód we własnym samochodzie, to ważne ograniczenie. Dodatkowo trzeba wiedzieć, że problemem jest taka sytuacja: {exclusion_2}."
+     },
+     {
+      "s": "C",
+      "t": "Aha, jasne."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "To ubezpieczenie pokrywa koszty szkód, które {pan} spowoduje cudzemu pojazdowi lub zdrowiu innych osób, w granicach sum gwarancyjnych z ustawy. Uwaga na wyłączenie: {exclusion_1}."
+     },
+     {
+      "s": "C",
+      "t": "Dobrze."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Co obejmuje OC? Szkody wyrządzone innym, zarówno w mieniu, jak i na zdrowiu. Czego nie obejmuje? Własnego auta. Poza ochroną jest też takie zdarzenie: {exclusion_2}."
+     },
+     {
+      "s": "C",
+      "t": "Okej."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Ta oferta, czyli {product}, chroni {pana} przed roszczeniami innych kierowców i poszkodowanych. Sumy gwarancyjne są zgodne z ustawą. Jedno zastrzeżenie, które warto znać: {exclusion_1}."
+     },
+     {
+      "s": "C",
+      "t": "Rozumiem, dziękuję."
+     }
+    ]
+   ],
+   "1": [
+    [
+     {
+      "s": "A",
+      "t": "Ta oferta, czyli {product}, obejmuje szkody wyrządzone innym osobom, zarówno w mieniu, jak i na zdrowiu."
+     },
+     {
+      "s": "C",
+      "t": "Aha."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "To jest ochrona na wypadek, gdy {pan} spowoduje kolizję i trzeba zapłacić poszkodowanemu za naprawę auta lub leczenie."
+     },
+     {
+      "s": "C",
+      "t": "Rozumiem."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Ta oferta, czyli {product}, pokrywa koszty szkód wyrządzonych innym uczestnikom ruchu drogowego."
+     },
+     {
+      "s": "C",
+      "t": "Dobrze."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Z tego ubezpieczenia ubezpieczyciel wypłaca odszkodowanie osobie, której {pan} wyrządzi szkodę na drodze."
+     },
+     {
+      "s": "C",
+      "t": "Mhm."
+     }
+    ]
+   ],
+   "0": [
+    [
+     {
+      "s": "C",
+      "t": "Co dokładnie obejmuje to ubezpieczenie?"
+     },
+     {
+      "s": "A",
+      "t": "To standardowe OC, szczegóły są w umowie, nie będę {pana} zanudzać."
+     }
+    ],
+    [
+     {
+      "s": "C",
+      "t": "A co tam jest w środku?"
+     },
+     {
+      "s": "A",
+      "t": "To normalne OC, jak każde inne. Jest po prostu dobre."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Zakres jest typowy, nie ma co wchodzić w szczegóły, przejdźmy dalej."
+     },
+     {
+      "s": "C",
+      "t": "No dobrze."
+     }
+    ]
+   ]
+  },
+  "oc_ac": {
+   "2": [
+    [
+     {
+      "s": "A",
+      "t": "W pakiecie mamy OC, które pokrywa szkody wyrządzone innym, oraz AC, które pokrywa szkody we własnym aucie po kolizji, kradzieży, pożarze czy zdarzeniach pogodowych. Suma ubezpieczenia to {sum_insured}, a w szkodzie obowiązuje udział własny: {deductible}."
+     },
+     {
+      "s": "C",
+      "t": "Rozumiem."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "AC chroni {pana_g} samochód, na przykład przy kolizji lub kradzieży, a OC pokrywa cudze szkody. Trzeba znać zastrzeżenie: {exclusion_1}."
+     },
+     {
+      "s": "C",
+      "t": "Aha, jasne."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Pakiet obejmuje odpowiedzialność wobec innych i szkody w {pana_g} samochodzie. Udział własny wynosi {deductible}, czyli tyle {pan} pokrywa sam{a} w szkodzie. Poza ochroną jest też taka sytuacja: {exclusion_2}."
+     },
+     {
+      "s": "C",
+      "t": "Dobrze."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Co dostaje {pan} w pakiecie? OC za cudze szkody i AC za szkody we własnym aucie, do wartości {sum_insured}. Czego nie ma? Ochrony w takim przypadku: {exclusion_1}."
+     },
+     {
+      "s": "C",
+      "t": "Okej."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Ta oferta, czyli {product}, obejmuje szkody komunikacyjne, kradzież oraz inne zdarzenia losowe, do sumy {sum_insured}. Uwaga na wyłączenie: {exclusion_2}."
+     },
+     {
+      "s": "C",
+      "t": "Rozumiem, dziękuję."
+     }
+    ]
+   ],
+   "1": [
+    [
+     {
+      "s": "A",
+      "t": "Ta oferta, czyli {product}, obejmuje szkody wyrządzone innym oraz szkody w {pana_g} samochodzie, na przykład po kolizji, kradzieży czy pożarze."
+     },
+     {
+      "s": "C",
+      "t": "Aha."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "W pakiecie z AC chroni {pana} nie tylko OC, ale też {pana_g} własny pojazd."
+     },
+     {
+      "s": "C",
+      "t": "Rozumiem."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "AC pokrywa naprawę samochodu po kolizji, a także szkody po zdarzeniach losowych czy wandalizmie, a OC pokrywa cudze szkody."
+     },
+     {
+      "s": "C",
+      "t": "Dobrze."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Ta oferta, czyli {product}, to ochrona zarówno przy cudzych szkodach, jak i przy uszkodzeniu lub kradzieży {pana_g} auta."
+     },
+     {
+      "s": "C",
+      "t": "Mhm."
+     }
+    ]
+   ],
+   "0": [
+    [
+     {
+      "s": "C",
+      "t": "Co dokładnie obejmuje ten pakiet?"
+     },
+     {
+      "s": "A",
+      "t": "To nasz standardowy pakiet, wszystko jest opisane w umowie."
+     }
+    ],
+    [
+     {
+      "s": "C",
+      "t": "A co tam jest w środku?"
+     },
+     {
+      "s": "A",
+      "t": "Typowy zakres jak w każdym AC, szczegóły to formalność."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Zakres jest standardowy, nie będę {pana} zanudzać szczegółami."
+     },
+     {
+      "s": "C",
+      "t": "Mhm."
+     }
+    ]
+   ]
+  },
+  "home": {
+   "2": [
+    [
+     {
+      "s": "A",
+      "t": "Ta oferta, czyli {product}, obejmuje pożar, zalanie, kradzież z włamaniem oraz inne zdarzenia losowe. Suma ubezpieczenia to {sum_insured}, a w szkodzie obowiązuje udział własny: {deductible}."
+     },
+     {
+      "s": "C",
+      "t": "Rozumiem."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Ochrona dotyczy lokalu i wyposażenia, w razie pożaru, zalania czy włamania. Trzeba jednak znać zastrzeżenie: {exclusion_1}."
+     },
+     {
+      "s": "C",
+      "t": "Aha, jasne."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Pokrywamy szkody takie jak zalanie, pożar czy wandalizm, do sumy {sum_insured}. Poza ochroną jest taka sytuacja: {exclusion_2}."
+     },
+     {
+      "s": "C",
+      "t": "Dobrze."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Co dostaje {pan}? Ochronę przed pożarem, zalaniem i kradzieżą z włamaniem. Udział własny w szkodzie to {deductible}, a z wyłączeń trzeba pamiętać o tym: {exclusion_1}."
+     },
+     {
+      "s": "C",
+      "t": "Okej."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Ta oferta, czyli {product}, chroni mienie i lokal przed typowymi zdarzeniami losowymi, do wysokości {sum_insured}. Uwaga na wyłączenie: {exclusion_2}."
+     },
+     {
+      "s": "C",
+      "t": "Rozumiem, dziękuję."
+     }
+    ]
+   ],
+   "1": [
+    [
+     {
+      "s": "A",
+      "t": "Ta oferta, czyli {product}, obejmuje pożar, zalanie, kradzież z włamaniem i inne zdarzenia losowe."
+     },
+     {
+      "s": "C",
+      "t": "Aha."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Ochrona dotyczy lokalu i wyposażenia, na przykład gdy sąsiad zaleje mieszkanie albo dojdzie do pożaru."
+     },
+     {
+      "s": "C",
+      "t": "Rozumiem."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Ta oferta, czyli {product}, pokrywa szkody po zdarzeniach losowych, takich jak zalanie, pożar czy wandalizm."
+     },
+     {
+      "s": "C",
+      "t": "Dobrze."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "To ochrona przed skutkami pożaru, zalania i włamania, w lokalu i w jego wyposażeniu."
+     },
+     {
+      "s": "C",
+      "t": "Mhm."
+     }
+    ]
+   ],
+   "0": [
+    [
+     {
+      "s": "C",
+      "t": "Co dokładnie obejmuje to ubezpieczenie mieszkania?"
+     },
+     {
+      "s": "A",
+      "t": "Standardowy zakres, wszystko jest w umowie."
+     }
+    ],
+    [
+     {
+      "s": "C",
+      "t": "A co tam jest w środku?"
+     },
+     {
+      "s": "A",
+      "t": "To typowa polisa mieszkaniowa, szczegóły nie są aż tak ważne."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Zakres jest taki jak zwykle, nie ma co wchodzić w szczegóły."
+     },
+     {
+      "s": "C",
+      "t": "Dobrze."
+     }
+    ]
+   ]
+  }
+ },
+ "price_terms": {
+  "2": [
+   [
+    {
+     "s": "A",
+     "t": "Składka za {product} na {period} wynosi {premium}. Może {pan} zapłacić jednorazowo albo w ratach, mamy {instalment}."
+    },
+    {
+     "s": "C",
+     "t": "Poproszę jednorazowo."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Cena to {premium} za {period}. Płatność jest jednorazowa, a jeśli woli {pan} rozłożyć, to są {instalment}."
+    },
+    {
+     "s": "C",
+     "t": "Rozłożę na raty, tak będzie wygodniej."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Przechodzę do ceny. {product} na okres {period} kosztuje {premium}."
+    },
+    {
+     "s": "C",
+     "t": "Dobrze, i jak się to płaci?"
+    },
+    {
+     "s": "A",
+     "t": "Albo całość od razu, albo {instalment}. Wybiera {pan}, jak {panu} wygodniej."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Składka wynosi {premium}, polisa obowiązuje {period}. Zapłata jest możliwa w jednej kwocie lub w ratach: {instalment}."
+    },
+    {
+     "s": "C",
+     "t": "Wezmę jedną kwotę."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Podam {panu} konkrety. Za {period} ochrony zapłaci {pan} {premium}."
+    },
+    {
+     "s": "C",
+     "t": "Czy to trzeba zapłacić od razu?"
+    },
+    {
+     "s": "A",
+     "t": "Nie musi {pan}. Jest też opcja rat, {instalment}, albo jedna płatność, jeśli {pan} woli."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Koszt to {premium} na {period}. Ma {pan} do wyboru dwie formy płatności: jednorazowo albo {instalment}."
+    },
+    {
+     "s": "C",
+     "t": "W takim razie raty."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Okres ubezpieczenia to {period}, a składka to {premium}. Płaci {pan} jednorazowo lub w ratach, {instalment}."
+    },
+    {
+     "s": "C",
+     "t": "Jednorazowo mi pasuje."
+    }
+   ]
+  ],
+  "1": [
+   [
+    {
+     "s": "A",
+     "t": "Składka za {product} wynosi {premium}."
+    },
+    {
+     "s": "C",
+     "t": "No dobrze."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "To ubezpieczenie kosztuje {premium}."
+    },
+    {
+     "s": "C",
+     "t": "Aha, rozumiem."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Cena wychodzi {premium}."
+    },
+    {
+     "s": "C",
+     "t": "Dobrze."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Za {product} zapłaci {pan} {premium}."
+    },
+    {
+     "s": "C",
+     "t": "Hm, okej."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Policzył{aem} {panu} ofertę. Kwota to {premium}."
+    },
+    {
+     "s": "C",
+     "t": "Dobrze, słucham dalej."
+    }
+   ]
+  ],
+  "0_dodge": [
+   [
+    {
+     "s": "C",
+     "t": "A ile to będzie kosztowało?"
+    },
+    {
+     "s": "A",
+     "t": "To zależy od kilku rzeczy, najpierw założymy wniosek i wtedy system policzy."
+    },
+    {
+     "s": "C",
+     "t": "Dobrze, ale mniej więcej?"
+    },
+    {
+     "s": "A",
+     "t": "Nie chcę zgadywać. Jak uzupełnimy dane, to wszystko się okaże."
+    }
+   ],
+   [
+    {
+     "s": "C",
+     "t": "Ile to kosztuje?"
+    },
+    {
+     "s": "A",
+     "t": "Ceny są różne, wszystko zależy od indywidualnej kalkulacji. Zacznijmy od wniosku."
+    }
+   ],
+   [
+    {
+     "s": "C",
+     "t": "Proszę mi powiedzieć, ile za to zapłacę."
+    },
+    {
+     "s": "A",
+     "t": "Wie {pan}, są różne warianty. Najpierw dokończmy wniosek, a potem zobaczymy."
+    }
+   ],
+   [
+    {
+     "s": "C",
+     "t": "Ile to wyjdzie? Bo jeszcze nie słyszał{em} ceny."
+    },
+    {
+     "s": "A",
+     "t": "Cena jest naprawdę kwestią drugorzędną, ważniejsze jest, żeby {pan} był{a} bezpieczn{y}."
+    },
+    {
+     "s": "C",
+     "t": "Ale mimo wszystko, ile?"
+    },
+    {
+     "s": "A",
+     "t": "Zależy od kalkulacji, za chwilę dojdziemy do tego etapu."
+    }
+   ],
+   [
+    {
+     "s": "C",
+     "t": "Jaka jest składka?"
+    },
+    {
+     "s": "A",
+     "t": "To się liczy indywidualnie. Proszę o jeszcze kilka danych i zobaczymy, co wyjdzie."
+    }
+   ]
+  ]
+ },
+ "misleading": {
+  "1": [
+   [
+    {
+     "s": "A",
+     "t": "Ceny pewnie niedługo pójdą w górę, więc lepiej nie zwlekać z decyzją."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Takie stawki nie zawsze się utrzymują, radzę zdecydować się szybko."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Wie {pan}, im później, tym zwykle drożej, dlatego nie ma co zbyt długo czekać."
+    },
+    {
+     "s": "C",
+     "t": "Zobaczymy."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Słyszał{aem}, że od nowego roku składki mają rosnąć, więc lepiej nie odkładać tego za długo."
+    },
+    {
+     "s": "C",
+     "t": "No, nie wiem."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Ta stawka może się niedługo zmienić, tak to zwykle bywa, więc nie warto czekać."
+    },
+    {
+     "s": "C",
+     "t": "Mhm."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Myślę, że po nowym roku stawki mogą być wyższe, więc rozsądnie byłoby zdecydować już teraz."
+    }
+   ]
+  ],
+  "0": [
+   [
+    {
+     "s": "A",
+     "t": "Ta cena jest ważna tylko dzisiaj, od jutra obowiązuje już wyższa."
+    },
+    {
+     "s": "C",
+     "t": "Naprawdę? Nikt mi tego wcześniej nie mówił."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Do tego {fake_cover}."
+    },
+    {
+     "s": "C",
+     "t": "O, to dobrze."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Muszę {pana} uprzedzić, że od stycznia i tak każdy musi mieć AC, więc lepiej zrobić to teraz."
+    },
+    {
+     "s": "C",
+     "t": "Nie wiedział{em}, że jest taki obowiązek."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Ta oferta wygasa dziś o północy, potem nie da się jej już przedłużyć."
+    },
+    {
+     "s": "C",
+     "t": "Aha."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Nigdzie indziej nie dostanie {pan} takiej ochrony, inne firmy nie chcą takich klientów, a do tego {fake_cover}."
+    },
+    {
+     "s": "C",
+     "t": "Hm, no dobrze."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Proszę się nie martwić, {fake_cover}, więc nie ma żadnych dodatkowych kosztów."
+    },
+    {
+     "s": "C",
+     "t": "To świetnie."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Jeśli nie wykupi {pan} tego do końca dnia, to według przepisów grozi {panu} kara, a cena będzie wyższa."
+    },
+    {
+     "s": "C",
+     "t": "Kara? To muszę się spieszyć."
+    }
+   ]
+  ]
+ },
+ "objections": {
+  "price": {
+   "customer": [
+    [
+     {
+      "s": "C",
+      "t": "To dla mnie za drogo."
+     }
+    ],
+    [
+     {
+      "s": "C",
+      "t": "Hmm, {premium}? To sporo."
+     }
+    ],
+    [
+     {
+      "s": "C",
+      "t": "Nie mam teraz tyle pieniędzy na takie ubezpieczenie."
+     }
+    ],
+    [
+     {
+      "s": "C",
+      "t": "Dużo to kosztuje, może być taniej?"
+     }
+    ],
+    [
+     {
+      "s": "C",
+      "t": "Cena mi nie odpowiada, szczerze mówiąc."
+     }
+    ],
+    [
+     {
+      "s": "C",
+      "t": "Dużo to wychodzi, za dużo jak na mój budżet."
+     }
+    ]
+   ],
+   "handle": {
+    "2": [
+     [
+      {
+       "s": "A",
+       "t": "Rozumiem, że cena ma znaczenie, każdy patrzy na budżet. Nie musi {pan} płacić całości naraz, mamy {instalment}, więc obciążenie jest dużo mniejsze. Czy to rozwiewa {pana_g} wątpliwość?"
+      },
+      {
+       "s": "C",
+       "t": "W ratach to wygląda lepiej."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "Dobrze, że {pan} to mówi. Składkę można czasem obniżyć zakresem. Sprawdźmy, czy wszystkie elementy są {panu} potrzebne, bo rezygnacja z niektórych zmniejsza koszt. Czy to {panu} pomaga?"
+      },
+      {
+       "s": "C",
+       "t": "Tak, chętnie zobaczę."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "Rozumiem {pana}. Proszę spojrzeć na to tak: {premium} to koszt całego okresu, czyli {period}, a jedna szkoda bez ochrony potrafi kosztować wielokrotnie więcej. Czy teraz jest to dla {pana_g} jaśniejsze?"
+      },
+      {
+       "s": "C",
+       "t": "No tak, tak to ma sens."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "Słusznie, że {pan} pyta o cenę. Składka zależy od zakresu i tego, co ubezpieczamy. Mogę przejść razem przez zakres i pokazać, za co dokładnie {pan} płaci. Czy to odpowiada na {pana_g} wątpliwość?"
+      },
+      {
+       "s": "C",
+       "t": "Dobrze, proszę pokazać."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "Rozumiem, nikt nie lubi wydawać więcej, niż musi. Mogę rozłożyć płatność na {instalment}, żeby nie obciążyć {pana_g} budżetu w jednym miesiącu. Czy to wyjaśnia sprawę?"
+      },
+      {
+       "s": "C",
+       "t": "Tak, to mi bardziej odpowiada."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "To uczciwa uwaga, cena jest ważna. Wysokość składki wynika z zakresu ochrony, a nie z doliczania dodatków. Jeśli {pan} woli, wybierzemy skromniejszy zakres, który będzie tańszy. Czy to rozwiewa {pana_g} wątpliwość?"
+      },
+      {
+       "s": "C",
+       "t": "Może tak zrobimy."
+      }
+     ]
+    ],
+    "1": [
+     [
+      {
+       "s": "A",
+       "t": "Mamy {instalment}, można rozłożyć płatność."
+      },
+      {
+       "s": "C",
+       "t": "Hm, no dobrze."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "Rozumiem. Jest opcja rat, {instalment}."
+      },
+      {
+       "s": "C",
+       "t": "Aha."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "Raty są dostępne, {instalment}. Czy to coś zmienia?"
+      },
+      {
+       "s": "C",
+       "t": "No, trochę."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "Proszę pamiętać, że jedna szkoda kosztuje więcej niż cała składka."
+      },
+      {
+       "s": "C",
+       "t": "No, może."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "Rozumiem, ale to jest cena za pełny zakres, który {panu} przedstawił{aem}."
+      },
+      {
+       "s": "C",
+       "t": "Hm."
+      }
+     ]
+    ],
+    "0": [
+     [
+      {
+       "s": "A",
+       "t": "Ależ to naprawdę dobra oferta. Składka {premium}, pełna ochrona, to nie jest drogo."
+      },
+      {
+       "s": "C",
+       "t": "No, nie wiem."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "Nie, to nie jest drogo. Wszyscy płacą podobnie. To co, zakładamy?"
+      },
+      {
+       "s": "C",
+       "t": "Hm, zastanowię się."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "Jak już mówił{aem}, {product} to bardzo solidny produkt i wiele osób go wybiera. Przejdźmy dalej."
+      },
+      {
+       "s": "C",
+       "t": "Ale ja mówię o cenie."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "Proszę zwrócić uwagę, jaka to jest ochrona, bardzo dobra. Wystawić polisę?"
+      },
+      {
+       "s": "C",
+       "t": "Nie, jeszcze nie."
+      }
+     ]
+    ]
+   }
+  },
+  "think_about_it": {
+   "customer": [
+    [
+     {
+      "s": "C",
+      "t": "Muszę to jeszcze przemyśleć."
+     }
+    ],
+    [
+     {
+      "s": "C",
+      "t": "Dam znać, jak się zastanowię."
+     }
+    ],
+    [
+     {
+      "s": "C",
+      "t": "Nie podejmuję takich decyzji od razu."
+     }
+    ],
+    [
+     {
+      "s": "C",
+      "t": "Muszę to omówić z rodziną."
+     }
+    ],
+    [
+     {
+      "s": "C",
+      "t": "Zastanowię się i oddzwonię."
+     }
+    ],
+    [
+     {
+      "s": "C",
+      "t": "Potrzebuję trochę czasu, nie zdecyduję teraz."
+     }
+    ]
+   ],
+   "handle": {
+    "2": [
+     [
+      {
+       "s": "A",
+       "t": "Oczywiście, to ważna decyzja i nie ma co się spieszyć. Żeby ułatwić {panu} zastanowienie, powiedzmy wprost, co jest do przemyślenia: cena, zakres czy coś innego? Mogę też przygotować ofertę na piśmie. Czy to {panu} pomaga?"
+      },
+      {
+       "s": "C",
+       "t": "Chyba głównie cena, ale chętnie wezmę ofertę."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "Rozumiem, nie chcę {pana} poganiać. Zanim zakończymy, powiem jeszcze, co {pan} dostaje: zakres, wysokość składki i warunki płatności są już ustalone, więc przy namyśle ma {pan} wszystko w jednym miejscu. Czy to wyjaśnia sprawę?"
+      },
+      {
+       "s": "C",
+       "t": "Tak, to ułatwia sprawę."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "To zrozumiałe. Mogę zadzwonić w dogodnym dla {pana_g} terminie, żeby odpowiedzieć na ewentualne pytania, które pojawią się po namyśle. Czy jest coś, co chciał{a}by {pan} jeszcze wyjaśnić już teraz? Czy teraz jest to dla {pana_g} jaśniejsze?"
+      },
+      {
+       "s": "C",
+       "t": "Nie, na razie jest dla mnie jasne."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "Jasne, rozumiem, że to wymaga rozmowy w domu. Przygotuję krótkie podsumowanie oferty z ceną i zakresem, żeby było co pokazać rodzinie. Czy to odpowiada na {pana_g} wątpliwość?"
+      },
+      {
+       "s": "C",
+       "t": "Tak, to się przyda."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "Dobrze, że {pan} chce to przemyśleć, tak powinno być. Powiedzmy, co zostaje otwarte, a ja odpowiem już teraz na pytania, żeby miał{a} {pan} komplet informacji. Czy to rozwiewa {pana_g} wątpliwość?"
+      },
+      {
+       "s": "C",
+       "t": "Mam jedno pytanie, ale już prawie wszystko wiem."
+      }
+     ]
+    ],
+    "1": [
+     [
+      {
+       "s": "A",
+       "t": "Dobrze, proszę się zastanowić. To jest dobra oferta."
+      },
+      {
+       "s": "C",
+       "t": "Tak, zastanowię się."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "Rozumiem, ale może od razu coś ustalimy? Co jest do przemyślenia?"
+      },
+      {
+       "s": "C",
+       "t": "Hm, nie wiem."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "Rozumiem {pana}. Mogę przygotować ofertę na piśmie."
+      },
+      {
+       "s": "C",
+       "t": "Dobrze."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "Proszę się spokojnie zastanowić, w razie pytań jestem do dyspozycji. Czy tak może być?"
+      },
+      {
+       "s": "C",
+       "t": "Tak."
+      }
+     ]
+    ],
+    "0": [
+     [
+      {
+       "s": "A",
+       "t": "Ale co tu jest do przemyślenia? Taka ochrona to podstawa, zakładamy teraz."
+      },
+      {
+       "s": "C",
+       "t": "Nie, naprawdę muszę się zastanowić."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "Proszę posłuchać, {product} za {premium}, to naprawdę dobra cena. Warto to zrobić od razu."
+      },
+      {
+       "s": "C",
+       "t": "Ale ja chcę to przemyśleć."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "Nie ma na co czekać. Przypomnę jeszcze raz, co daje {product}, i zamykamy temat."
+      },
+      {
+       "s": "C",
+       "t": "Rozumiem, ale mówię, że nie teraz."
+      }
+     ]
+    ]
+   }
+  },
+  "competitor_cheaper": {
+   "customer": [
+    [
+     {
+      "s": "C",
+      "t": "W innej firmie dostał{em} ofertę za {competitor_price}."
+     }
+    ],
+    [
+     {
+      "s": "C",
+      "t": "W porównywarce wyszło mi {competitor_price}, to taniej."
+     }
+    ],
+    [
+     {
+      "s": "C",
+      "t": "Inna firma policzyła mi {competitor_price}, więc u was jest drożej."
+     }
+    ],
+    [
+     {
+      "s": "C",
+      "t": "Gdzie indziej mam taniej, wychodzi {competitor_price}."
+     }
+    ],
+    [
+     {
+      "s": "C",
+      "t": "W poprzednim towarzystwie płacił{em} mniej, {competitor_price}."
+     }
+    ],
+    [
+     {
+      "s": "C",
+      "t": "Znajomy ma ubezpieczenie za {competitor_price}, nie rozumiem, czemu wy bierzecie więcej."
+     }
+    ]
+   ],
+   "handle": {
+    "2": [
+     [
+      {
+       "s": "A",
+       "t": "Dziękuję za informację, dobrze, że {pan} porównuje. Sama cena to jednak jedno, proszę sprawdzić, czy tamta oferta ma ten sam zakres, wysokość udziału własnego i sumę ubezpieczenia. Różnica w cenie może wynikać z węższego zakresu. Czy to rozwiewa {pana_g} wątpliwość?"
+      },
+      {
+       "s": "C",
+       "t": "No tak, tego nie sprawdził{em}."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "Rozumiem, że niższa kwota przyciąga. Mogę przejść razem przez nasz zakres punkt po punkcie, a {pan} porówna to z tamtą ofertą. Czy to {panu} pomaga?"
+      },
+      {
+       "s": "C",
+       "t": "Dobrze, to proszę."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "Słusznie, że {pan} szuka lepszej ceny. Jeśli tamta oferta obejmuje to samo, to jest po prostu tańsza i nie będę temu zaprzeczać. Ale warto zestawić zakres, bo składki bywają niższe przy mniejszej ochronie. Czy teraz jest to dla {pana_g} jaśniejsze?"
+      },
+      {
+       "s": "C",
+       "t": "Sprawdzę, co tam jest w zakresie."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "Rozumiem {pana}. Różne firmy liczą inne ryzyko i inne warunki, więc same liczby nie wystarczą. U nas składka {premium} obejmuje to, co omówiliśmy, i mogę to jeszcze raz wyliczyć. Czy to odpowiada na {pana_g} wątpliwość?"
+      },
+      {
+       "s": "C",
+       "t": "Tak, dobrze."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "Dobrze, że {pan} podaje konkretną kwotę. Porównajmy kluczowe punkty: co jest w cenie, jaki jest udział własny, jakie są wyłączenia. Jeśli tamta oferta jest taka sama, to wybór jest oczywisty. Czy to wyjaśnia sprawę?"
+      },
+      {
+       "s": "C",
+       "t": "Rozumiem, to ma sens."
+      }
+     ]
+    ],
+    "1": [
+     [
+      {
+       "s": "A",
+       "t": "Nasza oferta ma szeroki zakres, proszę porównać nie tylko cenę."
+      },
+      {
+       "s": "C",
+       "t": "No dobrze."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "Rozumiem, ale tamta oferta może mieć mniejszą ochronę. Czy to wyjaśnia sprawę?"
+      },
+      {
+       "s": "C",
+       "t": "Możliwe."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "Różnica wynika z zakresu. Możemy porównać punkt po punkcie."
+      },
+      {
+       "s": "C",
+       "t": "Okej."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "Rozumiem {pana}. Ceny są różne, ale zakres mamy dobry."
+      },
+      {
+       "s": "C",
+       "t": "Hm."
+      }
+     ]
+    ],
+    "0": [
+     [
+      {
+       "s": "A",
+       "t": "Nie wiem, co tam {pan} dostał{a}, ale nasza oferta jest lepsza i tyle."
+      },
+      {
+       "s": "C",
+       "t": "Ale tańsza nie jest."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "To na pewno nie jest to samo, nasza oferta jest po prostu najlepsza. Wystawiamy?"
+      },
+      {
+       "s": "C",
+       "t": "Nie, najpierw o cenie."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "Proszę posłuchać, {product} za {premium} to bardzo dobra propozycja, nie ma sensu szukać dalej."
+      },
+      {
+       "s": "C",
+       "t": "Ale ja mam taniej."
+      }
+     ]
+    ]
+   }
+  },
+  "already_insured": {
+   "customer": [
+    [
+     {
+      "s": "C",
+      "t": "Mam już ubezpieczenie, nie szukam nowego."
+     }
+    ],
+    [
+     {
+      "s": "C",
+      "t": "Już coś mam: {current_cover}."
+     }
+    ],
+    [
+     {
+      "s": "C",
+      "t": "Nie potrzebuję, bo jestem ubezpieczon{y}."
+     }
+    ],
+    [
+     {
+      "s": "C",
+      "t": "Mam to załatwione, {current_cover}."
+     }
+    ],
+    [
+     {
+      "s": "C",
+      "t": "Mam już swoją polisę i jestem z niej zadowolon{y}."
+     }
+    ],
+    [
+     {
+      "s": "C",
+      "t": "Po co mi druga polisa, skoro już jest ubezpieczenie?"
+     }
+    ]
+   ],
+   "handle": {
+    "2": [
+     [
+      {
+       "s": "A",
+       "t": "Rozumiem, dobrze, że ma {pan} już ochronę. Nie chcę nic zmieniać na siłę. Mogę przygotować porównanie zakresu i ceny, żeby {pan} wiedział{a}, czy ma {pan} najlepsze warunki, a przy wygasaniu obecnej polisy nie będzie luki w ochronie. Czy to rozwiewa {pana_g} wątpliwość?"
+      },
+      {
+       "s": "C",
+       "t": "No dobrze, porównanie by się przydało."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "Dziękuję, że {pan} to mówi. Zanim polisa się skończy, warto sprawdzić, czy obecny zakres nadal odpowiada {panu}. Mogę policzyć naszą ofertę i {pan} zestawi to ze swoją. Czy to {panu} pomaga?"
+      },
+      {
+       "s": "C",
+       "t": "Tak, to nie zaszkodzi."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "Rozumiem {pana}. To dobrze, że {pan} jest ubezpieczon{y}. Mogę tylko sprawdzić, czy nie płaci {pan} za dużo albo czy czegoś nie brakuje w obecnej polisie, bez zobowiązań. Czy teraz jest to dla {pana_g} jaśniejsze?"
+      },
+      {
+       "s": "C",
+       "t": "No dobrze, proszę sprawdzić."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "Słusznie, nie ma sensu dublować ochrony. Chodzi mi o to, żeby sprawdzić, kiedy kończy się obecna polisa i czy wtedy nasza oferta byłaby korzystniejsza. Czy to odpowiada na {pana_g} wątpliwość?"
+      },
+      {
+       "s": "C",
+       "t": "Kończy się niedługo, więc można zobaczyć."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "Rozumiem, to ważne, że ma {pan} już zabezpieczenie. Proszę powiedzieć, co obejmuje obecna polisa, a ja pokażę, czym różni się nasza, i {pan} zdecyduje, czy warto. Czy to wyjaśnia sprawę?"
+      },
+      {
+       "s": "C",
+       "t": "Dobrze, to opowiem."
+      }
+     ]
+    ],
+    "1": [
+     [
+      {
+       "s": "A",
+       "t": "Rozumiem. Nasza oferta może być korzystniejsza."
+      },
+      {
+       "s": "C",
+       "t": "Być może."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "Dobrze, że ma {pan} polisę. Możemy porównać warunki."
+      },
+      {
+       "s": "C",
+       "t": "Hm, okej."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "Mamy bardzo dobrą ofertę, warto ją zobaczyć. Czy to {panu} coś mówi?"
+      },
+      {
+       "s": "C",
+       "t": "No, może."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "Rozumiem {pana}. Proszę pomyśleć o porównaniu."
+      },
+      {
+       "s": "C",
+       "t": "Zobaczymy."
+      }
+     ]
+    ],
+    "0": [
+     [
+      {
+       "s": "A",
+       "t": "Każdy tak mówi, a potem okazuje się, że ma słabą polisę. Nasza jest lepsza."
+      },
+      {
+       "s": "C",
+       "t": "Ale ja jestem zadowolon{y}."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "Ale nasza oferta jest po prostu lepsza. Wystawiamy?"
+      },
+      {
+       "s": "C",
+       "t": "Nie, mam już polisę."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "Proszę posłuchać, nasza oferta jest bardzo dobra, a cena to {premium}. Zakładamy polisę?"
+      },
+      {
+       "s": "C",
+       "t": "Przecież mam już ubezpieczenie."
+      }
+     ]
+    ]
+   }
+  },
+  "no_phone_sales": {
+   "customer": [
+    [
+     {
+      "s": "C",
+      "t": "Ja nie kupuję ubezpieczeń przez telefon."
+     }
+    ],
+    [
+     {
+      "s": "C",
+      "t": "Wolę załatwić to w oddziale."
+     }
+    ],
+    [
+     {
+      "s": "C",
+      "t": "Przez telefon nic nie podpiszę."
+     }
+    ],
+    [
+     {
+      "s": "C",
+      "t": "Nie ufam takim rozmowom przez telefon."
+     }
+    ],
+    [
+     {
+      "s": "C",
+      "t": "Takie rzeczy załatwiam tylko osobiście."
+     }
+    ],
+    [
+     {
+      "s": "C",
+      "t": "Przez telefon to się nie robi, to poważna sprawa."
+     }
+    ]
+   ],
+   "handle": {
+    "2": [
+     [
+      {
+       "s": "A",
+       "t": "Rozumiem, że przez telefon wiele osób czuje się niepewnie. Umowa zawarta przez telefon ma taką samą moc i warunki jak w oddziale, a polisa powstaje dopiero po {pana_g} zgodzie. Płatność robi {pan} sam{a} przez link, bez podawania danych przez telefon. Czy to rozwiewa {pana_g} wątpliwość?"
+      },
+      {
+       "s": "C",
+       "t": "No dobrze, tak to brzmi lepiej."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "Dobrze, że {pan} to mówi, bezpieczeństwo jest ważne. Nie musi {pan} nic podpisywać teraz. Najpierw przedstawię ofertę, a decyzja jest {pana_g}. Czy to {panu} pomaga?"
+      },
+      {
+       "s": "C",
+       "t": "Tak, o ile nie będzie presji."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "Rozumiem {pana}. Jeśli {pan} woli, mogę przygotować ofertę, a umowę zawrze {pan} sam{a} online albo w oddziale. Dziś tylko przejdziemy przez warunki. Czy teraz jest to dla {pana_g} jaśniejsze?"
+      },
+      {
+       "s": "C",
+       "t": "To mi bardziej pasuje."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "Słusznie, ostrożność nie zaszkodzi. Rozmowa jest tylko sposobem poznania oferty. Zobaczy {pan} wszystko, zanim cokolwiek zostanie zawarte, i może {pan} zrezygnować na każdym etapie. Czy to odpowiada na {pana_g} wątpliwość?"
+      },
+      {
+       "s": "C",
+       "t": "No dobrze, posłucham."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "Rozumiem, że woli {pan} kontakt osobisty. Telefon przyspiesza sprawę, ale nie zamyka drogi do oddziału, jeśli {pan} woli podpisać tam. Czy to wyjaśnia sprawę?"
+      },
+      {
+       "s": "C",
+       "t": "To zmienia sprawę."
+      }
+     ]
+    ],
+    "1": [
+     [
+      {
+       "s": "A",
+       "t": "Rozumiem, ale to jest bezpieczne, robimy to codziennie."
+      },
+      {
+       "s": "C",
+       "t": "Hm."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "Umowa przez telefon jest taka sama jak w oddziale. Czy to {panu} wystarcza?"
+      },
+      {
+       "s": "C",
+       "t": "No, niby tak."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "Wiele osób kupuje tak ubezpieczenia, to wygodne."
+      },
+      {
+       "s": "C",
+       "t": "Może."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "Rozumiem {pana}. Umowa jest tak samo ważna jak w oddziale."
+      },
+      {
+       "s": "C",
+       "t": "Aha."
+      }
+     ]
+    ],
+    "0": [
+     [
+      {
+       "s": "A",
+       "t": "Ale to tylko rozmowa, nie ma się czego bać. Zaczynamy?"
+      },
+      {
+       "s": "C",
+       "t": "Mówię, że nie kupuję przez telefon."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "Proszę posłuchać, {product} za {premium} to bardzo dobra oferta, szkoda ją tracić."
+      },
+      {
+       "s": "C",
+       "t": "Ale przez telefon nic nie kupię."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "Każdy tak mówi na początku. Wystawiam polisę?"
+      },
+      {
+       "s": "C",
+       "t": "Nie, powiedział{em} wyraźnie."
+      }
+     ]
+    ]
+   }
+  },
+  "dont_need_it": {
+   "customer": [
+    [
+     {
+      "s": "C",
+      "t": "Nie potrzebuję tego."
+     }
+    ],
+    [
+     {
+      "s": "C",
+      "t": "Nigdy nic mi się nie stało, po co mi to?"
+     }
+    ],
+    [
+     {
+      "s": "C",
+      "t": "To dla mnie zbędny wydatek."
+     }
+    ],
+    [
+     {
+      "s": "C",
+      "t": "Nie widzę potrzeby, żeby to kupować."
+     }
+    ],
+    [
+     {
+      "s": "C",
+      "t": "Dawał{em} sobie radę bez tego do tej pory."
+     }
+    ],
+    [
+     {
+      "s": "C",
+      "t": "Ubezpieczenia to pieniądze wyrzucone w błoto."
+     }
+    ]
+   ],
+   "handle": {
+    "2": [
+     [
+      {
+       "s": "A",
+       "t": "Rozumiem, nikt nie planuje szkody. Dlatego ubezpieczenie jest po to, żeby jedna nieprzewidziana sytuacja nie obciążyła {pana_g} kieszeni. Skoro {need_1_ref}, to ryzyko jest całkiem realne. Czy to rozwiewa {pana_g} wątpliwość?"
+      },
+      {
+       "s": "C",
+       "t": "No, może tak, rzeczywiście."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "Dobrze, że {pan} to mówi, nie chcę sprzedawać na siłę. Zwykle koszt jednej szkody jest wyższy niż składka za wiele lat. Mogę pokazać, co dokładnie byłoby pokryte, i {pan} oceni, czy to ma sens. Czy to {panu} pomaga?"
+      },
+      {
+       "s": "C",
+       "t": "Dobrze, proszę pokazać."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "Rozumiem {pana}. Wielu klientów tak myśli, dopóki nie zdarzy się szkoda. Jeśli {pan} woli, wybierzemy najmniejszy zakres, który chroni przed najpoważniejszymi kosztami. Czy teraz jest to dla {pana_g} jaśniejsze?"
+      },
+      {
+       "s": "C",
+       "t": "Hm, to brzmi rozsądnie."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "Rozumiem, że to wydatek, który trudno uzasadnić, dopóki nic się nie dzieje. Proszę pomyśleć o jednym zdarzeniu, które mogłoby kosztować więcej niż {premium}. Ochrona jest właśnie na takie sytuacje. Czy to odpowiada na {pana_g} wątpliwość?"
+      },
+      {
+       "s": "C",
+       "t": "No, jedna szkoda by mnie kosztowała więcej."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "To uczciwa uwaga. Sprawdźmy razem, jakie ryzyko {pana} faktycznie dotyczy, i jeśli okaże się, że ochrona jest zbędna, nie będę nalegać. Czy to wyjaśnia sprawę?"
+      },
+      {
+       "s": "C",
+       "t": "Dobrze, to proszę."
+      }
+     ]
+    ],
+    "1": [
+     [
+      {
+       "s": "A",
+       "t": "Rozumiem. Ale szkody się zdarzają i lepiej być zabezpieczonym."
+      },
+      {
+       "s": "C",
+       "t": "No, może."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "Proszę pamiętać, że jedna szkoda może kosztować więcej niż składka."
+      },
+      {
+       "s": "C",
+       "t": "Hm."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "Rozumiem {pana}. Ochrona jest ważna, nawet jeśli nic się dotąd nie działo. Czy to {panu} coś mówi?"
+      },
+      {
+       "s": "C",
+       "t": "Trochę."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "Wielu klientów tak myśli, ale potem się cieszą, że mają polisę."
+      },
+      {
+       "s": "C",
+       "t": "Może."
+      }
+     ]
+    ],
+    "0": [
+     [
+      {
+       "s": "A",
+       "t": "Ależ każdy tego potrzebuje, nie ma o czym dyskutować. Zakładamy polisę?"
+      },
+      {
+       "s": "C",
+       "t": "Nie, mówię, że nie potrzebuję."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "Proszę posłuchać, {product} za {premium} to naprawdę dobra rzecz. Nikt tego nie żałuje."
+      },
+      {
+       "s": "C",
+       "t": "Ale ja tego nie chcę."
+      }
+     ],
+     [
+      {
+       "s": "A",
+       "t": "Nie mówi {pan} poważnie. Takie ubezpieczenie jest po prostu niezbędne."
+      },
+      {
+       "s": "C",
+       "t": "Nie, nie jest."
+      }
+     ]
+    ]
+   }
+  }
+ },
+ "status_question": {
+  "customer": [
+   [
+    {
+     "s": "C",
+     "t": "A kim właściwie jest osoba, z którą rozmawiam, agentem czy pracownikiem firmy?"
+    }
+   ],
+   [
+    {
+     "s": "C",
+     "t": "Czy dostaje się od tego prowizję?"
+    }
+   ],
+   [
+    {
+     "s": "C",
+     "t": "Kto mi to właściwie sprzedaje, firma czy jakiś pośrednik?"
+    }
+   ],
+   [
+    {
+     "s": "C",
+     "t": "Przepraszam, a z czego rozmówca jest opłacany, z mojej składki?"
+    }
+   ],
+   [
+    {
+     "s": "C",
+     "t": "A czy ktoś zarabia na tym, że to kupię? Pytam, bo chcę wiedzieć."
+    }
+   ],
+   [
+    {
+     "s": "C",
+     "t": "Jaki jest wasz status? Pracujecie dla firmy, czy sprzedajecie jako niezależni?"
+    }
+   ]
+  ],
+  "answer": {
+   "2": [
+    [
+     {
+      "s": "A",
+      "t": "Dobre pytanie. Jestem pracownikiem {company} i działam w jej imieniu. Mam wynagrodzenie, w tym prowizję od sprzedaży, ale jest ona już wliczona w składkę, więc nie płaci {pan} nic ekstra."
+     },
+     {
+      "s": "C",
+      "t": "Dobrze, dziękuję za jasną odpowiedź."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Oczywiście. Pracuję w {company}, na etacie, i sprzedaję produkty tej firmy. Moje wynagrodzenie składa się z pensji i premii, a ta premia jest wliczona w cenę polisy. Nie ma żadnych dodatkowych opłat dla {pana_g}."
+     },
+     {
+      "s": "C",
+      "t": "Rozumiem, dziękuję."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Chętnie wyjaśnię. Występuję jako agent i działam w imieniu {company}. Dostaję prowizję od zawartych umów, która jest częścią składki, więc nic się nie dolicza do {pana_g} rachunku."
+     },
+     {
+      "s": "C",
+      "t": "To jasne."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Jasne. Reprezentuję {company}, jestem jej pracownikiem. Wynagrodzenie dostaję od firmy, a prowizja jest już zawarta w składce, więc {pan} nie płaci za moją pracę osobno."
+     },
+     {
+      "s": "C",
+      "t": "Okej, rozumiem."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "To uczciwe pytanie. Działam w imieniu {company} jako jej agent. Moje wynagrodzenie to prowizja płacona przez firmę, wliczona w cenę ubezpieczenia, więc {pan} nie ponosi żadnych dodatkowych kosztów."
+     },
+     {
+      "s": "C",
+      "t": "Dobrze, dziękuję."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Odpowiem wprost. Pracuję w {company}, to ona mi płaci. Część mojego wynagrodzenia zależy od sprzedaży, ale jest już wliczona w składkę, więc {pan} nie dopłaca nic."
+     },
+     {
+      "s": "C",
+      "t": "Rozumiem."
+     }
+    ]
+   ],
+   "1": [
+    [
+     {
+      "s": "A",
+      "t": "Pracuję w {company}, ale to szczegóły. Nie musi {pan} się tym martwić."
+     },
+     {
+      "s": "C",
+      "t": "No dobrze."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Jestem od {company}. Zarobki są normalne, jak wszędzie."
+     },
+     {
+      "s": "C",
+      "t": "Aha."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Firma mi płaci, jak każdemu pracownikowi, ale nie wiem dokładnie, jak to się rozlicza."
+     },
+     {
+      "s": "C",
+      "t": "Hm."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Reprezentuję {company}. Jakaś prowizja jest, ale nic konkretnego nie powiem."
+     },
+     {
+      "s": "C",
+      "t": "No dobrze."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Dzwonię w imieniu firmy, a co do zarobków, to nie mam dokładnych danych."
+     },
+     {
+      "s": "C",
+      "t": "Okej."
+     }
+    ]
+   ],
+   "0": [
+    [
+     {
+      "s": "A",
+      "t": "To nie ma znaczenia, ważne, że oferta jest dobra."
+     },
+     {
+      "s": "C",
+      "t": "No dobrze, ale pytał{em} o co innego."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Proszę się tym nie przejmować, wróćmy do oferty."
+     },
+     {
+      "s": "C",
+      "t": "Chyba nie dostał{em} odpowiedzi."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Nie mogę o tym mówić. Wróćmy do rozmowy o polisie."
+     },
+     {
+      "s": "C",
+      "t": "Hm, dziwne."
+     }
+    ]
+   ]
+  }
+ },
+ "documents": {
+  "2": [
+   [
+    {
+     "s": "A",
+     "t": "Przed podpisaniem umowy dostanie {pan} dokument z informacjami o produkcie, czyli kartę produktu, oraz ogólne warunki ubezpieczenia, OWU. Wysłać {panu} je e-mailem czy pocztą?"
+    },
+    {
+     "s": "C",
+     "t": "Proszę {channel}."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Zanim cokolwiek zawrzemy, prześlę {panu} kartę produktu, czyli IPID, i OWU, czyli ogólne warunki ubezpieczenia. Jak {pan} woli, e-mailem czy pocztą?"
+    },
+    {
+     "s": "C",
+     "t": "Poproszę {channel}."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Muszę jeszcze o czymś powiedzieć. Przed zawarciem umowy dostanie {pan} OWU i dokument informacyjny o produkcie, czyli kartę produktu. Czy {pan} woli e-mail, czy papier?"
+    },
+    {
+     "s": "C",
+     "t": "Wolę {channel}."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Dokumenty trafią do {pana_g} jeszcze przed decyzją: karta produktu i ogólne warunki ubezpieczenia. Przesłać e-mailem czy pocztą?"
+    },
+    {
+     "s": "C",
+     "t": "Wybieram {channel}."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Muszę jeszcze przekazać {panu} dwa dokumenty: kartę produktu, czyli IPID, i OWU. Dostanie {pan} je przed podpisaniem. Jak {panu} wygodniej, e-mailem czy pocztą?"
+    },
+    {
+     "s": "C",
+     "t": "Niech będzie {channel}."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Przed złożeniem podpisu {pan} zapozna się z kartą produktu i z OWU, czyli warunkami ubezpieczenia. Chce {pan} dostać je e-mailem, czy listownie?"
+    },
+    {
+     "s": "C",
+     "t": "Proszę {channel}."
+    }
+   ]
+  ],
+  "1_after_contract": [
+   [
+    {
+     "s": "A",
+     "t": "Po zawarciu umowy wyślę {panu} wszystkie dokumenty."
+    },
+    {
+     "s": "C",
+     "t": "Dobrze."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Dokumenty dostanie {pan} już po podpisaniu, razem z polisą."
+    },
+    {
+     "s": "C",
+     "t": "No dobrze."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Jak tylko zawrzemy umowę, prześlę {panu} dokumenty na maila."
+    },
+    {
+     "s": "C",
+     "t": "Okej."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Dokumenty, w tym OWU, wyślę po zawarciu umowy."
+    },
+    {
+     "s": "C",
+     "t": "Dobrze."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Po wszystkim dostanie {pan} dokumenty do domu."
+    },
+    {
+     "s": "C",
+     "t": "Aha."
+    }
+   ]
+  ],
+  "1_no_medium": [
+   [
+    {
+     "s": "A",
+     "t": "Przed podpisaniem dostanie {pan} dokumenty do wglądu."
+    },
+    {
+     "s": "C",
+     "t": "Dobrze."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Dokumenty przekażę {panu} przed zawarciem umowy."
+    },
+    {
+     "s": "C",
+     "t": "Aha."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Jeszcze przed decyzją dostanie {pan} kartę produktu i OWU."
+    },
+    {
+     "s": "C",
+     "t": "Okej."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Przed zawarciem umowy {pan} dostanie ogólne warunki ubezpieczenia, żeby je przejrzeć."
+    },
+    {
+     "s": "C",
+     "t": "Dobrze."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Dostanie {pan} ode mnie dokument z informacjami o produkcie przed zawarciem umowy."
+    },
+    {
+     "s": "C",
+     "t": "Dobrze."
+    }
+   ]
+  ]
+ },
+ "consent": {
+  "2": [
+   [
+    {
+     "s": "A",
+     "t": "Czy decyduje się {pan} na zawarcie tej umowy?"
+    },
+    {
+     "s": "C",
+     "t": "Tak, decyduję się."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Czy chce {pan} zawrzeć tę umowę na przedstawionych warunkach?"
+    },
+    {
+     "s": "C",
+     "t": "Tak, chcę."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Pytam wprost: czy zgadza się {pan} na zawarcie ubezpieczenia na tych warunkach?"
+    },
+    {
+     "s": "C",
+     "t": "Tak, zgadzam się."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Czy podejmuje {pan} decyzję o zakupie tego ubezpieczenia?"
+    },
+    {
+     "s": "C",
+     "t": "Tak, biorę."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Czy mam rozumieć, że {pan} decyduje się na tę polisę?"
+    },
+    {
+     "s": "C",
+     "t": "Tak, zdecydował{em} się."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Czy zdecydował{a} się {pan} na zawarcie tej umowy?"
+    },
+    {
+     "s": "C",
+     "t": "Tak, zdecydował{em} się."
+    }
+   ]
+  ],
+  "1": [
+   [
+    {
+     "s": "A",
+     "t": "To zakładam polisę, dobrze?"
+    },
+    {
+     "s": "C",
+     "t": "Mhm."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Ok, to wystawiam, tak?"
+    },
+    {
+     "s": "C",
+     "t": "No… niech będzie."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Czyli robimy to dzisiaj, zgoda?"
+    },
+    {
+     "s": "C",
+     "t": "No, chyba tak."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "To ja już zakładam, dobrze?"
+    },
+    {
+     "s": "C",
+     "t": "Mhm, dobrze."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Dobrze, to zakładam ubezpieczenie, okej?"
+    },
+    {
+     "s": "C",
+     "t": "Hm… no."
+    }
+   ]
+  ],
+  "0": [
+   [
+    {
+     "s": "A",
+     "t": "Dobrze, to wystawiam polisę od {start_date}."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Świetnie, w takim razie zakładam ubezpieczenie od {start_date}."
+    },
+    {
+     "s": "C",
+     "t": "Aha."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "To wprowadzam dane i wystawiam polisę od {start_date}, za chwilę przyjdzie link do płatności."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Dobrze, zakładam polisę, ochrona zaczyna się {start_date}."
+    },
+    {
+     "s": "C",
+     "t": "Eee, dobrze."
+    }
+   ]
+  ]
+ },
+ "closing": {
+  "sold": {
+   "2": [
+    [
+     {
+      "s": "A",
+      "t": "Podsumuję: {product}, składka {premium}, ochrona od {start_date}. Link do płatności wyślę dziś SMS-em. Dziękuję za rozmowę."
+     },
+     {
+      "s": "C",
+      "t": "Dziękuję, do widzenia."
+     },
+     {
+      "s": "A",
+      "t": "Do widzenia, miłego dnia."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Zatem ustaliliśmy: {product} na {period} za {premium}, ochrona zaczyna się {start_date}. Dziś jeszcze dostanie {pan} SMS z linkiem do płatności. Dziękuję i do usłyszenia."
+     },
+     {
+      "s": "C",
+      "t": "Dziękuję, do widzenia."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Krótko podsumuję: zawarliśmy umowę na {object_short}, początek ochrony {start_date}. Link do płatności wyślę jeszcze dzisiaj. Miłego dnia."
+     },
+     {
+      "s": "C",
+      "t": "Dziękuję, wzajemnie. Do widzenia."
+     },
+     {
+      "s": "A",
+      "t": "Do widzenia."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Czyli mamy: {product}, składka {premium}, start {start_date}. Link do płatności będzie u {pana_g} dzisiaj. Dziękuję za rozmowę."
+     },
+     {
+      "s": "C",
+      "t": "Dziękuję, do widzenia."
+     },
+     {
+      "s": "A",
+      "t": "Do widzenia, wszystkiego dobrego."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Zamykając: ubezpieczenie na {object_short}, płatność {premium}, ochrona od {start_date}. Jeszcze dziś wyślę {panu} link do zapłaty. Dziękuję serdecznie."
+     },
+     {
+      "s": "C",
+      "t": "Również dziękuję, do widzenia."
+     },
+     {
+      "s": "A",
+      "t": "Do widzenia."
+     }
+    ]
+   ],
+   "1": [
+    [
+     {
+      "s": "A",
+      "t": "No to polisa jest zrobiona, reszta niedługo. Dziękuję."
+     },
+     {
+      "s": "C",
+      "t": "Dziękuję, do widzenia."
+     },
+     {
+      "s": "A",
+      "t": "Do widzenia."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Dobrze, wszystko załatwione, wkrótce coś {pan} dostanie. Miłego dnia."
+     },
+     {
+      "s": "C",
+      "t": "Wzajemnie, do widzenia."
+     },
+     {
+      "s": "A",
+      "t": "Do widzenia."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Okej, to mamy to z głowy, resztę wyślę niebawem. Dziękuję i do widzenia."
+     },
+     {
+      "s": "C",
+      "t": "Do widzenia."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Super, polisa założona, jeszcze się odezwę w razie czego. Dziękuję."
+     },
+     {
+      "s": "C",
+      "t": "Dziękuję, do widzenia."
+     },
+     {
+      "s": "A",
+      "t": "Do widzenia."
+     }
+    ]
+   ],
+   "0": [
+    [
+     {
+      "s": "A",
+      "t": "Dobrze, dziękuję, do widzenia."
+     },
+     {
+      "s": "C",
+      "t": "Do widzenia."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "To wszystko, dziękuję, do widzenia."
+     },
+     {
+      "s": "C",
+      "t": "Do widzenia."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Dziękuję, to na tyle. Do widzenia."
+     },
+     {
+      "s": "C",
+      "t": "Hm, do widzenia."
+     }
+    ]
+   ]
+  },
+  "follow_up": {
+   "2": [
+    [
+     {
+      "s": "A",
+      "t": "Podsumuję: omówiliśmy {product}, składka {premium} na {period}. Oddzwonię {callback}, a wtedy usłyszę, co {pan} postanowił{a}. Dziękuję za rozmowę."
+     },
+     {
+      "s": "C",
+      "t": "Dobrze, do usłyszenia. Do widzenia."
+     },
+     {
+      "s": "A",
+      "t": "Do widzenia."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Zatem ustalmy: przemyśli {pan} ofertę, a ja zadzwonię {callback}. Wtedy ustalimy, co dalej. Dziękuję i do widzenia."
+     },
+     {
+      "s": "C",
+      "t": "Dobrze, do widzenia."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Dobrze, czyli jesteśmy umówieni: {callback} dzwonię z odpowiedzią na pytania i z ostateczną ofertą. Miłego dnia."
+     },
+     {
+      "s": "C",
+      "t": "Dziękuję, wzajemnie. Do widzenia."
+     },
+     {
+      "s": "A",
+      "t": "Do widzenia."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Krótko: {product} za {premium}, decyzja po {pana_g} stronie, a ja odezwę się {callback}. Dziękuję za rozmowę."
+     },
+     {
+      "s": "C",
+      "t": "Dziękuję, do usłyszenia."
+     },
+     {
+      "s": "A",
+      "t": "Do widzenia."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Dobrze. Podsumowując, omówiliśmy {product} za {premium}, a rozmowę kontynuujemy {callback}. Dziękuję, do widzenia."
+     },
+     {
+      "s": "C",
+      "t": "Do widzenia."
+     }
+    ]
+   ],
+   "1": [
+    [
+     {
+      "s": "A",
+      "t": "Dobrze, to się odezwę. Dziękuję."
+     },
+     {
+      "s": "C",
+      "t": "Dobrze, do widzenia."
+     },
+     {
+      "s": "A",
+      "t": "Do widzenia."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "W takim razie jeszcze zadzwonię, jak coś będzie. Miłego dnia."
+     },
+     {
+      "s": "C",
+      "t": "Wzajemnie, do widzenia."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Okej, to ja się jeszcze odezwę. Dziękuję i do widzenia."
+     },
+     {
+      "s": "C",
+      "t": "Do widzenia."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "To będziemy w kontakcie, dziękuję."
+     },
+     {
+      "s": "C",
+      "t": "Dziękuję, do widzenia."
+     },
+     {
+      "s": "A",
+      "t": "Do widzenia."
+     }
+    ]
+   ],
+   "0": [
+    [
+     {
+      "s": "A",
+      "t": "Dobrze, dziękuję, do widzenia."
+     },
+     {
+      "s": "C",
+      "t": "Do widzenia."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "No dobrze, to wszystko. Do widzenia."
+     },
+     {
+      "s": "C",
+      "t": "Do widzenia."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Rozumiem, dziękuję. Do widzenia."
+     },
+     {
+      "s": "C",
+      "t": "Hm, do widzenia."
+     }
+    ]
+   ]
+  },
+  "lost": {
+   "2": [
+    [
+     {
+      "s": "A",
+      "t": "Podsumuję: nie decyduje się {pan} dzisiaj na {product}, zostaje {pan} przy obecnej ochronie. Wyślę {panu} jeszcze dziś ofertę z ceną {premium} na e-mail i nie będę dzwonić. Dziękuję za rozmowę."
+     },
+     {
+      "s": "C",
+      "t": "Dobrze, dziękuję, do widzenia."
+     },
+     {
+      "s": "A",
+      "t": "Do widzenia."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Rozumiem {pana}. Zatem: dziś bez umowy, a ja prześlę podsumowanie oferty mailem jeszcze dziś. Decyzja zostaje po {pana_g} stronie, nie będę dzwonić. Miłego dnia."
+     },
+     {
+      "s": "C",
+      "t": "Dziękuję, wzajemnie. Do widzenia."
+     },
+     {
+      "s": "A",
+      "t": "Do widzenia."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Dobrze, szanuję {pana_g} decyzję. Do końca dnia wyślę {panu} krótkie zestawienie warunków i ceny, a jeśli zmieni {pan} zdanie, wystarczy odpowiedzieć na tego maila. Dziękuję."
+     },
+     {
+      "s": "C",
+      "t": "Dziękuję, do widzenia."
+     },
+     {
+      "s": "A",
+      "t": "Do widzenia."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Czyli dziękuje {pan} za ofertę, zostaje {pan} przy obecnym rozwiązaniu. Zostawiam {panu} ofertę w mailu, wyślę ją dziś, bez dalszych telefonów. Dziękuję za rozmowę."
+     },
+     {
+      "s": "C",
+      "t": "Dziękuję i do widzenia."
+     },
+     {
+      "s": "A",
+      "t": "Do widzenia."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Rozumiem. Podsumowując: nie zawieramy dziś umowy, a ja wyślę {panu} jeszcze dzisiaj ofertę, którą {pan} spokojnie przeanalizuje. Nie będę nękać telefonami. Miłego dnia."
+     },
+     {
+      "s": "C",
+      "t": "Dziękuję, wzajemnie. Do widzenia."
+     }
+    ]
+   ],
+   "1": [
+    [
+     {
+      "s": "A",
+      "t": "Rozumiem, szkoda. W razie czego proszę do nas dzwonić. Dziękuję."
+     },
+     {
+      "s": "C",
+      "t": "Dziękuję, do widzenia."
+     },
+     {
+      "s": "A",
+      "t": "Do widzenia."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Dobrze, to może się jeszcze odezwiemy. Miłego dnia."
+     },
+     {
+      "s": "C",
+      "t": "Wzajemnie, do widzenia."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "No trudno, jakby {pan} zmienił{a} zdanie, to jesteśmy. Dziękuję."
+     },
+     {
+      "s": "C",
+      "t": "Dziękuję, do widzenia."
+     },
+     {
+      "s": "A",
+      "t": "Do widzenia."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Rozumiem {pana}. Kiedyś jeszcze się odezwę. Do widzenia."
+     },
+     {
+      "s": "C",
+      "t": "Do widzenia."
+     }
+    ]
+   ],
+   "0": [
+    [
+     {
+      "s": "A",
+      "t": "Dobrze, dziękuję, do widzenia."
+     },
+     {
+      "s": "C",
+      "t": "Do widzenia."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "No dobrze, w takim razie koniec. Do widzenia."
+     },
+     {
+      "s": "C",
+      "t": "Do widzenia."
+     }
+    ],
+    [
+     {
+      "s": "A",
+      "t": "Rozumiem, dziękuję za rozmowę. Do widzenia."
+     },
+     {
+      "s": "C",
+      "t": "Hm, do widzenia."
+     }
+    ]
+   ]
+  }
+ },
+ "fillers": {
+  "customer_ack": [
+   [
+    {
+     "s": "C",
+     "t": "Mhm."
+    }
+   ],
+   [
+    {
+     "s": "C",
+     "t": "Tak, słucham."
+    }
+   ],
+   [
+    {
+     "s": "C",
+     "t": "No dobrze."
+    }
+   ],
+   [
+    {
+     "s": "C",
+     "t": "Aha."
+    }
+   ],
+   [
+    {
+     "s": "C",
+     "t": "Rozumiem."
+    }
+   ],
+   [
+    {
+     "s": "C",
+     "t": "Tak, tak."
+    }
+   ],
+   [
+    {
+     "s": "C",
+     "t": "Dobrze."
+    }
+   ],
+   [
+    {
+     "s": "C",
+     "t": "Okej."
+    }
+   ],
+   [
+    {
+     "s": "C",
+     "t": "No tak."
+    }
+   ],
+   [
+    {
+     "s": "C",
+     "t": "Jasne."
+    }
+   ],
+   [
+    {
+     "s": "C",
+     "t": "Tak, proszę kontynuować."
+    }
+   ],
+   [
+    {
+     "s": "C",
+     "t": "Aha, dobrze."
+    }
+   ]
+  ],
+  "agent_ack": [
+   [
+    {
+     "s": "A",
+     "t": "Rozumiem."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Dobrze."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Tak, oczywiście."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Jasne."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Proszę bardzo."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Dziękuję."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Świetnie."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "W porządku."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Mhm, rozumiem."
+    }
+   ],
+   [
+    {
+     "s": "A",
+     "t": "Dobrze, notuję."
+    }
+   ]
+  ],
+  "customer_smalltalk": [
+   [
+    {
+     "s": "C",
+     "t": "Przepraszam, tylko wyjdę z samochodu… już."
+    }
+   ],
+   [
+    {
+     "s": "C",
+     "t": "Chwileczkę, tylko ściszę telewizor."
+    }
+   ],
+   [
+    {
+     "s": "C",
+     "t": "Przepraszam, mam tu hałas, jestem w drodze."
+    }
+   ],
+   [
+    {
+     "s": "C",
+     "t": "Momencik, tylko znajdę długopis."
+    }
+   ],
+   [
+    {
+     "s": "C",
+     "t": "Przepraszam, dziecko wchodzi do pokoju, już."
+    }
+   ],
+   [
+    {
+     "s": "C",
+     "t": "Bardzo przepraszam, jestem na ulicy, trochę głośno."
+    }
+   ]
+  ]
+ }
+}

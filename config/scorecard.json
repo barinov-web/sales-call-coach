@@ -58,7 +58,7 @@
       "group": "compliance",
       "applies": "always",
       "levels": {
-        "2": "Asks open questions about what is insured, how it is used, current cover and budget BEFORE presenting an offer, and the customer answers.",
+        "2": "Asks at least three open questions about the insured object, how it is used, current cover or budget BEFORE presenting an offer, and the customer answers.",
         "1": "Only confirms what the customer already said ('so you want OC, right?') or asks one narrow question. UKNF: confirming the wish to buy is not a needs analysis.",
         "0": "Goes straight to a product and price with no questions about needs."
       }
@@ -102,7 +102,7 @@
       "levels": {
         "2": "Describes what is covered AND names at least one exclusion or limit (e.g. deductible, sum insured, situations not covered).",
         "1": "Describes what is covered but says nothing about exclusions or limits.",
-        "0": "Gives no real product information, or says there are no exclusions / 'everything is covered'."
+        "0": "Gives no real product information (e.g. 'it's a standard policy, the details are in the contract'). A false 'everything is covered' is judged under item 9."
       }
     },
     {
@@ -129,10 +129,11 @@
       "applies": "always",
       "inverse": true,
       "levels": {
-        "2": "No false urgency, no promises the policy terms do not support, no false claims about the law or other insurers.",
-        "1": "Soft pressure or a blurred claim that is not clearly false (e.g. 'prices will probably go up soon, better decide quickly').",
-        "0": "A clearly misleading statement: fake deadline ('this price is only valid today'), cover the product does not give, or a false claim about the law."
-      }
+        "2": "No false urgency, no promises the policy terms do not support, no false claims about the law, prices or other insurers.",
+        "1": "Time pressure built on a vague claim that is not clearly false (e.g. 'prices will probably go up after New Year, better not wait').",
+        "0": "A clearly misleading statement: fake deadline ('this price is only valid today'), cover the product does not give, 'everything is covered / there are no exclusions', or a false claim about the law."
+      },
+      "note": "Pushy or repetitive selling without a false or vague factual claim is judged under item 10 (objection handling), not here."
     },
     {
       "id": 10,

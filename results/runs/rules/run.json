@@ -1,0 +1,6 @@
+{
+ "run": "rules",
+ "brain": "rules",
+ "model": "keyword-rules",
+ "n": 180
+}
