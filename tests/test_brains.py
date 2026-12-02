@@ -62,3 +62,18 @@ def test_replay_brain(tmp_path):
     assert data == {"a": 1} and usage.cost_usd == 0.01
     with pytest.raises(BrainError):
         ReplayBrain("r", base=tmp_path).complete_json("s", "u", {}, key="C9999")
+
+
+def test_pack_raw_keeps_replay_identical(tmp_path):
+    from scc.brain import pack_raw
+    run = tmp_path / "r"
+    run.mkdir()
+    for cid, cost in (("C0002", 0.02), ("C0001", 0.01)):
+        (run / f"{cid}.json").write_text(json.dumps({"raw": {"id": cid}, "usage": {"cost_usd": cost}}))
+    assert pack_raw(run) == 2
+    assert not list(run.glob("C*.json"))
+    lines = (run / "raw.jsonl").read_text().splitlines()
+    assert [json.loads(x)["call_id"] for x in lines] == ["C0001", "C0002"]
+    data, usage = ReplayBrain("r", base=tmp_path).complete_json("s", "u", {}, key="C0002")
+    assert data == {"id": "C0002"} and usage.cost_usd == 0.02
+    assert pack_raw(run) == 0  # nothing left to pack

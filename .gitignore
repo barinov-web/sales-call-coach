@@ -14,3 +14,6 @@ data/audio/_parts/
 data/audio/_tmp/
 results/runs/replay-check/
 results/evals/replay-check*.json
+
+# demo audio is copied from data/audio at build time (scc build-site, Pages workflow)
+site/audio/

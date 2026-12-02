@@ -103,6 +103,8 @@ def cmd_score(a):
     meta = {"run": run, "brain": brain.name, "model": brain.model, "n": len(done), "transcript": a.transcript}
     if brain.name != "replay":
         (out_dir / "run.json").write_text(json.dumps(meta, indent=1), encoding="utf-8")
+        from .brain import pack_raw
+        pack_raw(out_dir)  # one raw.jsonl per run instead of a file per call
     for cid, err in errors:
         print("ERROR", cid, err, file=sys.stderr)
     print(f"done: {len(done)} reviews in {reviews_path.relative_to(RESULTS_DIR.parent)}; errors: {len(errors)}")

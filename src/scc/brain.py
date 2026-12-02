@@ -5,7 +5,7 @@ a JSON schema, give me JSON back" - and report usage (tokens, cost, latency).
 
 - AnthropicBrain: Anthropic Messages API via the official SDK (your own API key).
 - ClaudeCodeBrain: the Claude Code CLI in print mode (uses your Claude login).
-- ReplayBrain: returns saved results from results/runs/<run>/; no network, no key.
+- ReplayBrain: returns saved results from results/runs/<run>/raw.jsonl; no network, no key.
   This is what the live demo, the tests and CI use.
 """
 
@@ -146,6 +146,37 @@ def _parse_json_text(text: str) -> dict:
     return json.loads(text[start:end + 1])
 
 
+RAW_FILE = "raw.jsonl"  # one line per call: {"call_id", "raw", "usage"}
+
+
+def load_raw(run_dir: Path) -> dict[str, dict]:
+    """Saved model outputs of a run: raw.jsonl, plus any per-call files not packed yet."""
+    saved: dict[str, dict] = {}
+    packed = run_dir / RAW_FILE
+    if packed.exists():
+        for line in packed.read_text(encoding="utf-8").splitlines():
+            if line.strip():
+                rec = json.loads(line)
+                saved[rec.pop("call_id")] = rec
+    for p in sorted(run_dir.glob("C*.json")):
+        saved[p.stem] = json.loads(p.read_text(encoding="utf-8"))
+    return saved
+
+
+def pack_raw(run_dir: Path) -> int:
+    """Merge per-call output files into raw.jsonl (sorted by call id) and remove them."""
+    singles = sorted(run_dir.glob("C*.json"))
+    if not singles:
+        return 0
+    saved = load_raw(run_dir)
+    with (run_dir / RAW_FILE).open("w", encoding="utf-8") as fh:
+        for cid in sorted(saved):
+            fh.write(json.dumps({"call_id": cid, **saved[cid]}, ensure_ascii=False) + "\n")
+    for p in singles:
+        p.unlink()
+    return len(singles)
+
+
 class ReplayBrain(Brain):
     """Serves results saved by an earlier real run. `key` is the file name (call id)."""
 
@@ -157,14 +188,14 @@ class ReplayBrain(Brain):
         self.meta = json.loads(meta.read_text(encoding="utf-8")) if meta.exists() else {}
         self.model = self.meta.get("model", "replay")
         self.source_brain = self.meta.get("brain", "replay")  # replayed reviews look like the original run
+        self.saved = load_raw(self.dir)
 
     def complete_json(self, system, user, schema, key=None):
         if key is None:
             raise BrainError("ReplayBrain needs a key (call id)")
-        path = self.dir / f"{key}.json"
-        if not path.exists():
+        saved = self.saved.get(key)
+        if saved is None:
             raise BrainError(f"no saved result for {key} in {self.dir}")
-        saved = json.loads(path.read_text(encoding="utf-8"))
         u = saved.get("usage", {})
         return saved["raw"], Usage(u.get("input_tokens", 0), u.get("output_tokens", 0),
                                    u.get("cost_usd", 0.0), u.get("latency_s", 0.0))
