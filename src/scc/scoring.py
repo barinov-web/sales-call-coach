@@ -130,6 +130,9 @@ def verify_evidence(turns: list[dict], turn_no: int, quote: str) -> tuple[bool, 
     return False, None
 
 
+MISSING_REASON = "missing in model output"  # the model's answer stopped before this item
+
+
 def postprocess(call: dict, raw: dict, usage: Usage, brain_name: str, model: str) -> dict:
     """Validate the model output and turn it into the stored call review."""
     card = load_scorecard()
@@ -142,9 +145,9 @@ def postprocess(call: dict, raw: dict, usage: Usage, brain_name: str, model: str
     for spec in card.items:
         it = items_by_id.get(spec.id)
         if it is None:
-            review_reasons.append(f"item {spec.id} missing in model output")
-            level: int | str = 0
-            it = {"evidence": [], "reason": "missing in model output"}
+            review_reasons.append(f"item {spec.id} {MISSING_REASON}")
+            level: int | str = 0  # counted as not met; the call goes to a person
+            it = {"evidence": [], "reason": MISSING_REASON}
         else:
             level = NA if it["level"] == "na" else int(it["level"])
         if level == NA and not spec.can_be_na:

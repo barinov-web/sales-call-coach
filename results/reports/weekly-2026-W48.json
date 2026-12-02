@@ -204,11 +204,11 @@
      "met_rate": 32,
      "calls": 14,
      "example": {
-      "call_id": "C0001",
-      "level": 0,
-      "reason": "No mention of IPID, OWU or how to receive documents.",
-      "quote": null,
-      "start": null
+      "call_id": "C0005",
+      "level": 1,
+      "reason": "Documents mentioned before the contract but IPID/OWU not named and medium not asked.",
+      "quote": "Dokumenty przekażę pani przed zawarciem umowy.",
+      "start": 83.9
      },
      "tip_en": "Before the decision: the product information card (IPID) and the policy terms (OWU), and ask e-mail or paper.",
      "tip_pl": "Przed decyzją: karta produktu (IPID) i OWU, i pytanie: e-mail czy poczta.",
@@ -267,11 +267,11 @@
      "met_rate": 50,
      "calls": 4,
      "example": {
-      "call_id": "C0112",
+      "call_id": "C0145",
       "level": 0,
-      "reason": "missing in model output",
-      "quote": null,
-      "start": null
+      "reason": "Did not say employee or agent, and did not explain pay; the answer was evasive.",
+      "quote": "Jestem od TU Kalinowa. Zarobki są normalne, jak wszędzie.",
+      "start": 45.2
      },
      "tip_en": "When asked, say clearly who you are (employee or agent of the insurer) and how you are paid.",
      "tip_pl": "Na pytanie klienta: kim jesteś (pracownik czy agent) i jak jesteś wynagradzany.",
@@ -448,11 +448,11 @@
      "met_rate": 46,
      "calls": 13,
      "example": {
-      "call_id": "C0021",
-      "level": 0,
-      "reason": "No discussion of the customer's risks or exclusions.",
-      "quote": null,
-      "start": null
+      "call_id": "C0045",
+      "level": 1,
+      "reason": "Asked about risks, but did not check them against exclusions.",
+      "quote": "Co panią najbardziej niepokoi, jeśli chodzi o lokal?",
+      "start": 12.3
      },
      "tip_en": "Ask which risks worry the customer, then say plainly which of them are covered and which are excluded.",
      "tip_pl": "Zapytaj, czego klient się obawia, i od razu powiedz, co z tego jest objęte, a co wyłączone.",
@@ -549,11 +549,11 @@
      "met_rate": 33,
      "calls": 15,
      "example": {
-      "call_id": "C0029",
-      "level": 0,
-      "reason": "Seller never asked which risks matter to the customer.",
-      "quote": null,
-      "start": null
+      "call_id": "C0058",
+      "level": 1,
+      "reason": "Asked about risk; theft exclusion named but never explicitly checked against the customer's theft concern.",
+      "quote": "Jakiego zdarzenia pan się boi najbardziej?",
+      "start": 41.2
      },
      "tip_en": "Ask which risks worry the customer, then say plainly which of them are covered and which are excluded.",
      "tip_pl": "Zapytaj, czego klient się obawia, i od razu powiedz, co z tego jest objęte, a co wyłączone.",
@@ -582,11 +582,11 @@
      "met_rate": 44,
      "calls": 16,
      "example": {
-      "call_id": "C0003",
+      "call_id": "C0009",
       "level": 0,
-      "reason": "The seller never mentions that the call is recorded.",
-      "quote": null,
-      "start": null
+      "reason": "Customer asked about recording and seller brushed it off; never gave notice.",
+      "quote": "A to nieistotne, nagrywanie czy nie.",
+      "start": 23.9
      },
      "tip_en": "Say the call is recorded, why, and ask if that is fine - in the first minute, before any questions.",
      "tip_pl": "W pierwszej minucie: rozmowa jest nagrywana, w jakim celu, i pytanie o zgodę.",
@@ -755,11 +755,11 @@
      "met_rate": 30,
      "calls": 25,
      "example": {
-      "call_id": "C0002",
-      "level": 0,
-      "reason": "No mention of IPID, OWU or any documents.",
-      "quote": null,
-      "start": null
+      "call_id": "C0008",
+      "level": 1,
+      "reason": "Only IPID mentioned, no OWU, and no question about the medium.",
+      "quote": "Dostanie pan ode mnie dokument z informacjami o produkcie przed zawarciem umowy.",
+      "start": 113.0
      },
      "tip_en": "Before the decision: the product information card (IPID) and the policy terms (OWU), and ask e-mail or paper.",
      "tip_pl": "Przed decyzją: karta produktu (IPID) i OWU, i pytanie: e-mail czy poczta.",

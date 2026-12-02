@@ -8,6 +8,7 @@ import statistics
 from collections import defaultdict
 
 from . import CONFIG_DIR
+from .scoring import MISSING_REASON
 from .scorecard import NA, load_scorecard
 
 MIN_CALLS_FOR_PATTERN = 3
@@ -39,13 +40,15 @@ def seller_card(seller: dict, reviews: list[dict]) -> dict:
     focus = []
     for rate, spec, n in weak:
         example = None
-        for r in reviews:
-            if r["levels"][str(spec.id)] in (0, 1):
-                it = r["items"][spec.id - 1]
-                quote = next((e for e in it["evidence"] if e["verified"]), None)
-                example = {"call_id": r["call_id"], "level": r["levels"][str(spec.id)], "reason": it["reason"],
-                           "quote": quote["quote"] if quote else None, "start": quote["start"] if quote else None}
-                break
+        # a real example: prefer one with a checked quote; never an item the model did not score
+        candidates = [r for r in reviews if r["levels"][str(spec.id)] in (0, 1)
+                      and r["items"][spec.id - 1]["reason"] != MISSING_REASON]
+        candidates.sort(key=lambda r: not any(e["verified"] for e in r["items"][spec.id - 1]["evidence"]))
+        for r in candidates[:1]:
+            it = r["items"][spec.id - 1]
+            quote = next((e for e in it["evidence"] if e["verified"]), None)
+            example = {"call_id": r["call_id"], "level": r["levels"][str(spec.id)], "reason": it["reason"],
+                       "quote": quote["quote"] if quote else None, "start": quote["start"] if quote else None}
         tip = lib[str(spec.id)]
         focus.append({"item": spec.id, "name": spec.name, "mandatory": spec.mandatory,
                       "met_rate": round(100 * rate), "calls": n, "example": example,

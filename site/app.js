@@ -32,6 +32,10 @@ function setNav(name) {
   document.querySelectorAll("#nav a").forEach((a) => a.classList.toggle("on", a.dataset.nav === name));
 }
 
+const reasonText = (r) => r === "missing in model output"
+  ? "Not scored: the AI's answer stopped before this item. It counts as not met, and the call goes to a person."
+  : esc(r);
+
 /* ------------------------------------------------------------------ router */
 async function route() {
   const parts = (location.hash.replace(/^#\/?/, "") || "").split("/");
@@ -86,6 +90,7 @@ async function overview() {
       <div class="card">
         <h2>Calls a person should check</h2>
         <p class="hint">All red flags, calls the AI was unsure about, and a random 5% of the rest. ${rep.manual_check.length} calls this week.</p>
+        <p class="hint">The list is long because ${flagShare}% of the demo calls really miss a must-say: the synthetic week was built full of mistakes. With a real team, its length follows how often red flags happen.</p>
         <ul class="list">${rep.manual_check.slice(0, 11).map((q) => `
           <li><a href="#/call/${q.call_id}">${q.call_id}</a><span class="why">${esc(q.why)}</span></li>`).join("")}
         </ul>
@@ -225,7 +230,7 @@ async function callPage(id, tab) {
         const corrected = r.human_corrected && r.human_corrected.includes(it.id);
         const lv = r.levels[String(it.id)];
         return `<div class="item"><div class="item-top"><div class="item-name"><span class="n">${it.id}.</span>${esc(spec.name)}${spec.mandatory ? '<span class="tag must">MUST</span>' : ""}</div>${chip(lv)}</div>
-          <div class="reason">${esc(it.reason)}</div>
+          <div class="reason">${reasonText(it.reason)}</div>
           ${corrected ? `<div class="corrected">Corrected by a person (AI said: ${LEVEL_TEXT[c.ai_levels[String(it.id)]]}). See Review tab.</div>` : ""}
           ${it.evidence.filter((e) => e.verified).map((e) => `<button class="quote" data-turn="${e.turn}" data-start="${e.start}"><span class="t">${ts(e.start)}</span>“${esc(e.quote)}”</button>`).join("")}
         </div>`;
@@ -368,7 +373,7 @@ async function practicePage(id) {
       <div class="result-items" style="margin-top:12px">${res.items.filter((it) => focus.has(it.id)).map((it) => {
         const tip = meta.coaching[String(it.id)];
         return `<div class="item"><div class="item-top"><div class="item-name"><span class="n">${it.id}.</span>${esc(meta.scorecard[it.id - 1].name)}</div>${chip(it.level)}</div>
-          <div class="reason">${esc(it.reason)}</div>${it.level !== 2 && it.level !== "na" ? `<div class="say">Try: “${esc(tip.say_pl)}”<div class="en">${esc(tip.say_en)}</div></div>` : ""}</div>`;
+          <div class="reason">${reasonText(it.reason)}</div>${it.level !== 2 && it.level !== "na" ? `<div class="say">Try: “${esc(tip.say_pl)}”<div class="en">${esc(tip.say_en)}</div></div>` : ""}</div>`;
       }).join("")}</div>
       <p class="faint" style="font-size:12px;margin-top:10px">Scored by ${esc(data.model)}. Path ${path}: one of ${Object.keys(data.paths).length} possible conversations.</p>`;
     side.scrollIntoView({ behavior: "smooth", block: "nearest" });
