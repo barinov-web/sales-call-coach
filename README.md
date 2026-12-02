@@ -7,7 +7,7 @@
 ![Python 3.11+](https://img.shields.io/badge/python-3.11+-3776ab)
 ![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)
 
-https://github.com/user-attachments/assets/32b2c5ce-dd00-4ddc-b38f-cd7e130ff4a0
+https://github.com/user-attachments/assets/c0c05839-993f-4c60-949c-18d17289582d
 
 *A walkthrough of the demo (under 2 minutes), with subtitles. The voice-over is generated with ElevenLabs. If it does not play here, [open the video](https://barinov-web.github.io/sales-call-coach/video/walkthrough.mp4).*
 
