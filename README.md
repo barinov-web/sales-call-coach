@@ -7,6 +7,10 @@
 ![Python 3.11+](https://img.shields.io/badge/python-3.11+-3776ab)
 ![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)
 
+https://github.com/user-attachments/assets/a8afc697-1767-4366-be33-7071055bc6c1
+
+*A 1.5-minute walkthrough of the demo, with subtitles. The voice-over is generated with ElevenLabs. If it does not play here, [open the video](https://barinov-web.github.io/sales-call-coach/video/walkthrough.mp4).*
+
 ## In short
 
 - **Problem.** A team lead can listen to only a few calls in 100. Missed legal must-says and the reasons deals are lost stay unseen.

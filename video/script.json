@@ -1,0 +1,43 @@
+[
+ {
+  "id": "s1",
+  "text": "This is Sales Call Coach, a portfolio project by Dmytro Barinov. The company and the calls are invented, but every number you will see was measured.",
+  "tts": "This is Sales Call Coach, a portfolio project by Dmytro Bareenov. The company and the calls are invented, but every number you will see was measured."
+ },
+ {
+  "id": "s2",
+  "text": "A sales team lead can listen to only a few calls in a hundred. So missed legal must-says, and the reasons deals are lost, stay unseen."
+ },
+ {
+  "id": "s3",
+  "text": "Here, every call is checked against the same fourteen-point scorecard. The manager sees where the team loses points, and which calls a person should check."
+ },
+ {
+  "id": "s4",
+  "text": "Open a call. Each score comes with the quote behind it. Click the quote, and the recording jumps to that moment."
+ },
+ {
+  "id": "s5",
+  "text": "A missed must-say, like the product documents, becomes a red flag. And every red flag goes to a person."
+ },
+ {
+  "id": "s6",
+  "text": "The deal in the CRM is updated without overwriting anything a person typed. Sellers can dispute a score, and every change is logged."
+ },
+ {
+  "id": "s7",
+  "text": "Each seller gets a coaching card: their two weakest skills, a real example from their own calls, and a phrase to try."
+ },
+ {
+  "id": "s8",
+  "text": "Then they practise on a customer scenario, scored with the same scorecard."
+ },
+ {
+  "id": "s9",
+  "text": "On one hundred and forty test calls, the AI caught one hundred and thirty-one of one hundred and thirty-two missed must-says, for less than five cents a call."
+ },
+ {
+  "id": "s10",
+  "text": "The calls are synthetic, so these numbers are an upper bound. The next step is a pilot on real calls. The code and the live demo are on GitHub."
+ }
+]

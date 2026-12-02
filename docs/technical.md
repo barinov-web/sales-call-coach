@@ -124,6 +124,7 @@ data/audio/      10 voiced calls (MP3), timelines and speech-to-text output
 src/scc/         pipeline: synth, pii, brain, scoring, evals, crm, disputes, report, training, asr
 results/         every model run (raw.jsonl: model outputs, reviews.jsonl: scores), eval reports, practice results
 site/            static demo (GitHub Pages), built by `scc build-site`; audio is copied in from data/audio
+video/           scripts that made the walkthrough video (narration, ElevenLabs voice, screen capture, ffmpeg)
 docs/adr/        design decisions
 tests/           offline unit tests
 ```

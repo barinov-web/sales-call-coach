@@ -6,6 +6,10 @@ All notable changes to this project. Dates are when the change was made.
 
 Presentation for business readers; no change to the measured numbers.
 
+### Added
+- A 1.5-minute walkthrough video with subtitles (voice-over generated with ElevenLabs) in the README and
+  on the demo's About page; the scripts that made it are in `video/`.
+
 ### Changed
 - README starts with a short business summary (problem, change, measured result, cost, what a pilot needs).
   Method, all metrics, commands and the repository map moved to [docs/technical.md](docs/technical.md).
