@@ -88,7 +88,7 @@ with open(work / "subs.ass", "w") as fh:
     for a, b, t in cues:
         fh.write(f"Dialogue: 0,{ass_time(a)},{ass_time(b)},Default,,0,0,0,,{t}\n")
 
-vf = f"subtitles={work / 'subs.ass'},fade=t=in:st=0:d=0.5,fade=t=out:st={offset - 0.6:.2f}:d=0.6"
+vf = f"subtitles={work / 'subs.ass'},fade=t=out:st={offset - 0.6:.2f}:d=0.6"
 cmd = ["ffmpeg", "-y", "-i", str(work / "video.mp4")]
 if AUDIO:
     # narration: each sentence placed at its scene start + LEAD

@@ -132,8 +132,10 @@ def run(only=None):
             print(name, "frames", len(json.load(open(OUT / name / "times.json"))["times"]), flush=True)
 
         # s1: title card
-        scene("s1", lambda: card_page(page, (cards / "title.html").read_text()),
-              lambda: page.evaluate("document.body.classList.add('go')"))
+        # title shown in full from the first frame (it is the video's preview image on GitHub)
+        scene("s1", lambda: (card_page(page, (cards / "title.html").read_text()),
+                             page.evaluate("document.body.classList.add('go')"), page.wait_for_timeout(1500)),
+              lambda: None)
 
         # s2: overview, the problem
         scene("s2", lambda: goto(page, "#/"), lambda: (page.wait_for_timeout(1200), cursor_to(page, (900, 200))))
