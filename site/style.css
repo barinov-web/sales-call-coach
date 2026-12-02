@@ -120,6 +120,8 @@ label.check { display: inline-flex; align-items: center; gap: 6px; font-size: 13
 .meta-line { color: var(--muted); font-size: 13.5px; display: flex; gap: 14px; flex-wrap: wrap; margin-top: 4px; }
 .split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; margin-top: 18px; align-items: start; }
 .transcript { max-height: calc(100vh - 210px); overflow-y: auto; padding-right: 6px; }
+.call-left { position: sticky; top: 68px; } /* transcript and player stay in view while the scorecard scrolls */
+.call-left .transcript { max-height: calc(100vh - 260px); }
 .turn { display: grid; grid-template-columns: 46px 1fr; gap: 8px; padding: 8px 8px; border-radius: 8px; scroll-margin: 80px; }
 .turn .ts { color: var(--faint); font-size: 12.5px; padding-top: 2px; background: none; border: 0; text-align: left; padding-left: 0; }
 .turn .ts:hover { color: var(--accent); }
@@ -188,6 +190,8 @@ textarea { width: 100%; font: inherit; font-size: 14px; padding: 8px 10px; borde
   .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .two, .split { grid-template-columns: 1fr; }
   .transcript { max-height: none; }
+  .call-left { position: static; }
+  .call-left .transcript { max-height: none; }
 }
 @media (max-width: 640px) {
   .top-inner { padding: 0 12px; gap: 8px; }

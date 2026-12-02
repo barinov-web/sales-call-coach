@@ -183,7 +183,7 @@ async function callPage(id, tab) {
     </div>
     <p class="muted" style="margin-top:12px;font-size:14px">${esc(r.summary)}</p></div>
     <div class="split">
-      <div class="card">
+      <div class="card call-left">
         ${c.audio ? `<div class="audio"><audio id="player" controls preload="metadata" src="${c.audio}"></audio>
           <p class="faint" style="font-size:12px;margin-top:4px">Synthetic voices (macOS Polish voice). Click a time to jump.</p></div>` : ""}
         <div class="filters" style="margin:4px 0 8px"><h2 style="margin-right:auto">Transcript</h2>
