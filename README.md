@@ -7,6 +7,19 @@
 ![Python 3.11+](https://img.shields.io/badge/python-3.11+-3776ab)
 ![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)
 
+<!--VIDEO-->
+
+## In short
+
+| | |
+| --- | --- |
+| **Problem** | A team lead can listen to only a few calls in 100. Missed legal must-says and the reasons deals are lost stay unseen. |
+| **What changes** | Every call is checked against the same 14-item scorecard, and each score shows the quote from the call behind it. Missed must-says go to a person. The CRM deal is updated without overwriting what people typed. Each seller gets a coaching card. |
+| **Measured on 140 test calls** | The AI caught 131 of 132 missed legal must-says. It gave the same score as the answer key on 94% of scorecard items. Simple keyword rules caught 108 of 132. |
+| **Cost** | About $0.05 per call for the AI model and speech-to-text. For 1,200 calls a week, about $55. Processing only, without hosting and integration. |
+| **What a pilot needs** | Call recordings with the seller and the customer on separate channels, a few hundred real calls scored by a team lead, and a test CRM account. Then compare the AI with the team lead and decide. |
+| **Limits** | The calls are synthetic, so these numbers are an upper bound. Details are in [Limitations](#limitations--next-steps). |
+
 [![Call review: transcript with audio on the left, scorecard with quotes on the right](docs/img/call.png)](https://barinov-web.github.io/sales-call-coach/#/call/C0065)
 
 The demo opens in the browser and needs no install and no keys. It has five parts:
@@ -68,46 +81,23 @@ Full levels and notes: [`config/scorecard.json`](config/scorecard.json).
 
 ## Results
 
-The numbers are measured, not claimed. Every call is **synthetic**, generated so that the correct level of every item is known (see [ADR 0001](docs/adr/0001-synthetic-calls-with-known-answers.md)). There are 180 calls in Polish from 12 sellers, 2.3 minutes on average.
-
-- Calls 1-40 were used to tune the prompt in three rounds.
-- In those rounds the model's disagreements also exposed bugs and weak phrases in the data generator. They were fixed for all 180 calls, so the test calls come from the same corrected phrase bank (51% of the seller lines spoken in test calls, 29% of the distinct lines, also appear word for word in calibration calls).
-- The prompt, the scorecard and the data were then **frozen**.
-- The 140 held-out calls (41-180) were scored once.
-
-**Test set: 140 held-out calls**
+Measured on 140 calls that the AI never saw while its instructions were tuned (calls 1-40 were used for tuning). Every call is synthetic and comes with an answer key, so each score can be checked. The test calls reuse phrasing from the tuning calls, which is one more reason to treat the numbers as an upper bound. Method, all metrics and the overlap details: [technical notes](docs/technical.md#method-and-all-metrics).
 
 | | Claude Sonnet 5.5 | Claude Haiku 5.5 | Keyword rules (no AI) |
 | --- | ---: | ---: | ---: |
-| Agreement on the 5 must-says (weighted kappa, 1.0 = perfect) | **0.962** | 0.907 | 0.801 |
-| Agreement on all 14 items (weighted kappa) | **0.918** | 0.893 | 0.786 |
-| Exact level, all items | **94%** | 91% | 82% |
-| Red flags caught (recall) | **99%** (131 of 132) | 93% (123 of 132) | 82% (108 of 132) |
-| Red flags that were real (precision) | **89%** | 80% | 76% |
-| Objections found (F1) | **97%** | 95% | 93% |
-| CRM fields extracted right | **95%** | 94% | 89% |
+| Missed legal must-says caught | **131 of 132** | 123 of 132 | 108 of 132 |
+| Red flags that were real | **89%** | 80% | 76% |
+| Same score as the answer key, all 14 items | **94%** | 91% | 82% |
+| CRM fields filled in correctly | **95%** | 94% | 89% |
 | Model cost per call | $0.032 | $0.0034 | no model |
 | Time per call (median) | 15.5 s | 23.8 s | – |
 
-**Other measurements**
-
-- **Quotes.** 99.8% of the 1,855 quotes the model gave were found in the transcript.
-- **Personal data.** In the scripts, all 132 planted values (PESEL, phones, emails, plates) were masked. Speech-to-text writes them differently: on the 10 voiced calls the first rules hid only 4 of 12 values (an ID number came out in words, emails lost the "@"). Rules for the spoken forms now hide 12 of 12, but they were written while looking at these same calls, so this is not an independent test.
-- **Speech to text** ([ADR 0004](docs/adr/0004-two-channel-audio-and-on-device-asr.md)). 10 test calls were voiced and transcribed on a laptop (Apple M4) with Whisper large-v3-turbo.
-  - Word error rate: 7.1% on clean audio, 7.9% on an 8 kHz phone-quality copy.
-  - Speed: about 4× faster than real time.
-- **From audio to score.** The same 10 calls were scored from what speech-to-text heard instead of from the script.
-  - 130 of 140 item levels came out the same. Agreement with the answer key: 97.1% from the script, 92.9% from audio.
-  - 9 of the 10 differences were lower scores: here recognition errors made the reviewer stricter, not more lenient.
-  - One call got a false red flag: "AC" heard as "OC" turned a correct sentence into "theft is covered by OC". This is why every red flag goes to a person who can play the recording.
-- **Practice scorer.** In the 96 pre-scored practice conversations, the AI gave the designed level in 519 of 544 decision moments (95%). This includes one scenario label (16 decision moments) that was corrected after the scores were seen, because the rubric agreed with the AI.
-
-**What the numbers mean.**
-
-- **The keyword baseline is strong here.** Its rules were written while looking at the phrase bank, and synthetic calls are regular. On real calls the gap to the AI would be larger.
-- **Most demo calls go to a person.** The share is 63% of test calls, because 59% of them really contain a missed must-say: the synthetic week was built to be full of mistakes. With a real team the share depends on how often red flags happen.
-- **Sonnet or Haiku?** Haiku costs about a ninth as much, but it misses more red flags (93% caught against 99%) and raises more false ones. On the must-say item "no misleading statements" its agreement is 0.73, below even the keyword rules (0.93). For compliance checks Haiku is not good enough here; Sonnet is the default. Haiku's time per call was measured while another job ran in parallel, so it is not a fair speed comparison.
-- **Cost** is what the Claude Code CLI reports for the tokens used: list prices with prompt caching (the runs themselves used a Claude subscription). Without caching the same tokens cost about $0.036 per call with Sonnet; `--brain api` counts it that way. Cost scales with call length: real calls are longer than 2.3 minutes.
+- **Every red flag goes to a person.** About 1 flag in 9 is a false alarm, and a team lead clears it by playing that moment of the recording.
+- **Sonnet, not Haiku, for compliance.** Haiku costs about a ninth as much, but it misses more must-says and raises more false alarms.
+- **Evidence checks out.** 99.8% of the quotes the AI gave were found word for word in the call.
+- **Real audio.** 10 calls were voiced and transcribed on a laptop. About 7-8 words in 100 were misheard. Scored from audio instead of the script, 130 of 140 item scores stayed the same. One call got a false red flag: "AC" heard as "OC".
+- **Personal data.** All 132 fake ID numbers, phones, emails and car plates in the scripts were masked. Speech-to-text writes some of them differently, so extra rules were added for spoken forms; [details](docs/technical.md#method-and-all-metrics).
+- **The manual-check queue is long in the demo** (63% of test calls), because the synthetic week was built full of mistakes: 59% of the calls really miss a must-say.
 
 <details>
 <summary>Cost at the team's volume (calculator, not a measurement)</summary>
@@ -139,52 +129,7 @@ flowchart LR
     I --> K["Practice with an AI customer<br/>same scorecard"]
 ```
 
-**The AI model is pluggable** ([ADR 0002](docs/adr/0002-pluggable-brain-with-replay.md)). It can be:
-
-- the Anthropic API;
-- the Claude Code CLI;
-- **replay** of saved model outputs, which needs no key;
-- a keyword baseline.
-
-Everything after the model call is plain Python and the same for every option. So CI, the tests and the demo reproduce the published numbers without any key.
-
-## Quick start
-
-You need Python 3.11+. This takes about 2 minutes and needs no keys.
-
-```bash
-git clone https://github.com/barinov-web/sales-call-coach.git
-cd sales-call-coach
-python3 -m venv .venv && source .venv/bin/activate
-pip install -e ".[dev]"
-
-pytest -q                                   # unit tests, offline
-scc score --brain replay --replay-from test-sonnet-5-5 --run replay-check --split test
-scc eval --run replay-check --split test --min-kappa 0.6   # quality gate: fails below 0.6
-scc build-site && python3 -m http.server -d site 8000       # demo at http://localhost:8000
-```
-
-**With a live model** (copy `.env.example` to `.env`):
-
-```bash
-pip install -e ".[api]"                     # Anthropic SDK; needs ANTHROPIC_API_KEY
-scc score --brain api --model claude-sonnet-5-5 --only C0041,C0042 --run my-try
-scc eval --run my-try
-
-scc practice --scenario price-driver --brain api   # talk to the AI customer in the terminal
-```
-
-`--brain cli` uses a logged-in Claude Code instead of an API key.
-
-**Other commands:**
-
-| Command | What it does |
-| --- | --- |
-| `scc generate` | Rebuilds the 180 calls (seed 2026, identical output). |
-| `scc voice` / `scc asr` | Voices the calls and measures speech-to-text (macOS). |
-| `scc report` | Writes the weekly report. |
-| `scc crm-sync` | Pushes results to the local CRM stub, or to HubSpot with `--target hubspot`. |
-| `scc purge` | Deletes stored data that is past its retention period. |
+The AI model can be swapped: the Anthropic API, Claude Code, or a replay of saved results that needs no key. Everything after the model call is plain code and the same for every option. [Technical notes](docs/technical.md#pluggable-ai-model).
 
 ## Principles
 
@@ -196,38 +141,21 @@ scc practice --scenario price-driver --brain api   # talk to the AI customer in 
 - **When unsure on a must-say, choose the lower level.** A missed red flag costs more than an extra check.
 - **Personal data is masked first,** and every data type has a retention period.
 
-## Repository map
-
-```
-config/          scorecard, coaching tips, practice scenarios, settings (privacy, retention, cost)
-data/generator/  Polish phrase bank used by the generator
-data/calls/      180 synthetic calls and the answer key (data/calls/truth.jsonl)
-data/audio/      10 voiced calls (MP3), timelines and speech-to-text output
-src/scc/         pipeline: synth, pii, brain, scoring, evals, crm, disputes, report, training, asr
-results/         every model run (raw outputs + reviews), eval reports, practice results
-site/            static demo (GitHub Pages), built by `scc build-site`
-docs/adr/        design decisions
-tests/           offline unit tests
-```
-
-## Design decisions
-
-1. [Synthetic calls with known answers, calibration/test split](docs/adr/0001-synthetic-calls-with-known-answers.md)
-2. [Pluggable AI model, replay by default](docs/adr/0002-pluggable-brain-with-replay.md)
-3. [Score content, not people; humans decide](docs/adr/0003-human-in-the-loop-and-ai-act.md)
-4. [Speaker separation by stereo channel; on-device speech-to-text](docs/adr/0004-two-channel-audio-and-on-device-asr.md)
-5. [CRM updates are idempotent and never overwrite a person](docs/adr/0005-crm-writes-never-overwrite-people.md)
-
 ## Limitations & next steps
 
 - **Synthetic data.** The calls come from a phrase bank, so they are cleaner and more regular than real calls. The numbers above are an upper bound. A pilot on a few hundred real, labelled calls is the next step before any decision.
 - **"Lost" vs "follow-up".** CRM outcome accuracy is 73%, the weakest field. In 37 calls the customer said no, but the seller promised to email the offer. The answer key calls that "lost"; the model calls it "follow-up". A real team would settle this in its CRM rules. The prompt was not changed after the test run.
-- **Weakest items** are objection handling (kappa 0.74) and offer-matches-needs (0.82). Both need judgement about how well something was done, not only whether it was said.
+- **Weakest items** are objection handling and offer-matches-needs (agreement 0.74 and 0.82 on a scale where 1.0 is perfect). Both need judgement about how well something was done, not only whether it was said.
 - **Synthetic voices.** The audio comes from the built-in macOS Polish voice. Real phone speech is harder. The [Polish ASR Leaderboard](https://huggingface.co/blog/michaljunczyk/introducing-polish-asr-leaderboard) reports a median word error rate of about 32% on conversational speech.
 - **Mono recordings** would need a speaker-separation model. The current setup assumes the phone system records two channels.
+- **Incomplete AI answers.** In 1 of the 140 test calls (C0112) the model's answer stopped after item 10. The four missing items count as *not met*, so the call went to a person. This is included in the numbers above.
 - **Partly met must-says are not red flags.** A red flag means *not met*. A call where the documents were promised only after the contract (item 11, partly) shows up in the seller's coaching card and the weekly report. It reaches a person only through the 5% random sample. A stricter team could route partly met must-says to the queue too; it would make the queue longer.
 - **Personal data rules are patterns,** not a model. They catch IDs, phones, emails, IBANs, plates, postcodes and the customer's own name. Other people's names said in passing are not caught. An email heard without the "@" is caught only in the common forms (initial + surname, or a name with digits).
 - **Not built yet:** production storage (`scc purge` works on a file store; a real deployment would apply the retention periods in its database), login and roles, a real HubSpot portal with the `scc_*` custom properties, a dashboard trend over many weeks, and monitoring for drift once the team's phrasing changes.
+
+## Run it yourself
+
+It runs on a laptop in about 2 minutes, with no keys: it re-scores the test calls from saved results and rebuilds the demo. Steps, commands and the repository map are in the [technical notes](docs/technical.md#quick-start).
 
 ## How this was built
 
