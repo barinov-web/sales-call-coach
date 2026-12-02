@@ -7,7 +7,7 @@ All notable changes to this project. Dates are when the change was made.
 Presentation for business readers; no change to the measured numbers.
 
 ### Added
-- A 1.5-minute walkthrough video with subtitles (voice-over generated with ElevenLabs) in the README and
+- A walkthrough video (under 2 minutes) with subtitles (voice-over generated with ElevenLabs) in the README and
   on the demo's About page; the scripts that made it are in `video/`.
 
 ### Changed

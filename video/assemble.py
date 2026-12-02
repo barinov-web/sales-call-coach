@@ -36,7 +36,7 @@ for s in S:
          "-c:v", "libx264", "-preset", "medium", "-crf", "16", "-pix_fmt", "yuv420p", str(seg)])
     parts.append(seg)
 
-# fade between scenes: simple concat, then short fades at the very start and end
+# join the scenes
 (work / "list.txt").write_text("\n".join(f"file '{p.resolve()}'" for p in parts))
 run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(work / "list.txt"), "-c", "copy", str(work / "video.mp4")])
 
@@ -78,7 +78,7 @@ PlayResY: 1080
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Default,Inter,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&HB8201F18,0,0,0,0,100,100,0,0,3,14,0,2,200,200,46,1
+Style: Default,Inter,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&HB8201F18,0,0,0,0,100,100,0,0,3,14,0,2,240,240,26,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -88,7 +88,7 @@ with open(work / "subs.ass", "w") as fh:
     for a, b, t in cues:
         fh.write(f"Dialogue: 0,{ass_time(a)},{ass_time(b)},Default,,0,0,0,,{t}\n")
 
-vf = f"subtitles={work / 'subs.ass'},fade=t=out:st={offset - 0.6:.2f}:d=0.6"
+vf = f"subtitles={work / 'subs.ass'}"
 cmd = ["ffmpeg", "-y", "-i", str(work / "video.mp4")]
 if AUDIO:
     # narration: each sentence placed at its scene start + LEAD
@@ -98,7 +98,7 @@ if AUDIO:
         ms = int((t + LEAD) * 1000)
         filt.append(f"[{k + 1}:a]adelay={ms}|{ms}[a{k}]")
         t += DUR[s["id"]]
-    filt.append("".join(f"[a{k}]" for k in range(len(S))) + f"amix=inputs={len(S)}:normalize=0,loudnorm=I=-16:TP=-1.5:LRA=11,afade=t=out:st={offset - 0.6:.2f}:d=0.6[aout]")
+    filt.append("".join(f"[a{k}]" for k in range(len(S))) + f"amix=inputs={len(S)}:normalize=0,loudnorm=I=-16:TP=-1.5:LRA=11[aout]")
     cmd += inputs + ["-filter_complex", f"[0:v]{vf}[vout];" + ";".join(filt), "-map", "[vout]", "-map", "[aout]",
                      "-c:a", "aac", "-b:a", "160k"]
 else:

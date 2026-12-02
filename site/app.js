@@ -67,7 +67,7 @@ async function overview() {
       <h1>Sales team calls, week ${esc(rep.week)}</h1>
       <p class="sub">Every call of ${esc(meta.company)}'s phone sales team scored against the same 14-point scorecard, with quotes from the call as evidence. Red flags mark legal must-says that were missed.</p>
       <p class="sub faint" style="font-size:13px;margin-top:6px">Demo data: one synthetic week with mistakes planted on purpose, so the scores are lower than you would expect from a real team.</p>
-      <p style="margin-top:10px"><a class="btn ghost" href="#/about">▶ Watch the 1.5-minute walkthrough</a></p>
+      <p style="margin-top:10px"><a class="btn ghost" href="#/about">▶ Watch the walkthrough (under 2 min)</a></p>
     </div></div>
     <div class="grid kpis">
       <div class="card kpi"><div class="label">Calls reviewed</div><div class="value">${rep.calls}</div><div class="note">${Math.round(rep.minutes)} minutes of talk, 100% coverage</div></div>
@@ -455,7 +455,7 @@ function about() {
         <source src="video/walkthrough.mp4" type="video/mp4">
       </video>
     </div>
-    <p class="hint" style="max-width:820px;margin:-8px 0 16px">A 1.5-minute walkthrough of this demo, with subtitles. The voice-over is generated with ElevenLabs.</p>
+    <p class="hint" style="max-width:820px;margin:-8px 0 16px">A walkthrough of this demo (under 2 minutes), with subtitles. The voice-over is generated with ElevenLabs.</p>
     <div class="card" style="max-width:820px"><div class="method" style="color:var(--ink);font-size:15px;line-height:1.65">
       <p>A team lead in a phone sales team can listen to only a few of every 100 calls. Legal must-says (needs analysis, recording notice, product documents, no misleading claims) and lost deals stay unseen, and new sellers learn slowly.</p>
       <p style="margin-top:12px">This project scores every call against one 14-point scorecard, with a quote from the call for each item, updates the deal in the CRM without overwriting people, gives each seller a coaching card, gives the manager a weekly report with the calls a person should check, and lets sellers practise on an AI customer scored the same way (scripted in this demo, live in the terminal).</p>

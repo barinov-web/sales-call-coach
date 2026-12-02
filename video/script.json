@@ -1,8 +1,8 @@
 [
  {
   "id": "s1",
-  "text": "This is Sales Call Coach, a portfolio project by Dmytro Barinov. The company and the calls are invented, but every number you will see was measured.",
-  "tts": "This is Sales Call Coach, a portfolio project by Dmytro Bareenov. The company and the calls are invented, but every number you will see was measured."
+  "text": "This is Sales Call Coach, a portfolio project by Dmytro Barinov. The company and the calls are invented, but every quality number you will see was measured.",
+  "tts": "This is Sales Call Coach, a portfolio project by Dmytro Bareenov. The company and the calls are invented, but every quality number you will see was measured."
  },
  {
   "id": "s2",
@@ -30,11 +30,11 @@
  },
  {
   "id": "s8",
-  "text": "Then they practise on a customer scenario, scored with the same scorecard."
+  "text": "Then they practise on a customer scenario: they choose what to say at five moments, and the same scorecard scores the conversation."
  },
  {
   "id": "s9",
-  "text": "On one hundred and forty test calls, the AI caught one hundred and thirty-one of one hundred and thirty-two missed must-says, for less than five cents a call."
+  "text": "On one hundred and forty test calls, the AI caught one hundred and thirty-one of one hundred and thirty-two missed must-says. The model costs about three cents a call."
  },
  {
   "id": "s10",

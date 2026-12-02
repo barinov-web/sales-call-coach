@@ -8,7 +8,7 @@ import base64, json, sys, time
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 
-BASE = "http://127.0.0.1:8777/"
+BASE = "https://barinov-web.github.io/sales-call-coach/"  # the live demo serves audio with range requests, so seeking works
 OUT = Path("frames")
 DUR = json.load(open(sys.argv[1]))
 W, H, SCALE = 1280, 720, 1.5  # 1920x1080 output
@@ -148,55 +148,93 @@ def run(only=None):
             cursor_to(page, page.locator("text=Calls a person should check"))
         scene("s3", lambda: None, s3)
 
-        # s4: open a call, click a quote, recording jumps
-        def s4():
-            page.wait_for_timeout(600)
-            q = page.locator("#panel .quote").nth(2)
-            cursor_to(page, q, then_click=True)
-            page.wait_for_timeout(1300)
-            page.evaluate("__scrollTo(0, 900)"); page.wait_for_timeout(1000)
-            cursor_to(page, page.locator("#player"))
-        scene("s4", lambda: goto(page, "#/call/C0065"), s4)
+        def at(sid, word):
+            """Seconds from scene start to where `word` is spoken (narration starts LEAD s after the cut)."""
+            al = json.load(open(f"{sid}.align.json"))
+            text = "".join(al["characters"])
+            return al["character_start_times_seconds"][text.index(word)] + 0.35
 
-        # s5: scroll the scorecard to the red flag (item 11)
+        def wait_scene(t):
+            while time.monotonic() - rec.t0 < t:
+                page.wait_for_timeout(30)
+
+        # s4: open a call, click a quote exactly when the narration says "Click"; the player jumps to 00:19
+        def s4_setup():
+            goto(page, "#/call/C0065")
+            page.evaluate("Element.prototype.scrollIntoView = function () {}")  # keep the player and the line in view
+            page.evaluate("(() => { const t = document.getElementById('en-toggle'); if (t && t.checked) t.click(); })()")  # shorter transcript: player and the 00:19 line fit on one screen
+            page.evaluate("window.scrollTo(0, 150)")
+        def s4():
+            q = page.locator("#panel .quote").nth(2)
+            cursor_to(page, q, settle=700)
+            wait_scene(at("s4", "Click") - 0.1)
+            cursor_to(page, q, then_click=True, settle=250)
+            page.wait_for_timeout(1600)
+            cursor_to(page, page.locator("#player"))
+        scene("s4", s4_setup, s4)
+
+        # s5: the missed must-say (item 11), then back up to the "for human check" badge
         def s5():
             page.evaluate("document.querySelector('audio') && document.querySelector('audio').pause()")
             item = page.locator("#panel .item").nth(10)
-            y = page.evaluate("(el) => el.getBoundingClientRect().top + window.scrollY - 220", item.element_handle())
-            page.evaluate(f"__scrollTo({y}, 2400)"); page.wait_for_timeout(2700)
-            cursor_to(page, page.locator("#panel .item").nth(10).locator(".item-name"))
-            page.wait_for_timeout(1200)
-            cursor_to(page, page.locator(".tag", has_text="For human check").first if page.locator(".tag", has_text="For human check").count() else (1000, 120))
+            y = page.evaluate("(el) => el.getBoundingClientRect().top + window.scrollY - 260", item.element_handle())
+            page.evaluate(f"__scrollTo({y}, 1800)"); page.wait_for_timeout(2000)
+            cursor_to(page, item.locator(".item-name"), settle=800)
+            wait_scene(at("s5", "every red flag") - 1.2)
+            page.evaluate("__scrollTo(0, 1100)"); page.wait_for_timeout(1200)
+            cursor_to(page, page.locator(".chip", has_text="For human check").first, settle=800)
         scene("s5", lambda: None, s5)
 
-        # s6: CRM update, then review & disputes
+        # s6: CRM update on this call, then a call with a dispute and its log
         def s6():
-            page.evaluate("__scrollTo(0, 1500)"); page.wait_for_timeout(1700)
-            cursor_to(page, page.locator("#tabs button[data-tab=crm]"), then_click=True)
-            page.wait_for_timeout(3200)
-            cursor_to(page, page.locator("#tabs button[data-tab=review]"), then_click=True)
+            cursor_to(page, page.locator("#tabs button[data-tab=crm]"), then_click=True, settle=700)
+            wait_scene(at("s6", "Sellers") - 1.3)
+            goto(page, "#/call/C0001")
+            cursor_to(page, page.locator("#tabs button[data-tab=review]"), then_click=True, settle=700)
         scene("s6", lambda: None, s6)
 
-        # s7: seller coaching card
+        # s7: seller coaching card, then open the practice scenario it suggests
         def s7():
-            page.wait_for_timeout(800)
+            page.wait_for_timeout(500)
             cursor_to(page, page.locator(".card").filter(has_text="Practise next").locator(".quote").first)
-            page.wait_for_timeout(2000)
+            wait_scene(at("s7", "a phrase to try"))
+            cursor_to(page, page.locator("a.btn", has_text="Practise:").first, then_click=True, settle=900)
         scene("s7", lambda: goto(page, "#/seller/S03"), s7)
 
-        # s8: practice: pick a choice
+        # s8: practice: choose at each of the five moments, then the score
+        def s8_setup():
+            goto(page, "#/practice/careful-pensioner")
+            page.evaluate("Element.prototype.scrollIntoView = function () {}")
         def s8():
-            page.wait_for_timeout(900)
-            opt = page.locator("#ch .opt").first
-            cursor_to(page, opt, then_click=True)
-            page.wait_for_timeout(1500)
-        scene("s8", lambda: goto(page, "#/practice/price-driver"), s8)
+            pick = [1, 0, 1, 0, 0]
+            for k in range(5):
+                ch = page.locator("#ch")
+                if not ch.count():
+                    break
+                y = page.evaluate("() => { const r = document.getElementById('ch').getBoundingClientRect(); return r.top + window.scrollY - 180; }")
+                page.evaluate(f"__scrollTo({y}, 600)"); page.wait_for_timeout(650)
+                opts = page.locator("#ch .opt")
+                opt = opts.nth(min(pick[k], opts.count() - 1))
+                cursor_to(page, opt, then_click=True, settle=550)
+                page.wait_for_timeout(350)
+            page.evaluate("__scrollTo(0, 900)"); page.wait_for_timeout(1000)
+            side = page.locator("#side")
+            cursor_to(page, side.locator("h2").first, settle=700)
+        scene("s8", s8_setup, s8)
 
-        # s9: AI quality numbers
+        # s9: AI quality numbers, with the two rows the narration quotes highlighted
         def s9():
-            page.wait_for_timeout(800)
-            page.evaluate("__scrollTo(260, 2500)")
-            page.wait_for_timeout(2800)
+            page.wait_for_timeout(500)
+            page.evaluate("""() => { for (const tr of document.querySelectorAll('tr')) {
+                const t = (tr.cells[0] || {}).textContent || '';
+                if (/^Red flags caught/.test(t) || /^Model cost per call/.test(t)) {
+                  tr.style.transition = 'background .6s'; tr.style.background = '#fbf0dc'; } } }""")
+            y = page.evaluate("() => { const tr = [...document.querySelectorAll('tr')].find(r => /^Red flags caught/.test((r.cells[0]||{}).textContent||'')); return tr ? tr.getBoundingClientRect().top + window.scrollY - 260 : 260; }")
+            page.evaluate(f"__scrollTo({y}, 1800)"); page.wait_for_timeout(2000)
+            row = page.locator("tr", has_text="Red flags caught").first
+            cursor_to(page, row.locator("td").nth(1))
+            wait_scene(at("s9", "The model costs") - 0.6)
+            cursor_to(page, page.locator("tr", has_text="Model cost per call").first.locator("td").nth(1))
         scene("s9", lambda: goto(page, "#/quality"), s9)
 
         # s10: end card
