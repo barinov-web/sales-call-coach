@@ -8,7 +8,7 @@ import base64, json, sys, time
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 
-BASE = "https://barinov-web.github.io/sales-call-coach/"  # the live demo serves audio with range requests, so seeking works
+BASE = "http://127.0.0.1:8779/"  # the demo served locally by serve.py (seeking needs range requests); see video/README.md
 OUT = Path("frames")
 DUR = json.load(open(sys.argv[1]))
 W, H, SCALE = 1280, 720, 1.5  # 1920x1080 output
@@ -20,7 +20,7 @@ CURSOR_JS = """
   c.id = 'fake-cursor';
   c.innerHTML = '<svg width="22" height="22" viewBox="0 0 24 24"><path d="M4 2l16 9-7 2-3 7z" fill="#18201f" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg>';
   Object.assign(c.style, {position:'fixed', left:'640px', top:'420px', zIndex:99999, pointerEvents:'none',
-    transition:'left .9s cubic-bezier(.4,0,.2,1), top .9s cubic-bezier(.4,0,.2,1)', filter:'drop-shadow(0 1px 2px rgba(0,0,0,.3))'});
+    transition:'left .55s cubic-bezier(.4,0,.2,1), top .55s cubic-bezier(.4,0,.2,1)', filter:'drop-shadow(0 1px 2px rgba(0,0,0,.3))'});
   document.body.appendChild(c);
   const ring = document.createElement('div'); ring.id = 'fake-ring';
   Object.assign(ring.style, {position:'fixed', width:'34px', height:'34px', marginLeft:'-15px', marginTop:'-15px', borderRadius:'50%',
@@ -97,6 +97,7 @@ def cursor_to(page, el_or_xy, then_click=False, settle=950):
     if then_click:
         page.evaluate(f"__pulse({x}, {y})")
         page.mouse.click(x, y)
+        page.mouse.move(1270, 715)  # park the real mouse: its hover must not highlight what the drawn cursor is not on
     return x, y
 
 
@@ -163,8 +164,10 @@ def run(only=None):
             goto(page, "#/call/C0065")
             page.evaluate("Element.prototype.scrollIntoView = function () {}")  # keep the player and the line in view
             page.evaluate("(() => { const t = document.getElementById('en-toggle'); if (t && t.checked) t.click(); })()")  # shorter transcript: player and the 00:19 line fit on one screen
-            page.evaluate("window.scrollTo(0, 150)")
+            page.evaluate("window.scrollTo(0, 0)"); page.wait_for_timeout(200)  # a hash change keeps the old scroll; start at the call header
         def s4():
+            page.wait_for_timeout(1000)  # the call header first
+            page.evaluate("__scrollTo(220, 1100)"); page.wait_for_timeout(1250)
             q = page.locator("#panel .quote").nth(2)
             cursor_to(page, q, settle=700)
             wait_scene(at("s4", "Click") - 0.1)
@@ -187,8 +190,8 @@ def run(only=None):
 
         # s6: CRM update on this call, then a call with a dispute and its log
         def s6():
-            cursor_to(page, page.locator("#tabs button[data-tab=crm]"), then_click=True, settle=700)
-            wait_scene(at("s6", "Sellers") - 1.3)
+            cursor_to(page, page.locator("#tabs button[data-tab=crm]"), then_click=True, settle=600)
+            wait_scene(at("s6", "Sellers") - 0.3)
             goto(page, "#/call/C0001")
             cursor_to(page, page.locator("#tabs button[data-tab=review]"), then_click=True, settle=700)
         scene("s6", lambda: None, s6)
@@ -197,8 +200,9 @@ def run(only=None):
         def s7():
             page.wait_for_timeout(500)
             cursor_to(page, page.locator(".card").filter(has_text="Practise next").locator(".quote").first)
-            wait_scene(at("s7", "a phrase to try"))
-            cursor_to(page, page.locator("a.btn", has_text="Practise:").first, then_click=True, settle=900)
+            wait_scene(at("s7", "a phrase to try") - 0.5)
+            cursor_to(page, page.locator(".card").filter(has_text="Practise next").locator(".say").first, settle=800)
+            cursor_to(page, page.locator("a.btn", has_text="Practise:").first, then_click=True, settle=500)
         scene("s7", lambda: goto(page, "#/seller/S03"), s7)
 
         # s8: practice: choose at each of the five moments, then the score
@@ -206,20 +210,23 @@ def run(only=None):
             goto(page, "#/practice/careful-pensioner")
             page.evaluate("Element.prototype.scrollIntoView = function () {}")
         def s8():
+            # five quick choices: the score must be on screen when the narration says "This one"
+            page.evaluate("(() => { const c = document.getElementById('fake-cursor'); c.style.transition = 'left .38s cubic-bezier(.4,0,.2,1), top .38s cubic-bezier(.4,0,.2,1)'; })()")
             pick = [1, 0, 1, 0, 0]
             for k in range(5):
                 ch = page.locator("#ch")
                 if not ch.count():
                     break
                 y = page.evaluate("() => { const r = document.getElementById('ch').getBoundingClientRect(); return r.top + window.scrollY - 180; }")
-                page.evaluate(f"__scrollTo({y}, 600)"); page.wait_for_timeout(650)
+                page.evaluate("(() => { const r = document.getElementById('fake-ring'); r.style.transition = 'none'; r.style.opacity = 0; r.offsetHeight; r.style.transition = 'opacity .25s, transform .4s'; })()")  # no leftover click ring while the page scrolls
+                page.evaluate(f"__scrollTo({y}, 340)")  # resolves when the scroll ends
                 opts = page.locator("#ch .opt")
                 opt = opts.nth(min(pick[k], opts.count() - 1))
-                cursor_to(page, opt, then_click=True, settle=550)
-                page.wait_for_timeout(350)
-            page.evaluate("__scrollTo(0, 900)"); page.wait_for_timeout(1000)
-            side = page.locator("#side")
-            cursor_to(page, side.locator("h2").first, settle=700)
+                cursor_to(page, opt, then_click=True, settle=420)
+                page.wait_for_timeout(150)
+            # the score card is sticky beside the conversation, so no scroll back to the top
+            page.evaluate("(() => { const c = document.getElementById('fake-cursor'); c.style.transition = 'left .55s cubic-bezier(.4,0,.2,1), top .55s cubic-bezier(.4,0,.2,1)'; })()")
+            cursor_to(page, page.locator("#side h2").first, settle=700)  # beside the ring, so the number stays readable
         scene("s8", s8_setup, s8)
 
         # s9: AI quality numbers, with the two rows the narration quotes highlighted

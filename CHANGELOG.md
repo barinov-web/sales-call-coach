@@ -16,6 +16,8 @@ Presentation for business readers; no change to the measured numbers.
 - Model outputs are stored as one `raw.jsonl` per run instead of one file per call (713 → 130 files in
   `results/`). Replay reads the new file; the saved model outputs are unchanged, and replaying the frozen runs gives byte-identical reviews.
 - The demo audio is stored once, in `data/audio`; the Pages workflow copies it into the site.
+- Demo layout: on a call page the transcript and player stay in view while the scorecard scrolls; in practice
+  the score card stays beside the conversation.
 
 ### Fixed
 - Coaching cards never use an item the model did not score as a "real example", and prefer examples with
