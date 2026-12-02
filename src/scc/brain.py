@@ -178,7 +178,7 @@ def pack_raw(run_dir: Path) -> int:
 
 
 class ReplayBrain(Brain):
-    """Serves results saved by an earlier real run. `key` is the file name (call id)."""
+    """Serves results saved by an earlier real run (raw.jsonl). `key` is the call id."""
 
     name = "replay"
 

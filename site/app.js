@@ -33,7 +33,7 @@ function setNav(name) {
 }
 
 const reasonText = (r) => r === "missing in model output"
-  ? "Not scored: the AI's answer stopped before this item. It counts as not met, and the call goes to a person."
+  ? "Not scored: the AI's answer skipped this item. It counts as not met, and the call goes to a person."
   : esc(r);
 
 /* ------------------------------------------------------------------ router */
@@ -90,7 +90,7 @@ async function overview() {
       <div class="card">
         <h2>Calls a person should check</h2>
         <p class="hint">All red flags, calls the AI was unsure about, and a random 5% of the rest. ${rep.manual_check.length} calls this week.</p>
-        <p class="hint">The list is long because ${flagShare}% of the demo calls really miss a must-say: the synthetic week was built full of mistakes. With a real team, its length follows how often red flags happen.</p>
+        <p class="hint">The list is long because the AI flagged ${flagShare}% of the demo calls: the synthetic week was deliberately filled with mistakes. With a real team, its length follows how often red flags happen.</p>
         <ul class="list">${rep.manual_check.slice(0, 11).map((q) => `
           <li><a href="#/call/${q.call_id}">${q.call_id}</a><span class="why">${esc(q.why)}</span></li>`).join("")}
         </ul>

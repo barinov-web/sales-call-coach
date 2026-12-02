@@ -10,12 +10,12 @@ Presentation for business readers; no change to the measured numbers.
 - README starts with a short business summary (problem, change, measured result, cost, what a pilot needs).
   Method, all metrics, commands and the repository map moved to [docs/technical.md](docs/technical.md).
 - Model outputs are stored as one `raw.jsonl` per run instead of one file per call (713 → 130 files in
-  `results/`). Replay reads the new file; the replayed reviews are byte-identical to the stored ones.
+  `results/`). Replay reads the new file; the saved model outputs are unchanged, and replaying the frozen runs gives byte-identical reviews.
 - The demo audio is stored once, in `data/audio`; the Pages workflow copies it into the site.
 
 ### Fixed
 - Coaching cards never use an item the model did not score as a "real example", and prefer examples with
-  a checked quote. In one test call (C0112) the model's answer stopped after item 10; the demo now says
+  a checked quote. In one test call (C0112) the model's answer skipped items 11-14; the demo now says
   "not scored" for those items instead of showing the internal reason, and the README lists it under
   limitations.
 - The demo overview explains why the manual-check queue is long in the synthetic week.

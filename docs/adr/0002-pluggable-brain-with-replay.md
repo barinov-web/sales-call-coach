@@ -19,7 +19,7 @@ return structured output plus token usage. Four implementations:
 | --- | --- |
 | `api` | Anthropic SDK, structured output via JSON schema. Production path. |
 | `cli` | Claude Code CLI (`claude -p --json-schema …`), no tools, no session. Used for all runs in this repo. |
-| `replay` | Reads the raw outputs saved by an earlier run (`results/runs/<run>/<call>.json`). Default. |
+| `replay` | Reads the raw outputs saved by an earlier run (`results/runs/<run>/raw.jsonl`, one line per call). Default. |
 | `rules` | Keyword baseline, no model. Shows what AI adds over simple rules. |
 
 Everything after the model call (quote verification, red flags, routing to a person, CRM sync, reports)
